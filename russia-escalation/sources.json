@@ -3470,6 +3470,100 @@
       "tier": 2,
       "cadence_days": 1,
       "priority": 1
+    },
+    {
+      "id": "doc-f1e6708c0124",
+      "name": "defmin.fi",
+      "url": "https://defmin.fi/-/epailty-drooni-isku-venalaiseen-kauppa-alukseen-suomenlahdella",
+      "areas": [
+        "NATO",
+        "FIN",
+        "EST",
+        "BALTIC_SEA",
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-3469f35d4c5a",
+      "name": "raja.fi",
+      "url": "https://raja.fi/en/-/damaged-russian-cargo-ship-in-the-gulf-of-finland",
+      "areas": [
+        "NATO",
+        "FIN",
+        "EST",
+        "BALTIC_SEA",
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-cf0a77edaa49",
+      "name": "news.err.ee",
+      "url": "https://news.err.ee/1610202574/defense-forces-issue-lift-drone-threat-warning-for-northeast-estonia",
+      "areas": [
+        "NATO",
+        "FIN",
+        "EST",
+        "BALTIC_SEA",
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-571d45bace82",
+      "name": "austria.embassy.gov.au",
+      "url": "https://austria.embassy.gov.au/vien/BoG2026_November_Ukr.html",
+      "areas": [
+        "BLR",
+        "RUS",
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-0b814f1e25c6",
+      "name": "theprint.in",
+      "url": "https://theprint.in/world/russian-cargo-ship-hit-by-drones-in-baltic-finland-tightens-security/3105411/",
+      "areas": [
+        "EUROPE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

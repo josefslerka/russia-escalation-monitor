@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-21T07:16:50+01:00",
+  "reviewed_at": "2026-11-22T07:14:34+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -3799,6 +3799,57 @@
         "BLR"
       ],
       "title": "Idite lesom uvádí dva případy omezení výjezdu přes Bělorusko",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261121-finnish-mod-cargo-drone-strike": {
+      "areas": [
+        "BALTIC_SEA"
+      ],
+      "title": "Finsko potvrzuje zásah ruské lodi; původce neurčuje",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261121-finnish-border-guard-cargo-rescue": {
+      "areas": [
+        "FIN",
+        "BALTIC_SEA"
+      ],
+      "title": "Finská pobřežní stráž koordinuje záchranu; ruská loď pomáhá",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "obs-20261121-finland-suspected-russian-helicopter-incursion": {
+      "areas": [
+        "FIN"
+      ],
+      "title": "Finsko vyšetřuje podezření na ruské narušení vzdušného prostoru",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "obs-20261121-estonia-air-alert-lifted": {
+      "areas": [
+        "EST"
+      ],
+      "title": "Estonsko odvolalo ranní dronové varování",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261121-ukrenergo-odesa-disruption": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo potvrzuje další výpadky v Oděské oblasti",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "attribution-20261120-denmark-september-assassination-attempt": {
+      "areas": [
+        "DNK"
+      ],
+      "title": "PET přičítá Rusku zářijový zmařený pokus o vraždu",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "claim-20261122-russian-mod-unnamed-cargo-strike": {
+      "areas": [
+        "UKR",
+        "BLACK_SEA"
+      ],
+      "title": "Ruské MO tvrdí další zásah nejmenované lodi",
       "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
     }
   },

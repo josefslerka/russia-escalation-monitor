@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-21T07:16:50+01:00",
+  "reviewed_at": "2026-11-22T07:14:34+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -4676,7 +4676,159 @@
       "case_status": "open",
       "next_check_by": "2026-11-22T07:16:50+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-gulf-finland-cargo-strike-20261121",
+      "title": "Finsko potvrzuje zásah ruské lodi; původce neurčuje",
+      "kind": "incident",
+      "areas": [
+        "BALTIC_SEA"
+      ],
+      "summary": "Finské MO uvádí, že armáda 21. listopadu dopoledne pozorovala dronový zásah ruské obchodní lodi v mezinárodních vodách Finského zálivu. Potvrzuje poškození a obnovení dočasných leteckých a námořních omezení. Ve sdělení neurčuje útočníka. Finská pohraniční stráž potvrzuje, že hořící Sparta II přešla do finských teritoriálních vod a posádka byla evakuována. Večerní aktualizace popisuje pokračující hašení a účast ruské záchranné lodi Murman na finskou žádost; v danou chvíli neuvádí nebezpečí pro okolní lodní dopravu. Vyšetřování narušení vzdušného prostoru pokračuje.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Možná ukrajinská operace proti ruskému cíli není ruským útokem proti NATO. Poloha v ekonomické zóně ani následný drift do teritoriálních vod nemění původní místo zásahu.",
+      "links": [
+        {
+          "evidence_id": "evt-20261121-finnish-mod-cargo-drone-strike",
+          "role": "first_report",
+          "line_id": "line-finnish-defence-observation-20261121",
+          "claim": "Finské MO uvádí, že armáda 21. listopadu dopoledne pozorovala dronový zásah ruské obchodní lodi v mezinárodních vodách Finského zálivu. Potvrzuje poškození a obnovení dočasných leteckých a námořních omezení. Ve sdělení neurčuje útočníka.",
+          "independence_basis": "Primární finské vojenské pozorování. Reuters, ERR a další přetisky tohoto sdělení nejsou další nezávislé potvrzení původce."
+        },
+        {
+          "evidence_id": "evt-20261121-finnish-border-guard-cargo-rescue",
+          "role": "followup",
+          "line_id": "line-finnish-border-guard-rescue-20261121",
+          "claim": "Finská pohraniční stráž potvrzuje, že hořící Sparta II přešla do finských teritoriálních vod a posádka byla evakuována. Večerní aktualizace popisuje pokračující hašení a účast ruské záchranné lodi Murman na finskou žádost; v danou chvíli neuvádí nebezpečí pro okolní lodní dopravu. Vyšetřování narušení vzdušného prostoru pokračuje.",
+          "independence_basis": "Vlastní zásah pohraniční stráže je odlišná linie pro záchranu a stav plavidla; nikoli druhá nezávislá atribuce dronového útoku."
+        }
+      ],
+      "reviewed_at": "2026-11-22T07:14:34+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-23T07:14:34+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-finland-helicopter-incursion-20261121",
+      "title": "Finsko vyšetřuje podezření na ruské narušení vzdušného prostoru",
+      "kind": "incident",
+      "areas": [
+        "FIN"
+      ],
+      "summary": "Finské MO oznámilo podezření, že ruský vrtulník 21. listopadu ve 12:34 pronikl do finského vzdušného prostoru. Ministr připouští souvislost se záchranou nebo sledováním poškozené nákladní lodi. Případ vyšetřuje pohraniční stráž; použití zbraně ani úmysl testovat NATO sdělení nedokládá.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Možná záchranná či sledovací činnost je výslovnou úřední alternativou. Neospravedlňuje porušení hranice, ale oslabuje automatický závěr o záměrném ozbrojeném útoku.",
+      "links": [
+        {
+          "evidence_id": "obs-20261121-finland-suspected-russian-helicopter-incursion",
+          "role": "first_report",
+          "line_id": "line-finnish-airspace-investigation-20261121",
+          "claim": "Finské MO oznámilo podezření, že ruský vrtulník 21. listopadu ve 12:34 pronikl do finského vzdušného prostoru. Ministr připouští souvislost se záchranou nebo sledováním poškozené nákladní lodi. Případ vyšetřuje pohraniční stráž; použití zbraně ani úmysl testovat NATO sdělení nedokládá.",
+          "independence_basis": "Jedna finská vyšetřovací linie. Yle a Ukrinform ji přebírají; nevzniká dvojí primární potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-11-22T07:14:34+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-23T07:14:34+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-estonia-air-alert-20261121",
+      "title": "Estonsko odvolalo ranní dronové varování",
+      "kind": "incident",
+      "areas": [
+        "EST"
+      ],
+      "summary": "Estonské ozbrojené síly podle přímého sdělení ERR vyhlásily ve 04:42 možné dronové ohrožení dvou severovýchodních krajů a v 06:49 jej odvolaly. Potvrdily vzlet aliančních letadel. Svědecký zvuk není identifikací dronu; článek sám nedokládá ruský úmyslný vstup.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Preventivní reakce na možnost přesahu okolních bojů neprokazuje uskutečněné narušení ani původ konkrétního objektu. Odvolání varování dokládá konec této výstrahy, nikoli nulové budoucí riziko.",
+      "links": [
+        {
+          "evidence_id": "obs-20261121-estonia-air-alert-lifted",
+          "role": "first_report",
+          "line_id": "line-edf-eealarm-20261121",
+          "claim": "Estonské ozbrojené síly podle přímého sdělení ERR vyhlásily ve 04:42 možné dronové ohrožení dvou severovýchodních krajů a v 06:49 jej odvolaly. Potvrdily vzlet aliančních letadel. Svědecký zvuk není identifikací dronu; článek sám nedokládá ruský úmyslný vstup.",
+          "independence_basis": "Jedna vojenská linie zprostředkovaná ERR. Pozdější přetisky ani neověřený svědecký zvuk nejsou nezávislé určení původce."
+        }
+      ],
+      "reviewed_at": "2026-11-22T07:14:34+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-23T07:14:34+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-grid-disruption-20261121",
+      "title": "Ukrenergo potvrzuje další výpadky v Oděské oblasti",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo 21. listopadu potvrzuje pokračující zásahy a rozsáhlé výpadky v Oděské oblasti, které znovu komplikují částečné obnovení dodávek. Večerní rozpis na 22. listopad stanoví plánovaná hodinová omezení a uvádí havarijní opravy. Tyto dva texty výslovně nepotvrzují právě uplatněná nouzová omezení požadovaná energetickou smlouvou v2.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Skutečné rozsáhlé výpadky, nouzový režim a havarijní opravy jsou různé věci. Závažnost škody neumožňuje doplnit chybějící smluvní formulaci ani přenést potvrzení z 20. listopadu do nového týdne.",
+      "links": [
+        {
+          "evidence_id": "evt-20261121-ukrenergo-odesa-disruption",
+          "role": "first_report",
+          "line_id": "line-ukrenergo-operational-day-20261121",
+          "claim": "Ukrenergo 21. listopadu potvrzuje pokračující zásahy a rozsáhlé výpadky v Oděské oblasti, které znovu komplikují částečné obnovení dodávek. Večerní rozpis na 22. listopad stanoví plánovaná hodinová omezení a uvádí havarijní opravy. Tyto dva texty výslovně nepotvrzují právě uplatněná nouzová omezení požadovaná energetickou smlouvou v2.",
+          "independence_basis": "Jiný provozní den než uložená opatření z 20. listopadu, ale stejný provozovatel; dva příspěvky se nepočítají jako nezávislá potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-11-22T07:14:34+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-23T07:14:34+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-denmark-assassination-attempt-20260925",
+      "title": "PET přičítá Rusku zářijový zmařený pokus o vraždu",
+      "kind": "incident",
+      "areas": [
+        "DNK"
+      ],
+      "summary": "Dánská PET 20. listopadu veřejně připsala ruským zpravodajským službám plánování zmařeného pokusu o vraždu z 25. září. Popisuje již rozběhnutou akci, zajištění střelných zbraní a nožů a dvě obviněné osoby. PET výslovně odděluje své zpravodajské hodnocení od dokazování individuální viny a nevyvozuje obecné ohrožení vraždou pro dánské obyvatele.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Jde o nově zveřejněnou úřední atribuci staršího případu, nikoli nový listopadový fyzický útok nebo pravomocný rozsudek. Estonská reakce a mediální přetisky nepřidávají nezávislé důkazy řízení. PET není členem zmrazeného osmiinstitucionálního panelu krátké evropské otázky.",
+      "links": [
+        {
+          "evidence_id": "attribution-20261120-denmark-september-assassination-attempt",
+          "role": "first_report",
+          "line_id": "line-pet-danish-police-assassination-investigation",
+          "claim": "Dánská PET 20. listopadu veřejně připsala ruským zpravodajským službám plánování zmařeného pokusu o vraždu z 25. září. Popisuje již rozběhnutou akci, zajištění střelných zbraní a nožů a dvě obviněné osoby. PET výslovně odděluje své zpravodajské hodnocení od dokazování individuální viny a nevyvozuje obecné ohrožení vraždou pro dánské obyvatele.",
+          "independence_basis": "PET a spolupracující dánská policie tvoří jednu vyšetřovací linii. Nález objeven až 22. listopadu; mezera v předchozím pokrytí je přiznána, historie se nepřepisuje."
+        }
+      ],
+      "reviewed_at": "2026-11-22T07:14:34+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-23T07:14:34+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-russian-claimed-cargo-strike-20261122",
+      "title": "Ruské MO tvrdí další zásah nejmenované lodi",
+      "kind": "incident",
+      "areas": [
+        "UKR",
+        "BLACK_SEA"
+      ],
+      "summary": "Ruské MO 22. listopadu veřejně tvrdí noční zásahy ukrajinské energetiky, přístavní infrastruktury a nejmenovaného nákladního plavidla v Černém moři. Zveřejněný text neumožňuje nezávisle určit loď, účinek ani právní geografii zásahu.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Tvrzení válčící strany o vojenském využití a úspěchu útoku není nezávislá verifikace. Bez identifikace je nelze spojit se staršími případy GAS HUSKY nebo BETUL 8 ani vykládat jako zásah prostředku člena NATO.",
+      "links": [
+        {
+          "evidence_id": "claim-20261122-russian-mod-unnamed-cargo-strike",
+          "role": "first_report",
+          "line_id": "line-russian-mod-cargo-claim-20261122",
+          "claim": "Ruské MO 22. listopadu veřejně tvrdí noční zásahy ukrajinské energetiky, přístavní infrastruktury a nejmenovaného nákladního plavidla v Černém moři. Zveřejněný text neumožňuje nezávisle určit loď, účinek ani právní geografii zásahu.",
+          "independence_basis": "Jedna ruská operační linie; přetisky nepřidávají potvrzení. Mapa neznamená potvrzenou přesnou polohu nebo zásah NATO."
+        }
+      ],
+      "reviewed_at": "2026-11-22T07:14:34+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-23T07:14:34+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 21. listopadu. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 22. listopadu. Staré anotace a historie evidence zachovány."
 }
