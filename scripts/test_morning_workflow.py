@@ -36,6 +36,10 @@ class MorningWorkflowTests(unittest.TestCase):
         shutil.copytree(build_site.DATA, self.data, ignore=shutil.ignore_patterns('audits', '.monitor-*'))
         shutil.copytree(build_site.ROOT / 'site', self.root / 'site')
         self.initial_state = json.loads((self.data / 'state.json').read_text())
+        # Exercise a just-completed assessment before publication has created
+        # its snapshot. Only the disposable fixture is changed.
+        initial_snapshot = self.data / 'snapshots' / (Path(self.initial_state['last_report']).stem + '.json')
+        initial_snapshot.unlink(missing_ok=True)
         self.initial_rounds = (self.data / f.ROUNDS).read_bytes()
         self.original_protocol = (self.data / f.PROTOCOL).read_bytes()
         self.protected = {p.relative_to(self.data): p.read_bytes() for folder in ['reports', 'snapshots']
@@ -64,6 +68,8 @@ class MorningWorkflowTests(unittest.TestCase):
         # disposable copy. Before live publication its changed p may not yet be
         # registered; the next synthetic morning must still inherit that p.
         monitor.register_forecasts()
+        publish_update.snapshot(self.initial_state)
+        self.protected[initial_snapshot.relative_to(self.data)] = initial_snapshot.read_bytes()
 
         # Exercise actual fetch/commit/push against a disposable local bare repo.
         # Even if the test patch fails, origin has no public/network destination.
