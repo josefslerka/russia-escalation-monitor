@@ -3564,6 +3564,98 @@
       "tier": 2,
       "cadence_days": 7,
       "priority": 2
+    },
+    {
+      "id": "doc-9472def1bbb4",
+      "name": "baynews9.com",
+      "url": "https://baynews9.com/fl/tampa/ap-top-news/2026/11/22/suspected-ukrainian-sea-drones-hit-russian-warship-at-benghazi-naval-base-libyan-officials-say",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-f8bfee7c1ea9",
+      "name": "sttinfo.fi",
+      "url": "https://www.sttinfo.fi/tiedote/72525266/sparta-ii-alukseen-liittyva-pelastustoimen-varautumistehtava-suomenlahdella-on-paattynyt?lang=fi&publisherId=69817736",
+      "areas": [
+        "NATO",
+        "POL",
+        "FIN",
+        "BALTIC_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-4efb479a433f",
+      "name": "tvpworld.com",
+      "url": "https://tvpworld.com/96623399/disinformation-wave-hits-poland-after-kaliningrad-attack-reports",
+      "areas": [
+        "NATO",
+        "POL",
+        "FIN",
+        "BALTIC_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-28f4bcee4be0",
+      "name": "understandingwar.org",
+      "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-november-22-2026/",
+      "areas": [
+        "NATO",
+        "POL",
+        "FIN",
+        "BALTIC_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-f4dd1b401f43",
+      "name": "malaysia.news.yahoo.com",
+      "url": "https://malaysia.news.yahoo.com/nato-defend-every-inch-polish-140312580.html",
+      "areas": [
+        "NATO",
+        "POL",
+        "FIN",
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

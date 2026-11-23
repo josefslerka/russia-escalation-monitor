@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-22T07:14:34+01:00",
+  "reviewed_at": "2026-11-23T07:14:47+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -3850,6 +3850,58 @@
         "BLACK_SEA"
       ],
       "title": "Ruské MO tvrdí další zásah nejmenované lodi",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "followup-20261122-poland-three-kh101-identification": {
+      "areas": [
+        "POL"
+      ],
+      "title": "Polská prokuratura předběžně identifikovala tři střely Ch-101",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "followup-20261122-sparta-tow-started": {
+      "areas": [
+        "FIN",
+        "BALTIC_SEA"
+      ],
+      "title": "Finská pohraniční stráž potvrzuje zahájení vlečení Sparta II",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "followup-20261122-finland-rescue-readiness-ended": {
+      "areas": [
+        "FIN",
+        "BALTIC_SEA"
+      ],
+      "title": "Finští záchranáři ukončili zvýšenou ekologickou pohotovost",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "followup-20261122-ukrenergo-transmission-damage": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo: poškozená síť omezuje přenos elektřiny v Oděse",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "reported-20261122-benghazi-russian-vessel-attack": {
+      "areas": [],
+      "title": "AP: podezření na ukrajinský útok na ruskou loď v Libyi",
+      "note": "Geografický předmět je Libye/Benghází a přilehlé moře; pro Libyi ani Středozemní moře není v podporovaném číselníku samostatný kód. areas zůstává prázdné, nikoli Malta podle vlajky."
+    },
+    "reported-20261121-nato-polish-defence-review": {
+      "areas": [
+        "NATO",
+        "POL"
+      ],
+      "title": "Rutte slíbil podporu Polsku; úpravy obrany jsou předmětem posouzení",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "reported-20261122-kaliningrad-false-nato-attribution": {
+      "areas": [
+        "POL",
+        "RUS",
+        "NATO"
+      ],
+      "title": "Polský náměstek varuje před falešnými tvrzeními o NATO a Kaliningradu",
       "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
     }
   },

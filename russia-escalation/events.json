@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-22T07:14:34+01:00",
+  "reviewed_at": "2026-11-23T07:14:47+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -4628,7 +4628,7 @@
       "areas": [
         "POL"
       ],
-      "summary": "Polská vláda a MO potvrzují tři ruské objekty na polském území během útoku na Ukrajinu; jeden identifikují jako Ch-101, další identifikace jsou předběžné. Tusk považuje úmyslnou provokaci za pravděpodobnou, ale vládní text výslovně ponechává vazbu na spojenecké cvičení jako hypotézu. Oznámeny jsou konzultace o posílení ochrany, nikoli již uskutečněné nové posily. Radio Lublin a Dziennik Wschodni zachycují místní briefing o malém poškození střechy po dopadu objektu. Vojvoda a prokurátor popisují probíhající vyšetřování; vliv tlakové vlny či úlomků není uzavřen. To je v napětí s obecným vládním tvrzením o žádných škodách; žádný zdroj nehlásí zraněné.",
+      "summary": "Polská vláda a MO potvrzují tři ruské objekty na polském území během útoku na Ukrajinu; jeden identifikují jako Ch-101, další identifikace jsou předběžné. Tusk považuje úmyslnou provokaci za pravděpodobnou, ale vládní text výslovně ponechává vazbu na spojenecké cvičení jako hypotézu. Oznámeny jsou konzultace o posílení ochrany, nikoli již uskutečněné nové posily. Radio Lublin a Dziennik Wschodni zachycují místní briefing o malém poškození střechy po dopadu objektu. Vojvoda a prokurátor popisují probíhající vyšetřování; vliv tlakové vlny či úlomků není uzavřen. To je v napětí s obecným vládním tvrzením o žádných škodách; žádný zdroj nehlásí zraněné. Prokuratura v Lublinu 22. listopadu uvádí nález trosek Ch-101 ve všech třech místech dopadu z 20. listopadu. Předběžně určuje výrobu ve čtvrtém čtvrtletí 2026. Nahrazuje dřívější variantu dvou střel a dronu; další odborné zkoumání pokračuje. Neuzavírá záměr, naprogramované cíle ani mechanismus škody.",
       "russian_involvement": "russian_caused",
       "attribution_basis": "Možným vysvětlením je nezáměrný přesah rozsáhlého útoku na Ukrajinu, technická chyba nebo rušení. Tři objekty a časování zvyšují podezření z úmyslu, veřejný důkaz jejich naprogramovaného cíle však chybí.",
       "links": [
@@ -4645,9 +4645,16 @@
           "line_id": "line-lublin-local-investigation-20261120",
           "claim": "Radio Lublin a Dziennik Wschodni zachycují místní briefing o malém poškození střechy po dopadu objektu. Vojvoda a prokurátor popisují probíhající vyšetřování; vliv tlakové vlny či úlomků není uzavřen. To je v napětí s obecným vládním tvrzením o žádných škodách; žádný zdroj nehlásí zraněné.",
           "independence_basis": "Dvě média zachycují týž místní briefing, tedy jednu linii k drobné škodě. Jde o jiné místní zjištění než centrální operační hlášení; nepřidává nezávislou ruskou atribuci ani potvrzení úmyslu."
+        },
+        {
+          "evidence_id": "followup-20261122-poland-three-kh101-identification",
+          "role": "followup",
+          "line_id": "line-polish-prosecutor-missiles-20261120",
+          "claim": "Prokuratura v Lublinu 22. listopadu uvádí nález trosek Ch-101 ve všech třech místech dopadu z 20. listopadu. Předběžně určuje výrobu ve čtvrtém čtvrtletí 2026. Nahrazuje dřívější variantu dvou střel a dronu; další odborné zkoumání pokračuje. Neuzavírá záměr, naprogramované cíle ani mechanismus škody.",
+          "independence_basis": "Nový technický výsledek v již uloženém případu; prokuratura a vojenská policie jsou společná vyšetřovací linie. PAP, Polskie Radio a další přetisky nepřidávají nezávislé potvrzení."
         }
       ],
-      "reviewed_at": "2026-11-21T07:16:50+01:00",
+      "reviewed_at": "2026-11-23T07:14:47+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-22T07:16:50+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -4684,7 +4691,7 @@
       "areas": [
         "BALTIC_SEA"
       ],
-      "summary": "Finské MO uvádí, že armáda 21. listopadu dopoledne pozorovala dronový zásah ruské obchodní lodi v mezinárodních vodách Finského zálivu. Potvrzuje poškození a obnovení dočasných leteckých a námořních omezení. Ve sdělení neurčuje útočníka. Finská pohraniční stráž potvrzuje, že hořící Sparta II přešla do finských teritoriálních vod a posádka byla evakuována. Večerní aktualizace popisuje pokračující hašení a účast ruské záchranné lodi Murman na finskou žádost; v danou chvíli neuvádí nebezpečí pro okolní lodní dopravu. Vyšetřování narušení vzdušného prostoru pokračuje.",
+      "summary": "Finské MO uvádí, že armáda 21. listopadu dopoledne pozorovala dronový zásah ruské obchodní lodi v mezinárodních vodách Finského zálivu. Potvrzuje poškození a obnovení dočasných leteckých a námořních omezení. Ve sdělení neurčuje útočníka. Finská pohraniční stráž potvrzuje, že hořící Sparta II přešla do finských teritoriálních vod a posádka byla evakuována. Večerní aktualizace popisuje pokračující hašení a účast ruské záchranné lodi Murman na finskou žádost; v danou chvíli neuvádí nebezpečí pro okolní lodní dopravu. Vyšetřování narušení vzdušného prostoru pokračuje. Pohraniční stráž 22. listopadu v 17:13 místního času potvrzuje zahájení vlečení stabilizované Sparta II ruským záchranným plavidlem za finské a estonské asistence. Nevidí plameny ani únik paliva, část kontejnerů zůstává teplá. Odchod z finských vod a záchranné oblasti popisuje v tomto komuniké jako následný krok. Helsinská záchranná služba 22. listopadu oznámila ukončení mimořádné připravenosti na případné znečištění ze Sparta II a návrat k běžné pohotovosti. Potvrzuje předchozí mobilizaci záchranných prostředků; náklad lodi zůstával nejistý.",
       "russian_involvement": "unknown",
       "attribution_basis": "Možná ukrajinská operace proti ruskému cíli není ruským útokem proti NATO. Poloha v ekonomické zóně ani následný drift do teritoriálních vod nemění původní místo zásahu.",
       "links": [
@@ -4701,9 +4708,23 @@
           "line_id": "line-finnish-border-guard-rescue-20261121",
           "claim": "Finská pohraniční stráž potvrzuje, že hořící Sparta II přešla do finských teritoriálních vod a posádka byla evakuována. Večerní aktualizace popisuje pokračující hašení a účast ruské záchranné lodi Murman na finskou žádost; v danou chvíli neuvádí nebezpečí pro okolní lodní dopravu. Vyšetřování narušení vzdušného prostoru pokračuje.",
           "independence_basis": "Vlastní zásah pohraniční stráže je odlišná linie pro záchranu a stav plavidla; nikoli druhá nezávislá atribuce dronového útoku."
+        },
+        {
+          "evidence_id": "followup-20261122-sparta-tow-started",
+          "role": "followup",
+          "line_id": "line-finnish-border-guard-rescue-20261121",
+          "claim": "Pohraniční stráž 22. listopadu v 17:13 místního času potvrzuje zahájení vlečení stabilizované Sparta II ruským záchranným plavidlem za finské a estonské asistence. Nevidí plameny ani únik paliva, část kontejnerů zůstává teplá. Odchod z finských vod a záchranné oblasti popisuje v tomto komuniké jako následný krok.",
+          "independence_basis": "Nový záchranný vývoj ve stejné institucionální linii jako 21. listopadu. ePressi je přetisk téhož komuniké, nikoli druhá nezávislá linie."
+        },
+        {
+          "evidence_id": "followup-20261122-finland-rescue-readiness-ended",
+          "role": "followup",
+          "line_id": "line-helsinki-rescue-sparta-readiness",
+          "claim": "Helsinská záchranná služba 22. listopadu oznámila ukončení mimořádné připravenosti na případné znečištění ze Sparta II a návrat k běžné pohotovosti. Potvrzuje předchozí mobilizaci záchranných prostředků; náklad lodi zůstával nejistý.",
+          "independence_basis": "Vlastní provozní rozhodnutí záchranné služby; nezávislé pro její pohotovost, nikoli pro atribuci původního zásahu."
         }
       ],
-      "reviewed_at": "2026-11-22T07:14:34+01:00",
+      "reviewed_at": "2026-11-23T07:14:47+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-23T07:14:34+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -4763,7 +4784,7 @@
       "areas": [
         "UKR"
       ],
-      "summary": "Ukrenergo 21. listopadu potvrzuje pokračující zásahy a rozsáhlé výpadky v Oděské oblasti, které znovu komplikují částečné obnovení dodávek. Večerní rozpis na 22. listopad stanoví plánovaná hodinová omezení a uvádí havarijní opravy. Tyto dva texty výslovně nepotvrzují právě uplatněná nouzová omezení požadovaná energetickou smlouvou v2.",
+      "summary": "Ukrenergo 21. listopadu potvrzuje pokračující zásahy a rozsáhlé výpadky v Oděské oblasti, které znovu komplikují částečné obnovení dodávek. Večerní rozpis na 22. listopad stanoví plánovaná hodinová omezení a uvádí havarijní opravy. Tyto dva texty výslovně nepotvrzují právě uplatněná nouzová omezení požadovaná energetickou smlouvou v2. Ukrenergo 22. listopadu uvádí fyzickou nemožnost přenést potřebný objem elektřiny po poškození přenosové sítě ruskými útoky a částečné obnovení napájení kritické infrastruktury. Večerní rozpis na 23. listopad stanoví plánovaná hodinová omezení od jedné do 3,5 skupiny. Texty nejsou výslovným potvrzením aktuálně zavedených nouzových omezení podle krátké smlouvy v2.",
       "russian_involvement": "russian_caused",
       "attribution_basis": "Skutečné rozsáhlé výpadky, nouzový režim a havarijní opravy jsou různé věci. Závažnost škody neumožňuje doplnit chybějící smluvní formulaci ani přenést potvrzení z 20. listopadu do nového týdne.",
       "links": [
@@ -4773,9 +4794,16 @@
           "line_id": "line-ukrenergo-operational-day-20261121",
           "claim": "Ukrenergo 21. listopadu potvrzuje pokračující zásahy a rozsáhlé výpadky v Oděské oblasti, které znovu komplikují částečné obnovení dodávek. Večerní rozpis na 22. listopad stanoví plánovaná hodinová omezení a uvádí havarijní opravy. Tyto dva texty výslovně nepotvrzují právě uplatněná nouzová omezení požadovaná energetickou smlouvou v2.",
           "independence_basis": "Jiný provozní den než uložená opatření z 20. listopadu, ale stejný provozovatel; dva příspěvky se nepočítají jako nezávislá potvrzení."
+        },
+        {
+          "evidence_id": "followup-20261122-ukrenergo-transmission-damage",
+          "role": "followup",
+          "line_id": "line-ukrenergo-operational-day-20261121",
+          "claim": "Ukrenergo 22. listopadu uvádí fyzickou nemožnost přenést potřebný objem elektřiny po poškození přenosové sítě ruskými útoky a částečné obnovení napájení kritické infrastruktury. Večerní rozpis na 23. listopad stanoví plánovaná hodinová omezení od jedné do 3,5 skupiny. Texty nejsou výslovným potvrzením aktuálně zavedených nouzových omezení podle krátké smlouvy v2.",
+          "independence_basis": "Následné technické upřesnění stejné krizové linie; dva příspěvky ani další média nepřidávají nezávislost. Druhý text plánuje následující den."
         }
       ],
-      "reviewed_at": "2026-11-22T07:14:34+01:00",
+      "reviewed_at": "2026-11-23T07:14:47+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-23T07:14:34+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -4828,7 +4856,82 @@
       "case_status": "open",
       "next_check_by": "2026-11-23T07:14:34+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-benghazi-vessel-attacks-20261122",
+      "title": "AP: podezření na ukrajinský útok na ruskou loď v Libyi",
+      "kind": "incident",
+      "areas": [
+        "GLOBAL"
+      ],
+      "summary": "AP popisuje poškození ruské korvety v Benghází a cituje dva anonymní libyjské vojenské činitele, kteří útok předběžně přičítají Ukrajině. Veřejné libyjské sdělení zahajuje vyšetřování. Původce není nezávisle uzavřen. Zpráva zmiňuje i oddělený pozdější zásah obchodní lodi pod maltskou vlajkou, bez úplných podrobností.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Útok na ruské plavidlo v Libyi není ruským útokem na NATO. Maltská vlajka neurčuje místo druhé události jako území EU, původce ani útok na člena NATO. Neověřené verze se nespojují s Černým mořem.",
+      "links": [
+        {
+          "evidence_id": "reported-20261122-benghazi-russian-vessel-attack",
+          "role": "first_report",
+          "line_id": "line-ap-benghazi-libyan-officials-20261122",
+          "claim": "AP popisuje poškození ruské korvety v Benghází a cituje dva anonymní libyjské vojenské činitele, kteří útok předběžně přičítají Ukrajině. Veřejné libyjské sdělení zahajuje vyšetřování. Původce není nezávisle uzavřen. Zpráva zmiňuje i oddělený pozdější zásah obchodní lodi pod maltskou vlajkou, bez úplných podrobností.",
+          "independence_basis": "Jedna AP linie pro atribuci; libyjské veřejné sdělení potvrzuje vyšetřování, nikoli ukrajinské provedení. ISW používá stejné agenturní zdroje, přísnější atribuce se nepřebírá."
+        }
+      ],
+      "reviewed_at": "2026-11-23T07:14:47+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-24T07:14:47+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-nato-polish-response-20261121",
+      "title": "Rutte slíbil podporu Polsku; úpravy obrany jsou předmětem posouzení",
+      "kind": "incident",
+      "areas": [
+        "NATO",
+        "POL"
+      ],
+      "summary": "Reuters s odkazem na PAP zachycuje Rutteho solidaritu s Polskem při návštěvě 21. listopadu a podmíněné úpravy obrany podle SACEUR. Jednání Severoatlantické rady je oznámeno na 23. listopad. Polský ministr uvádí očekávanou podporu; její konkrétní dodání zpráva nedokládá.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Deklarace odstrašení a plánované jednání nejsou již provedeným přesunem, aktivací článku 4 nebo omezením podpory Ukrajiny. Chybějící dodací data se nenahrazují rétorikou.",
+      "links": [
+        {
+          "evidence_id": "reported-20261121-nato-polish-defence-review",
+          "role": "first_report",
+          "line_id": "line-pap-rutte-warsaw-20261121",
+          "claim": "Reuters s odkazem na PAP zachycuje Rutteho solidaritu s Polskem při návštěvě 21. listopadu a podmíněné úpravy obrany podle SACEUR. Jednání Severoatlantické rady je oznámeno na 23. listopad. Polský ministr uvádí očekávanou podporu; její konkrétní dodání zpráva nedokládá.",
+          "independence_basis": "PAP -> Reuters -> Yahoo je jedna zdrojová linie. Nově dohledáno 23. listopadu; datum návštěvy ani budoucího jednání neposunujeme."
+        }
+      ],
+      "reviewed_at": "2026-11-23T07:14:47+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-24T07:14:47+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-kaliningrad-narrative-20261121",
+      "title": "Polský náměstek varuje před falešnými tvrzeními o NATO a Kaliningradu",
+      "kind": "incident",
+      "areas": [
+        "POL",
+        "RUS",
+        "NATO"
+      ],
+      "summary": "TVP zachycuje varování náměstka Pawła Olszewského před tvrzeními, že Polsko, Litva, Německo či NATO provedly nebo koordinovaly útok na Kaliningrad. Samotné zprávy o ukrajinském útoku z 21. listopadu zůstávají sporné. Veřejná metodika udávaného dosahu není k dispozici; účinek na postoje nebo politiku nebyl změřen.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Existence poplachu a protiletadlové palby neurčuje cíl ani útočníka. Politické varování o dezinformacích není nezávislá forenzní atribuce původního incidentu ani důkaz přesvědčovacího účinku.",
+      "links": [
+        {
+          "evidence_id": "reported-20261122-kaliningrad-false-nato-attribution",
+          "role": "first_report",
+          "line_id": "line-olszewski-counter-disinformation-20261122",
+          "claim": "TVP zachycuje varování náměstka Pawła Olszewského před tvrzeními, že Polsko, Litva, Německo či NATO provedly nebo koordinovaly útok na Kaliningrad. Samotné zprávy o ukrajinském útoku z 21. listopadu zůstávají sporné. Veřejná metodika udávaného dosahu není k dispozici; účinek na postoje nebo politiku nebyl změřen.",
+          "independence_basis": "Jedna linie náměstkova vyjádření. Přetisky nezvyšují počet důkazů; uvedenou metriku 19 milionů nepřevádíme na počet lidí ani změnu chování."
+        }
+      ],
+      "reviewed_at": "2026-11-23T07:14:47+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-24T07:14:47+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 22. listopadu. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 23. listopadu. Staré anotace a historie evidence zachovány."
 }
