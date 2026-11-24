@@ -48,7 +48,24 @@ class MonitoringChecks(unittest.TestCase):
         self.assertTrue({'NORTH_SEA','ARCTIC'} <= AREAS.keys())
 
     def test_selected_documents_do_not_claim_complete_country_coverage(self):
-        self.bundle['coverage.jsonl'] = [c for c in self.bundle['coverage.jsonl'] if c['scope_type'] == 'document_review']
+        # This is a fresh, bounded document review, regardless of live checks
+        # becoming stale or a future production run completing a country audit.
+        at = m.payload(self.bundle, self.evidence, self.state)['as_of']
+        source = next(s for s in self.bundle['sources.json']['sources'] if s['id'] == 'nld-official')
+        self.bundle['coverage.jsonl'] = [{
+            'id': 'test-dutch-document-review', 'checked_at': at,
+            'run_id': 'test-document-scope', 'task_id': 'source:nld-official',
+            'source_ids': [source['id']], 'urls': [source['url']],
+            'areas': ['NLD'], 'domains': ['incidents'],
+            'scope_type': 'document_review', 'outcome': 'no_new_relevant',
+            'evidence_ids': [],
+        }]
+        self.bundle['monitoring-runs.jsonl'] = [{
+            'id': 'test-document-scope', 'kind': 'daily',
+            'started_at': at, 'finished_at': at,
+            'expected_tasks': ['source:nld-official', 'country:NLD'],
+            'note': 'A selected document leaves the country audit incomplete.',
+        }]
         data = m.payload(self.bundle, self.evidence, self.state)
         self.assertEqual(data['countries']['NLD']['status'], 'partial')
         self.assertIn('readiness', data['countries']['NLD']['domains_missing'])
