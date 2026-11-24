@@ -3656,6 +3656,99 @@
       "tier": 2,
       "cadence_days": 7,
       "priority": 2
+    },
+    {
+      "id": "doc-c7c3dca9cbcd",
+      "name": "lublin112.pl",
+      "url": "https://www.lublin112.pl/trzy-pociski-ch-101-spadly-na-terenie-polski-prokuratura-ujawnila-wstepne-ustalenia/",
+      "areas": [
+        "NATO",
+        "POL",
+        "FIN",
+        "BALTIC_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-340f72eec66d",
+      "name": "aa.com.tr",
+      "url": "https://www.aa.com.tr/en/europe/nato-to-deploy-surveillance-aircraft-following-polish-airspace-violations/4135124",
+      "areas": [
+        "NATO",
+        "POL",
+        "FIN",
+        "BALTIC_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-32c0ac8884c2",
+      "name": "bundeskanzler.de",
+      "url": "https://www.bundeskanzler.de/bk-de/aktuelles/kanzler-empfaengt-rutte-2462360",
+      "areas": [
+        "NATO",
+        "POL",
+        "FIN",
+        "BALTIC_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-52fa35161890",
+      "name": "swr.de",
+      "url": "https://www.swr.de/swraktuell-radio/atombombe-weltraum-all-russland-putin-usa-china-sueddeutsche-ndr-wdr-recherche-satellit-wettruesten-abschreckung-100.html",
+      "areas": [
+        "RUS",
+        "BLR",
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-865bf9b8b199",
+      "name": "isans.org",
+      "url": "https://isans.org/analysis/belarus-review/belarus-review-by-isans-%E2%80%94-november-23-2026.html",
+      "areas": [
+        "RUS",
+        "BLR",
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-23T07:14:47+01:00",
+  "reviewed_at": "2026-11-24T07:14:04+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -3902,6 +3902,60 @@
         "NATO"
       ],
       "title": "Polský náměstek varuje před falešnými tvrzeními o NATO a Kaliningradu",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "reported-20261123-sputnik-s-launch-warning": {
+      "areas": [],
+      "title": "Zpráva o možném jaderném rozmístění na oběžné dráze",
+      "note": "Známým geografickým předmětem je oběžná dráha Země; číselník nemá vhodnou oblast, startovní místo neodvozujeme."
+    },
+    "reported-20261123-nato-awacs-authorization": {
+      "areas": [
+        "POL",
+        "NATO"
+      ],
+      "title": "NATO schválilo předsunutí AWACS po polských incidentech",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "followup-20261123-polish-prosecutor-unresolved-mechanism": {
+      "areas": [
+        "POL"
+      ],
+      "title": "Polský briefing ponechává úmysl a mechanismus dopadů otevřené",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "followup-20261123-sparta-sanctions-order": {
+      "areas": [
+        "FIN",
+        "BALTIC_SEA"
+      ],
+      "title": "Finská exekutivní autorita popsala dočasné zmrazení Sparta II",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "statement-20261123-ukraine-libya-operation": {
+      "areas": [],
+      "title": "Ukrajinský prezident přiznal operaci proti lodím u Libye",
+      "note": "Předmětem je pobřeží Libye; číselník nemá podporovanou oblast. Vlajka lodě se nesmí použít jako náhradní poloha."
+    },
+    "followup-20261123-ukrenergo-partial-restoration": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo hlásí částečnou obnovu a plánovaná omezení",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "claim-20261124-russian-cargo-strike": {
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "title": "Ruské MO tvrdí nový zásah nejmenované nákladní lodi",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "claim-20261123-coercive-contract-recruitment": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Poradenský projekt uvádí další případy nátlakového náboru",
       "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
     }
   },
