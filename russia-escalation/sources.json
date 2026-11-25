@@ -3749,6 +3749,46 @@
       "tier": 2,
       "cadence_days": 7,
       "priority": 2
+    },
+    {
+      "id": "doc-453b892ce022",
+      "name": "polsatnews.pl",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-11-23/rosyjski-dron-w-polskiej-przestrzeni-komunikat-wojska/",
+      "areas": [
+        "NATO",
+        "POL",
+        "EST",
+        "FIN",
+        "BALTIC_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-8bc543d6be79",
+      "name": "abcnews.com",
+      "url": "https://abcnews.com/amp/International/russian-drone-flies-poland-overnight-strikes-ukraine-warsaw/story?id=138403724",
+      "areas": [
+        "NATO",
+        "POL",
+        "EST",
+        "FIN",
+        "BALTIC_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-24T07:14:04+01:00",
+  "reviewed_at": "2026-11-25T07:17:02+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -3956,6 +3956,58 @@
         "RUS"
       ],
       "title": "Poradenský projekt uvádí další případy nátlakového náboru",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261124-ukrenergo-actual-emergency-restrictions": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo potvrzuje nouzová omezení 24. listopadu",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261124-npsa-mod-defence-sabotage-alert": {
+      "areas": [
+        "EUROPE",
+        "GBR"
+      ],
+      "title": "NPSA a britské MO varují před sabotážemi",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261123-polish-drone-incursion": {
+      "areas": [
+        "POL"
+      ],
+      "title": "Polské velení potvrzuje krátký ruský průlet",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261123-estonia-pikne-exercise": {
+      "areas": [
+        "EST"
+      ],
+      "title": "Estonsko oznámilo cvičení Pikne",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261124-ukraine-norway-defence-agreement": {
+      "areas": [
+        "UKR",
+        "NOR"
+      ],
+      "title": "Ukrajina hlásí obranné dohody s Norskem",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261124-oleshky-evacuees-followup": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ombudsman popisuje péči o evakuované z Oleshek",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "claim-20261125-russian-mod-cargo-strike": {
+      "areas": [
+        "UKR",
+        "BLACK_SEA"
+      ],
+      "title": "Ruské MO tvrdí další zásah nákladní lodi",
       "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
     }
   },

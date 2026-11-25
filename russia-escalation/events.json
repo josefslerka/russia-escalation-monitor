@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-24T07:14:04+01:00",
+  "reviewed_at": "2026-11-25T07:17:02+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -5055,7 +5055,178 @@
       "case_status": "open",
       "next_check_by": "2026-11-25T07:14:04+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-grid-emergency-20261124",
+      "title": "Ukrenergo potvrzuje nouzová omezení 24. listopadu",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo 24. listopadu v 08:43:13 UTC potvrzuje právě platná nouzová omezení v Charkovské oblasti v souvislosti s ruskými útoky. V témže textu odlišuje plánované hodinové rozpisy. Večerní rozpis na 25. listopad sám není další skutečný nouzový provozní den.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Opakování poškození sítě a nedokončené opravy může vysvětlit nouzový režim bez nové kvalitativní změny strategie. Rozpis na další den není realizace.",
+      "links": [
+        {
+          "evidence_id": "evt-20261124-ukrenergo-actual-emergency-restrictions",
+          "role": "first_report",
+          "line_id": "ukrenergo-operational-day-20261124",
+          "claim": "Ukrenergo 24. listopadu v 08:43:13 UTC potvrzuje právě platná nouzová omezení v Charkovské oblasti v souvislosti s ruskými útoky. V témže textu odlišuje plánované hodinové rozpisy. Večerní rozpis na 25. listopad sám není další skutečný nouzový provozní den.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; další publikace a počet oblastí nezvyšují nezávislost."
+        }
+      ],
+      "reviewed_at": "2026-11-25T07:17:02+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-26T07:17:02+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-npsa-mod-warning-20261124",
+      "title": "NPSA a britské MO varují před sabotážemi",
+      "kind": "assessment",
+      "areas": [
+        "EUROPE",
+        "GBR"
+      ],
+      "summary": "NPSA a britské ministerstvo obrany vydaly 24. listopadu společné varování před zvýšenými ruskými pokusy sabotovat evropská obranná zařízení. Ochranná doporučení míří na britské dodavatele Ukrajiny. Dokument neidentifikuje nový konkrétní útok ani neprokazuje pokles pomoci.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Preventivní zvýšení ochrany na základě souhrnného hodnocení může odrážet dřívější případy. Obecné varování není důkazem bezprostředního útoku na konkrétní stát.",
+      "links": [
+        {
+          "evidence_id": "evt-20261124-npsa-mod-defence-sabotage-alert",
+          "role": "first_report",
+          "line_id": "npsa-mod-joint-warning-20261124",
+          "claim": "NPSA a britské ministerstvo obrany vydaly 24. listopadu společné varování před zvýšenými ruskými pokusy sabotovat evropská obranná zařízení. Ochranná doporučení míří na britské dodavatele Ukrajiny. Dokument neidentifikuje nový konkrétní útok ani neprokazuje pokles pomoci.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; další publikace a počet oblastí nezvyšují nezávislost."
+        }
+      ],
+      "reviewed_at": "2026-11-25T07:17:02+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-26T07:17:02+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-polish-drone-incursion-20261123",
+      "title": "Polské velení potvrzuje krátký ruský průlet",
+      "kind": "incident",
+      "areas": [
+        "POL"
+      ],
+      "summary": "DORSZ potvrzuje krátké narušení polského vzdušného prostoru ruským dronem večer 23. listopadu. Vydalo povolení sestřelu, ale po změně kurzu na východ od střelby ustoupilo kvůli riziku škod civilistům. Veřejný text neprokazuje použití zbraně proti Polsku s fyzickým účinkem. Politický úsudek o úmyslu zveřejněný 24. listopadu není nezávislým technickým důkazem.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Nezáměrný přesah útoku na Ukrajinu nebo průzkumná provokace zůstávají alternativami; ochrana civilistů není sama sebeodstrašení z obavy z ruské eskalace.",
+      "links": [
+        {
+          "evidence_id": "evt-20261123-polish-drone-incursion",
+          "role": "first_report",
+          "line_id": "dorsz-drone-incursion-20261123",
+          "claim": "DORSZ potvrzuje krátké narušení polského vzdušného prostoru ruským dronem večer 23. listopadu. Vydalo povolení sestřelu, ale po změně kurzu na východ od střelby ustoupilo kvůli riziku škod civilistům. Veřejný text neprokazuje použití zbraně proti Polsku s fyzickým účinkem. Politický úsudek o úmyslu zveřejněný 24. listopadu není nezávislým technickým důkazem.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; další publikace a počet oblastí nezvyšují nezávislost."
+        }
+      ],
+      "reviewed_at": "2026-11-25T07:17:02+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-26T07:17:02+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-estonia-pikne-20261123",
+      "title": "Estonsko oznámilo cvičení Pikne",
+      "kind": "policy",
+      "areas": [
+        "EST"
+      ],
+      "summary": "Estonské obranné síly oznámily začátek cvičení Pikne 23. listopadu a plán trvání do 11. prosince. Přibližně 1 000 domácích a spojeneckých účastníků má cvičit součinnost; instituce předem upozorňuje na zvýšený vojenský provoz. Oznámený výcvik vysvětluje část pozorované aktivity, nikoli ruské přípravy útoku.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Pravidelný obranný výcvik a práce s již přítomnými spojenci jsou přímou alternativou výkladu každého přesunu jako mimořádné krizové reakce. Budoucí fáze nejsou prohlášeny za dokončené.",
+      "links": [
+        {
+          "evidence_id": "evt-20261123-estonia-pikne-exercise",
+          "role": "first_report",
+          "line_id": "edf-pikne-20261123",
+          "claim": "Estonské obranné síly oznámily začátek cvičení Pikne 23. listopadu a plán trvání do 11. prosince. Přibližně 1 000 domácích a spojeneckých účastníků má cvičit součinnost; instituce předem upozorňuje na zvýšený vojenský provoz. Oznámený výcvik vysvětluje část pozorované aktivity, nikoli ruské přípravy útoku.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; další publikace a počet oblastí nezvyšují nezávislost."
+        }
+      ],
+      "reviewed_at": "2026-11-25T07:17:02+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-26T07:17:02+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-norway-agreement-20261124",
+      "title": "Ukrajina hlásí obranné dohody s Norskem",
+      "kind": "policy",
+      "areas": [
+        "UKR",
+        "NOR"
+      ],
+      "summary": "Ukrajinské MO 24. listopadu oznámilo dohodu o spolupráci na systému DELTA a jednání s Norskem o protivzdušné obraně. Pro rok 2027 uvádí plán nejméně 7 miliard dolarů bilaterální pomoci. Podpis dohody a příslib budoucí podpory nejsou uskutečněná dodávka či platba.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Oznámení může navazovat na již rozpočtovanou podporu; bez dodávek a úplného základu nelze měřit nový čistý objem ani kauzální účinek ruského tlaku.",
+      "links": [
+        {
+          "evidence_id": "evt-20261124-ukraine-norway-defence-agreement",
+          "role": "first_report",
+          "line_id": "ukr-mod-norway-agreement-20261124",
+          "claim": "Ukrajinské MO 24. listopadu oznámilo dohodu o spolupráci na systému DELTA a jednání s Norskem o protivzdušné obraně. Pro rok 2027 uvádí plán nejméně 7 miliard dolarů bilaterální pomoci. Podpis dohody a příslib budoucí podpory nejsou uskutečněná dodávka či platba.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; další publikace a počet oblastí nezvyšují nezávislost."
+        }
+      ],
+      "reviewed_at": "2026-11-25T07:17:02+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-26T07:17:02+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-oleshky-evacuees-followup-20261124",
+      "title": "Ombudsman popisuje péči o evakuované z Oleshek",
+      "kind": "assessment",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrajinský ombudsman 24. listopadu uvádí, že většina evakuovaných z Oleshek je u rodin jinde na Ukrajině a další dostávají péči nebo dočasné ubytování. Je to úřední následná zpráva o humanitárním výsledku, nikoli nezávislé ověření počtů či potvrzení nového příměří.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Úspěch omezené humanitární mise může souběžně existovat s dalšími údery. Nepotvrzuje všeobecnou vojenskou deeskalaci.",
+      "links": [
+        {
+          "evidence_id": "evt-20261124-oleshky-evacuees-followup",
+          "role": "first_report",
+          "line_id": "ombudsman-oleshky-followup-20261124",
+          "claim": "Ukrajinský ombudsman 24. listopadu uvádí, že většina evakuovaných z Oleshek je u rodin jinde na Ukrajině a další dostávají péči nebo dočasné ubytování. Je to úřední následná zpráva o humanitárním výsledku, nikoli nezávislé ověření počtů či potvrzení nového příměří.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; další publikace a počet oblastí nezvyšují nezávislost."
+        }
+      ],
+      "reviewed_at": "2026-11-25T07:17:02+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-26T07:17:02+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-russian-claimed-cargo-strike-20261125",
+      "title": "Ruské MO tvrdí další zásah nákladní lodi",
+      "kind": "incident",
+      "areas": [
+        "UKR",
+        "BLACK_SEA"
+      ],
+      "summary": "Ruské ministerstvo obrany 25. listopadu tvrdí noční zásah nejmenované nákladní lodi v ukrajinském přístavu a dopravní a energetické infrastruktury. Identita, údajný vojenský náklad a rozsah účinku nebyly nezávisle ověřeny. Tvrzení se nespojuje s předchozími lodními incidenty.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Válčící strana může zveličovat účinek či vojenskou povahu civilní dopravy. Bez identity a právní geografie nelze odvodit útok proti členu NATO.",
+      "links": [
+        {
+          "evidence_id": "claim-20261125-russian-mod-cargo-strike",
+          "role": "first_report",
+          "line_id": "russian-mod-maritime-claim-20261125",
+          "claim": "Ruské ministerstvo obrany 25. listopadu tvrdí noční zásah nejmenované nákladní lodi v ukrajinském přístavu a dopravní a energetické infrastruktury. Identita, údajný vojenský náklad a rozsah účinku nebyly nezávisle ověřeny. Tvrzení se nespojuje s předchozími lodními incidenty.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; další publikace a počet oblastí nezvyšují nezávislost."
+        }
+      ],
+      "reviewed_at": "2026-11-25T07:17:02+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-26T07:17:02+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 24. listopadu. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 25. listopadu. Staré anotace a historie evidence zachovány."
 }
