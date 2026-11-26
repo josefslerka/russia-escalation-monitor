@@ -3789,6 +3789,110 @@
       "tier": 2,
       "cadence_days": 7,
       "priority": 2
+    },
+    {
+      "id": "doc-042e7a415d5d",
+      "name": "bnonews.com",
+      "url": "https://bnonews.com/whpool/HgvN7s-t",
+      "areas": [
+        "NATO",
+        "POL",
+        "EST",
+        "FIN",
+        "BALTIC_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-e49498f4f335",
+      "name": "suspilne.media",
+      "url": "https://suspilne.media/1457560-zelenskij-vid-ssa-poki-nemae-horosih-novin-sodo-priskorenna-postacanna-ukraini-raket-do-patriot/",
+      "areas": [
+        "NATO",
+        "UKR",
+        "USA",
+        "NOR",
+        "FIN",
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-a222a07b5002",
+      "name": "newsukraine.rbc.ua",
+      "url": "https://newsukraine.rbc.ua/news/finnish-and-norwegian-leaders-secretly-contacted-1795632196.html",
+      "areas": [
+        "NATO",
+        "UKR",
+        "USA",
+        "NOR",
+        "FIN",
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-b3a5c0b57586",
+      "name": "wsj.com",
+      "url": "https://www.wsj.com/world/europe/inside-the-scramble-to-avert-conflict-with-russia-in-the-baltic-4ec51b82",
+      "areas": [
+        "NATO",
+        "UKR",
+        "USA",
+        "NOR",
+        "FIN",
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-2eccfdbcea6f",
+      "name": "presidentti.fi",
+      "url": "https://www.presidentti.fi/en/president-stubb-and-prime-minister-store-held-a-phone-call-with-president-putin/",
+      "areas": [
+        "NATO",
+        "UKR",
+        "USA",
+        "NOR",
+        "FIN",
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

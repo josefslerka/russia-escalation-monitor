@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-25T07:17:02+01:00",
+  "reviewed_at": "2026-11-26T07:16:02+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4008,6 +4008,75 @@
         "BLACK_SEA"
       ],
       "title": "Ruské MO tvrdí další zásah nákladní lodi",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261125-ukrenergo-actual-emergency-restrictions": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo potvrzuje nouzová omezení 25. listopadu",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261125-polish-air-defence-policy-debate": {
+      "areas": [
+        "POL",
+        "UKR",
+        "NATO"
+      ],
+      "title": "Polsko připravuje domácí letecké omezení; přeshraniční sestřely zůstávají návrhem",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "followup-20261125-paris-space-risk-assessment": {
+      "areas": [
+        "GLOBAL"
+      ],
+      "title": "Le Monde uvádí vážné hodnocení orbitálního rizika v Paříži",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "followup-20261125-lna-deaths-retaliation": {
+      "areas": [],
+      "title": "AP: LNA hlásí dva mrtvé po bengházském útoku",
+      "note": "Událost v Libyi; podporované geografické kódy Libyi ani Středozemní moře neobsahují. Neumisťovat do Ruska podle vlajky nebo aktéra."
+    },
+    "evt-20261125-trump-rutte-joint-statement": {
+      "areas": [
+        "NATO",
+        "UKR"
+      ],
+      "title": "Trump a Rutte zveřejnili výzvu nešířit válku",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "reported-20261123-russian-protest-estonia": {
+      "areas": [
+        "EST",
+        "BALTIC_SEA"
+      ],
+      "title": "Rusko obvinilo Estonsko; souhlas s útoky není doložen",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "reported-20261125-estonian-minister-airspace-denial": {
+      "areas": [
+        "EST"
+      ],
+      "title": "Estonský ministr v parlamentu odmítl povolení ukrajinských útoků",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "reported-20261125-nordic-call-new-details": {
+      "areas": [
+        "FIN",
+        "NOR",
+        "BALTIC_SEA"
+      ],
+      "title": "WSJ přidává tvrzení o pozadí říjnového telefonátu",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "followup-20261125-zelensky-patriot-delay": {
+      "areas": [
+        "UKR",
+        "USA",
+        "NATO"
+      ],
+      "title": "Zelenskyj znovu hlásí prodlevu dodávek Patriot",
       "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
     }
   },

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-25T07:17:02+01:00",
+  "reviewed_at": "2026-11-26T07:16:02+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -4878,7 +4878,7 @@
       "areas": [
         "GLOBAL"
       ],
-      "summary": "AP popisuje poškození ruské korvety v Benghází a cituje dva anonymní libyjské vojenské činitele, kteří útok předběžně přičítají Ukrajině. Veřejné libyjské sdělení zahajuje vyšetřování. Původce není nezávisle uzavřen. Zpráva zmiňuje i oddělený pozdější zásah obchodní lodi pod maltskou vlajkou, bez úplných podrobností. Prezident Zelenskyj veřejně připsal operaci proti dvěma ruskými silami využívaným plavidlům u Libye SBU a ukrajinským silám. Tvrdí potopení korvety a vyřazení přepravní lodi ukrajinskými námořními drony. Potvrzeno je veřejné přihlášení k operaci; rozsah škod a náklad nejsou tímto nezávisle ověřeny.",
+      "summary": "AP popisuje poškození ruské korvety v Benghází a cituje dva anonymní libyjské vojenské činitele, kteří útok předběžně přičítají Ukrajině. Veřejné libyjské sdělení zahajuje vyšetřování. Původce není nezávisle uzavřen. Zpráva zmiňuje i oddělený pozdější zásah obchodní lodi pod maltskou vlajkou, bez úplných podrobností. Prezident Zelenskyj veřejně připsal operaci proti dvěma ruskými silami využívaným plavidlům u Libye SBU a ukrajinským silám. Tvrdí potopení korvety a vyřazení přepravní lodi ukrajinskými námořními drony. Potvrzeno je veřejné přihlášení k operaci; rozsah škod a náklad nejsou tímto nezávisle ověřeny. AP přenáší oznámení LNA o úmrtí dvou důstojníků večer 24. listopadu po útoku z 22. listopadu a výhrůžce odvetou. Samostatná primární verifikace úmrtí chybí.",
       "russian_involvement": "unknown",
       "attribution_basis": "Útok na ruské plavidlo v Libyi není ruským útokem na NATO. Maltská vlajka neurčuje místo druhé události jako území EU, původce ani útok na člena NATO. Neověřené verze se nespojují s Černým mořem.",
       "links": [
@@ -4895,9 +4895,16 @@
           "line_id": "ukrainian-presidency-libya-acknowledgment",
           "claim": "Prezident Zelenskyj veřejně připsal operaci proti dvěma ruskými silami využívaným plavidlům u Libye SBU a ukrajinským silám. Tvrdí potopení korvety a vyřazení přepravní lodi ukrajinskými námořními drony. Potvrzeno je veřejné přihlášení k operaci; rozsah škod a náklad nejsou tímto nezávisle ověřeny.",
           "independence_basis": "Primární veřejné prohlášení přečteno přes webový nástroj; přímý HTTP přístup byl blokován. Nezávislé pro existenci přiznání, nikoli druhé technické ověření škod."
+        },
+        {
+          "evidence_id": "followup-20261125-lna-deaths-retaliation",
+          "role": "followup",
+          "line_id": "lna-statement-via-ap-20261125",
+          "claim": "AP přenáší oznámení LNA o úmrtí dvou důstojníků večer 24. listopadu po útoku z 22. listopadu a výhrůžce odvetou. Samostatná primární verifikace úmrtí chybí.",
+          "independence_basis": "AP přenáší LNA; další dva anonymní činitelé LNA nejsou automaticky nezávislá institucí potvrzená atribuce."
         }
       ],
-      "reviewed_at": "2026-11-24T07:14:04+01:00",
+      "reviewed_at": "2026-11-26T07:16:02+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-24T07:14:47+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -4967,7 +4974,7 @@
       "areas": [
         "GLOBAL"
       ],
-      "summary": "Společná investigace WDR/NDR/SZ uvádí neveřejná západní zpravodajská a vojenská hodnocení, podle nichž by Rusko mohlo vypustit Sputnik-S s jadernou hlavicí ještě letos. Varování byla podle článku sdílena počátkem listopadu a hovořila o následujících 60 dnech; veřejná pozorování startu nebo aktuálního přesunu hlavice článek nepředkládá.",
+      "summary": "Společná investigace WDR/NDR/SZ uvádí neveřejná západní zpravodajská a vojenská hodnocení, podle nichž by Rusko mohlo vypustit Sputnik-S s jadernou hlavicí ještě letos. Varování byla podle článku sdílena počátkem listopadu a hovořila o následujících 60 dnech; veřejná pozorování startu nebo aktuálního přesunu hlavice článek nepředkládá. Le Monde uvádí vlastní nejmenované zdroje pro vážné hodnocení rizika v Paříži. Technické podrobnosti přebírá z německé investigace; nezávislé pozorování rozmístění nepřidává.",
       "russian_involvement": "unknown",
       "attribution_basis": "Dlouhodobý vývoj, odstrašovací možnost nebo varovný únik nemusí znamenat rozhodnutí skutečně vypustit či použít zbraň. Ruské velvyslanectví tvrzení odmítá; německé ministerstvo konkrétní zjištění veřejně nepotvrdilo.",
       "links": [
@@ -4977,9 +4984,16 @@
           "line_id": "wdr-ndr-sz-joint-investigation-sputnik-s",
           "claim": "Společná investigace WDR/NDR/SZ uvádí neveřejná západní zpravodajská a vojenská hodnocení, podle nichž by Rusko mohlo vypustit Sputnik-S s jadernou hlavicí ještě letos. Varování byla podle článku sdílena počátkem listopadu a hovořila o následujících 60 dnech; veřejná pozorování startu nebo aktuálního přesunu hlavice článek nepředkládá.",
           "independence_basis": "WDR, NDR a SZ jsou jedna společná investigace. Meduza, DW, Sargs a ISW ji přebírají; SWR rozhovor s členem týmu není druhá nezávislá linie."
+        },
+        {
+          "evidence_id": "followup-20261125-paris-space-risk-assessment",
+          "role": "followup",
+          "line_id": "lemonde-paris-assessment-20261125",
+          "claim": "Le Monde uvádí vlastní nejmenované zdroje pro vážné hodnocení rizika v Paříži. Technické podrobnosti přebírá z německé investigace; nezávislé pozorování rozmístění nepřidává.",
+          "independence_basis": "Vlastní linie pouze pro pařížské hodnocení; technická tvrzení dědí WDR/NDR/SZ. Le Monde datuje německé zveřejnění 24. listopadu, původní text je datován 23. listopadu; časový rozpor ponechán."
         }
       ],
-      "reviewed_at": "2026-11-24T07:14:04+01:00",
+      "reviewed_at": "2026-11-26T07:16:02+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-25T07:14:04+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -5226,7 +5240,173 @@
       "case_status": "open",
       "next_check_by": "2026-11-26T07:17:02+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-grid-emergency-20261125",
+      "title": "Ukrenergo potvrzuje nouzová omezení 25. listopadu",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo potvrzuje právě platná nouzová omezení v Dnipropetrovské oblasti po ruských útocích. Odlišuje je od hodinových rozpisů a uvádí částečnou obnovu v Záporoží. Jde o další provozní den, nikoli nové vyhodnocení již splněného týdenního kontraktu.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Poškození a nedokončené opravy mohou udržovat nouzový režim bez nové kvalitativní změny strategie. Plán na další den není realizace.",
+      "links": [
+        {
+          "evidence_id": "evt-20261125-ukrenergo-actual-emergency-restrictions",
+          "role": "first_report",
+          "line_id": "ukrenergo-operational-day-20261125",
+          "claim": "Ukrenergo potvrzuje právě platná nouzová omezení v Dnipropetrovské oblasti po ruských útocích. Odlišuje je od hodinových rozpisů a uvádí částečnou obnovu v Záporoží. Jde o další provozní den, nikoli nové vyhodnocení již splněného týdenního kontraktu.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; další publikace a počet oblastí nezvyšují nezávislost."
+        }
+      ],
+      "reviewed_at": "2026-11-26T07:16:02+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-27T07:16:02+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-polish-air-defence-policy-20261125",
+      "title": "Polsko připravuje domácí letecké omezení; přeshraniční sestřely zůstávají návrhem",
+      "kind": "policy",
+      "areas": [
+        "POL",
+        "UKR",
+        "NATO"
+      ],
+      "summary": "Tomczyk oznámil přípravu omezené zóny uvnitř východního Polska pro přelom prosince a ledna. Sikorski navrhuje sestřely nad Ukrajinou. Návrhy mají rozdílnou geografii a žádný zde přečtený podklad nedokládá schválení aliančního mandátu pro sestřely nad Ukrajinou.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Ochrana domácího civilního vzdušného prostoru a politická debata o přeshraničním zachycení nejsou uskutečněnou novou operací. Rozdílné postoje spojenců samy nedokládají příčinu zdrženlivosti.",
+      "links": [
+        {
+          "evidence_id": "evt-20261125-polish-air-defence-policy-debate",
+          "role": "first_report",
+          "line_id": "polish-official-policy-remarks-20261125",
+          "claim": "Tomczyk oznámil přípravu omezené zóny uvnitř východního Polska pro přelom prosince a ledna. Sikorski navrhuje sestřely nad Ukrajinou. Návrhy mají rozdílnou geografii a žádný zde přečtený podklad nedokládá schválení aliančního mandátu pro sestřely nad Ukrajinou.",
+          "independence_basis": "PAP přenáší briefing Tomczyka; Polskie Radio vlastní rozhovor se Sikorským; RMF přidává ministrovo vyjádření a přebírá Bloomberg. Každá linie dokládá jen příslušný výrok, nikoli společný alianční souhlas."
+        }
+      ],
+      "reviewed_at": "2026-11-26T07:16:02+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-27T07:16:02+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-trump-rutte-statement-20261125",
+      "title": "Trump a Rutte zveřejnili výzvu nešířit válku",
+      "kind": "policy",
+      "areas": [
+        "NATO",
+        "UKR"
+      ],
+      "summary": "Společné prohlášení Trumpa a Rutteho po jednání 25. listopadu vyzývá Rusko, aby válku nerozšiřovalo úmyslně ani neúmyslně, a zmiňuje obranné investice. Neobsahuje nový operační mandát ani konkrétní potvrzení dodávky Ukrajině.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Veřejná výzva může být preventivní krizovou komunikací; sama neprokazuje rozhodnutí Ruska eskalovat ani změnu západního jednání.",
+      "links": [
+        {
+          "evidence_id": "evt-20261125-trump-rutte-joint-statement",
+          "role": "first_report",
+          "line_id": "white-house-trump-rutte-20261125",
+          "claim": "Společné prohlášení Trumpa a Rutteho po jednání 25. listopadu vyzývá Rusko, aby válku nerozšiřovalo úmyslně ani neúmyslně, a zmiňuje obranné investice. Neobsahuje nový operační mandát ani konkrétní potvrzení dodávky Ukrajině.",
+          "independence_basis": "Text Bílého domu předaný poolu; BNO zveřejňuje tento poolový záznam. Reuters přebírá stejné prohlášení, nejde o druhé potvrzení úmyslu."
+        }
+      ],
+      "reviewed_at": "2026-11-26T07:16:02+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-27T07:16:02+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-estonia-airspace-accusation-20261123",
+      "title": "Rusko obvinilo Estonsko; souhlas s útoky není doložen",
+      "kind": "assessment",
+      "areas": [
+        "EST",
+        "BALTIC_SEA"
+      ],
+      "summary": "ERR popisuje ruský diplomatický protest z 23. listopadu a obvinění, že Estonsko umožňuje ukrajinské útoky. Zesílená válečná rétorika je doložena zpravodajstvím; tvrzené estonské povolení ani ruské operační rozhodnutí doloženy nejsou. ERR cituje ministra obrany v parlamentu: Estonsko nedalo Ukrajině vzdušný prostor pro útoky a žádalo ji, aby se mu vyhýbala. Ministr připisuje jednotlivé průlety technickým potížím nebo ruskému rušení. Jde o připsané oficiální vysvětlení, nikoli nezávislou rekonstrukci každého dronu.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Odvádění pozornosti od ruských operací a nátlak kolem uzavírání hranic vysvětlují rétoriku bez předpokladu blížícího se útoku. Náhodný průlet není povolení útoku.",
+      "links": [
+        {
+          "evidence_id": "reported-20261123-russian-protest-estonia",
+          "role": "first_report",
+          "line_id": "russian-mfa-estonia-protest-20261123",
+          "claim": "ERR popisuje ruský diplomatický protest z 23. listopadu a obvinění, že Estonsko umožňuje ukrajinské útoky. Zesílená válečná rétorika je doložena zpravodajstvím; tvrzené estonské povolení ani ruské operační rozhodnutí doloženy nejsou.",
+          "independence_basis": "ERR přenáší ruské MFA a estonskou odpověď; ruský originál ve skutečně otevřených výběrech Telegramu dosud nezískán. Reuters/BBC uvedené v článku nejsou počítány jako dvě nezávislé verifikace obvinění."
+        },
+        {
+          "evidence_id": "reported-20261125-estonian-minister-airspace-denial",
+          "role": "followup",
+          "line_id": "estonian-defence-minister-parliament-20261125",
+          "claim": "ERR cituje ministra obrany v parlamentu: Estonsko nedalo Ukrajině vzdušný prostor pro útoky a žádalo ji, aby se mu vyhýbala. Ministr připisuje jednotlivé průlety technickým potížím nebo ruskému rušení. Jde o připsané oficiální vysvětlení, nikoli nezávislou rekonstrukci každého dronu.",
+          "independence_basis": "Vlastní estonská odpověď přenesená ERR; nezávislá na ruském obvinění jako výrok, ne nezávislý technický důkaz příčiny jednotlivých průletů."
+        }
+      ],
+      "reviewed_at": "2026-11-26T07:16:02+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-27T07:16:02+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-nordic-call-20261027",
+      "title": "WSJ přidává tvrzení o pozadí říjnového telefonátu",
+      "kind": "policy",
+      "areas": [
+        "FIN",
+        "NOR",
+        "BALTIC_SEA"
+      ],
+      "summary": "WSJ podle dostupného přetisku RBC popisuje zprostředkování a obavy z baltské blokády před telefonátem z 27. října. Primární finský záznam potvrzuje hovor i pokračování podpory Ukrajině, ne celý údajný mechanismus sebeodstrašení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Krizová komunikace a respekt k námořnímu právu mohou vysvětlit hovor bez toho, že by Rusko vynutilo ústup od dříve přijaté politiky. Nová publikace není nový listopadový incident.",
+      "links": [
+        {
+          "evidence_id": "evt-20261027-nordic-putin-call",
+          "role": "first_report",
+          "line_id": "line-joint-finland-norway-call-readout",
+          "claim": "Finsko a Norsko uskutečnily 27. října telefonát s Putinem po konzultaci s Ukrajinou a deklarovaly pokračující podporu. Nejednaly jménem celé Evropy. Diskutovány budoucí rozhovory a regionální stabilita; ruský ústupek nedoložen.",
+          "independence_basis": "Původní finské prezidentské sdělení; potvrzuje hovor, ne anonymní detaily nového přetisku."
+        },
+        {
+          "evidence_id": "reported-20261125-nordic-call-new-details",
+          "role": "followup",
+          "line_id": "wsj-nordic-call-report-20261125",
+          "claim": "WSJ podle dostupného přetisku RBC popisuje zprostředkování a obavy z baltské blokády před telefonátem z 27. října. Primární finský záznam potvrzuje hovor i pokračování podpory Ukrajině, ne celý údajný mechanismus sebeodstrašení.",
+          "independence_basis": "Jedna WSJ linie, dostupná přes přetisk a původní náhled. Finské prezidentské sdělení je nezávislé jen pro existenci a oficiální rámec hovoru. Anonymní zdroje a kauzální detaily původního plného textu zde nelze úplně auditovat."
+        }
+      ],
+      "reviewed_at": "2026-11-26T07:16:02+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-27T07:16:02+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-patriot-delivery-delay-20261125",
+      "title": "Zelenskyj znovu hlásí prodlevu dodávek Patriot",
+      "kind": "policy",
+      "areas": [
+        "UKR",
+        "USA",
+        "NATO"
+      ],
+      "summary": "Suspilne přenáší Zelenského sdělení z 25. listopadu, že urychlení amerických dodávek Patriot zatím nenastalo. Současně uvádí nové přísliby PURL. Prodleva dodávky a finanční příslib jsou různé fáze; příčinu prodlevy nelze bez dalšího připsat ruskému odstrašení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Administrativní rozhodování, kapacitní omezení i politické priority jsou alternativami; samy dostupné výroky neurčují jejich váhu. Příslib peněz neznamená dodání interceptorů.",
+      "links": [
+        {
+          "evidence_id": "followup-20261125-zelensky-patriot-delay",
+          "role": "first_report",
+          "line_id": "zelensky-delivery-update-20261125",
+          "claim": "Suspilne přenáší Zelenského sdělení z 25. listopadu, že urychlení amerických dodávek Patriot zatím nenastalo. Současně uvádí nové přísliby PURL. Prodleva dodávky a finanční příslib jsou různé fáze; příčinu prodlevy nelze bez dalšího připsat ruskému odstrašení.",
+          "independence_basis": "Dva přetisky téhož prezidentova sdělení nejsou nezávislá americká potvrzení. Nové upřesnění smlouvy na 48 střel pochází z briefingu 24. listopadu, nikoli z dnes dodané výzbroje."
+        }
+      ],
+      "reviewed_at": "2026-11-26T07:16:02+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-27T07:16:02+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 25. listopadu. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 26. listopadu. Staré anotace a historie evidence zachovány."
 }
