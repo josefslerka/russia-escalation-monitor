@@ -3893,6 +3893,122 @@
       "tier": 2,
       "cadence_days": 7,
       "priority": 2
+    },
+    {
+      "id": "doc-440cb0b3a941",
+      "name": "g4media.ro",
+      "url": "https://www.g4media.ro/mapn-doua-aeronave-f-18-ale-fortelor-aeriene-si-spatiale-spaniole-au-intervenit-pentru-a-verifica-tinta-aeriana-la-est-de-localitatea-valcove-ucraina.html",
+      "areas": [
+        "NATO",
+        "LVA",
+        "ROU",
+        "UKR",
+        "POL",
+        "FIN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-760962d9962e",
+      "name": "m.ziare.com",
+      "url": "https://m.ziare.com/amp/drona-tulcea/avioane-f18-2050184",
+      "areas": [
+        "NATO",
+        "LVA",
+        "ROU",
+        "UKR",
+        "POL",
+        "FIN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-f2e0d71743c6",
+      "name": "t.me",
+      "url": "https://t.me/MID_Russia/96991",
+      "areas": [
+        "RUS",
+        "BLR",
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-5edfe0edbf41",
+      "name": "mid.ru",
+      "url": "https://mid.ru/ru/foreign_policy/news/2168023/",
+      "areas": [
+        "RUS",
+        "BLR",
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-088e9f204bb2",
+      "name": "parlamento.it",
+      "url": "https://www.parlamento.it/show-doc?id=0&idoggetto=0&leg=19&part=doc_dc-ressten_rs&tipodoc=hotresaula",
+      "areas": [
+        "NATO",
+        "UKR",
+        "USA",
+        "ITA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-60701a2e7d0a",
+      "name": "ma.lapresse.it",
+      "url": "https://ma.lapresse.it/politique-ma/2026/11/26/ukraine-meloni-nous-sommes-clairs-avec-kiev-la-guerre-ne-doit-pas-setendre-a-la-mediterranee/",
+      "areas": [
+        "NATO",
+        "UKR",
+        "USA",
+        "ITA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

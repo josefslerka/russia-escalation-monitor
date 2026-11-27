@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-26T07:16:02+01:00",
+  "reviewed_at": "2026-11-27T07:20:34+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -4974,7 +4974,7 @@
       "areas": [
         "GLOBAL"
       ],
-      "summary": "Společná investigace WDR/NDR/SZ uvádí neveřejná západní zpravodajská a vojenská hodnocení, podle nichž by Rusko mohlo vypustit Sputnik-S s jadernou hlavicí ještě letos. Varování byla podle článku sdílena počátkem listopadu a hovořila o následujících 60 dnech; veřejná pozorování startu nebo aktuálního přesunu hlavice článek nepředkládá. Le Monde uvádí vlastní nejmenované zdroje pro vážné hodnocení rizika v Paříži. Technické podrobnosti přebírá z německé investigace; nezávislé pozorování rozmístění nepřidává.",
+      "summary": "Společná investigace WDR/NDR/SZ uvádí neveřejná západní zpravodajská a vojenská hodnocení, podle nichž by Rusko mohlo vypustit Sputnik-S s jadernou hlavicí ještě letos. Varování byla podle článku sdílena počátkem listopadu a hovořila o následujících 60 dnech; veřejná pozorování startu nebo aktuálního přesunu hlavice článek nepředkládá. Le Monde uvádí vlastní nejmenované zdroje pro vážné hodnocení rizika v Paříži. Technické podrobnosti přebírá z německé investigace; nezávislé pozorování rozmístění nepřidává. Zacharovová 26. listopadu formálně odmítla německou investigaci o připravovaném jaderném orbitálním prostředku a prohlásila, že Rusko dodržuje kosmickou smlouvu. Jde o doložené odmítnutí zainteresované strany, nikoli technické vyvrácení nebo ověření skutečného rozmístění.",
       "russian_involvement": "unknown",
       "attribution_basis": "Dlouhodobý vývoj, odstrašovací možnost nebo varovný únik nemusí znamenat rozhodnutí skutečně vypustit či použít zbraň. Ruské velvyslanectví tvrzení odmítá; německé ministerstvo konkrétní zjištění veřejně nepotvrdilo.",
       "links": [
@@ -4991,9 +4991,16 @@
           "line_id": "lemonde-paris-assessment-20261125",
           "claim": "Le Monde uvádí vlastní nejmenované zdroje pro vážné hodnocení rizika v Paříži. Technické podrobnosti přebírá z německé investigace; nezávislé pozorování rozmístění nepřidává.",
           "independence_basis": "Vlastní linie pouze pro pařížské hodnocení; technická tvrzení dědí WDR/NDR/SZ. Le Monde datuje německé zveřejnění 24. listopadu, původní text je datován 23. listopadu; časový rozpor ponechán."
+        },
+        {
+          "evidence_id": "followup-20261126-russian-mfa-orbit-denial",
+          "role": "refutation",
+          "line_id": "russian-mfa-orbit-comment-20261126",
+          "claim": "Zacharovová 26. listopadu formálně odmítla německou investigaci o připravovaném jaderném orbitálním prostředku a prohlásila, že Rusko dodržuje kosmickou smlouvu. Jde o doložené odmítnutí zainteresované strany, nikoli technické vyvrácení nebo ověření skutečného rozmístění.",
+          "independence_basis": "Vlastní odmítnutí MZV, nikoli nezávislá technická verifikace."
         }
       ],
-      "reviewed_at": "2026-11-26T07:16:02+01:00",
+      "reviewed_at": "2026-11-27T07:20:34+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-25T07:14:04+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -5053,7 +5060,7 @@
       "areas": [
         "RUS"
       ],
-      "summary": "Projekt Iditě lesom popsal klientovu výpověď o vynuceném podpisu vojenské smlouvy a 11 listopadových podání zahraničních občanů o nátlaku k náboru nebo návratu do služby. Výpovědi nejsou nezávisle potvrzeny; nejde o populační statistiku ani součet nově povolaných.",
+      "summary": "Projekt Iditě lesom popsal klientovu výpověď o vynuceném podpisu vojenské smlouvy a 11 listopadových podání zahraničních občanů o nátlaku k náboru nebo návratu do služby. Výpovědi nejsou nezávisle potvrzeny; nejde o populační statistiku ani součet nově povolaných. Organizace Iditě lesom uvádí za měsíc 15 klientských podnětů o vynuceném podpisu vojenské smlouvy v několika ruských regionech. Zveřejňuje další konkrétní svědectví; reprezentativní národní četnost ani nezávislé ověření všech případů chybí.",
       "russian_involvement": "unknown",
       "attribution_basis": "Výběr klientů poradny je systematicky selektivní, některé případy se týkají dříve sloužících. Nelze extrapolovat na celostátní koordinovanou novou vlnu 100 000 osob.",
       "links": [
@@ -5063,9 +5070,16 @@
           "line_id": "iditelesom-client-coercion-nov2026",
           "claim": "Projekt Iditě lesom popsal klientovu výpověď o vynuceném podpisu vojenské smlouvy a 11 listopadových podání zahraničních občanů o nátlaku k náboru nebo návratu do služby. Výpovědi nejsou nezávisle potvrzeny; nejde o populační statistiku ani součet nově povolaných.",
           "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; další publikace a počet oblastí nezvyšují nezávislost."
+        },
+        {
+          "evidence_id": "followup-20261126-coerced-contract-client-count",
+          "role": "followup",
+          "line_id": "iditelesom-client-coercion-reports",
+          "claim": "Organizace Iditě lesom uvádí za měsíc 15 klientských podnětů o vynuceném podpisu vojenské smlouvy v několika ruských regionech. Zveřejňuje další konkrétní svědectví; reprezentativní národní četnost ani nezávislé ověření všech případů chybí.",
+          "independence_basis": "Stejná poradenská organizace jako starší podklady. Nový kumulativní údaj může obsahovat již popsané klienty; nesčítá se s nimi a není druhou nezávislou linií."
         }
       ],
-      "reviewed_at": "2026-11-24T07:14:04+01:00",
+      "reviewed_at": "2026-11-27T07:20:34+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-25T07:14:04+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -5406,7 +5420,158 @@
       "case_status": "open",
       "next_check_by": "2026-11-27T07:16:02+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-latvia-unattributed-drone-20261127",
+      "title": "NBS: krátký průlet dronu; původ a úmysl neurčeny",
+      "kind": "incident",
+      "areas": [
+        "LVA"
+      ],
+      "summary": "NBS uvádějí krátký pobyt dronu v lotyšském vzdušném prostoru v noci na 27. listopadu. Aktivovaly alianční stíhače a vlastní interceptor, který se vrátil. Výstrahy byly odvolány. Sdělení neurčuje původ dronu, úmysl ani způsobenou škodu.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Přeshraniční přesah války nebo technická odchylka mohou vysvětlit průlet bez rozhodnutí testovat NATO. Záchyt a reakce nejsou důkazem ruského úmyslu.",
+      "links": [
+        {
+          "evidence_id": "evt-20261127-latvia-unattributed-drone",
+          "role": "first_report",
+          "line_id": "latvian-nbs-20261127",
+          "claim": "NBS uvádějí krátký pobyt dronu v lotyšském vzdušném prostoru v noci na 27. listopadu. Aktivovaly alianční stíhače a vlastní interceptor, který se vrátil. Výstrahy byly odvolány. Sdělení neurčuje původ dronu, úmysl ani způsobenou škodu.",
+          "independence_basis": "NBS je primární pozorovací linie; Sargs přebírá stejné sdělení a není druhým nezávislým potvrzením."
+        }
+      ],
+      "reviewed_at": "2026-11-27T07:20:34+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-28T07:20:34+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-grid-disruption-20261126",
+      "title": "Ukrenergo: poškození sítě a plánovaná omezení",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo 26. listopadu uvádí nové výpadky po útocích a opravy v sedmi oblastech. Potvrzuje hodinové rozpisy a průmyslové limity, nikoli v tomto sdělení nový nouzový režim. Večerní rozpis na 27. listopad je plán.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Pokračující poškození a opravy vysvětlují omezení v rámci již probíhající kampaně. Výpadek nebo havarijní oprava není automaticky nouzové odběrové opatření podle krátkého kontraktu.",
+      "links": [
+        {
+          "evidence_id": "evt-20261126-ukrenergo-damage-scheduled-restrictions",
+          "role": "first_report",
+          "line_id": "ukrenergo-operational-day-20261126",
+          "claim": "Ukrenergo 26. listopadu uvádí nové výpadky po útocích a opravy v sedmi oblastech. Potvrzuje hodinové rozpisy a průmyslové limity, nikoli v tomto sdělení nový nouzový režim. Večerní rozpis na 27. listopad je plán.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; další publikace a počet oblastí nezvyšují nezávislost."
+        }
+      ],
+      "reviewed_at": "2026-11-27T07:20:34+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-28T07:20:34+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-strike-warning-20261126",
+      "title": "Zelenskyj varuje před přípravou dalšího úderu",
+      "kind": "assessment",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Zelenskyj v projevu 26. listopadu uvedl zpravodajskou informaci o přípravě dalšího masivního ruského úderu a vyzval k respektování výstrah v dalších dnech. Potvrzen je výrok; jeho neveřejný zpravodajský podklad ani uskutečnění budoucího útoku tím nejsou nezávisle ověřeny.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Preventivní varování může reagovat na pokračující kampaň a chránit obyvatelstvo, aniž by dokládalo novou kvalitativní strategii.",
+      "links": [
+        {
+          "evidence_id": "evt-20261126-zelensky-mass-strike-warning",
+          "role": "first_report",
+          "line_id": "ukrainian-president-address-20261126",
+          "claim": "Zelenskyj v projevu 26. listopadu uvedl zpravodajskou informaci o přípravě dalšího masivního ruského úderu a vyzval k respektování výstrah v dalších dnech. Potvrzen je výrok; jeho neveřejný zpravodajský podklad ani uskutečnění budoucího útoku tím nejsou nezávisle ověřeny.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; další publikace a počet oblastí nezvyšují nezávislost."
+        }
+      ],
+      "reviewed_at": "2026-11-27T07:20:34+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-28T07:20:34+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-italy-mediterranean-restraint-20261126",
+      "title": "Meloni žádá nešíření války a potvrzuje pokračování podpory",
+      "kind": "policy",
+      "areas": [
+        "ITA",
+        "UKR"
+      ],
+      "summary": "Meloni na tiskovém vystoupení požadovala, aby válka nepřešla do Středozemního moře, ale výslovně oddělila tento požadavek od zdrojů pro Ukrajinu a podpořila pokračování pomoci. Tajani v senátní rozpravě téhož dne uvedl obdobnou pozici. Nové omezení dodávek tím doloženo není.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Ochrana domácích zájmů, suverenity třetí země a omezení geografického šíření války nemusí znamenat ústup od podpory Ukrajiny způsobený ruským nátlakem.",
+      "links": [
+        {
+          "evidence_id": "evt-20261126-meloni-restraint-continued-aid",
+          "role": "first_report",
+          "line_id": "italian-government-restraint-policy-20261126",
+          "claim": "Meloni na tiskovém vystoupení požadovala, aby válka nepřešla do Středozemního moře, ale výslovně oddělila tento požadavek od zdrojů pro Ukrajinu a podpořila pokračování pomoci. Tajani v senátní rozpravě téhož dne uvedl obdobnou pozici. Nové omezení dodávek tím doloženo není.",
+          "independence_basis": "RAI přináší záznam přímého výroku; LaPresse jej přenáší. Senátní stenozáznam zachycuje Tajaniho samostatný výrok, ale dva členové stejné vlády nejsou dvě nezávislá měření účinku."
+        }
+      ],
+      "reviewed_at": "2026-11-27T07:20:34+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-28T07:20:34+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-f16-sustainment-approval-20261125",
+      "title": "USA schválily možný evropsky financovaný servis F-16",
+      "kind": "policy",
+      "areas": [
+        "USA",
+        "UKR",
+        "BEL",
+        "DNK",
+        "NLD",
+        "NOR"
+      ],
+      "summary": "Americké ministerstvo zahraničí 25. listopadu schválilo možný prodej podpory F-16 Ukrajině za odhadovaných 621,9 milionu USD. Financování má pocházet z Belgie, Dánska, Nizozemska a Norska prostřednictvím JUMPSTART; bez amerických prostředků. Jde o schválení možnosti prodeje a kongresovou notifikaci, nikoli uzavřenou soutěž, platbu či dodávku.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Schválená možnost může narazit na smluvní a kapacitní prodlevy. Potvrzuje administrativní pokračování podpory, ne současnou provozní dostupnost flotily.",
+      "links": [
+        {
+          "evidence_id": "evt-20261125-us-f16-sustainment-approval",
+          "role": "first_report",
+          "line_id": "us-state-fms-26-98",
+          "claim": "Americké ministerstvo zahraničí 25. listopadu schválilo možný prodej podpory F-16 Ukrajině za odhadovaných 621,9 milionu USD. Financování má pocházet z Belgie, Dánska, Nizozemska a Norska prostřednictvím JUMPSTART; bez amerických prostředků. Jde o schválení možnosti prodeje a kongresovou notifikaci, nikoli uzavřenou soutěž, platbu či dodávku.",
+          "independence_basis": "Přečten originál State Department, Transmittal 26-98; ArmyInform a další zprávy dědí stejný dokument. Jde o opožděně nalezené schválení z 25. listopadu."
+        }
+      ],
+      "reviewed_at": "2026-11-27T07:20:34+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-28T07:20:34+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-romania-border-alert-20261126",
+      "title": "Rumunské MApN: výstraha, bez hlášeného průniku",
+      "kind": "incident",
+      "areas": [
+        "ROU",
+        "UKR"
+      ],
+      "summary": "G4Media přenáší sdělení MApN: při sledování objektu na ukrajinské straně byly přesměrovány dva španělské F-18, které již byly ve vzduchu na cvičném letu. Výstraha 18:52–19:11 skončila bez hlášeného průniku do rumunského vzdušného prostoru.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Preventivní ochranná reakce na blízkou hrozbu není sama důkazem zásahu či útoku proti NATO. Nehlášený průnik v tomto případě není důkazem absence jiných incidentů.",
+      "links": [
+        {
+          "evidence_id": "reported-20261126-romania-alert-no-incursion",
+          "role": "first_report",
+          "line_id": "romanian-mapn-statement-20261126",
+          "claim": "G4Media přenáší sdělení MApN: při sledování objektu na ukrajinské straně byly přesměrovány dva španělské F-18, které již byly ve vzduchu na cvičném letu. Výstraha 18:52–19:11 skončila bez hlášeného průniku do rumunského vzdušného prostoru.",
+          "independence_basis": "Dva přetisky téhož MApN; originální přímá stránka sdělení nebyla nalezena. Nejde o dvě nezávislé radarové linie."
+        }
+      ],
+      "reviewed_at": "2026-11-27T07:20:34+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-28T07:20:34+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 26. listopadu. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 27. listopadu. Staré anotace a historie evidence zachovány."
 }

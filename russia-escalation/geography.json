@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-26T07:16:02+01:00",
+  "reviewed_at": "2026-11-27T07:20:34+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4077,6 +4077,69 @@
         "NATO"
       ],
       "title": "Zelenskyj znovu hlásí prodlevu dodávek Patriot",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261127-latvia-unattributed-drone": {
+      "areas": [
+        "LVA"
+      ],
+      "title": "NBS: krátký průlet dronu; původ a úmysl neurčeny",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261126-ukrenergo-damage-scheduled-restrictions": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo: poškození sítě a plánovaná omezení",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261126-zelensky-mass-strike-warning": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Zelenskyj varuje před přípravou dalšího úderu",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "followup-20261126-russian-mfa-orbit-denial": {
+      "areas": [
+        "GLOBAL"
+      ],
+      "title": "Ruské MZV odmítá zprávu o jaderném satelitu",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261126-meloni-restraint-continued-aid": {
+      "areas": [
+        "ITA",
+        "UKR"
+      ],
+      "title": "Meloni žádá nešíření války a potvrzuje pokračování podpory",
+      "note": "Italská politika vůči Ukrajině. Libye a Středozemní moře nemají podporovaný kód; nejsou zaměněny za Černé moře."
+    },
+    "evt-20261125-us-f16-sustainment-approval": {
+      "areas": [
+        "USA",
+        "UKR",
+        "BEL",
+        "DNK",
+        "NLD",
+        "NOR"
+      ],
+      "title": "USA schválily možný evropsky financovaný servis F-16",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "reported-20261126-romania-alert-no-incursion": {
+      "areas": [
+        "ROU",
+        "UKR"
+      ],
+      "title": "Rumunské MApN: výstraha, bez hlášeného průniku",
+      "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "followup-20261126-coerced-contract-client-count": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Iditě lesom: 15 měsíčních podnětů k nuceným smlouvám",
       "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
     }
   },
