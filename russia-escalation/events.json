@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-27T07:20:34+01:00",
+  "reviewed_at": "2026-11-28T07:21:01+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -5060,7 +5060,7 @@
       "areas": [
         "RUS"
       ],
-      "summary": "Projekt Iditě lesom popsal klientovu výpověď o vynuceném podpisu vojenské smlouvy a 11 listopadových podání zahraničních občanů o nátlaku k náboru nebo návratu do služby. Výpovědi nejsou nezávisle potvrzeny; nejde o populační statistiku ani součet nově povolaných. Organizace Iditě lesom uvádí za měsíc 15 klientských podnětů o vynuceném podpisu vojenské smlouvy v několika ruských regionech. Zveřejňuje další konkrétní svědectví; reprezentativní národní četnost ani nezávislé ověření všech případů chybí.",
+      "summary": "Projekt Iditě lesom popsal klientovu výpověď o vynuceném podpisu vojenské smlouvy a 11 listopadových podání zahraničních občanů o nátlaku k náboru nebo návratu do služby. Výpovědi nejsou nezávisle potvrzeny; nejde o populační statistiku ani součet nově povolaných. Organizace Iditě lesom uvádí za měsíc 15 klientských podnětů o vynuceném podpisu vojenské smlouvy v několika ruských regionech. Zveřejňuje další konkrétní svědectví; reprezentativní národní četnost ani nezávislé ověření všech případů chybí. Iditě lesom uvádí od začátku listopadu 26 klientských podnětů o nátlaku na brance, z nichž 16 se týká nedávno podepsaných smluv. Jde o výběr klientů organizace; národní četnost a rozsah nové koordinované nucené vlny tím nejsou určeny.",
       "russian_involvement": "unknown",
       "attribution_basis": "Výběr klientů poradny je systematicky selektivní, některé případy se týkají dříve sloužících. Nelze extrapolovat na celostátní koordinovanou novou vlnu 100 000 osob.",
       "links": [
@@ -5077,9 +5077,16 @@
           "line_id": "iditelesom-client-coercion-reports",
           "claim": "Organizace Iditě lesom uvádí za měsíc 15 klientských podnětů o vynuceném podpisu vojenské smlouvy v několika ruských regionech. Zveřejňuje další konkrétní svědectví; reprezentativní národní četnost ani nezávislé ověření všech případů chybí.",
           "independence_basis": "Stejná poradenská organizace jako starší podklady. Nový kumulativní údaj může obsahovat již popsané klienty; nesčítá se s nimi a není druhou nezávislou linií."
+        },
+        {
+          "evidence_id": "followup-20261127-coercion-client-count",
+          "role": "followup",
+          "line_id": "iditelesom-client-coercion-reports",
+          "claim": "Iditě lesom uvádí od začátku listopadu 26 klientských podnětů o nátlaku na brance, z nichž 16 se týká nedávno podepsaných smluv. Jde o výběr klientů organizace; národní četnost a rozsah nové koordinované nucené vlny tím nejsou určeny.",
+          "independence_basis": "Stejná poradenská linie jako dřívější podklady, ne další nezávislé potvrzení. Překryv klientů neznámý."
         }
       ],
-      "reviewed_at": "2026-11-27T07:20:34+01:00",
+      "reviewed_at": "2026-11-28T07:11:10+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-25T07:14:04+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -5571,7 +5578,106 @@
       "case_status": "open",
       "next_check_by": "2026-11-28T07:20:34+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-grid-emergency-20261127",
+      "title": "Ukrenergo: skutečná nouzová omezení 27. listopadu",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo 27. listopadu potvrzuje skutečná nouzová omezení po ruských útocích v Dnipropetrovské oblasti a následně také v Záporožské. Večer trvají; situace v Chersonské oblasti se stabilizovala. Rozpis na 28. listopad je plán, nikoli potvrzení nové nouzové události.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Pokračování dřívější úderové kampaně a nedokončené opravy mohou vysvětlit nouzové omezení bez nové kvalitativní strategie. Stabilizace jedné oblasti nesnižuje automaticky riziko jinde.",
+      "links": [
+        {
+          "evidence_id": "evt-20261127-ukrenergo-emergency-restrictions",
+          "role": "first_report",
+          "line_id": "ukrenergo-operational-day-20261127",
+          "claim": "Ukrenergo 27. listopadu potvrzuje skutečná nouzová omezení po ruských útocích v Dnipropetrovské oblasti a následně také v Záporožské. Večer trvají; situace v Chersonské oblasti se stabilizovala. Rozpis na 28. listopad je plán, nikoli potvrzení nové nouzové události.",
+          "independence_basis": "Přečten původní dostupný podklad; jeho přetisky nezvyšují počet nezávislých linií."
+        }
+      ],
+      "reviewed_at": "2026-11-28T07:11:10+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-29T07:11:10+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-iiss-sabotage-assessment-20261126",
+      "title": "IISS: více sabotáží, bez doloženého zastavení evropské pomoci",
+      "kind": "assessment",
+      "areas": [
+        "EU"
+      ],
+      "summary": "IISS ve zprávě vydané 26. listopadu hodnotí období říjen 2025 až září 2026: zaznamenané sabotáže vzrostly o 16 %, ačkoli celková evidovaná aktivita klesla. Studie zároveň konstatuje pokračování evropské pomoci Ukrajině; strategický účinek nátlaku dosud nezjistila. Jde o agregovanou analýzu, nikoli oznámení nového konkrétního případu.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Změna složení, detekce a zpětného zařazování případů může ovlivnit evidovaný nárůst. Zvýšení počtu incidentů není stejné jako zvýšení pravděpodobnosti příštího oficiálního zveřejnění ani důkaz ústupu evropské politiky.",
+      "links": [
+        {
+          "evidence_id": "assessment-20261126-iiss-sabotage-campaign",
+          "role": "first_report",
+          "line_id": "iiss-sabotage-dataset-20261126",
+          "claim": "IISS ve zprávě vydané 26. listopadu hodnotí období říjen 2025 až září 2026: zaznamenané sabotáže vzrostly o 16 %, ačkoli celková evidovaná aktivita klesla. Studie zároveň konstatuje pokračování evropské pomoci Ukrajině; strategický účinek nátlaku dosud nezjistila. Jde o agregovanou analýzu, nikoli oznámení nového konkrétního případu.",
+          "independence_basis": "IISS je původní analytická linie; Reuters a jeho přetisky nejsou dalšími měřeními. Historické incidenty se znovu nezapisují jednotlivě."
+        }
+      ],
+      "reviewed_at": "2026-11-28T07:11:10+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-sbgs-belarus-assessment-20261127",
+      "title": "Pohraniční služba Ukrajiny nehlásí běloruské úderné uskupení",
+      "kind": "assessment",
+      "areas": [
+        "BLR",
+        "UKR"
+      ],
+      "summary": "Ukrinform přímo cituje mluvčího pohraniční služby Demčenka: u hranice s Běloruskem nezjišťují soustředění úderné skupiny, neobvyklé incidenty ani provokace. Rozlišuje je od běžných kontrol připravenosti a cvičení. Výrok se týká pozorované hranice, nikoli všech skrytých plánů.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Veřejný situační výrok může být neúplný; tajné přípravy či změna po jeho vydání zůstávají možné. Je však konkrétním protidůkazem proti nynějšímu veřejně pozorovatelnému údernému soustředění.",
+      "links": [
+        {
+          "evidence_id": "reported-20261127-sbgs-no-belarus-strike-group",
+          "role": "first_report",
+          "line_id": "ukrainian-sbgs-demchenko-20261127",
+          "claim": "Ukrinform přímo cituje mluvčího pohraniční služby Demčenka: u hranice s Běloruskem nezjišťují soustředění úderné skupiny, neobvyklé incidenty ani provokace. Rozlišuje je od běžných kontrol připravenosti a cvičení. Výrok se týká pozorované hranice, nikoli všech skrytých plánů.",
+          "independence_basis": "Ukrinform uvádí přímý televizní výrok jmenovaného mluvčího. Originální televizní záznam nebyl nezávisle ověřen; přetisky nejsou druhou primární linií."
+        }
+      ],
+      "reviewed_at": "2026-11-28T07:11:10+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-eu-ukraine-finance-20261127",
+      "title": "EU: rozhodnutí o další půjčce Ukrajině odloženo",
+      "kind": "policy",
+      "areas": [
+        "EU",
+        "UKR",
+        "BGR"
+      ],
+      "summary": "Costa po mimořádné Evropské radě uvedl podporu návrhu další půjčky Ukrajině od 24 států; Bulharsko pouze pro nevojenskou část. K otázce se vrátí v prosinci. Schválená nová půjčka, platba ani plošné zastavení existující pomoci tím doloženy nejsou.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Rozpočtové vyjednávání a rozdíly mezi členskými státy mohou vysvětlit odklad bez ruského zastrašení. Kauzální vazba na ruskou hrozbu ve výroku stanovena není.",
+      "links": [
+        {
+          "evidence_id": "evt-20261127-eu-ukraine-finance-decision-deferred",
+          "role": "first_report",
+          "line_id": "european-council-costa-20261127",
+          "claim": "Costa po mimořádné Evropské radě uvedl podporu návrhu další půjčky Ukrajině od 24 států; Bulharsko pouze pro nevojenskou část. K otázce se vrátí v prosinci. Schválená nová půjčka, platba ani plošné zastavení existující pomoci tím doloženy nejsou.",
+          "independence_basis": "Přečten plný primární projev a výsledková stránka prostřednictvím webového nástroje. Přímé HTTP pokusy vracely 403. Obě stránky jsou jedna institucionální linie."
+        }
+      ],
+      "reviewed_at": "2026-11-28T07:21:01+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-29T07:21:01+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 27. listopadu. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 28. listopadu. Staré anotace a historie evidence zachovány."
 }

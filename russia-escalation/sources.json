@@ -4009,6 +4009,476 @@
       "tier": 2,
       "cadence_days": 7,
       "priority": 2
+    },
+    {
+      "id": "iiss-public",
+      "name": "IISS — veřejné výzkumné zprávy",
+      "url": "https://www.iiss.org/globalassets/media-library---content--migration/files/research-papers/2026/11/russian-sabotage-2.0/iiss_-russias-unconventional-war-on-europe-sabotage-deterrence-and-future-scenarios_executive-summary_26112026.pdf",
+      "areas": [
+        "EU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "ukrinform",
+      "name": "Ukrinform — přímé zpravodajství",
+      "url": "https://www.ukrinform.net/rubric-ato/4189274-ukrainian-border-guards-reporting-no-unusual-incidents-or-provocations-from-belarus-sbgs-spox.html",
+      "areas": [
+        "UKR",
+        "BLR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-0e128d2f7970",
+      "name": "www.nato.int",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2026/11/26/joint-statement-by-the-president-of-the-united-states-of-america-and-the-nato-secretary-general",
+      "areas": [
+        "NATO"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-b7d133c883f3",
+      "name": "www.mil.lv",
+      "url": "https://www.mil.lv/lv/zinas",
+      "areas": [
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-af6386530434",
+      "name": "www.mil.lv",
+      "url": "https://www.mil.lv/lv/zinas/rigas-brigades-zemessargi-pilnveidos-aizsardzibas-spejas",
+      "areas": [
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-b825cf51776b",
+      "name": "www.mil.lv",
+      "url": "https://www.mil.lv/lv/zinas/nacionalie-brunotie-speki-informe-par-gaisa-telpas-apdraudejumu-ludzas-un-balvu-novados",
+      "areas": [
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-84b76b51a7eb",
+      "name": "mil.ee",
+      "url": "https://mil.ee/en/news/",
+      "areas": [
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-caae67bd27a6",
+      "name": "publication.pravo.gov.ru",
+      "url": "http://publication.pravo.gov.ru/documents/block/president",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-5636328774b8",
+      "name": "t.me",
+      "url": "https://t.me/iditelesom_help/8363",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-d31bfb523c80",
+      "name": "kremlin.ru",
+      "url": "http://kremlin.ru/events/president/news/81371",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-a4bcb52e479d",
+      "name": "kremlin.ru",
+      "url": "http://kremlin.ru/events/president/news/81370",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-7676fd5d3012",
+      "name": "t.me",
+      "url": "https://t.me/s/modmilby",
+      "areas": [
+        "BLR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-62ea8074b319",
+      "name": "www.ctbto.org",
+      "url": "https://www.ctbto.org/news-and-events",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-50263a754e68",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5681",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-1fbb21639f46",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5682",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-34ede53d6816",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5683",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-602c35c1e294",
+      "name": "www.investing.com",
+      "url": "https://www.investing.com/news/world-news/russian-sabotage-attacks-in-europe-up-16-iiss-says-5053106",
+      "areas": [
+        "EUROPE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-d55b2daf55f2",
+      "name": "supo.fi",
+      "url": "https://supo.fi/-/supon-verkkosivuston-kaytettavyytta-parannettiin",
+      "areas": [
+        "FIN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-60b9aeb840b6",
+      "name": "www.ukrinform.net",
+      "url": "https://www.ukrinform.net/rubric-ato/block-lastnews?page=1127",
+      "areas": [
+        "UKR",
+        "BLR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-186ef12a7c12",
+      "name": "www.consilium.europa.eu",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/remarks-by-president-antonio-costa-at-the-press-conference-following-the-special-european-council-meeting-of-26-november-2026/",
+      "areas": [
+        "EU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-868288bfefe3",
+      "name": "www.consilium.europa.eu",
+      "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/11/26-27/",
+      "areas": [
+        "EU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-4a80c42c1f06",
+      "name": "www.gov.pl",
+      "url": "https://www.gov.pl/web/prokuratura-krajowa/aktualnosci",
+      "areas": [
+        "NATO",
+        "POL",
+        "BALTICS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-9ee75024eb07",
+      "name": "www.abw.gov.pl",
+      "url": "https://www.abw.gov.pl/pl/aktualnosci/2851,ABW-zatrzymala-dwoch-podejrzanych-o-szpiegostwo-i-dywersje-na-rzecz-Rosji.html",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-a0e630942ee5",
+      "name": "vdd.gov.lv",
+      "url": "https://vdd.gov.lv/en/news/press-releases/vdd-provided-support-to-kapo-in-preventing-sabotage-in-estonia",
+      "areas": [
+        "EST"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-3a6d4cc3c5ce",
+      "name": "www.gov.pl",
+      "url": "https://www.gov.pl/web/premier/rosyjskie-obiekty-naruszyly-polska-przestrzen-powietrzna-kolejna-odslona-rosyjskiej-eskalacji",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-dad497375967",
+      "name": "www.gov.pl",
+      "url": "https://www.gov.pl/web/po-lublin/aktualny-stan-czynnosci-procesowych-w-sprawie-ujawnienia-obiektow-latajacych-na-na-terenie-wojewodztwa-lubelskiego-i-podkarpackiego-22112026-r",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-b94301cbef1c",
+      "name": "raja.fi",
+      "url": "https://raja.fi/en/-/the-finnish-border-guard-continues-to-lead-the-rescue-operations-in-the-gulf-of-finland",
+      "areas": [
+        "BALTIC_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-a5b72a2ae1d7",
+      "name": "raja.fi",
+      "url": "https://raja.fi/-/pelastustoiminta-jatkuu-sparta-ii-aluksen-hinauksella",
+      "areas": [
+        "BALTIC_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-43d468ff8ee8",
+      "name": "www.tagesschau.de",
+      "url": "https://www.tagesschau.de/investigativ/ndr-wdr/satellit-russland-100.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

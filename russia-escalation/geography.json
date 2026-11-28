@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-27T07:20:34+01:00",
+  "reviewed_at": "2026-11-28T07:35:52+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4141,6 +4141,44 @@
       ],
       "title": "Iditě lesom: 15 měsíčních podnětů k nuceným smlouvám",
       "note": "Geografický předmět události; bez odvozování ruské atribuce pouze z místa."
+    },
+    "evt-20261127-ukrenergo-emergency-restrictions": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo: skutečná nouzová omezení 27. listopadu",
+      "note": "Geografický předmět zprávy; atribuce a čas vycházejí pouze z evidence."
+    },
+    "assessment-20261126-iiss-sabotage-campaign": {
+      "areas": [
+        "EUROPE"
+      ],
+      "title": "IISS: více sabotáží, bez doloženého zastavení evropské pomoci",
+      "note": "Při závěrečné kontrole primárního shrnutí IISS upřesněno z EU na širší Evropu: dokument pojednává o evropské kampani, nikoli pouze o členských státech EU. Země nejsou bez potřeby rozepisovány; oblast neurčuje atribuci jednotlivých incidentů."
+    },
+    "followup-20261127-coercion-client-count": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Iditě lesom: 26 listopadových podnětů ke smluvnímu nátlaku",
+      "note": "Geografický předmět zprávy; atribuce a čas vycházejí pouze z evidence."
+    },
+    "reported-20261127-sbgs-no-belarus-strike-group": {
+      "areas": [
+        "BLR",
+        "UKR"
+      ],
+      "title": "Pohraniční služba Ukrajiny nehlásí běloruské úderné uskupení",
+      "note": "Geografický předmět zprávy; atribuce a čas vycházejí pouze z evidence."
+    },
+    "evt-20261127-eu-ukraine-finance-decision-deferred": {
+      "areas": [
+        "EU",
+        "UKR",
+        "BGR"
+      ],
+      "title": "EU: rozhodnutí o další půjčce Ukrajině odloženo",
+      "note": "EU je regionální úroveň rozhodování; Ukrajina příjemce a Bulharsko výslovně jmenovaná výjimka. Další členské země nerozepisovány."
     }
   },
   "review_scope": [
