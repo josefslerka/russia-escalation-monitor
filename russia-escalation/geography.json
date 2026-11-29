@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-28T07:35:52+01:00",
+  "reviewed_at": "2026-11-29T07:10:31+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4179,6 +4179,27 @@
       ],
       "title": "EU: rozhodnutí o další půjčce Ukrajině odloženo",
       "note": "EU je regionální úroveň rozhodování; Ukrajina příjemce a Bulharsko výslovně jmenovaná výjimka. Další členské země nerozepisovány."
+    },
+    "evt-20261128-ukrenergo-emergency-kyiv": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo: nouzová omezení v Kyjevské oblasti 28. listopadu",
+      "note": "Geografický předmět je Ukrajina. Den události není nahrazen časem publikace."
+    },
+    "evt-20261126-dwp-cyber-incident-disclosed-20261127": {
+      "areas": [
+        "GBR"
+      ],
+      "title": "DWP: kybernetický incident bez určeného útočníka",
+      "note": "Spojené království včetně Severního Irska; nikoli Irsko nebo EU. Poloha neznamená ruskou atribuci."
+    },
+    "statement-20261127-russian-mfa-latvia-political-diplomatic-threat": {
+      "areas": [
+        "LVA"
+      ],
+      "title": "Ruské MZV hrozí Lotyšsku politicko-diplomatickými opatřeními",
+      "note": "Konkrétním předmětem komentáře je Lotyšsko; obecné zmínky o spojencích nejsou rozděleny na další státy."
     }
   },
   "review_scope": [

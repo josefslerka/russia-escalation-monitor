@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-28T07:21:01+01:00",
+  "reviewed_at": "2026-11-29T07:10:31+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -5677,7 +5677,79 @@
       "case_status": "open",
       "next_check_by": "2026-11-29T07:21:01+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-grid-emergency-20261128",
+      "title": "Ukrenergo: nouzová omezení v Kyjevské oblasti 28. listopadu",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo 28. listopadu v 07:40:12 UTC potvrdilo aktuální nouzová vypínání v Kyjevské oblasti kvůli následkům nepřátelských ostřelování a přetížení zařízení. Zpráva z 17:31:19 UTC pouze plánuje běžné hodinové rozpisy na 29. listopadu. Nový provozní den splňuje energetický kontrakt v2 pro týden od 28. listopadu; dříve vydaných 85 % zůstává zmrazeno.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Přetížení a nedokončené opravy jsou součástí vysvětlení; provozovatel současně výslovně uvádí následky útoků. Není doloženo nové kvalitativní rozšíření války. Plánované rozpisy samy nejsou další nouzovou událostí.",
+      "links": [
+        {
+          "evidence_id": "evt-20261128-ukrenergo-emergency-kyiv",
+          "role": "first_report",
+          "line_id": "ukrenergo-operational-day-20261128",
+          "claim": "Ukrenergo 28. listopadu v 07:40:12 UTC potvrdilo aktuální nouzová vypínání v Kyjevské oblasti kvůli následkům nepřátelských ostřelování a přetížení zařízení. Zpráva z 17:31:19 UTC pouze plánuje běžné hodinové rozpisy na 29. listopadu. Nový provozní den splňuje energetický kontrakt v2 pro týden od 28. listopadu; dříve vydaných 85 % zůstává zmrazeno.",
+          "independence_basis": "Příspěvky přečteny na veřejném oficiálním kanálu. Jeden operátor a jeden provozní den; večerní plán není druhá nezávislá linie ani nový výsledek."
+        }
+      ],
+      "reviewed_at": "2026-11-29T07:10:31+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-uk-dwp-cyber-20261126",
+      "title": "DWP: kybernetický incident bez určeného útočníka",
+      "kind": "incident",
+      "areas": [
+        "GBR"
+      ],
+      "summary": "DWP potvrdilo kybernetický incident a preventivní odstavení části internetových služeb po zjištění podezřelé aktivity 26. listopadu. Aktualizace z 28. listopadu uvádí pokus o neoprávněný přístup; útočník není určen. DWP očekává pokračování pravidelných dávek a penzí, DfC potvrzuje funkční telefonní a osobní obsluhu. Skutečné bezchybné vyplacení všech plateb tím ještě není nezávisle ověřeno.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Kyberkriminalita či jiný nepřipsaný průnik a preventivní obranné vypnutí jsou alternativou ruské destruktivní operace. Doložené omezení online obsluhy není fyzická škoda ani důkaz úmyslu testovat NATO.",
+      "links": [
+        {
+          "evidence_id": "evt-20261126-dwp-cyber-incident-disclosed-20261127",
+          "role": "first_report",
+          "line_id": "uk-dwp-incident-response-20261126",
+          "claim": "DWP potvrdilo kybernetický incident a preventivní odstavení části internetových služeb po zjištění podezřelé aktivity 26. listopadu. Aktualizace z 28. listopadu uvádí pokus o neoprávněný přístup; útočník není určen. DWP očekává pokračování pravidelných dávek a penzí, DfC potvrzuje funkční telefonní a osobní obsluhu. Skutečné bezchybné vyplacení všech plateb tím ještě není nezávisle ověřeno.",
+          "independence_basis": "DWP je primární linie incidentu. DfC přebírá DWP pro příčinu a očekávané platby; jeho vlastní popis obsluhy neurčuje útočníka. Dvě instituce se nepočítají jako dvě ruské atribuce."
+        }
+      ],
+      "reviewed_at": "2026-11-29T07:10:31+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-11-30T07:10:31+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-russian-mfa-latvia-20261127",
+      "title": "Ruské MZV hrozí Lotyšsku politicko-diplomatickými opatřeními",
+      "kind": "assessment",
+      "areas": [
+        "LVA"
+      ],
+      "summary": "Zacharovová 27. listopadu spojuje postavení ruskojazyčných obyvatel, pomoc Ukrajině a přítomnost NATO s tvrzením o Lotyšsku jako prostoru provokujícím válku. V ověřeném oficiálním výňatku si Rusko vyhrazuje rozhodná politicko-diplomatická opatření. Výrok není rozhodnutím o vojenském útoku ani důkazem pravdivosti všech obvinění.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Nátlaková diplomatická komunikace a příprava veřejného rámce mohou pokračovat bez vojenského rozhodnutí. Obvinění ze západní přípravy války není doložením takového plánu.",
+      "links": [
+        {
+          "evidence_id": "statement-20261127-russian-mfa-latvia-political-diplomatic-threat",
+          "role": "first_report",
+          "line_id": "russian-mfa-latvia-comment-20261127",
+          "claim": "Zacharovová 27. listopadu spojuje postavení ruskojazyčných obyvatel, pomoc Ukrajině a přítomnost NATO s tvrzením o Lotyšsku jako prostoru provokujícím válku. V ověřeném oficiálním výňatku si Rusko vyhrazuje rozhodná politicko-diplomatická opatření. Výrok není rozhodnutím o vojenském útoku ani důkazem pravdivosti všech obvinění.",
+          "independence_basis": "Přečten oficiální telegramový výňatek s výpustkami a jeho přesným časem, plus Interfax odkazující tentýž komentář. Celá stránka MZV přes webové načtení selhala. Přetisky a ISW odkazují jednu výrokovou linii; nejsou další potvrzení vojenské přípravy."
+        }
+      ],
+      "reviewed_at": "2026-11-29T07:10:31+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 28. listopadu. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 29. listopadu. Staré anotace a historie evidence zachovány."
 }

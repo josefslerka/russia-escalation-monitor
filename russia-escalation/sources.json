@@ -4479,6 +4479,152 @@
       "tier": 2,
       "cadence_days": 7,
       "priority": 2
+    },
+    {
+      "id": "doc-937999c54b8c",
+      "name": "www.gov.uk",
+      "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+      "areas": [
+        "GBR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-9b9cdebbeac2",
+      "name": "www.communities-ni.gov.uk",
+      "url": "https://www.communities-ni.gov.uk/news/dfc-statement-dwp-online-services",
+      "areas": [
+        "GBR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-3f5bfc3414b9",
+      "name": "t.me",
+      "url": "https://t.me/MID_Russia/97078",
+      "areas": [
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-a668445a7522",
+      "name": "mid.ru",
+      "url": "https://mid.ru/ru/foreign_policy/news/2169347/",
+      "areas": [
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-86677a2c2c19",
+      "name": "mod.gov.ua",
+      "url": "https://mod.gov.ua/en/news/food-terror-how-russia-attacks-ukraine-s-industry-facilities-warehouses-and-grain-elevators",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-e267538370ab",
+      "name": "www.rmf24.pl",
+      "url": "https://www.rmf24.pl/fakty/swiat/news-polska-chce-by-nato-zestrzeliwalo-rosyjskie-rakiety-nad-ukra,nIdn,1027668",
+      "areas": [
+        "POL",
+        "NATO",
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-134349f40466",
+      "name": "t.me",
+      "url": "https://t.me/iditelesom_help/8368",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-d5bb32eab143",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5685",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-7c9fff641b97",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5696",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",
