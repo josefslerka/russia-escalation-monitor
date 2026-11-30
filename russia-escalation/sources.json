@@ -4625,6 +4625,541 @@
       "tier": 1,
       "cadence_days": 7,
       "priority": 2
+    },
+    {
+      "id": "est-defence",
+      "name": "Estonian Defence Forces — news",
+      "url": "https://mil.ee/en/news/",
+      "areas": [
+        "EST"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 1,
+      "priority": 1
+    },
+    {
+      "id": "ltu-defence",
+      "name": "Lithuanian Ministry of National Defence",
+      "url": "https://kam.lt/en/",
+      "areas": [
+        "LTU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 1,
+      "priority": 1
+    },
+    {
+      "id": "doc-356a293552f7",
+      "name": "www.gov.pl",
+      "url": "https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-2911",
+      "areas": [
+        "POL",
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-456202c91326",
+      "name": "www.ukrinform.net",
+      "url": "https://www.ukrinform.net/rubric-polytics/4189865-canada-summons-russian-ambassador-over-russian-missiles-violating-polish-airspace.html",
+      "areas": [
+        "POL",
+        "NATO"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-3b0e9f761e87",
+      "name": "mod.gov.ua",
+      "url": "https://mod.gov.ua/en/news/norway-support-for-ukraine-2027-7-billion",
+      "areas": [
+        "NOR",
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-b2add52f5e8e",
+      "name": "www.gov.pl",
+      "url": "https://www.gov.pl/web/obrona-narodowa/wicepremier-w-kosiniak-kamysz-o-naruszeniu-polskiej-przestrzeni-powietrznej",
+      "areas": [
+        "NATO",
+        "POL",
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-1931e4c8b3f8",
+      "name": "www.gov.pl",
+      "url": "https://www.gov.pl/web/national-defence/announcement-for-journalists---exercise-koalicja-262-in-nowa-deba-coalition-of-the-willing--accreditation",
+      "areas": [
+        "NATO",
+        "POL",
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-77000c0bbd9e",
+      "name": "www.investing.com",
+      "url": "https://www.investing.com/news/world-news/poland-condemns-russian-provocation-after-three-airspace-violations-5041572",
+      "areas": [
+        "NATO",
+        "POL",
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-e061589d249f",
+      "name": "radio.lublin.pl",
+      "url": "https://radio.lublin.pl/2026/11/nowy-lipowiec-w-sobote-sluzby-wznowia-dzialania/",
+      "areas": [
+        "NATO",
+        "POL",
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-3c0b7bf52cff",
+      "name": "www.sargs.lv",
+      "url": "https://www.sargs.lv/lv/latvija/2026-11-27/latvijas-gaisa-telpa-islaicigi-ielidojis-bezpilota-lidaparats-aktivizeti-nato",
+      "areas": [
+        "NATO",
+        "POL",
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-56b091f49450",
+      "name": "www.sttinfo.fi",
+      "url": "https://www.sttinfo.fi/tiedote/72525692/ulosottolaitos-selvitti-sparta-ii-rahtialuksen-yhteytta-eun-pakotelistattuihin-tahoihin?publisherId=69821596",
+      "areas": [
+        "NATO",
+        "POL",
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-788325707198",
+      "name": "www.iaea.org",
+      "url": "https://www.iaea.org/newscenter",
+      "areas": [
+        "BLR",
+        "UKR",
+        "RUS",
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-f6a09ee326b2",
+      "name": "www.lemonde.fr",
+      "url": "https://www.lemonde.fr/en/international/article/2026/11/25/risk-of-russia-launching-a-nuclear-weapon-into-space-within-two-months-deemed-serious_6788608_4.html",
+      "areas": [
+        "BLR",
+        "UKR",
+        "RUS",
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-90180b6b1cc2",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5697",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-35a4605a1556",
+      "name": "www.metaculus.com",
+      "url": "https://www.metaculus.com/api/posts/?search=Russia+sabotage+Europe&limit=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-3b5012c1507f",
+      "name": "gamma-api.polymarket.com",
+      "url": "https://gamma-api.polymarket.com/public-search?q=Russia+sabotage+Europe&limit_per_type=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-3d191b0bf946",
+      "name": "www.metaculus.com",
+      "url": "https://www.metaculus.com/api/posts/?search=Czechia+sabotage+Russia&limit=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-956233126054",
+      "name": "gamma-api.polymarket.com",
+      "url": "https://gamma-api.polymarket.com/public-search?q=Czechia+sabotage+Russia&limit_per_type=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-605239cc735c",
+      "name": "www.metaculus.com",
+      "url": "https://www.metaculus.com/api/posts/?search=Russia+NATO+clash&limit=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-c68cff13bae7",
+      "name": "polymarket.com",
+      "url": "https://polymarket.com/event/nato-x-russia-military-clash-in-2025/nato-x-russia-military-clash-by-november-15-2026",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-3dcbea46f38c",
+      "name": "www.metaculus.com",
+      "url": "https://www.metaculus.com/api/posts/?search=Russia+Baltic+attack&limit=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-fe89d82124df",
+      "name": "gamma-api.polymarket.com",
+      "url": "https://gamma-api.polymarket.com/public-search?q=Russia+Baltic+attack&limit_per_type=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-75b6a3aa03a7",
+      "name": "www.metaculus.com",
+      "url": "https://www.metaculus.com/api/posts/?search=Russia+mobilization&limit=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-293bab706b2b",
+      "name": "gamma-api.polymarket.com",
+      "url": "https://gamma-api.polymarket.com/public-search?q=Russia+mobilization&limit_per_type=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-a526e28908d8",
+      "name": "www.metaculus.com",
+      "url": "https://www.metaculus.com/api/posts/?search=Belarus+Ukraine+combat&limit=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-d8365172399f",
+      "name": "gamma-api.polymarket.com",
+      "url": "https://gamma-api.polymarket.com/public-search?q=Belarus+Ukraine+combat&limit_per_type=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-c1b414346383",
+      "name": "www.metaculus.com",
+      "url": "https://www.metaculus.com/api/posts/?search=Russia+nuclear+test&limit=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-a0520c19c852",
+      "name": "gamma-api.polymarket.com",
+      "url": "https://gamma-api.polymarket.com/public-search?q=Russia+nuclear+test&limit_per_type=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-f06146d9f05f",
+      "name": "www.metaculus.com",
+      "url": "https://www.metaculus.com/c/natsec-class26/45858/russia-detonates-nuclear-weapon-in-ukraine-before-december-1-2026/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-d171258cb446",
+      "name": "gamma-api.polymarket.com",
+      "url": "https://gamma-api.polymarket.com/public-search?q=Russia+nuclear+weapon+Ukraine&limit_per_type=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-c5913ecb7a1e",
+      "name": "www.metaculus.com",
+      "url": "https://www.metaculus.com/api/posts/?search=Ukrenergo+emergency+power+outages&limit=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-1bdb8fa42f54",
+      "name": "gamma-api.polymarket.com",
+      "url": "https://gamma-api.polymarket.com/public-search?q=Ukrenergo+emergency+power+outages&limit_per_type=5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 3,
+      "cadence_days": 7,
+      "priority": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

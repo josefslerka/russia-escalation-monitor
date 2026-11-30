@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-29T07:10:31+01:00",
+  "reviewed_at": "2026-11-30T07:17:29+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -5749,7 +5749,56 @@
       "case_status": "closed",
       "next_check_by": null,
       "next_action": null
+    },
+    {
+      "id": "case-ukrenergo-plan-20261130",
+      "title": "Ukrenergo plánuje hodinová omezení na 30. listopad",
+      "kind": "policy",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo 29. listopadu oznámilo pro 30. listopad plánovaná celodenní omezení v části oblastí: průmyslové limity a hodinové rozpisy v rozsahu 1–3,5 fronty kvůli následkům útoků. Jde o nový plán dalšího provozního dne, nikoli potvrzení skutečné nouzové odstávky.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Řízené plánované rozpisy a opravy mohou síť stabilizovat bez nového nouzového režimu. Samotný zveřejněný plán neprokazuje realizaci ani další kvalitativní eskalaci.",
+      "links": [
+        {
+          "evidence_id": "announced-20261129-ukrenergo-planned-restrictions-nov30",
+          "role": "first_report",
+          "line_id": "ukrenergo-plan-20261130",
+          "claim": "Ukrenergo 29. listopadu oznámilo pro 30. listopad plánovaná celodenní omezení v části oblastí: průmyslové limity a hodinové rozpisy v rozsahu 1–3,5 fronty kvůli následkům útoků. Jde o nový plán dalšího provozního dne, nikoli potvrzení skutečné nouzové odstávky.",
+          "independence_basis": "Přečten původní veřejný dokument. Opakované aktualizace a přetisky této linie nejsou další nezávislá potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-11-30T07:17:29+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-poland-air-alert-20261129",
+      "title": "Polsko ukončilo výstrahu po útoku na Ukrajinu",
+      "kind": "assessment",
+      "areas": [
+        "POL",
+        "UKR"
+      ],
+      "summary": "RCB 29. listopadu od 18:49 varovalo část východního Polska kvůli ruskému vzdušnému útoku na Ukrajinu a zvýšené připravenosti polské PVO. Aktualizace v 19:29 oznámila konec útoku a nepřítomnost hrozby na území Polska. Dokument sám neoznamuje nový ruský zásah Polska.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Preventivní ochrana během sousedního útoku vysvětluje výstrahu a pohotovost bez útoku proti NATO. Ukončení konkrétního varování neprokazuje dlouhodobé bezpečí ani zpětně neřeší dopady z 20. listopadu.",
+      "links": [
+        {
+          "evidence_id": "evt-20261129-poland-air-alert-ended",
+          "role": "first_report",
+          "line_id": "pol-rcb-air-alert-20261129",
+          "claim": "RCB 29. listopadu od 18:49 varovalo část východního Polska kvůli ruskému vzdušnému útoku na Ukrajinu a zvýšené připravenosti polské PVO. Aktualizace v 19:29 oznámila konec útoku a nepřítomnost hrozby na území Polska. Dokument sám neoznamuje nový ruský zásah Polska.",
+          "independence_basis": "Přečten původní veřejný dokument. Opakované aktualizace a přetisky této linie nejsou další nezávislá potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-11-30T07:17:29+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 29. listopadu. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 30. listopadu. Staré anotace a historie evidence zachovány."
 }

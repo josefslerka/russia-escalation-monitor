@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-29T07:10:31+01:00",
+  "reviewed_at": "2026-11-30T07:17:29+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4200,6 +4200,21 @@
       ],
       "title": "Ruské MZV hrozí Lotyšsku politicko-diplomatickými opatřeními",
       "note": "Konkrétním předmětem komentáře je Lotyšsko; obecné zmínky o spojencích nejsou rozděleny na další státy."
+    },
+    "announced-20261129-ukrenergo-planned-restrictions-nov30": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo plánuje hodinová omezení na 30. listopad",
+      "note": "Plán pro část Ukrajiny; nejmenované oblasti nerozepisovány. Nejde o potvrzení uskutečněné nouze."
+    },
+    "evt-20261129-poland-air-alert-ended": {
+      "areas": [
+        "POL",
+        "UKR"
+      ],
+      "title": "Polsko ukončilo výstrahu po útoku na Ukrajinu",
+      "note": "Předmětem je polská ochranná reakce na útok v Ukrajině; anotace nepotvrzuje zásah Polska."
     }
   },
   "review_scope": [
