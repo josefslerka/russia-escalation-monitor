@@ -342,7 +342,8 @@ def build():
             files[f'reports/{report["id"]}.en.html'] = report_page(report, text, "en", known_reports, reports, i)
             files[f'reports/{report["id"]}.en.md'] = text
     methodology, _ = render_markdown((ROOT / "site/methodology.md").read_text(), known_reports, ".",
-                                     heading_ids={"Změna metodiky 4. listopadu 2026 — fixed-v2":"metodika-v2"})
+                                     heading_ids={"Změna metodiky 4. listopadu 2026 — fixed-v2": "metodika-v2",
+                                                  "Jednoduché odhady podle oblastí": "srovnavaci-odhady"})
     files["methodology.html"] = page("Metodika", f'<article class="method report">{methodology}</article>', active="Metodika")
     for name in ("state.json", "watchlist.json", "evidence.jsonl", *monitoring.FILES):
         files[f"data/{name}"] = public_text((DATA / name).read_text())

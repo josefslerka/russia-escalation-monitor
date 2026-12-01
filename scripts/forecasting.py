@@ -362,6 +362,8 @@ def as_of(bundle, state):
 
 
 def evaluate(bundle, at):
+    from forecast_baselines import compare
+
     all_protocols = methods().protocols(bundle)
     questions = {q['id']:q for p in all_protocols for q in p['questions']}
     rounds, outcomes = {f['id']: f for f in bundle[ROUNDS]}, latest(bundle[OUTCOMES])
@@ -419,6 +421,7 @@ def evaluate(bundle, at):
             'coherence':methods().coherence([r for r in bundle[ROUNDS] if instant(r['issued_at'])<=at]),
             'related_forecasts':methods().related_comparisons(bundle,at),
             'external_comparisons':methods().benchmark_scores(bundle,rows,at),
+            'question_baselines': compare(bundle, rows, visible_protocols, at),
             'corrections':[r for r in bundle[OUTCOMES] if instant(r['resolved_at'])<=at and r.get('correction_reason_class')],
             'rows': rows, 'summaries': summaries, 'by_question':by_question,
             'rule': 'Samostatně 7 a 30 dnů; první vydání před začátkem pevného okna. České a pobaltské podotázky jsou diagnostické a nevstupují do souhrnu. Nevydané, neznámé a nevyhodnocené otázky zůstávají viditelné.'}

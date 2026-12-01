@@ -289,3 +289,38 @@ registrací; do prospektivního skóre nepatří. Původní mobilizační otázk
 (60 %) byla nahrazena jinou definicí v2 (20 %) a zůstává **neskórovanou historickou
 prognózou**, nikoli opraveným odhadem stejné události. Nezměněné archivní zprávy
 a snímky uchovávají i tyto starší hodnoty.
+
+## Jednoduché odhady podle oblastí
+
+Pro každou otázku porovnáváme monitor se třemi jednoduchými způsoby odhadu.
+Každá řada má stejnou definici události, verzi metodiky a délku okna.
+Například četnost nouzových omezení na Ukrajině se odvozuje jen z dřívějších
+oken téže energetické otázky. Týdenní a měsíční řady mají vlastní historii.
+
+- **Minulý odhad** opakuje pravděpodobnost vydanou pro bezprostředně předchozí
+  okno. Pokud při uzávěrce zdrojů aktuální prognózy předchozí číslo chybělo,
+  tato dvojice do srovnání nevstoupí.
+- **Dřívější četnost** používá starší okna, jejichž celé sadě už při uzávěrce
+  zdrojů uběhla lhůta pro hlášení. Každé okno přispěje svým posledním tehdy
+  známým výsledkem, pokud zněl ano nebo ne. Z počtu kladných výsledků A a počtu
+  takto rozhodnutých oken N vychází odhad **(A + 1) / (N + 2)**. Přičtení
+  jednoho ano a jednoho ne brání tomu, aby jediný výsledek vedl k odhadu 0 %
+  nebo 100 %. Při N = 0 četnost chybí. Pozdější oprava výsledku se může promítnout
+  až do odhadů s uzávěrkou po jejím zaznamenání.
+- **Odhad z referenční třídy** je pravděpodobnost uložená při vydání v2
+  v kroku, který vychází ze srovnatelných případů. Při více takových odhadech
+  použijeme jejich medián. Tento krok je součástí práce samotného monitoru
+  a při nedostatku dat může vyjadřovat úsudek analytika. V1 jej neukládala.
+
+U každé dvojice počítáme oba průměry Brierovy ztráty na přesně stejných
+oknech, která už dospěla, měla číselnou prognózu i jednoduchý odhad a mají
+výsledek ano nebo ne. Počet dvojic může být pro každý způsob jiný.
+Diagnostické podotázky mají vlastní řádky. U jednotlivé prognózy jsou
+v podkladech dostupné i samotné srovnávací pravděpodobnosti.
+
+Srovnávací pravidla jsme zvolili po prvních výsledcích. U prognóz vydaných
+před **4. prosincem 2026 v 08:00 SEČ** jsou výpočty zpětné. V tu chvíli se
+otevírá vydávání další týdenní sady. Prognózy vydané od tohoto okamžiku
+hodnotíme v samostatné tabulce podle předem zveřejněných pravidel.
+Malé počty oken a neuzavřené případy omezují, co lze z rozdílů vyvodit.
+[Srovnání podle oblastí](forecasts.html#srovnani-podle-oblasti)

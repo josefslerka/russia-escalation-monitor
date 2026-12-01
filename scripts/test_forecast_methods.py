@@ -300,6 +300,77 @@ class MethodologyV2Tests(unittest.TestCase):
         self.assertEqual(score['n'],1);self.assertAlmostEqual(score['own_brier'],.64)
         self.assertAlmostEqual(score['external_brier'],.49)
 
+    def test_question_baselines_do_not_cross_definitions_horizons_or_gaps(self):
+        self.base.issue(p=.95)
+        first = self.issue(number=1, p=0)
+        second = self.issue(number=2, p=.2)
+        abstention = self.issue(number=3, p=None)
+        fourth = self.issue(number=4, p=.3)
+        diagnostic = self.issue(q='cze-sabotage-disclosure-v2', number=2, p=.7)
+        monthly = self.issue(days=30, number=1, p=.8)
+        at = f.instant(monthly['issued_at'])
+        estimates = f.evaluate(self.bundle, at)['question_baselines']['estimates']
+        for issue in (first, fourth, diagnostic, monthly):
+            self.assertIsNone(estimates[issue['id']]['previous_issue']['p'])
+        self.assertEqual(estimates[second['id']]['previous_issue'], {'p': 0, 'forecast_id': first['id']})
+        self.assertNotIn(abstention['id'], estimates)
+        before = f.evaluate(self.bundle, at - timedelta(seconds=1))['question_baselines']
+        self.assertNotIn(monthly['id'], before['estimates'])
+
+    def test_frequency_replays_only_matured_decisions_known_at_each_source_cutoff(self):
+        first, second, third, fourth, fifth = [self.issue(number=i) for i in range(1, 6)]
+        initial = self.outcome(first, 'yes')
+        self.outcome(second, 'unknown')
+        self.outcome(third, 'yes')
+        correction = self.outcome(first, 'no')
+        correction.update(supersedes=initial['id'], correction_reason_class='source_correction',
+                          correction_note='TEST later correction', resolved_at=fourth['issued_at'])
+        at = f.instant(fifth['issued_at'])
+        estimates = f.evaluate(self.bundle, at)['question_baselines']['estimates']
+        # The first yes is already on record at the third cutoff, but its cohort still has an hour to run.
+        self.assertEqual(estimates[third['id']]['historical_frequency'], {'p': None, 'yes': 0, 'n': 0})
+        # Correction falls between the fourth source cutoff and publication, so only the fifth sees it.
+        self.assertEqual(estimates[fourth['id']]['historical_frequency'], {'p': 2 / 3, 'yes': 1, 'n': 1})
+        self.assertEqual(estimates[fifth['id']]['historical_frequency'], {'p': 1 / 3, 'yes': 0, 'n': 1})
+        older = f.evaluate(self.bundle, f.instant(fourth['issued_at']))['question_baselines']['estimates']
+        self.assertEqual(older[fourth['id']], estimates[fourth['id']])
+
+    def test_question_baseline_scores_pair_exact_cases_and_split_the_prospective_period(self):
+        first = self.issue(number=1, p=.1)
+        second = self.issue(number=2, p=.3)
+        # A second reference-class pass is valid. Both enter that comparator's median.
+        extra = {**first['estimation_passes'][0], 'id': 'TEST-second-reference', 'p': .1}
+        first['estimation_passes'].append(extra)
+        third = self.issue(number=3, p=.4)
+        fourth = self.issue(number=4, p=.4)
+        fifth = self.issue(number=5, p=.4)
+        self.outcome(first, 'no')
+        self.outcome(second, 'yes')
+        self.outcome(third, 'unknown')
+        self.outcome(fourth, 'yes')
+        self.outcome(fifth, 'no')
+        at = f.instant(fifth['window_start'])
+        current = f.evaluate(self.bundle, at)
+        panels = {p['period']: p for p in current['question_baselines']['panels']}
+        question = next(q for q in panels['retrospective']['questions'] if q['question_id'] == first['question_id'])
+        self.assertEqual((question['matured_resolved'], question['matured_numeric']), (2, 3))
+        previous = question['methods']['previous_issue']
+        self.assertEqual(previous['forecast_ids'], [second['id']])
+        self.assertAlmostEqual(previous['monitor_brier'], .49)
+        self.assertAlmostEqual(previous['baseline_brier'], .81)
+        reference = question['methods']['reference_class']
+        self.assertEqual(reference['forecast_ids'], [first['id'], second['id']])
+        self.assertAlmostEqual(reference['baseline_brier'], (.075 ** 2 + .75 ** 2) / 2)
+        self.assertEqual(question['methods']['historical_frequency'],
+                         {'n': 0, 'monitor_brier': None, 'baseline_brier': None, 'forecast_ids': []})
+        self.assertTrue(all(q['matured_resolved'] == 0 for q in panels['prospective']['questions']))
+        self.assertIn('0,4900 / 0,8100', f.content(self.bundle, current))
+        later = f.evaluate(self.bundle, at + timedelta(days=15))['question_baselines']
+        future = next(p for p in later['panels'] if p['period'] == 'prospective')
+        future_q = next(q for q in future['questions'] if q['question_id'] == fifth['question_id'])
+        self.assertEqual(future_q['methods']['historical_frequency']['forecast_ids'], [fifth['id']])
+        self.assertAlmostEqual(future_q['methods']['historical_frequency']['baseline_brier'], .25)
+
     def test_v2_date_only_exclusion_needs_source_day_assignment(self):
         issue=self.issue();case,evidence=self.case(issue)
         evidence['publication_time']='2026-11-07'
