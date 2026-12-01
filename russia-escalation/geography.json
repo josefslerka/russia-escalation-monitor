@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-30T07:17:29+01:00",
+  "reviewed_at": "2026-12-01T07:49:40+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4215,6 +4215,75 @@
       ],
       "title": "Polsko ukončilo výstrahu po útoku na Ukrajinu",
       "note": "Předmětem je polská ochranná reakce na útok v Ukrajině; anotace nepotvrzuje zásah Polska."
+    },
+    "evt-20261130-ukrenergo-actual-emergency": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo potvrzuje skutečná nouzová omezení 30. listopadu",
+      "note": "Země či region je předmětem události, nikoli sídlem média. Anotace sama nezakládá ruskou atribuci."
+    },
+    "disclosure-20261130-abw-paid-provocations": {
+      "areas": [
+        "POL"
+      ],
+      "title": "ABW připisuje placené provokace ruským službám",
+      "note": "Země či region je předmětem události, nikoli sídlem média. Anotace sama nezakládá ruskou atribuci."
+    },
+    "followup-20261130-estonia-border-closure-implemented": {
+      "areas": [
+        "EST",
+        "RUS"
+      ],
+      "title": "Estonsko skutečně uzavřelo silniční přechody s Ruskem",
+      "note": "Země či region je předmětem události, nikoli sídlem média. Anotace sama nezakládá ruskou atribuci."
+    },
+    "evt-20261130-kyiv-security-guarantees-meeting": {
+      "areas": [
+        "UKR",
+        "NATO",
+        "EU"
+      ],
+      "title": "Jednání v Kyjevě pokračují; Zelenskyj hlásí nedostatky PVO",
+      "note": "Země či region je předmětem události, nikoli sídlem média. Anotace sama nezakládá ruskou atribuci."
+    },
+    "claim-20261130-reservist-restriction-notifications": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "NGO hlásí oznámení omezení; skutečné vynucení není ověřeno",
+      "note": "Země či region je předmětem události, nikoli sídlem média. Anotace sama nezakládá ruskou atribuci."
+    },
+    "announced-20261201-belarus-training-year-reorganization": {
+      "areas": [
+        "BLR"
+      ],
+      "title": "Bělorusko zahájilo výcvikový rok a ohlásilo reorganizaci",
+      "note": "Země či region je předmětem události, nikoli sídlem média. Anotace sama nezakládá ruskou atribuci."
+    },
+    "backfill-20261129-dwp-normal-payments-claim": {
+      "areas": [
+        "GBR"
+      ],
+      "title": "DWP uvádí pokračování pravidelných plateb po útoku",
+      "note": "Dopad na britské služby; ruská atribuce stále není určena."
+    },
+    "backfill-20261126-eu-ukraine-financing-talks": {
+      "areas": [
+        "EU",
+        "UKR",
+        "FIN"
+      ],
+      "title": "Finská vláda: jednání o financování Ukrajiny pokračují v prosinci",
+      "note": "Předmět je unijní politika vůči Ukrajině a výslovně popsaná finská vyjednávací pozice; nejde o ruskou atribuci."
+    },
+    "backfill-20261125-norway-delivered-air-defence": {
+      "areas": [
+        "NOR",
+        "UKR"
+      ],
+      "title": "Norské MO uvádí již dodané systémy PVO; další rozšíření připravuje",
+      "note": "Norská podpora ukrajinské obrany, bez souřadnic či domnělého místa nasazení."
     }
   },
   "review_scope": [

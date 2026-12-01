@@ -5160,6 +5160,569 @@
       "tier": 3,
       "cadence_days": 7,
       "priority": 2
+    },
+    {
+      "id": "doc-6d21a16b4397",
+      "name": "news.err.ee",
+      "url": "https://news.err.ee/1610210860/photos-few-travelers-as-estonia-closes-land-border-with-russia",
+      "areas": [
+        "EST",
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-19d4d92b8042",
+      "name": "www.president.gov.ua",
+      "url": "https://www.president.gov.ua/en/news/prezident-obgovoriv-z-aleksusom-grinkevichem-i-zovnishnopoli-107577",
+      "areas": [
+        "UKR",
+        "NATO",
+        "EU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-22fc9ed854aa",
+      "name": "www.abw.gov.pl",
+      "url": "https://www.abw.gov.pl/pl/aktualnosci/2854,Rosyjskie-sluzby-placa-za-prowokacje-w-Polsce-ABW-ujawnia-mechanizm-i-zatrzymuje.html",
+      "areas": [
+        "EU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-5fa185e71422",
+      "name": "supo.fi",
+      "url": "https://supo.fi/-/tutkijat-paasevat-tutustumaan-tiitisen-listaan",
+      "areas": [
+        "EU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-518804e523e1",
+      "name": "mocr.mo.gov.cz",
+      "url": "https://mocr.mo.gov.cz/scripts/detail.php?pgid=481",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-1a799106fc7b",
+      "name": "apnews.com",
+      "url": "https://apnews.com/article/0430199bc31cda1476285ac0622d419b",
+      "areas": [
+        "NATO",
+        "EST",
+        "RUS",
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-1c025731c0a6",
+      "name": "valitsus.ee",
+      "url": "https://valitsus.ee/uudised/valitsuse-pressikonverents-20-november-2026",
+      "areas": [
+        "NATO",
+        "EST",
+        "RUS",
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-b5a1ed7a1aff",
+      "name": "kremlin.ru",
+      "url": "http://kremlin.ru/acts/news/page/3",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-04401c41b046",
+      "name": "t.me",
+      "url": "https://t.me/iditelesom_help/8370",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-9b340857a417",
+      "name": "t.me",
+      "url": "https://t.me/modmilby/60533",
+      "areas": [
+        "BLR",
+        "RUS",
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-cab1cace2211",
+      "name": "t.me",
+      "url": "https://t.me/modmilby/60528",
+      "areas": [
+        "BLR",
+        "RUS",
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-5dfb5de195a6",
+      "name": "www.ctbto.org",
+      "url": "https://www.ctbto.org/our-work/detecting-nuclear-tests",
+      "areas": [
+        "BLR",
+        "RUS",
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-b1f965f70cc4",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5698",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-457117e84c2b",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5699",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-3994287835e1",
+      "name": "www.ncsc.se",
+      "url": "https://www.ncsc.se/sv/aktuellt/cyberangrepp-mot-kylsystem/",
+      "areas": [
+        "SWE",
+        "BEL",
+        "LUX",
+        "IRL",
+        "ITA",
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-a42abc72f388",
+      "name": "nukib.gov.cz",
+      "url": "https://nukib.gov.cz/cs/infoservis/aktuality/2479-informace-k-aktualni-vlne-utoku-na-chladici-zarizeni-v-nekterych-evropskych-zemich/",
+      "areas": [
+        "SWE",
+        "BEL",
+        "LUX",
+        "IRL",
+        "ITA",
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-5ff5eaaacc58",
+      "name": "cert.cyber.gouv.fr",
+      "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "areas": [
+        "FRA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-efd278ab82a4",
+      "name": "www.diplomatie.gouv.fr",
+      "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-attribution-a-l-iran-de-cyberattaques-visant-la-france",
+      "areas": [
+        "FRA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-97f5bad876f8",
+      "name": "cert.lv",
+      "url": "https://cert.lv/lv/2026/11/kiberuzbrukumi-attalinati-vadamam-iekartam-aktuala-informacija-un-drosibas-ieteikumi",
+      "areas": [
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-c47487313131",
+      "name": "www.esteri.it",
+      "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/comunicati/2026/11/tajani-da-domani-al-g7-esteri-in-francia-minacce-ibride-intelligenza-artificiale-e-crisi-internazionali-tra-i-temi-in-agenda/",
+      "areas": [
+        "ITA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-29bf695b524b",
+      "name": "apnews.com",
+      "url": "https://apnews.com/article/31e26bfeb744b9ce8b81b73dbac6a4b8",
+      "areas": [
+        "EU",
+        "CZE",
+        "GBR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-557a5dceba11",
+      "name": "pet.dk",
+      "url": "https://pet.dk/en/sabotage",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-28626f879694",
+      "name": "t.me",
+      "url": "https://t.me/iditelesom_help/8287",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-4d86295f697a",
+      "name": "t.me",
+      "url": "https://t.me/s/ostorozhno_novosti/56955",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-fc32a230dea1",
+      "name": "t.me",
+      "url": "https://t.me/s/iditelesom_help/8287",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-d23fb23b78cd",
+      "name": "www.metaculus.com",
+      "url": "https://www.metaculus.com/questions/43318/will-russia-order-a-general-mobilization-before-january-1-2027/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-701b92cfeead",
+      "name": "polymarket.com",
+      "url": "https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-byptptpt",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-442f6b817c8a",
+      "name": "Finnish Government: European Council financing discussions",
+      "url": "https://valtioneuvosto.fi/en/-/eu-leaders-discuss-multiannual-financial-framework-at-special-european-council",
+      "areas": [
+        "EU",
+        "UKR",
+        "FIN"
+      ],
+      "domains": [
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-6e9f36805d4c",
+      "name": "Finnish regional administration: planned exercise restrictions",
+      "url": "https://elinvoimakeskus.fi/w/protective_fence_26_harjoitus",
+      "areas": [
+        "FIN"
+      ],
+      "domains": [
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-42c4f8781655",
+      "name": "Polish National Prosecutor: case followup",
+      "url": "https://www.gov.pl/web/prokuratura-krajowa/szpiegostwo",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-4ee2e6dbf6c6",
+      "name": "Polish National Prosecutor: case followup",
+      "url": "https://www.gov.pl/web/prokuratura-krajowa/zarzuty-za-szpiegostwo-i-akty-dywersji-na-rzecz-rosyjskiego-wywiadu",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-b60c6f35f8db",
+      "name": "Polish National Prosecutor: case followup",
+      "url": "https://www.gov.pl/web/prokuratura-krajowa/akt-oskarzenia-przeciwko-volodymyrowi-b-za-pomoc-w-aktach-dywersji-na-kolei",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-177d383eaf5d",
+      "name": "Norwegian Defence Ministry: Ukraine cooperation",
+      "url": "https://www.regjeringen.no/en/whats-new/strengthening-norwegian-ukrainian-security-cooperation/id3194577/",
+      "areas": [
+        "NOR"
+      ],
+      "domains": [
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-8455f02e2d60",
+      "name": "Norwegian Armed Forces: MAROPS exercise",
+      "url": "https://www.forsvaret.no/aktuelt-og-presse/presse/pressemeldinger/sjokrigsskolen-trener-utenfor-bergen",
+      "areas": [
+        "NOR"
+      ],
+      "domains": [
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-7b66f5514132",
+      "name": "Norwegian Foreign Ministry: parliamentary address",
+      "url": "https://www.regjeringen.no/en/whats-new/biannual-address-to-the-storting-on-important-eu-and-eea-matters-24-november-2026/id3194582/",
+      "areas": [
+        "NOR"
+      ],
+      "domains": [
+        "policy_effect"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

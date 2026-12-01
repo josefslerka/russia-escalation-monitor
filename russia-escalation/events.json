@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-30T07:17:29+01:00",
+  "reviewed_at": "2026-12-01T07:49:40+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -3756,7 +3756,7 @@
         "EST",
         "RUS"
       ],
-      "summary": "Estonský premiér nařídil připravit kroky k případnému uzavření hranice s Ruskem. Uvádí, že výroba a dodávky Threod nebyly narušeny a podpora Ukrajiny bude pokračovat. Nově dohledané estonské MFA a vnitro z 15. listopadu zpřesňují plán uzavření silničních přechodů s Ruskem od 1. prosince. Vnitro uvádí, že vláda bude teprve projednávat délku opatření. Nepotvrzují již uskutečněné uzavření. Estonská vláda 20. listopadu přijala rozhodnutí přerušit silniční hraniční přechody s Ruskem od 1. prosince a posoudit omezení po šesti měsících. Nákladní železniční doprava má pokračovat podle platných omezení. Jde o posun dřívější přípravy k rozhodnutí, nikoli o dnešní realizaci či novou sabotáž.",
+      "summary": "Estonský premiér nařídil připravit kroky k případnému uzavření hranice s Ruskem. Uvádí, že výroba a dodávky Threod nebyly narušeny a podpora Ukrajiny bude pokračovat. Nově dohledané estonské MFA a vnitro z 15. listopadu zpřesňují plán uzavření silničních přechodů s Ruskem od 1. prosince. Vnitro uvádí, že vláda bude teprve projednávat délku opatření. Nepotvrzují již uskutečněné uzavření. Estonská vláda 20. listopadu přijala rozhodnutí přerušit silniční hraniční přechody s Ruskem od 1. prosince a posoudit omezení po šesti měsících. Nákladní železniční doprava má pokračovat podle platných omezení. Jde o posun dřívější přípravy k rozhodnutí, nikoli o dnešní realizaci či novou sabotáž. ERR popsalo skutečné večerní uzavření silničních přechodů s Ruskem, včetně Narvy a jihovýchodních přechodů. AP samostatně popsala zavření bran v Narvě. Dřívější estonské vládní rozhodnutí pro 1. prosinec tak přešlo do realizace; železnice ani celá státní hranice nejsou tímto tvrzením uzavřeny.",
       "russian_involvement": "unknown",
       "attribution_basis": "Primární text mluví o přípravě možnosti uzavření; mediální formulace hotového uzavření od 1. prosince je silnější. Bez dalšího rozhodnutí neoznačujeme hranici za uzavřenou.",
       "links": [
@@ -3780,9 +3780,16 @@
           "line_id": "line-estonian-government-border-policy",
           "claim": "Estonská vláda 20. listopadu přijala rozhodnutí přerušit silniční hraniční přechody s Ruskem od 1. prosince a posoudit omezení po šesti měsících. Nákladní železniční doprava má pokračovat podle platných omezení. Jde o posun dřívější přípravy k rozhodnutí, nikoli o dnešní realizaci či novou sabotáž.",
           "independence_basis": "Nové rozhodnutí v již sledovaném případu. Vládní a ministerské přetisky nejsou nové nezávislé doklady předchozích útoků."
+        },
+        {
+          "evidence_id": "followup-20261130-estonia-border-closure-implemented",
+          "role": "followup",
+          "line_id": "line-case-estonia-border-policy-20261115",
+          "claim": "ERR popsalo skutečné večerní uzavření silničních přechodů s Ruskem, včetně Narvy a jihovýchodních přechodů. AP samostatně popsala zavření bran v Narvě. Dřívější estonské vládní rozhodnutí pro 1. prosinec tak přešlo do realizace; železnice ani celá státní hranice nejsou tímto tvrzením uzavřeny.",
+          "independence_basis": "ERR a AP mají vlastní reportážní pozorování zavírání. Jde o potvrzení realizace jedné již sledované politiky; nezvyšuje nezávislou atribuci starších útoků."
         }
       ],
-      "reviewed_at": "2026-11-21T07:16:50+01:00",
+      "reviewed_at": "2026-12-01T07:13:57+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-17T07:47:29+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -5709,7 +5716,7 @@
       "areas": [
         "GBR"
       ],
-      "summary": "DWP potvrdilo kybernetický incident a preventivní odstavení části internetových služeb po zjištění podezřelé aktivity 26. listopadu. Aktualizace z 28. listopadu uvádí pokus o neoprávněný přístup; útočník není určen. DWP očekává pokračování pravidelných dávek a penzí, DfC potvrzuje funkční telefonní a osobní obsluhu. Skutečné bezchybné vyplacení všech plateb tím ještě není nezávisle ověřeno.",
+      "summary": "DWP potvrdilo kybernetický incident a preventivní odstavení části internetových služeb po zjištění podezřelé aktivity 26. listopadu. Aktualizace z 28. listopadu uvádí pokus o neoprávněný přístup; útočník není určen. DWP očekává pokračování pravidelných dávek a penzí, DfC potvrzuje funkční telefonní a osobní obsluhu. Skutečné bezchybné vyplacení všech plateb tím ještě není nezávisle ověřeno. Nově přečtená aktualizace DWP z 29. listopadu označuje incident za úmyslný kybernetický útok a tvrdí, že pravidelné dávky a penze pokračují normálně a není znám související únik klientských dat. Online obsluha zůstává omezená; útočník nebyl určen. Jde o výrok provozovatele, nikoli nezávislý audit všech plateb.",
       "russian_involvement": "unknown",
       "attribution_basis": "Kyberkriminalita či jiný nepřipsaný průnik a preventivní obranné vypnutí jsou alternativou ruské destruktivní operace. Doložené omezení online obsluhy není fyzická škoda ani důkaz úmyslu testovat NATO.",
       "links": [
@@ -5719,9 +5726,16 @@
           "line_id": "uk-dwp-incident-response-20261126",
           "claim": "DWP potvrdilo kybernetický incident a preventivní odstavení části internetových služeb po zjištění podezřelé aktivity 26. listopadu. Aktualizace z 28. listopadu uvádí pokus o neoprávněný přístup; útočník není určen. DWP očekává pokračování pravidelných dávek a penzí, DfC potvrzuje funkční telefonní a osobní obsluhu. Skutečné bezchybné vyplacení všech plateb tím ještě není nezávisle ověřeno.",
           "independence_basis": "DWP je primární linie incidentu. DfC přebírá DWP pro příčinu a očekávané platby; jeho vlastní popis obsluhy neurčuje útočníka. Dvě instituce se nepočítají jako dvě ruské atribuce."
+        },
+        {
+          "evidence_id": "backfill-20261129-dwp-normal-payments-claim",
+          "role": "followup",
+          "line_id": "uk-dwp-incident-response-20261126",
+          "claim": "Nově přečtená aktualizace DWP z 29. listopadu označuje incident za úmyslný kybernetický útok a tvrdí, že pravidelné dávky a penze pokračují normálně a není znám související únik klientských dat. Online obsluha zůstává omezená; útočník nebyl určen. Jde o výrok provozovatele, nikoli nezávislý audit všech plateb.",
+          "independence_basis": "Nová aktualizace stejné DWP linie, nikoli další nezávislá atribuce. Starý záznam popisoval pouze očekávané pokračování plateb; jeho text zachován."
         }
       ],
-      "reviewed_at": "2026-11-29T07:10:31+01:00",
+      "reviewed_at": "2026-12-01T07:19:25+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-30T07:10:31+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -5798,7 +5812,180 @@
       "case_status": "closed",
       "next_check_by": null,
       "next_action": null
+    },
+    {
+      "id": "case-ukraine-grid-emergency-20261130",
+      "title": "Ukrenergo potvrzuje skutečná nouzová omezení 30. listopadu",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo 30. listopadu v 09:23:36 UTC potvrdilo aktuální nouzová omezení v šesti oblastech po ruských útocích. Jde o skutečný režim dalšího provozního dne, nikoli jen o včerejší plán. Večerní příspěvek 5699 pouze plánuje hodinové rozpisy na 1. prosince.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Nouzová opatření reagují na poškození a přetížení; sama nedokládají novou strategickou cílovou kategorii. Plánované rozpisy a opravy jsou odlišný stabilizační režim.",
+      "links": [
+        {
+          "evidence_id": "evt-20261130-ukrenergo-actual-emergency",
+          "role": "first_report",
+          "line_id": "line-case-ukraine-grid-emergency-20261130",
+          "claim": "Ukrenergo 30. listopadu v 09:23:36 UTC potvrdilo aktuální nouzová omezení v šesti oblastech po ruských útocích. Jde o skutečný režim dalšího provozního dne, nikoli jen o včerejší plán. Večerní příspěvek 5699 pouze plánuje hodinové rozpisy na 1. prosince.",
+          "independence_basis": "Přečten původní veřejný dokument; související přetisky nezvyšují počet nezávislých linií."
+        }
+      ],
+      "reviewed_at": "2026-12-01T07:13:57+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-abw-paid-provocations-disclosure-20261130",
+      "title": "ABW připisuje placené provokace ruským službám",
+      "kind": "series",
+      "areas": [
+        "POL"
+      ],
+      "summary": "ABW popsala tři vyšetřování placených provokací připisovaných ruským službám: poškozování pomníků nápisy a QR odkazy s cílem vyvolat proti Ukrajině namířenou nevraživost. Uvádí listopadová zadržení a nabídky placeného žhářství či napadení, nikoli doložené získání prostředků a pokročilou realizaci těchto nabídek.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Vandalismus a náborová nabídka nejsou automaticky materiální sabotáž kritické infrastruktury, obrany či logistiky. Záměr vyvolat společenské napětí není změřený účinek na podporu Ukrajiny. Obvinění není odsouzení.",
+      "links": [
+        {
+          "evidence_id": "disclosure-20261130-abw-paid-provocations",
+          "role": "first_report",
+          "line_id": "line-case-abw-paid-provocations-disclosure-20261130",
+          "claim": "ABW popsala tři vyšetřování placených provokací připisovaných ruským službám: poškozování pomníků nápisy a QR odkazy s cílem vyvolat proti Ukrajině namířenou nevraživost. Uvádí listopadová zadržení a nabídky placeného žhářství či napadení, nikoli doložené získání prostředků a pokročilou realizaci těchto nabídek.",
+          "independence_basis": "Jeden institucionální dokument ABW o několika řízeních. Tři řízení a přetisky ministra či médií nejsou tři nezávislá potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-01T07:13:57+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-02T07:13:57+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-kyiv-security-guarantees-meeting-20261130",
+      "title": "Jednání v Kyjevě pokračují; Zelenskyj hlásí nedostatky PVO",
+      "kind": "policy",
+      "areas": [
+        "UKR",
+        "NATO",
+        "EU"
+      ],
+      "summary": "Ukrajinská prezidentská kancelář potvrdila jednání Zelenského s velitelem EUCOM Grynkewichem a evropskými poradci o bezpečnostních zárukách a obnově. Zelenskyj současně uvedl nedostatky a prodlevy střel pro Patriot a NASAMS. Jednání je doložené; stav zásob zůstává tvrzením ukrajinského vedení, ne nezávislým inventurním auditem.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Pokračující zapojení USA a EU je protidůkazem úplného diplomatického ústupu, ale jednání není dokončená garance ani dodávka. Nedostatek munice může mít průmyslové a logistické příčiny bez ruského sebeodstrašení.",
+      "links": [
+        {
+          "evidence_id": "evt-20261130-kyiv-security-guarantees-meeting",
+          "role": "first_report",
+          "line_id": "line-case-kyiv-security-guarantees-meeting-20261130",
+          "claim": "Ukrajinská prezidentská kancelář potvrdila jednání Zelenského s velitelem EUCOM Grynkewichem a evropskými poradci o bezpečnostních zárukách a obnově. Zelenskyj současně uvedl nedostatky a prodlevy střel pro Patriot a NASAMS. Jednání je doložené; stav zásob zůstává tvrzením ukrajinského vedení, ne nezávislým inventurním auditem.",
+          "independence_basis": "Původní prezidentský text přečten webovým nástrojem po přímém HTTP 403. Jeden institucionální zdroj pro jednání i tvrzení o střelách; ne dvě nezávislé linie."
+        }
+      ],
+      "reviewed_at": "2026-12-01T07:13:57+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-02T07:13:57+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-reservist-notifications-20261130",
+      "title": "NGO hlásí oznámení omezení; skutečné vynucení není ověřeno",
+      "kind": "assessment",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "Idite lesom hlásí více oznámení o omezeních rezervistům kvůli elektronickým předvoláním. Zároveň uvádí případy chybějících rozhodnutí v rejstříku a nepotvrzené faktické vynucení. Národní rozsah, regionální synchronizace ani počet skutečně nuceně povolaných nebyly ověřeny.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Automatizované nebo chybné administrativní notifikace a běžné registrační úkony mohou část hlášení vysvětlit. Vybraná klientská svědectví neprokazují federální závazný příkaz pro 100 000 osob ani uskutečněnou významnou mobilizační vlnu.",
+      "links": [
+        {
+          "evidence_id": "claim-20261130-reservist-restriction-notifications",
+          "role": "first_report",
+          "line_id": "line-case-reservist-notifications-20261130",
+          "claim": "Idite lesom hlásí více oznámení o omezeních rezervistům kvůli elektronickým předvoláním. Zároveň uvádí případy chybějících rozhodnutí v rejstříku a nepotvrzené faktické vynucení. Národní rozsah, regionální synchronizace ani počet skutečně nuceně povolaných nebyly ověřeny.",
+          "independence_basis": "Jedna poradenská organizace a její vybraná klientská svědectví. Není nezávisle ověřen regionální ani národní počet; starší jednotlivé příběhy nejsou nové dnešní události."
+        }
+      ],
+      "reviewed_at": "2026-12-01T07:13:57+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-02T07:13:57+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-belarus-training-year-20261201",
+      "title": "Bělorusko zahájilo výcvikový rok a ohlásilo reorganizaci",
+      "kind": "policy",
+      "areas": [
+        "BLR"
+      ],
+      "summary": "Běloruské MO oznámilo začátek výcvikového roku 2026/2027 s důrazem na obranu proti bezpilotním prostředkům a reorganizaci sil speciálních operací na výsadkové útočné vojsko při zachování struktury a početního stavu.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Výcvikový kalendář a administrativní reorganizace vysvětlují oznámení bez dodatečné mobilizace a bez doloženého vstupu běloruských jednotek do pozemních bojů. Není nezávislý audit skutečných početních stavů.",
+      "links": [
+        {
+          "evidence_id": "announced-20261201-belarus-training-year-reorganization",
+          "role": "first_report",
+          "line_id": "line-case-belarus-training-year-20261201",
+          "claim": "Běloruské MO oznámilo začátek výcvikového roku 2026/2027 s důrazem na obranu proti bezpilotním prostředkům a reorganizaci sil speciálních operací na výsadkové útočné vojsko při zachování struktury a početního stavu.",
+          "independence_basis": "Přečten původní veřejný dokument; související přetisky nezvyšují počet nezávislých linií."
+        }
+      ],
+      "reviewed_at": "2026-12-01T07:13:57+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-eu-ukraine-financing-20261126",
+      "title": "Finská vláda: jednání o financování Ukrajiny pokračují v prosinci",
+      "kind": "policy",
+      "areas": [
+        "EU",
+        "UKR",
+        "FIN"
+      ],
+      "summary": "Finská vláda uvádí, že Evropská rada 26. listopadu neuzavřela dohodu o rozpočtu EU 2028–2034 a jednání o navržené půjčce 45 miliard eur Ukrajině na rok 2027 budou pokračovat v prosinci. Orpo současně vyzývá k naléhavé podpoře Ukrajiny.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Rozpočtové vyjednávání a spory o výši výdajů jsou výslovným alternativním mechanismem; dokument neprokazuje ruskými hrozbami vyvolané sebeodstrašení, zrušení pomoci ani neuskutečněnou splatnou platbu.",
+      "links": [
+        {
+          "evidence_id": "backfill-20261126-eu-ukraine-financing-talks",
+          "role": "first_report",
+          "line_id": "finnish-government-european-council-20261126",
+          "claim": "Finská vláda uvádí, že Evropská rada 26. listopadu neuzavřela dohodu o rozpočtu EU 2028–2034 a jednání o navržené půjčce 45 miliard eur Ukrajině na rok 2027 budou pokračovat v prosinci. Orpo současně vyzývá k naléhavé podpoře Ukrajiny.",
+          "independence_basis": "Nové primární sdělení o výsledku jednání; předchozí záznam proposal-20261118-ec-additional-45bn-2027 byl pouze návrh Komise. Jedna finská institucionální linie, nikoli nezávislé potvrzení všemi účastníky."
+        }
+      ],
+      "reviewed_at": "2026-12-01T07:41:48+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-02T07:41:48+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-norway-ukraine-air-defence-20261125",
+      "title": "Norské MO uvádí již dodané systémy PVO; další rozšíření připravuje",
+      "kind": "policy",
+      "areas": [
+        "NOR",
+        "UKR"
+      ],
+      "summary": "Norské ministerstvo obrany 25. listopadu uvádí, že v posledních měsících obstaralo a darovalo Ukrajině několik společně vyvinutých systémů PVO DESNA, které se již používají. Další rozšíření projektu je připravované. Přesná data dodání ani nezávislé měření účinku zveřejněna nejsou.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Dodávky mohou být naplněním starších závazků; úvaha o rozšíření není další uskutečněná dodávka. Výrok dárce sám neprokazuje dostatečné zásoby celé ukrajinské PVO ani konec nedostatku střel.",
+      "links": [
+        {
+          "evidence_id": "backfill-20261125-norway-delivered-air-defence",
+          "role": "first_report",
+          "line_id": "norwegian-defence-ministry-desna-20261125",
+          "claim": "Norské ministerstvo obrany 25. listopadu uvádí, že v posledních měsících obstaralo a darovalo Ukrajině několik společně vyvinutých systémů PVO DESNA, které se již používají. Další rozšíření projektu je připravované. Přesná data dodání ani nezávislé měření účinku zveřejněna nejsou.",
+          "independence_basis": "Jedna primární linie dárce, nikoli nezávislé potvrzení všech dodávek nebo operačního účinku. Citace výrobce ve stejném textu není počítána jako další zdrojová linie."
+        }
+      ],
+      "reviewed_at": "2026-12-01T07:49:40+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-02T07:49:40+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 30. listopadu. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 1. prosince. Staré anotace a historie evidence zachovány."
 }
