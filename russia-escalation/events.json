@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-01T07:49:40+01:00",
+  "reviewed_at": "2026-12-02T07:16:29+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -29,7 +29,9 @@
           "claim": "Hrozba ruských proxy aktivit a absence spolehlivě potvrzené ruské sabotáže v ČR za rok 2025.",
           "independence_basis": "Stejný primární dokument; druhý záznam zčásti opakuje již uložené tvrzení, nepřidává nezávislou linii."
         }
-      ]
+      ],
+      "next_check_by": null,
+      "reviewed_at": null
     },
     {
       "id": "case-20260219-nld-joint-threat",
@@ -50,7 +52,8 @@
           "independence_basis": "První zařazení tohoto podkladu; jeden primární dokument, nikoli počet jeho přetisků."
         }
       ],
-      "reviewed_at": "2026-10-28T11:04:01+01:00"
+      "reviewed_at": "2026-10-28T11:04:01+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-20260423-nld-annual-2025",
@@ -71,7 +74,8 @@
           "independence_basis": "První zařazení tohoto podkladu; jeden primární dokument, nikoli počet jeho přetisků."
         }
       ],
-      "reviewed_at": "2026-10-28T11:04:01+01:00"
+      "reviewed_at": "2026-10-28T11:04:01+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-20260915-nld-rail-disruption",
@@ -140,7 +144,8 @@
           "independence_basis": "První zařazení tohoto podkladu; jeden primární dokument, nikoli počet jeho přetisků."
         }
       ],
-      "reviewed_at": "2026-10-28T11:04:01+01:00"
+      "reviewed_at": "2026-10-28T11:04:01+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-20260115-bel-vsse-2025",
@@ -161,7 +166,8 @@
           "independence_basis": "První zařazení tohoto podkladu; jeden primární dokument, nikoli počet jeho přetisků."
         }
       ],
-      "reviewed_at": "2026-10-28T11:04:01+01:00"
+      "reviewed_at": "2026-10-28T11:04:01+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-20260206-nor-pst-2026",
@@ -182,7 +188,8 @@
           "independence_basis": "První zařazení tohoto podkladu; jeden primární dokument, nikoli počet jeho přetisků."
         }
       ],
-      "reviewed_at": "2026-10-28T11:04:01+01:00"
+      "reviewed_at": "2026-10-28T11:04:01+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-20260421-fin-interference",
@@ -203,7 +210,8 @@
           "independence_basis": "První zařazení tohoto podkladu; jeden primární dokument, nikoli počet jeho přetisků."
         }
       ],
-      "reviewed_at": "2026-10-28T11:04:01+01:00"
+      "reviewed_at": "2026-10-28T11:04:01+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-20260101-svk-influence-review",
@@ -224,7 +232,8 @@
           "independence_basis": "První zařazení tohoto podkladu; jeden primární dokument, nikoli počet jeho přetisků."
         }
       ],
-      "reviewed_at": "2026-10-28T11:04:01+01:00"
+      "reviewed_at": "2026-10-28T11:04:01+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-khoryv-20261023",
@@ -378,7 +387,8 @@
           "independence_basis": "Nezávislost se vztahuje jen na uvedené tvrzení; stejné úřední tiskové informace a jejich přetisky se nesčítají jako další potvrzení atribuce."
         }
       ],
-      "reviewed_at": "2026-10-29T07:17:55+01:00"
+      "reviewed_at": "2026-10-29T07:17:55+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-obs-20261028-ukrenergo-repair-oct29-plan",
@@ -406,7 +416,8 @@
           "independence_basis": "Nezávislost se vztahuje pouze k popsanému tvrzení; přetisky a další fáze téže události nejsou další incidenty nebo potvrzení ruského řízení."
         }
       ],
-      "reviewed_at": "2026-10-30T08:08:44+01:00"
+      "reviewed_at": "2026-10-30T08:08:44+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-followup-20261028-oleshky-demining",
@@ -522,7 +533,8 @@
           "independence_basis": "Nezávislost se vztahuje jen na uvedené tvrzení; stejné úřední tiskové informace a jejich přetisky se nesčítají jako další potvrzení atribuce."
         }
       ],
-      "reviewed_at": "2026-10-29T07:17:55+01:00"
+      "reviewed_at": "2026-10-29T07:17:55+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-backfill-20261028-nld-nonmilitary-allocation",
@@ -544,7 +556,8 @@
           "independence_basis": "Nezávislost se vztahuje jen na uvedené tvrzení; stejné úřední tiskové informace a jejich přetisky se nesčítají jako další potvrzení atribuce."
         }
       ],
-      "reviewed_at": "2026-10-29T07:17:55+01:00"
+      "reviewed_at": "2026-10-29T07:17:55+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-backfill-20261027-kor-eight-staff-withdrawn",
@@ -566,7 +579,8 @@
           "independence_basis": "Nezávislost se vztahuje jen na uvedené tvrzení; stejné úřední tiskové informace a jejich přetisky se nesčítají jako další potvrzení atribuce."
         }
       ],
-      "reviewed_at": "2026-10-29T07:17:55+01:00"
+      "reviewed_at": "2026-10-29T07:17:55+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-obs-20261028-france-domestic-security-response",
@@ -587,7 +601,8 @@
           "independence_basis": "Nezávislost se vztahuje jen na uvedené tvrzení; stejné úřední tiskové informace a jejich přetisky se nesčítají jako další potvrzení atribuce."
         }
       ],
-      "reviewed_at": "2026-10-29T07:17:55+01:00"
+      "reviewed_at": "2026-10-29T07:17:55+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-sensor-20261028-russian-recruitment-claims",
@@ -610,7 +625,8 @@
       ],
       "reviewed_at": "2026-10-29T07:17:55+01:00",
       "metadata_note": "Redakční oprava titulku po kontrole veřejného zobrazení: původní dělení věty useklo datum za řadovou číslovkou. Geografie, evidence a hodnocení beze změny.",
-      "metadata_reviewed_at": "2026-10-29T07:51:47+01:00"
+      "metadata_reviewed_at": "2026-10-29T07:51:47+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-backfill-20261028-bgr-starlink-arrest-followup",
@@ -635,7 +651,8 @@
       ],
       "reviewed_at": "2026-10-29T07:17:55+01:00",
       "metadata_note": "Redakční oprava titulku po kontrole veřejného zobrazení: původní dělení věty useklo datum za řadovou číslovkou. Geografie, evidence a hodnocení beze změny.",
-      "metadata_reviewed_at": "2026-10-29T07:51:47+01:00"
+      "metadata_reviewed_at": "2026-10-29T07:51:47+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-reported-20261029-ukraine-refinery-restraint",
@@ -787,7 +804,8 @@
           "independence_basis": "Nezávislost se vztahuje pouze k popsanému tvrzení; přetisky a další fáze téže události nejsou další incidenty nebo potvrzení ruského řízení."
         }
       ],
-      "reviewed_at": "2026-10-30T08:08:44+01:00"
+      "reviewed_at": "2026-10-30T08:08:44+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-evt-20261029-diana-ukraine-mou",
@@ -809,7 +827,8 @@
           "independence_basis": "Nezávislost se vztahuje pouze k popsanému tvrzení; přetisky a další fáze téže události nejsou další incidenty nebo potvrzení ruského řízení."
         }
       ],
-      "reviewed_at": "2026-10-30T08:08:44+01:00"
+      "reviewed_at": "2026-10-30T08:08:44+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-announced-20261029-france-oct31-policing",
@@ -830,7 +849,8 @@
           "independence_basis": "Nezávislost se vztahuje pouze k popsanému tvrzení; přetisky a další fáze téže události nejsou další incidenty nebo potvrzení ruského řízení."
         }
       ],
-      "reviewed_at": "2026-10-30T08:08:44+01:00"
+      "reviewed_at": "2026-10-30T08:08:44+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-evt-20261029-latvia-border-guard-law",
@@ -851,7 +871,8 @@
           "independence_basis": "Nezávislost se vztahuje pouze k popsanému tvrzení; přetisky a další fáze téže události nejsou další incidenty nebo potvrzení ruského řízení."
         }
       ],
-      "reviewed_at": "2026-10-30T08:08:44+01:00"
+      "reviewed_at": "2026-10-30T08:08:44+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-evt-20261029-putin-europe-baltic-signalling",
@@ -874,7 +895,8 @@
           "independence_basis": "Nezávislost se vztahuje pouze k popsanému tvrzení; přetisky a další fáze téže události nejsou další incidenty nebo potvrzení ruského řízení."
         }
       ],
-      "reviewed_at": "2026-10-30T08:08:44+01:00"
+      "reviewed_at": "2026-10-30T08:08:44+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-obs-20261030-ukrenergo-operational-update",
@@ -897,7 +919,8 @@
       "case_status": "monitoring",
       "next_check_by": "2026-10-31T07:00:00+01:00",
       "next_action": "Ověřit nový provozní den, zda jde o skutečná nouzová opatření alespoň ve třech jmenovaných oblastech. Předstartovní dny se nepočítají do fixed-v1.",
-      "title": "Ukrenergo: ranní výpadky a řízená omezení"
+      "title": "Ukrenergo: ranní výpadky a řízená omezení",
+      "reviewed_at": null
     },
     {
       "id": "case-obs-20261030-russian-mod-contract-route",
@@ -920,7 +943,8 @@
       "case_status": "closed",
       "next_check_by": null,
       "next_action": "Zaznamenaná publikace; žádný další operační výsledek se tím nepředpokládá.",
-      "title": "Ruské MO propaguje smluvní nábor"
+      "title": "Ruské MO propaguje smluvní nábor",
+      "reviewed_at": null
     },
     {
       "id": "case-backfill-20261028-aivd-insider-risk-guidance",
@@ -943,7 +967,8 @@
       "case_status": "closed",
       "next_check_by": null,
       "next_action": "Zaznamenaná publikace; žádný další operační výsledek se tím nepředpokládá.",
-      "title": "AIVD vydala obecnou metodiku vnitřních hrozeb"
+      "title": "AIVD vydala obecnou metodiku vnitřních hrozeb",
+      "reviewed_at": null
     },
     {
       "id": "case-announced-20261030-eu-drone-centres",
@@ -967,7 +992,8 @@
       "case_status": "closed",
       "next_check_by": null,
       "next_action": "Zaznamenaná publikace; žádný další operační výsledek se tím nepředpokládá.",
-      "title": "Oznámena evropská dronová centra v Lotyšsku a Nizozemsku"
+      "title": "Oznámena evropská dronová centra v Lotyšsku a Nizozemsku",
+      "reviewed_at": null
     },
     {
       "id": "case-20261030-refinery-strikes",
@@ -995,7 +1021,8 @@
           "independence_basis": "Omezeno na přesný popsaný fakt. Výrobce a ruský představitel jsou odlišné původy tvrzení o útocích; konkrétní škody nebyly společně ověřeny."
         }
       ],
-      "reviewed_at": "2026-10-31T07:32:25+01:00"
+      "reviewed_at": "2026-10-31T07:32:25+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-20261030-patriot-sale",
@@ -1049,7 +1076,8 @@
           "independence_basis": "Jedna označená primární nebo redakční linie; nezávislost se nepřenáší na nezjištěnou atribuci nebo kauzální účinek."
         }
       ],
-      "reviewed_at": "2026-10-31T07:32:25+01:00"
+      "reviewed_at": "2026-10-31T07:32:25+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-evt-20261030-eu-canada-summit-conclusions",
@@ -1072,7 +1100,8 @@
           "independence_basis": "Jedna označená primární nebo redakční linie; nezávislost se nepřenáší na nezjištěnou atribuci nebo kauzální účinek."
         }
       ],
-      "reviewed_at": "2026-10-31T07:32:25+01:00"
+      "reviewed_at": "2026-10-31T07:32:25+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-backfill-20261029-iaea-reported-worker-death",
@@ -1117,7 +1146,8 @@
           "independence_basis": "Jedna označená primární nebo redakční linie; nezávislost se nepřenáší na nezjištěnou atribuci nebo kauzální účinek."
         }
       ],
-      "reviewed_at": "2026-10-31T07:32:25+01:00"
+      "reviewed_at": "2026-10-31T07:32:25+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-obs-20261031-ukrenergo-system-damage",
@@ -1193,7 +1223,8 @@
           "independence_basis": "Jedna označená zdrojová rodina; přetisky a pokračování nejsou nové nezávislé potvrzení. U Lotyšska přímé NBS ověřuje vlastní interceptor, LSM zprostředkovává vojenský popis objektu."
         }
       ],
-      "reviewed_at": "2026-11-02T07:20:41+01:00"
+      "reviewed_at": "2026-11-02T07:20:41+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-claim-20261031-1101-russian-mod-maritime-strikes",
@@ -1303,7 +1334,8 @@
           "independence_basis": "Jedna označená zdrojová linie; její další přetisky nezvyšují počet potvrzení."
         }
       ],
-      "reviewed_at": "2026-11-01T07:14:08+01:00"
+      "reviewed_at": "2026-11-01T07:14:08+01:00",
+      "next_check_by": null
     },
     {
       "id": "case-obs-20261102-ukrenergo-actual-emergency",
@@ -5894,7 +5926,7 @@
       "areas": [
         "RUS"
       ],
-      "summary": "Idite lesom hlásí více oznámení o omezeních rezervistům kvůli elektronickým předvoláním. Zároveň uvádí případy chybějících rozhodnutí v rejstříku a nepotvrzené faktické vynucení. Národní rozsah, regionální synchronizace ani počet skutečně nuceně povolaných nebyly ověřeny.",
+      "summary": "Idite lesom hlásí více oznámení o omezeních rezervistům kvůli elektronickým předvoláním. Zároveň uvádí případy chybějících rozhodnutí v rejstříku a nepotvrzené faktické vynucení. Národní rozsah, regionální synchronizace ani počet skutečně nuceně povolaných nebyly ověřeny. NGO popisuje 33letého rezervistu z Tulské oblasti, který po notifikaci omezení z 30. listopadu získal a splatil krátký bankovní úvěr. V této klientské výpovědi se zákaz úvěru neprojevil. Nejde o nezávislé bankovní ověření ani důkaz funkčnosti všech omezení.",
       "russian_involvement": "unknown",
       "attribution_basis": "Automatizované nebo chybné administrativní notifikace a běžné registrační úkony mohou část hlášení vysvětlit. Vybraná klientská svědectví neprokazují federální závazný příkaz pro 100 000 osob ani uskutečněnou významnou mobilizační vlnu.",
       "links": [
@@ -5904,9 +5936,16 @@
           "line_id": "line-case-reservist-notifications-20261130",
           "claim": "Idite lesom hlásí více oznámení o omezeních rezervistům kvůli elektronickým předvoláním. Zároveň uvádí případy chybějících rozhodnutí v rejstříku a nepotvrzené faktické vynucení. Národní rozsah, regionální synchronizace ani počet skutečně nuceně povolaných nebyly ověřeny.",
           "independence_basis": "Jedna poradenská organizace a její vybraná klientská svědectví. Není nezávisle ověřen regionální ani národní počet; starší jednotlivé příběhy nejsou nové dnešní události."
+        },
+        {
+          "evidence_id": "followup-20261201-reservist-restriction-not-enforced",
+          "role": "followup",
+          "line_id": "line-case-reservist-notifications-20261130",
+          "claim": "NGO popisuje 33letého rezervistu z Tulské oblasti, který po notifikaci omezení z 30. listopadu získal a splatil krátký bankovní úvěr. V této klientské výpovědi se zákaz úvěru neprojevil. Nejde o nezávislé bankovní ověření ani důkaz funkčnosti všech omezení.",
+          "independence_basis": "Pokračování stejné NGO linie o notifikacích rezervistům; nezvyšuje počet nezávislých zdrojových rodin. Kanonické sjednocení názvu linie s původním záznamem: stejná NGO, nikoli nové nezávislé potvrzení. Původní ledger se nemění."
         }
       ],
-      "reviewed_at": "2026-12-01T07:13:57+01:00",
+      "reviewed_at": "2026-12-02T07:16:29+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-02T07:13:57+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -5985,7 +6024,112 @@
       "case_status": "open",
       "next_check_by": "2026-12-02T07:49:40+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-energy-emergency-20261201",
+      "title": "Ukrenergo: další den skutečných nouzových omezení",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo 1. prosince potvrzuje skutečná nouzová omezení v Kyjevské a Černihivské oblasti při poškozené soustavě po ruských útocích. Další sdělení téhož dne uvádí nouzové výpadky na Kirovohradsku a obnovu v Kyjevě. Rozpis na 2. prosince je plánovaný, nikoli další již nastalá nouze.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Další provozní den pokračující kampaně a neopravené škody; sám nedokládá nový strategický zlom. Hodina začátku nouzových omezení není uvedena.",
+      "links": [
+        {
+          "evidence_id": "evt-20261201-ukrenergo-actual-emergency",
+          "role": "first_report",
+          "line_id": "case-ukraine-energy-emergency-20261201-primary",
+          "claim": "Ukrenergo 1. prosince potvrzuje skutečná nouzová omezení v Kyjevské a Černihivské oblasti při poškozené soustavě po ruských útocích. Další sdělení téhož dne uvádí nouzové výpadky na Kirovohradsku a obnovu v Kyjevě. Rozpis na 2. prosince je plánovaný, nikoli další již nastalá nouze.",
+          "independence_basis": "Jedna přímá provozní linie Ukrenerga. Příspěvky 5701 a 5703 jsou doplnění stejného dne, nikoli nezávislá potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-02T07:16:29+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-uk-residence-kyiv-20261201",
+      "title": "Britská vláda hlásí škodu na rezidenci v Kyjevě",
+      "kind": "incident",
+      "areas": [
+        "UKR",
+        "GBR"
+      ],
+      "summary": "Britská vláda uvedla, že rezidenci velvyslance v Kyjevě poškodily úlomky dronu při ruském útoku; zaměstnanci vyvázli bez zranění. FCDO předvolalo ruského chargé d’affaires. Premiér oznámil pokračování diplomatické práce a podpory Ukrajiny.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Škoda způsobená úlomky během širšího útoku na Kyjev sama neprokazuje úmyslné zaměření britské rezidence nebo útok na území člena NATO.",
+      "links": [
+        {
+          "evidence_id": "evt-20261201-uk-residence-kyiv-fragments",
+          "role": "first_report",
+          "line_id": "case-uk-residence-kyiv-20261201-primary",
+          "claim": "Britská vláda uvedla, že rezidenci velvyslance v Kyjevě poškodily úlomky dronu při ruském útoku; zaměstnanci vyvázli bez zranění. FCDO předvolalo ruského chargé d’affaires. Premiér oznámil pokračování diplomatické práce a podpory Ukrajiny.",
+          "independence_basis": "FCDO a premiér jsou jedna britská vládní linie ke stejné události. Potvrzují vlastní hlášenou škodu a reakci, nikoli nezávisle ruský cílový plán."
+        }
+      ],
+      "reviewed_at": "2026-12-02T07:16:29+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-03T07:16:29+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-nato-air-defence-response-20261201",
+      "title": "NATO: bez shody na zásazích nad Ukrajinou; AWACS autorizován",
+      "kind": "policy",
+      "areas": [
+        "NATO",
+        "UKR"
+      ],
+      "summary": "Rutte potvrdil, že spojenci nemají shodu na sestřelování střel či dronů nad Ukrajinou. Uvedl autorizaci předsunutí letounu AWACS po incidentech a zvažování dalších prostředků. Současně trvá na pokračování podpory Ukrajině.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Autorizace není důkaz uskutečněného rozmístění a zvažování není rozhodnutí. Dlouhodobá neshoda o rozšíření operace neprokazuje nově zrušenou pomoc ani její příčinu v ruských hrozbách.",
+      "links": [
+        {
+          "evidence_id": "statement-20261201-nato-interception-and-awacs",
+          "role": "first_report",
+          "line_id": "case-nato-air-defence-response-20261201-primary",
+          "claim": "Rutte potvrdil, že spojenci nemají shodu na sestřelování střel či dronů nad Ukrajinou. Uvedl autorizaci předsunutí letounu AWACS po incidentech a zvažování dalších prostředků. Současně trvá na pokračování podpory Ukrajině.",
+          "independence_basis": "Jedna přímá institucionální linie z přepisu NATO; mediální opakování téhož výroku nepřidává nezávislé potvrzení. Datum samotné autorizace není určeno."
+        }
+      ],
+      "reviewed_at": "2026-12-02T07:16:29+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-03T07:16:29+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-czech-vodafone-outage-20261201",
+      "title": "Vodafone uvádí technickou poruchu; ruská role neurčena",
+      "kind": "incident",
+      "areas": [
+        "CZE"
+      ],
+      "summary": "Vodafone prostřednictvím přímého vyjádření médiím připsal večerní výpadek mobilních služeb technickému problému a oznámil obnovu sítě. Uvádí technickou poruchu kratší než půl hodiny; iDNES zachycuje delší potíže části zákazníků. Ve veřejných podkladech není stanovena sabotáž ani ruská účast. Redakce Mobilizujeme.cz uvádí z vlastní zkušenosti přibližně dvě hodiny nefunkčních mobilních služeb i po restartech; aktualizace v 19:55 popisuje obnovení. To se liší od operátorem hlášené půlhodinové technické poruchy a není měřením celkové postižené populace.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Technická chyba a pomalejší opětovné přihlášení zařízení jsou alternativou útoku. Trvání technické závady nelze zaměnit za délku nedostupnosti služby pro každého zákazníka.",
+      "links": [
+        {
+          "evidence_id": "reported-20261201-vodafone-technical-outage",
+          "role": "first_report",
+          "line_id": "vodafone-operator-statement-20261201",
+          "claim": "Vodafone prostřednictvím přímého vyjádření médiím připsal večerní výpadek mobilních služeb technickému problému a oznámil obnovu sítě. Uvádí technickou poruchu kratší než půl hodiny; iDNES zachycuje delší potíže části zákazníků. Ve veřejných podkladech není stanovena sabotáž ani ruská účast.",
+          "independence_basis": "Vyjádření Vodafonu citované iDNES a ČTK je jedna operátorská linie, nikoli dvě atribuce. Přímé redakční měření je uloženo zvlášť a nezávislost se týká jen výpadku."
+        },
+        {
+          "evidence_id": "obs-20261201-vodafone-editorial-service-interruption",
+          "role": "followup",
+          "line_id": "mobilizujeme-editorial-devices-20261201",
+          "claim": "Redakce Mobilizujeme.cz uvádí z vlastní zkušenosti přibližně dvě hodiny nefunkčních mobilních služeb i po restartech; aktualizace v 19:55 popisuje obnovení. To se liší od operátorem hlášené půlhodinové technické poruchy a není měřením celkové postižené populace.",
+          "independence_basis": "Vlastní redakční pozorování je samostatná linie pro existenci a lokální délku výpadku. Převzaté vyjádření operátora není nová příčinná či ruská atribuce."
+        }
+      ],
+      "reviewed_at": "2026-12-02T07:16:29+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-03T07:16:29+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 1. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 2. prosince. Staré anotace a historie evidence zachovány."
 }

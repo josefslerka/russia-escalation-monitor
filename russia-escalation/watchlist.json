@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "assessment_time": "2026-12-01T07:13:57+01:00",
+  "assessment_time": "2026-12-02T07:16:29+01:00",
   "ukraine_additional_conventional_escalation": {
     "would_strengthen": [
       "Další nezávislá časová řada potvrzuje již vyhodnocenou soustavnost energetické kampaně; nezakládá novou budoucí pravděpodobnost."
@@ -8,9 +8,9 @@
     "would_weaken": [
       "Zjištěná chyba data, duplicita nebo jiné vysvětlení podstatné části řady zpochybní splnění; případnou opravu uvést v nové zprávě, ne přepisovat archiv."
     ],
-    "next_check_by": "2026-11-28T07:20:34+01:00",
-    "current_note": "Nové skutečné nouzové omezení potvrzené Ukrenergem 30. listopadu 09:23:36 UTC splňuje měsíční energetickou v2 po začátku okna 07:00 UTC. Denní operační případ je oddělen od minulého 28. listopadu. Večerní plán na 1. prosince není dalším potvrzením nouze.",
-    "assessment_time": "2026-12-01T07:13:57+01:00",
+    "next_check_by": "2026-12-03T07:16:29+01:00",
+    "current_note": "Skutečná nouzová omezení pokračují. Další den neotevírá znovu již splněnou dlouhou ani pevnou energetickou otázku.",
+    "assessment_time": "2026-12-02T07:16:29+01:00",
     "met_indicators": [
       {
         "date": "2026-10-07",
@@ -756,10 +756,28 @@
           "https://t.me/Ukrenergo/5698",
           "https://t.me/Ukrenergo/5699"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-02T07:16:29+01:00",
+        "scheduled_for": "2026-11-28T07:20:34+01:00",
+        "outcome": "partial",
+        "summary": "Skutečná nouzová omezení pokračují. Další den neotevírá znovu již splněnou dlouhou ani pevnou energetickou otázku.",
+        "check_ids": [
+          "check-20261202-document-energy",
+          "check-20261202-watch-ukraine_additional_conventional_escalation"
+        ],
+        "source_urls": [
+          "https://t.me/Ukrenergo/5700",
+          "https://t.me/Ukrenergo/5701",
+          "https://t.me/Ukrenergo/5703",
+          "https://t.me/Ukrenergo/5704"
+        ]
       }
     ],
     "review_status": "partial",
-    "next_attempt_by": "2026-12-02T07:13:57+01:00"
+    "next_attempt_by": "2026-12-02T07:13:57+01:00",
+    "last_checked": "2026-12-02T07:16:29+01:00",
+    "next_action": "Doplnit uvedené chybějící údaje a ověřit nové skutečné účinky; nedostupnost není negativní důkaz."
   },
   "hybrid_and_sabotage_eu": {
     "would_strengthen": [
@@ -783,9 +801,9 @@
       "Litevská atribuce bude věrohodně opravena nebo ochrana opakovaně zabrání účinku bez omezení podpory Ukrajině; úspěšná ochrana nesmaže existenci samotného pokusu.",
       "Vyšetřování doloží starší nebo nesabotážní původ nálezů, ochrana prokazatelně zmaří nové pokusy a aktuální oficiální posouzení hrozby klesne."
     ],
-    "next_check_by": "2026-11-17T07:47:29+01:00",
-    "current_note": "Nové ABW zveřejnění odlišuje pomníkové provokace a nabídky dalšího násilí od pokročilého materiálního pokusu. Starý případ vozidel stále nemá upřesněný sektor a rozsah. BfV a Supo archiv byly dostupné, SGDSN/AIVD/SÄPO přímé cesty zůstaly neúplné. Supo zpřístupňuje historickou Tiitinenovu listinu badatelům; nejde o nové odhalení ruské sabotáže.",
-    "assessment_time": "2026-12-01T07:13:57+01:00",
+    "next_check_by": "2026-12-03T07:16:29+01:00",
+    "current_note": "Původní pokročilý pokus Threod trvá jako již započtený podklad. DWP nemá ruskou atribuci; Supo archivální zpráva není nový sabotážní případ. Původní záporný panel zůstává neúplný.",
+    "assessment_time": "2026-12-02T07:16:29+01:00",
     "evidence_ids": [
       "followup-20261020-eeas-black-sea-assessment",
       "reported-20261018-lithuania-starlink-arson-attempt",
@@ -1441,6 +1459,25 @@
           "https://www.prokuratuur.ee/uudised/runnak-kaitsetoostusettevotte-threod-vastu",
           "https://vdd.gov.lv/en/news/press-releases/vdd-provided-support-to-kapo-in-preventing-sabotage-in-estonia"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-02T07:16:29+01:00",
+        "scheduled_for": "2026-11-17T07:47:29+01:00",
+        "outcome": "partial",
+        "summary": "Původní pokročilý pokus Threod trvá jako již započtený podklad. DWP nemá ruskou atribuci; Supo archivální zpráva není nový sabotážní případ. Původní záporný panel zůstává neúplný.",
+        "check_ids": [
+          "check-20261202-document-threod",
+          "check-20261202-document-supo",
+          "check-20261202-document-dwp",
+          "check-20261202-watch-hybrid_and_sabotage_eu"
+        ],
+        "source_urls": [
+          "https://www.prokuratuur.ee/uudised/runnak-kaitsetoostusettevotte-threod-vastu",
+          "https://vdd.gov.lv/en/news/press-releases/vdd-provided-support-to-kapo-in-preventing-sabotage-in-estonia",
+          "https://supo.fi/uutiset",
+          "https://supo.fi/-/tutkijat-paasevat-tutustumaan-tiitisen-listaan",
+          "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+        ]
       }
     ],
     "carfil_inquiry": {
@@ -1454,7 +1491,9 @@
       "check": "Veřejné procesní potvrzení, datum dalších příprav, rozsah aktivní části sítě; ne seznam cílů."
     },
     "review_status": "partial",
-    "next_attempt_by": "2026-12-02T07:13:57+01:00"
+    "next_attempt_by": "2026-12-02T07:13:57+01:00",
+    "last_checked": "2026-12-02T07:16:29+01:00",
+    "next_action": "Doplnit uvedené chybějící údaje a ověřit nové skutečné účinky; nedostupnost není negativní důkaz."
   },
   "limited_nato_and_baltic_test": {
     "would_strengthen": [
@@ -1474,9 +1513,9 @@
       "Vyšetřování doloží ukrajinský směr mise či navigační odchylku; konkrétní přesuny půjde přiřadit plánovanému výcviku a nebudou navazovat útočné přípravy.",
       "Forenzní šetření potvrdí ukrajinský stroj s nezáměrným odklonem a bez ruského záměru zasáhnout NATO."
     ],
-    "next_check_by": "2026-11-28T07:20:34+01:00",
-    "current_note": "Estonská politika se změnila na skutečné uzavření silničních přechodů; není to nový ruský útok ani doklad ústupu pomoci. Lotyšský dron nadále bez určeného původce a úmyslu; polské škody na střeše zachovány, ale úmysl útoku proti spojenci stále není došetřen. Zásah ruské lodi v mezinárodních vodách neznamená napadení Finska.",
-    "assessment_time": "2026-12-01T07:13:57+01:00",
+    "next_check_by": "2026-12-03T07:16:29+01:00",
+    "current_note": "NATO potvrzuje autorizaci AWACS a dlouhodobou neshodu o zásazích nad Ukrajinou. Úlomky u britské rezidence neprokazují cílený NATO test. Polský úmysl a lotyšská atribuce nejsou uzavřeny; estonské cvičení odpovídá zveřejněnému kalendáři.",
+    "assessment_time": "2026-12-02T07:16:29+01:00",
     "evidence_ids": [
       "followup-20261020-lithuania-poland-drone-inquiry",
       "obs-20261021-romania-alert-no-incursion",
@@ -2367,15 +2406,42 @@
           "https://www.sttinfo.fi/tiedote/72525266/sparta-ii-alukseen-liittyva-pelastustoimen-varautumistehtava-suomenlahdella-on-paattynyt?lang=fi&publisherId=69817736",
           "https://www.sttinfo.fi/tiedote/72525692/ulosottolaitos-selvitti-sparta-ii-rahtialuksen-yhteytta-eun-pakotelistattuihin-tahoihin?publisherId=69821596"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-02T07:16:29+01:00",
+        "scheduled_for": "2026-11-28T07:20:34+01:00",
+        "outcome": "partial",
+        "summary": "NATO potvrzuje autorizaci AWACS a dlouhodobou neshodu o zásazích nad Ukrajinou. Úlomky u britské rezidence neprokazují cílený NATO test. Polský úmysl a lotyšská atribuce nejsou uzavřeny; estonské cvičení odpovídá zveřejněnému kalendáři.",
+        "check_ids": [
+          "check-20261202-document-nato",
+          "check-20261202-document-uk",
+          "check-20261202-document-pol",
+          "check-20261202-document-latvia",
+          "check-20261202-document-pikne",
+          "check-20261202-document-threod",
+          "check-20261202-watch-limited_nato_and_baltic_test"
+        ],
+        "source_urls": [
+          "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-nato-secretary-general",
+          "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires",
+          "https://www.gov.uk/government/news/pm-statement-on-attack-on-kyiv-1-december-2026",
+          "https://www.gov.pl/web/po-lublin/podsumowanie-dotychczasowych-czynnosci-oraz-zamierzenia-sledztwa-w-sprawie-ujawnienia-szczatkow-pociskow-manewrujacych-ch-101",
+          "https://www.mil.lv/lv/zinas/nacionalie-brunotie-speki-informe-par-gaisa-telpas-apdraudejumu-ludzas-un-balvu-novados",
+          "https://mil.ee/en/news/exercise-pikne-2026-begins-for-estonian-defence-forces-and-allied-forces/",
+          "https://www.prokuratuur.ee/uudised/runnak-kaitsetoostusettevotte-threod-vastu",
+          "https://vdd.gov.lv/en/news/press-releases/vdd-provided-support-to-kapo-in-preventing-sabotage-in-estonia"
+        ]
       }
     ],
     "review_status": "partial",
-    "next_attempt_by": "2026-12-02T07:13:57+01:00"
+    "next_attempt_by": "2026-12-02T07:13:57+01:00",
+    "last_checked": "2026-12-02T07:16:29+01:00",
+    "next_action": "Doplnit uvedené chybějící údaje a ověřit nové skutečné účinky; nedostupnost není negativní důkaz."
   },
   "russian_mobilization": {
     "definition_version": 2,
     "forecast_hypothesis": "significant_russian_mobilization_by_2026_12_31",
-    "assessment_time": "2026-12-01T07:13:57+01:00",
+    "assessment_time": "2026-12-02T07:16:29+01:00",
     "would_strengthen": [
       "Nový ověřený závazný mobilizační příkaz alespoň pro 100 000 lidí, i podle starého dekretu; nebo důvěryhodně doložená faktická nucená vlna stejného rozsahu.",
       "Nezávislé regionální linie ukážou současně nové nucené rozkazy a příjem/výcvik nad normál; samotné dvě regionální anekdoty nedokazují celostátní počet.",
@@ -2390,10 +2456,10 @@
       "Zdroje upřesní, že hlášené statisíce označují součet průběžného náboru či scénář, ne nové povinné povolání.",
       "Doložené návraty konkrétních záložníků po avizovaném měsíčním výcviku bez nucené změny statusu; nekonstruovat plošný závěr z jednoho regionu."
     ],
-    "next_check_by": "2026-11-28T07:20:34+01:00",
+    "next_check_by": "2026-12-03T07:16:29+01:00",
     "checkpoint_72h": "2026-10-03T21:35:31+02:00",
     "next_review_rule": "Další kontrola navazuje na skutečně provedený 72h audit. Původní checkpoint 3. října 21:35:31 nepřepisovat. Rutinní odesílání branců od 10. října oddělit od nové nucené vlny; opakované nenalezení v neúplném vzorku není další nezávislý záporný důkaz.",
-    "current_note": "Nové notifikace rezervistům jsou jednou neověřenou klientskou linií; stejný zdroj upozorňuje na chybějící rozhodnutí a neověřené vynucení. Veřejný právní seznam nyní sahá do 30. listopadu, ale úplný audit původního okna ani rozsahu skutečné nucené vlny nebyl dokončen.",
+    "current_note": "NGO klientský protiklad oslabuje rovnici notifikace = vynucení. Další hlášení nátlaku nejsou reprezentativní počet ani závazný veřejný federální příkaz ≥100 000. Právní a regionální pokrytí je částečné.",
     "checkpoint_review": {
       "scheduled_for": "2026-10-03T21:35:31+02:00",
       "reviewed_at": "2026-10-04T09:15:45+02:00",
@@ -2997,10 +3063,25 @@
           "http://kremlin.ru/acts/news/page/3",
           "https://t.me/iditelesom_help/8370"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-02T07:16:29+01:00",
+        "scheduled_for": "2026-11-28T07:20:34+01:00",
+        "outcome": "partial",
+        "summary": "NGO klientský protiklad oslabuje rovnici notifikace = vynucení. Další hlášení nátlaku nejsou reprezentativní počet ani závazný veřejný federální příkaz ≥100 000. Právní a regionální pokrytí je částečné.",
+        "check_ids": [
+          "check-20261202-document-mob",
+          "check-20261202-watch-russian_mobilization"
+        ],
+        "source_urls": [
+          "https://t.me/iditelesom_help/8373"
+        ]
       }
     ],
     "review_status": "partial",
-    "next_attempt_by": "2026-12-02T07:13:57+01:00"
+    "next_attempt_by": "2026-12-02T07:13:57+01:00",
+    "last_checked": "2026-12-02T07:16:29+01:00",
+    "next_action": "Doplnit uvedené chybějící údaje a ověřit nové skutečné účinky; nedostupnost není negativní důkaz."
   },
   "belarus_and_nuclear": {
     "would_strengthen": [
@@ -3015,9 +3096,9 @@
       "Historická dokumentace jaderné modernizace nebude doplněna důkazem nové současné aktivace nebo rozmístění.",
       "Resortní praporní kontrola prokazatelně skončí a síly se vrátí do běžného režimu, bez nové koncentrace."
     ],
-    "next_check_by": "2026-11-09T07:19:47+01:00",
-    "current_note": "Běloruská reorganizace deklaruje zachování struktury a počtů a navazuje na výcvikový kalendář. Není bojovým vstupem. Sputnik-S je již započtené hlášení možného rozmístění, nikoli doložená detonace. Přímé technické CTBTO/IAEA cesty nedostupné; nelze z toho dovodit nenastání.",
-    "assessment_time": "2026-12-01T07:13:57+01:00",
+    "next_check_by": "2026-12-03T07:16:29+01:00",
+    "current_note": "Běloruské veřejné činnosti mají výcvikové a diplomatické vysvětlení. Nová nezávislá změna jaderné pohotovosti ani detonace v kontrolovaných podkladech doložena není; CTBTO/IAEA nedostupnost není důkaz absence.",
+    "assessment_time": "2026-12-02T07:16:29+01:00",
     "source_urls": [
       "https://t.me/modmilby/59598",
       "https://t.me/modmilby/59592"
@@ -3852,6 +3933,21 @@
           "https://t.me/MID_Russia/96991",
           "https://mid.ru/ru/foreign_policy/news/2168023/"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-02T07:16:29+01:00",
+        "scheduled_for": "2026-11-09T07:19:47+01:00",
+        "outcome": "partial",
+        "summary": "Běloruské veřejné činnosti mají výcvikové a diplomatické vysvětlení. Nová nezávislá změna jaderné pohotovosti ani detonace v kontrolovaných podkladech doložena není; CTBTO/IAEA nedostupnost není důkaz absence.",
+        "check_ids": [
+          "check-20261202-document-belarus",
+          "check-20261202-document-nato",
+          "check-20261202-watch-belarus_and_nuclear"
+        ],
+        "source_urls": [
+          "https://t.me/modmilby/60533",
+          "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-nato-secretary-general"
+        ]
       }
     ],
     "bulava_test_review": {
@@ -3864,7 +3960,9 @@
       "would_weaken": "Ověření běžného výcvikového rámce a nepřítomnosti změn tam, kde by musely být veřejně pozorovatelné."
     },
     "review_status": "partial",
-    "next_attempt_by": "2026-12-02T07:13:57+01:00"
+    "next_attempt_by": "2026-12-02T07:13:57+01:00",
+    "last_checked": "2026-12-02T07:16:29+01:00",
+    "next_action": "Doplnit uvedené chybějící údaje a ověřit nové skutečné účinky; nedostupnost není negativní důkaz."
   },
   "czechia": {
     "would_strengthen": [
@@ -3875,9 +3973,9 @@
       "České úřady výslovně sdělí, že se aktuální specifická hrozba nepotvrdila, nebo vyšetřování konkrétního případu doloží neruský původ; samotné mlčení služeb není takový důkaz.",
       "Veřejné české hodnocení zůstane na obecné dlouhodobé hrozbě bez nové readiness vrstvy."
     ],
-    "next_check_by": "2026-11-09T07:19:47+01:00",
-    "current_note": "Přečteny BIS, seznam NÚKIB a stránky 1–5 archivu MO až před 7. listopad. Dva relevantní články NÚKIB z 10. a 13. listopadu jsou obecná kyberanalýza a retrospektivní přehled, nikoli nově ruskému státu připsaný fyzický útok. Úplná agenturní skupina za původní okno není ověřena.",
-    "assessment_time": "2026-12-01T07:13:57+01:00",
+    "next_check_by": "2026-12-03T07:16:29+01:00",
+    "current_note": "Výpadek Vodafonu je doložen, operátor uvádí technickou příčinu. Redakční delší výpadek není vymazán operátorskou dobou závady. Ruská role, úmyslný kyberútok ani změna podpory Ukrajiny nejsou doloženy.",
+    "assessment_time": "2026-12-02T07:16:29+01:00",
     "evidence_ids": [
       "obs-20261015-nukib-september-incidents",
       "evt-20261021-germany-bundeswehr-sabotage-assessment",
@@ -4420,10 +4518,27 @@
           "https://nukib.gov.cz/cs/infoservis/aktuality/",
           "https://mocr.mo.gov.cz/scripts/detail.php?pgid=481"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-02T07:16:29+01:00",
+        "scheduled_for": "2026-11-09T07:19:47+01:00",
+        "outcome": "partial",
+        "summary": "Výpadek Vodafonu je doložen, operátor uvádí technickou příčinu. Redakční delší výpadek není vymazán operátorskou dobou závady. Ruská role, úmyslný kyberútok ani změna podpory Ukrajiny nejsou doloženy.",
+        "check_ids": [
+          "check-20261202-document-vodafone",
+          "check-20261202-document-vodafone_independent",
+          "check-20261202-watch-czechia"
+        ],
+        "source_urls": [
+          "https://www.idnes.cz/mobil/mobilni-operatori/vodafone-vypadek-prosinec-2026.A261201_184436_mobilni-operatori_jm",
+          "https://mobilizujeme.cz/clanky/vodafone-resi-rozsahly-vypadek-na-oprave-uz-se-pracuje"
+        ]
       }
     ],
     "review_status": "partial",
-    "next_attempt_by": "2026-12-02T07:13:57+01:00"
+    "next_attempt_by": "2026-12-02T07:13:57+01:00",
+    "last_checked": "2026-12-02T07:16:29+01:00",
+    "next_action": "Doplnit uvedené chybějící údaje a ověřit nové skutečné účinky; nedostupnost není negativní důkaz."
   },
   "znpp_nuclear_safety": {
     "would_strengthen": [
@@ -4917,9 +5032,9 @@
       "Nezávislé provozní potvrzení21.–23. října doloží trvalé obnovení varování; nezaměnit se Starshield nebo novou dodávkou.",
       "Zklidnění francouzských nepokojů a provedené kompenzace omezí další náklady při nezměněné podpoře Ukrajině."
     ],
-    "next_check_by": "2026-11-28T07:20:34+01:00",
-    "current_note": "Jednání EU/USA v Kyjevě pokračují, ale Zelenskyj hlásí prodlevy dodávek střel PVO. Tvrzení není audit zásob a jednání není hotová garance. Estonské uzavření přechodů je skutečný domácí dopad ochranné politiky, nikoli doložené sebeodstrašení podpory Ukrajiny. DWP stále neurčuje útočníka. Nový WDPI součet nelze reprodukovat ze všech tří aktuálních složek.",
-    "assessment_time": "2026-12-01T07:13:57+01:00",
+    "next_check_by": "2026-12-03T07:16:29+01:00",
+    "current_note": "Neshoda o rozšíření vzdušné obrany není nově zrušená pomoc. Británie deklaruje pokračování práce po zásahu. DWP platby a norské dodávky jsou výroky provozovatele/dárce; jednání o rozpočtu není prokázaný ústup kvůli Rusku. Nový úplný WDPI součet nelze stanovit.",
+    "assessment_time": "2026-12-02T07:16:29+01:00",
     "met_indicators": [
       {
         "date": "2026-10-02",
@@ -5846,6 +5961,30 @@
           "https://valitsus.ee/uudised/valitsuse-pressikonverents-20-november-2026",
           "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-02T07:16:29+01:00",
+        "scheduled_for": "2026-11-28T07:20:34+01:00",
+        "outcome": "partial",
+        "summary": "Neshoda o rozšíření vzdušné obrany není nově zrušená pomoc. Británie deklaruje pokračování práce po zásahu. DWP platby a norské dodávky jsou výroky provozovatele/dárce; jednání o rozpočtu není prokázaný ústup kvůli Rusku. Nový úplný WDPI součet nelze stanovit.",
+        "check_ids": [
+          "check-20261202-document-nato",
+          "check-20261202-document-us",
+          "check-20261202-document-uk",
+          "check-20261202-document-dwp",
+          "check-20261202-document-finance",
+          "check-20261202-document-norway",
+          "check-20261202-watch-western_decision_pressure"
+        ],
+        "source_urls": [
+          "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-nato-secretary-general",
+          "https://www.rferl.org/a/us-official-washington-poland-proposal-down-russian-missiles-ukraine/33909353.html",
+          "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires",
+          "https://www.gov.uk/government/news/pm-statement-on-attack-on-kyiv-1-december-2026",
+          "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+          "https://valtioneuvosto.fi/en/-/eu-leaders-discuss-multiannual-financial-framework-at-special-european-council",
+          "https://www.regjeringen.no/en/whats-new/strengthening-norwegian-ukrainian-security-cooperation/id3194577/"
+        ]
       }
     ],
     "epf_implementation_review": {
@@ -5904,7 +6043,9 @@
       "status": "planned_not_paid_verified"
     },
     "review_status": "partial",
-    "next_attempt_by": "2026-12-02T07:13:57+01:00"
+    "next_attempt_by": "2026-12-02T07:13:57+01:00",
+    "last_checked": "2026-12-02T07:16:29+01:00",
+    "next_action": "Doplnit uvedené chybějící údaje a ověřit nové skutečné účinky; nedostupnost není negativní důkaz."
   },
   "north_korean_reinforcements": {
     "would_strengthen": [
@@ -6227,8 +6368,20 @@
       "followup-20261107-presidency-ballistic-shortage"
     ]
   },
-  "assessment_scope": "Původních 469 úloh zachováno. Vydávání není otevřené; dnes kontrola naplnění a tří konečných v2 termínů v 08:00 CET.",
-  "watch_window_end": "2026-12-04T07:13:57+01:00",
+  "assessment_scope": {
+    "reviewed_topics": [
+      "ukraine_additional_conventional_escalation",
+      "hybrid_and_sabotage_eu",
+      "limited_nato_and_baltic_test",
+      "russian_mobilization",
+      "belarus_and_nuclear",
+      "czechia",
+      "western_decision_pressure"
+    ],
+    "coverage_status": "partial",
+    "note": "Ostatní termíny nepřepsány; původní fronta zachována."
+  },
+  "watch_window_end": "2026-12-05T07:16:29+01:00",
   "latvian_election_cyber_effect": {
     "assessment_time": "2026-11-27T07:20:34+01:00",
     "would_strengthen": [
@@ -9307,16 +9460,85 @@
           "http://publication.pravo.gov.ru/documents/block/president",
           "http://kremlin.ru/acts/news/page/3"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-02T07:29:05+01:00",
+        "scheduled_for": "2026-11-26T07:17:02+01:00",
+        "outcome": "partial",
+        "summary": "Tři nové unknown pro týden 21.–28. listopadu kvůli neúplným původním panelům; 16 konkrétních kandidátních revizí. Třináct starších unknown bez nového úplného auditu nepřepsáno; jejich skutečné termíny zůstávají v plánu. Vydaná p zachována, žádné zmeškané vydání.",
+        "check_ids": [
+          "check-20261202-forecast-resolve-fixed-cze-sabotage-disclosure-v2-7d-20261121T070000Z",
+          "check-20261202-forecast-resolve-fixed-eu-sabotage-disclosure-v2-7d-20261121T070000Z",
+          "check-20261202-forecast-resolve-fixed-rus-mobilisation-order-v2-7d-20261121T070000Z"
+        ],
+        "source_urls": [
+          "https://www.bis.cz/aktuality/",
+          "https://nukib.gov.cz/cs/infoservis/aktuality/",
+          "https://mocr.mo.gov.cz/",
+          "https://mocr.mo.gov.cz/scripts/detail.php?pgid=481",
+          "https://mocr.mo.gov.cz/scripts/detail.php?conn=9226&pg=2&pgid=481",
+          "https://mocr.mo.gov.cz/scripts/detail.php?conn=9226&pg=3&pgid=481",
+          "https://apnews.com/search?q=sabotage&s=3",
+          "https://apnews.com/search?q=sabotage&s=3&p=2",
+          "https://apnews.com/search?q=sabotage&s=3&p=3",
+          "https://apnews.com/search?q=arson&s=3",
+          "https://apnews.com/search?q=arson&s=3&p=2",
+          "https://apnews.com/search?q=arson&s=3&p=3",
+          "https://apnews.com/search?q=Russia+mobilization&s=3",
+          "https://apnews.com/search?q=conscription&s=3",
+          "https://apnews.com/search?q=Czech&s=3",
+          "https://apnews.com/search?q=Czech&s=3&p=2",
+          "https://apnews.com/search?q=Czech&s=3&p=3",
+          "https://apnews.com/article/nato-poland-missiles-russia-ukraine-war-shootdown-b751ea532fdf05ecf05c091c37fc63a3",
+          "https://apnews.com/article/d5fbe5175ca3b5deb4baa7a6e61319d5",
+          "https://www.verfassungsschutz.de/",
+          "https://www.aivd.nl/actueel/nieuws",
+          "https://www.abw.gov.pl/",
+          "https://www.sri.ro/",
+          "https://www.sakerhetspolisen.se/",
+          "https://www.sgdsn.gouv.fr/actualites",
+          "https://www.verfassungsschutz.de/DE/service/presse/presse_node.html",
+          "https://www.sakerhetspolisen.se/ovriga-sidor/nyheter.html",
+          "https://www.verfassungsschutz.de/SiteGlobals/Forms/Suche/Expertensuche_Formular.html?documentType_=Interview+News+PressRelease+Speech&sortOrder=dateOfIssue_dt+desc&pageLocale=de",
+          "https://www.verfassungsschutz.de/SharedDocs/kurzmeldungen/DE/2026/2026-11-18-rechtsextremisten-im-kampfsport.html",
+          "https://www.abw.gov.pl/pl/aktualnosci",
+          "https://www.abw.gov.pl/pl/aktualnosci/2851,ABW-zatrzymala-dwoch-podejrzanych-o-szpiegostwo-i-dywersje-na-rzecz-Rosji.html",
+          "https://www.sri.ro/categorii/comunicate-de-presa/",
+          "https://www.sri.ro/articole/comunicat-de-presa-11-11-2026.html",
+          "https://www.sri.ro/articole/comunicat-de-presa-11-11-2026-2.html",
+          "https://www.sgdsn.gouv.fr/publications",
+          "https://www.aivd.nl/api/rss?query=%7B%22filters%22%3A%5B%7B%22field%22%3A%22content_type%22%2C%22values%22%3A%5B%22pro%3AnewsDocument%22%5D%2C%22type%22%3A%22all%22%7D%5D%2C%22resultSearchTerm%22%3A%22%22%2C%22pageTitle%22%3A%22Nieuws%22%7D",
+          "https://www.sakerhetspolisen.se/ovriga-sidor/nyheter/nyheter/2026-11-13-brott-mot-anmalningsskyldighet.html",
+          "https://via.tt.se/pressrum/3236713/sakerhetspolisen/r",
+          "https://supo.fi/uutiset",
+          "https://supo.fi/-/tutkijat-paasevat-tutustumaan-tiitisen-listaan",
+          "https://www.prokuratuur.ee/uudised/runnak-kaitsetoostusettevotte-threod-vastu",
+          "https://vdd.gov.lv/en/news/press-releases/vdd-provided-support-to-kapo-in-preventing-sabotage-in-estonia",
+          "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+          "https://publication.pravo.gov.ru/",
+          "http://kremlin.ru/events/president/news",
+          "https://t.me/s/mod_russia",
+          "http://publication.pravo.gov.ru/documents/block/president",
+          "http://kremlin.ru/acts/news",
+          "http://publication.pravo.gov.ru/documents/block/president?index=2",
+          "http://publication.pravo.gov.ru/documents/block/president?index=3",
+          "http://publication.pravo.gov.ru/documents/block/president?index=4",
+          "http://kremlin.ru/acts/bank",
+          "http://kremlin.ru/acts/news/page/2",
+          "http://kremlin.ru/acts/bank/page/2",
+          "http://kremlin.ru/acts/news/page/3",
+          "http://kremlin.ru/acts/bank/page/3"
+        ]
       }
     ],
-    "assessment_time": "2026-12-01T08:01:21+01:00",
-    "current_note": "Nové měsíční energetické ano; 21 průběžných unknown. Po skutečném konečném auditu tři v2 void, nikoli ne. Vydaná p zachována; další vydávání podle původní UTC kotvy.",
+    "assessment_time": "2026-12-02T07:29:05+01:00",
+    "current_note": "Tři nové unknown pro týden 21.–28. listopadu kvůli neúplným původním panelům; 16 konkrétních kandidátních revizí. Třináct starších unknown bez nového úplného auditu nepřepsáno; jejich skutečné termíny zůstávají v plánu. Vydaná p zachována, žádné zmeškané vydání.",
     "review_status": "partial",
     "next_issue_opens": "2026-12-04T08:00:00+01:00",
     "next_7d_start": "2026-12-05T08:00:00+01:00",
     "next_30d_issue_opens": "2026-12-29T08:00:00+01:00",
     "next_30d_start": "2026-12-30T08:00:00+01:00",
-    "next_attempt_by": "2026-12-02T08:00:00+01:00",
+    "next_attempt_by": "2026-12-03T08:00:00+01:00",
     "evidence_ids": [
       "obs-20261031-ukrenergo-system-damage",
       "announced-20261101-ukrenergo-hourly-schedules",

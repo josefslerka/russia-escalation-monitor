@@ -5723,6 +5723,262 @@
       "tier": 1,
       "cadence_days": 7,
       "priority": 2
+    },
+    {
+      "id": "doc-4a26e66431f4",
+      "name": "www.president.gov.ua",
+      "url": "https://www.president.gov.ua/en/news/all",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-37daafe3b2eb",
+      "name": "www.sargs.lv",
+      "url": "https://www.sargs.lv/lv",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-dc6479d1b772",
+      "name": "www.gov.uk",
+      "url": "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-af0ade71decd",
+      "name": "www.gov.uk",
+      "url": "https://www.gov.uk/government/news/pm-statement-on-attack-on-kyiv-1-december-2026",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-350ff4e92e81",
+      "name": "www.rferl.org",
+      "url": "https://www.rferl.org/a/us-official-washington-poland-proposal-down-russian-missiles-ukraine/33909353.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-eeaf808b3d92",
+      "name": "www.mi5.gov.uk",
+      "url": "https://www.mi5.gov.uk/npsa-and-mod-issue-joint-alert",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-728764c6dace",
+      "name": "mil.ee",
+      "url": "https://mil.ee/en/news/exercise-pikne-2026-begins-for-estonian-defence-forces-and-allied-forces/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-07a191640dfe",
+      "name": "www.vodafone.cz",
+      "url": "https://www.vodafone.cz/vypadky/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-d1de8e53d458",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5700",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-0f8c2aa27ea8",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5701",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-8f464b3f91fc",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5703",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-23f32608606d",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5704",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-5325997cb8b6",
+      "name": "www.nato.int",
+      "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-nato-secretary-general",
+      "areas": [
+        "NATO",
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-8d6171c3dfd6",
+      "name": "t.me",
+      "url": "https://t.me/iditelesom_help/8373",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-e7f9e02e5467",
+      "name": "www.idnes.cz",
+      "url": "https://www.idnes.cz/mobil/mobilni-operatori/vodafone-vypadek-prosinec-2026.A261201_184436_mobilni-operatori_jm",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-c159383b7dc9",
+      "name": "mobilizujeme.cz",
+      "url": "https://mobilizujeme.cz/clanky/vodafone-resi-rozsahly-vypadek-na-oprave-uz-se-pracuje",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-7b28d47d34fb",
+      "name": "www.gov.pl",
+      "url": "https://www.gov.pl/web/po-lublin/podsumowanie-dotychczasowych-czynnosci-oraz-zamierzenia-sledztwa-w-sprawie-ujawnienia-szczatkow-pociskow-manewrujacych-ch-101",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

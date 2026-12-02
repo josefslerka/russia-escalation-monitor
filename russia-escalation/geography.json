@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-01T07:49:40+01:00",
+  "reviewed_at": "2026-12-02T07:16:29+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4284,6 +4284,50 @@
       ],
       "title": "Norské MO uvádí již dodané systémy PVO; další rozšíření připravuje",
       "note": "Norská podpora ukrajinské obrany, bez souřadnic či domnělého místa nasazení."
+    },
+    "evt-20261201-ukrenergo-actual-emergency": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo: další den skutečných nouzových omezení",
+      "note": "Geografický předmět události; anotace sama nepotvrzuje ruskou atribuci. "
+    },
+    "evt-20261201-uk-residence-kyiv-fragments": {
+      "areas": [
+        "UKR",
+        "GBR"
+      ],
+      "title": "Britská vláda hlásí škodu na rezidenci v Kyjevě",
+      "note": "Geografický předmět události; anotace sama nepotvrzuje ruskou atribuci. Fyzické místo je Ukrajina; GBR označuje britskou diplomatickou instituci, ne zásah britského území."
+    },
+    "statement-20261201-nato-interception-and-awacs": {
+      "areas": [
+        "NATO",
+        "UKR"
+      ],
+      "title": "NATO: bez shody na zásazích nad Ukrajinou; AWACS autorizován",
+      "note": "Geografický předmět události; anotace sama nepotvrzuje ruskou atribuci. "
+    },
+    "followup-20261201-reservist-restriction-not-enforced": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "NGO: jednomu rezervistovi úvěrové omezení nezafungovalo",
+      "note": "Geografický předmět události; anotace sama nepotvrzuje ruskou atribuci. "
+    },
+    "reported-20261201-vodafone-technical-outage": {
+      "areas": [
+        "CZE"
+      ],
+      "title": "Vodafone uvádí technickou poruchu; ruská role neurčena",
+      "note": "Geografický předmět události; anotace sama nepotvrzuje ruskou atribuci. "
+    },
+    "obs-20261201-vodafone-editorial-service-interruption": {
+      "areas": [
+        "CZE"
+      ],
+      "title": "Redakce hlásí delší výpadek než technickou dobu operátora",
+      "note": "Geografický předmět události; anotace sama nepotvrzuje ruskou atribuci. "
     }
   },
   "review_scope": [
