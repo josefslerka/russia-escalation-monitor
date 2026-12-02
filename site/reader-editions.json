@@ -1,0 +1,99 @@
+{
+  "2026-12-02-0729": {
+    "cs": {
+      "title": "Ukrajina znovu omezila dodávky elektřiny",
+      "lead": "Ukrenergo 1. prosince potvrdilo nouzová omezení v Kyjevské a Černihivské oblasti. V Kyjevě úlomky dronu poškodily britskou rezidenci. Zda byla cílem útoku, zůstává nejasné.",
+      "topic": "Ukrajinská energetika",
+      "level_reason": "Stupeň odráží pokračující škody v ukrajinské energetice a dřívější pokus o sabotáž v EU.",
+      "brief": [
+        {
+          "label": "Co se stalo",
+          "text": "Provozovatel přenosové sítě oznámil omezení 1. prosince. Na další den zveřejnil plán provozu.",
+          "source": [
+            "Ukrenergo",
+            "https://t.me/Ukrenergo/5700"
+          ]
+        },
+        {
+          "label": "Co z toho vyvozujeme",
+          "text": "Škoda na britské rezidenci je doložená. Zda Rusko záměrně zkoušelo reakci NATO, z dostupných zpráv nepoznáme. Dlouhodobé odhady se od včerejška nemění.",
+          "source": [
+            "Britské ministerstvo zahraničí",
+            "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires"
+          ]
+        },
+        {
+          "label": "Co zůstává otevřené",
+          "text": "NATO schválilo předsunutí letounů včasné výstrahy. Zda už k přesunu došlo, zůstává k ověření.",
+          "source": [
+            "Vyjádření NATO",
+            "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-nato-secretary-general"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Ukraine again restricted electricity supplies",
+      "lead": "On 1 December, Ukrenergo confirmed emergency restrictions in Kyiv and Chernihiv regions. Drone fragments damaged the British residence in Kyiv. Whether it was deliberately targeted remains unclear.",
+      "brief": [
+        {
+          "label": "What happened",
+          "text": "The grid operator announced emergency restrictions on 1 December. It published a schedule for the following day.",
+          "source": [
+            "Ukrenergo",
+            "https://t.me/Ukrenergo/5700"
+          ]
+        },
+        {
+          "label": "Our assessment",
+          "text": "The damage to the British residence is documented. Whether Russia intended to test NATO’s response remains unclear. The long-horizon estimates stand at yesterday’s levels.",
+          "source": [
+            "UK Foreign Office",
+            "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires"
+          ]
+        },
+        {
+          "label": "What remains open",
+          "text": "NATO authorised the forward deployment of early-warning aircraft. Confirmation that the move took place is still pending.",
+          "source": [
+            "NATO statement",
+            "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-nato-secretary-general"
+          ]
+        }
+      ]
+    }
+  },
+  "2026-12-01-0801": {
+    "cs": {
+      "title": "Nouzová omezení v šesti ukrajinských oblastech",
+      "lead": "Ukrenergo potvrdilo omezení z 30. listopadu. Tím se naplnil první měsíční odhad nové série pro ukrajinskou energetiku.",
+      "topic": "Ukrajinská energetika"
+    },
+    "en": {
+      "title": "Emergency restrictions in six Ukrainian regions",
+      "lead": "Ukrenergo confirmed restrictions on 30 November. The first monthly energy forecast under the new definition reached a positive outcome."
+    }
+  },
+  "2026-11-30-0720": {
+    "cs": {
+      "title": "Polsko ukončilo leteckou výstrahu",
+      "lead": "Polské úřady po útoku na sousední Ukrajinu odvolaly varování. Ukrenergo zveřejnilo rozpis omezení na další den.",
+      "topic": "Polsko a NATO"
+    },
+    "en": {
+      "title": "Poland lifted its air alert",
+      "lead": "Polish authorities lifted the warning after the attack on neighbouring Ukraine. Ukrenergo published a schedule of restrictions for the following day."
+    }
+  },
+  "2026-11-29-0718": {
+    "cs": {
+      "title": "Británie po kybernetickém incidentu omezila část služeb",
+      "lead": "Britský úřad práce a penzí preventivně odstavil část online služeb. Totožnost útočníka zůstala nejasná.",
+      "topic": "Britské veřejné služby"
+    },
+    "en": {
+      "title": "UK department restricted services after a cyber incident",
+      "lead": "The Department for Work and Pensions took some online services offline as a precaution. The attacker’s identity remained unclear."
+    }
+  }
+}

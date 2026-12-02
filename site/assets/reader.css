@@ -1,0 +1,149 @@
+/* Reading edition. All data views retain their own components and chart scales. */
+:root {
+  --paper: #f8f6ef;
+  --ink: #1e312c;
+  --green: #23533f;
+  --muted: #54665d;
+  --line: #cdd3c7;
+  --reader-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+}
+.shell {max-width: 1240px; padding-inline: clamp(20px, 4vw, 52px)}
+.masthead {padding: 0; border-bottom: 1px solid #aab9ac}
+.masthead .shell {min-height: 86px; justify-content: space-between; gap: 22px}
+.brand {display: inline-flex; align-items: center; gap: 11px; font: 600 clamp(23px, 2.6vw, 32px)/1 var(--reader-serif); letter-spacing: -.055em}
+.brand .reader-mark {position: relative; width: 23px; height: 23px; box-sizing: border-box;
+  border: 1px solid var(--green); border-radius: 50%; margin: 0; flex: none}
+.reader-mark::before, .reader-mark::after {position: absolute; content: ""; border-radius: 50%}
+.reader-mark::before {inset: 3px; border: 1px solid var(--green)}
+.reader-mark::after {inset: 7px; background: var(--green)}
+.nav {align-self: stretch; align-items: center; gap: clamp(15px, 2.2vw, 32px)}
+.nav a {position: relative; padding-block: 11px; font-size: 14px}
+.nav a[aria-current="page"]::after {position: absolute; content: ""; bottom: 3px; height: 2px; inset-inline: 0; background: var(--green)}
+.reader-cover {display: grid; grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr);
+  align-items: center; gap: clamp(32px, 5vw, 74px); padding: clamp(34px, 4vw, 59px) 0 32px}
+.edition-line, .issue-meta {display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px;
+  color: var(--muted); font-size: 13px; line-height: 1.45; font-variant-numeric: tabular-nums}
+.edition-kind {font-size: 12px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--green)}
+.edition-line time {border-left: 1px solid var(--line); padding-left: 14px}
+.reader-cover h1, .report-intro h1, .archive-intro h1 {font-family: var(--reader-serif); font-weight: 500;
+  letter-spacing: -.052em; line-height: 1.03; text-wrap: balance; overflow-wrap: break-word}
+.reader-cover h1 {max-width: 20ch; font-size: clamp(42px, 4.55vw, 67px); margin: 20px 0 17px}
+.cover-lead, .report-lead, .archive-intro > p {font-size: clamp(16px, 1.35vw, 19px); line-height: 1.55; color: #42534a}
+.cover-lead {margin: 0; max-width: 57ch}
+.cover-actions {display: flex; gap: 22px; flex-wrap: wrap; align-items: center; margin-top: 24px}
+.reader-primary {display: inline-flex; align-items: center; gap: 20px; padding: 13px 21px;
+  background: var(--green); color: white; border-radius: 5px; font-size: 15px; font-weight: 650; text-decoration: none}
+.reader-primary:hover {background: #173f30; color: white}
+.reader-primary span {font-size: 19px; line-height: 1}
+.reader-english, .back-link {font-size: 13px; color: var(--muted)}
+.edition-map {min-width: 0; position: relative; margin: 0; overflow: hidden; border-radius: 7px;
+  background: #173e35; color: #f3f5df; border: 1px solid #264b40}
+.inset-heading {position: absolute; z-index: 1; top: 15px; left: 18px; padding: 5px 9px;
+  border: 1px solid #739082; border-radius: 3px; background: #1b4036; color: #f4f3dc; font-size: 12px; font-weight: 600}
+.edition-map canvas {display: block; width: 100%; aspect-ratio: 1.57; height: auto}
+.edition-map figcaption {display: flex; gap: 12px; justify-content: space-between; align-items: center;
+  padding: 13px 17px; border-top: 1px solid #547166; font-size: 12px}
+.edition-map figcaption span {display: inline-flex; align-items: center; gap: 8px}
+.edition-map figcaption i {width: 10px; height: 10px; background: #aebf8c; border: 1px solid #d0daba; border-radius: 2px}
+.edition-map figcaption a {color: #f4f3dc; font-weight: 600; text-decoration: none}
+.edition-map figcaption a:hover {text-decoration: underline}
+.edition-status {display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 18px;
+  padding: 17px 0; border-block: 1px solid var(--line); font-size: 14px}
+.edition-status > div {display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px}
+.level-dot {width: 10px; height: 10px; border-radius: 50%; flex: none}
+.level-dot.orange {background: #c55c23}.level-dot.red {background: #ae3536}
+.level-dot.green {background: #3f7354}.level-dot.yellow {background: #a08a22}
+.status-trend {color: var(--muted); font-size: 13px}
+.edition-status p {margin: 0; color: var(--muted); line-height: 1.5}
+.edition-status > a, .reader-section-heading a {white-space: nowrap; font-size: 13px}
+.recent-editions {margin: 38px 0}
+.reader-section-heading {display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 18px}
+.reader-section-heading h2, .report-brief h2, .archive-month h2 {font: 500 clamp(26px, 2.6vw, 35px)/1.15 var(--reader-serif); letter-spacing: -.04em; margin: 0}
+.edition-grid {display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid var(--line)}
+.issue-card {min-width: 0; position: relative}
+.edition-grid .issue-card {padding: 22px clamp(16px, 2vw, 28px) 22px 0}
+.edition-grid .issue-card + .issue-card {padding-left: clamp(16px, 2vw, 28px); border-left: 1px solid var(--line)}
+.issue-meta {font-size: 12px; color: var(--muted); gap: 5px 10px}
+.issue-topic {color: var(--green)}
+.issue-topic::before {content: "·"; margin-right: 8px; color: var(--muted)}
+.issue-copy h3 {margin: 12px 0 8px; font: 500 clamp(22px, 2.05vw, 29px)/1.15 var(--reader-serif); letter-spacing: -.03em}
+.issue-copy h3 a {text-decoration: none; color: var(--ink)}
+.issue-copy h3 a::after {position: absolute; content: ""; inset: 0}
+.issue-copy h3 a:focus-visible {outline-offset: 3px}.issue-card:hover h3 a {text-decoration: underline; text-decoration-thickness: 1px}
+.issue-copy p {margin: 0; line-height: 1.55; color: var(--muted); font-size: 14px; overflow-wrap: anywhere}
+.issue-arrow {color: var(--green); font-size: 19px; pointer-events: none}
+.edition-grid .issue-arrow {display: none}
+.reader-details {border-block: 1px solid var(--line); padding: 16px 0; margin: 30px 0 45px}
+.reader-details > summary, .mobile-toc > summary {cursor: pointer; font-weight: 650; color: var(--green)}
+.reader-details[open] > summary {margin-bottom: 24px}
+.reader-footer {display: flex; flex-wrap: wrap; gap: 6px 17px; margin-top: 8px}
+.archive-intro {padding: 42px 0 26px}
+.archive-intro h1 {font-size: clamp(43px, 4.5vw, 66px); margin: 10px 0 14px}
+.archive-intro > p {max-width: 68ch; margin: 0}
+.archive-filters {display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; padding: 18px 0 23px; border-block: 1px solid var(--line)}
+.archive-filters label {display: grid; gap: 6px; color: var(--muted); font-size: 13px; font-weight: 600}
+.archive-filters label:first-child {flex: 1 1 230px; max-width: 540px}
+.archive-filters input, .archive-filters select {box-sizing: border-box; border: 1px solid #aebcaf; border-radius: 4px; background: #fffef9;
+  font: inherit; font-weight: 400; color: var(--ink); padding: 11px 13px; font-size: 16px; min-width: 0; width: 100%}
+.archive-filters output {margin: 0 0 11px auto; font-size: 13px; color: var(--muted)}
+.filter-reset {border: 0; background: transparent; padding: 5px 0; color: var(--green); text-decoration: underline; cursor: pointer; font: inherit}
+.archive-editions {margin-bottom: 55px}
+.archive-month {display: grid; grid-template-columns: 180px 1fr; gap: 34px; padding-top: 24px}
+.archive-month h2 {font-size: 26px; padding-top: 7px}
+.archive-month .issue-card {display: grid; grid-template-columns: 145px 1fr 18px; align-items: start; gap: 20px;
+  padding: 18px 0; border-bottom: 1px solid var(--line)}
+.archive-month .issue-card:first-child {padding-top: 8px}
+.archive-month .issue-meta {display: grid}
+.issue-clock {display: inline-block; white-space: nowrap}
+.archive-month .issue-topic::before {display: none}
+.archive-english {position: relative; z-index: 1; width: fit-content}
+.archive-month .issue-copy h3 {margin-top: 0; font-size: 24px}
+.archive-month .issue-copy p {max-width: 75ch}
+.report-intro {padding: 27px 0 30px; max-width: 920px}
+.report-intro .edition-line {margin-top: 21px}
+.report-intro h1 {font-size: clamp(42px, 4.4vw, 63px); margin: 15px 0; max-width: 25ch}
+.report-lead {margin: 0; max-width: 71ch}
+.reader-cover .long-headline, .report-intro .long-headline {max-width: 36ch; font-size: clamp(30px, 3.2vw, 46px); line-height: 1.12}
+.report-brief {padding: 19px 0 24px; border-block: 1px solid var(--line)}
+.report-brief > div {display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 13px}
+.report-brief > div > div {padding: 0 22px; border-left: 1px solid var(--line)}
+.report-brief > div > div:first-child {padding-left: 0; border-left: 0}
+.report-brief h3 {margin-bottom: 5px; color: var(--green); font-size: 14px}
+.report-brief p {font-size: 15px; line-height: 1.55; margin: 0 0 9px}
+.report-brief a {font-size: 13px}
+.reader-report .article-layout {grid-template-columns: 202px minmax(0, 780px); gap: clamp(24px, 5vw, 72px)}
+.reader-report .report {line-height: 1.7}
+.reader-report .report > .document-title {font: 500 24px/1.2 var(--reader-serif); margin: 21px 0 12px; color: var(--muted)}
+.mobile-toc {display: none}.report-toolbar {padding-top: 17px}
+@media (max-width: 840px) {
+  .masthead .shell {min-height: 74px}.reader-cover {gap: 26px; grid-template-columns: 1.15fr 1fr}
+  .edition-status {grid-template-columns: 1fr auto; gap: 7px 13px}
+  .edition-status p {grid-row: 2; grid-column: 1/-1}
+  .archive-month {grid-template-columns: 135px 1fr; gap: 16px}
+  .archive-month .issue-card {grid-template-columns: 1fr 18px; gap: 8px}
+  .archive-month .issue-meta {display: flex; grid-column: 1/-1}
+  .reader-report .article-layout {display: block}.reader-report .toc {display: none}
+  .mobile-toc {display: block; border-bottom: 1px solid var(--line); padding: 14px 0; margin-bottom: 15px}
+  .mobile-toc nav a {display: block; padding: 6px 0; font-size: 14px}
+}
+@media (max-width: 680px) {
+  .masthead .shell {display: flex; flex-direction: column; align-items: start; gap: 6px; padding-block: 16px 4px}
+  .nav {margin: 0; width: 100%; flex-wrap: wrap; justify-content: space-between; gap: 2px 10px}
+  .nav a {font-size: 13px; padding-block: 10px}
+  .reader-cover {grid-template-columns: 1fr; gap: 22px; padding: 25px 0 21px}
+  .reader-cover h1 {font-size: clamp(37px, 8vw, 48px); margin: 13px 0; max-width: 20ch}
+  .cover-actions {margin-top: 17px}.edition-map canvas {aspect-ratio: 2.2}
+  .edition-map figcaption {padding: 10px 14px}.inset-heading {top: 9px; left: 11px; font-size: 11px}
+  .edition-status {font-size: 13px}.edition-status > a {font-size: 12px}
+  .recent-editions {margin: 26px 0}.edition-grid {display: block}
+  .edition-grid .issue-card, .edition-grid .issue-card + .issue-card {padding: 17px 0; border-left: 0}
+  .edition-grid .issue-card + .issue-card {border-top: 1px solid var(--line)}
+  .issue-copy h3 {font-size: 23px; margin-top: 7px}
+  .archive-intro {padding: 25px 0 20px}.archive-filters {gap: 10px}
+  .archive-filters label:first-child {max-width: none; flex-basis: 100%}
+  .archive-month {display: block}.archive-month h2 {margin-bottom: 12px}
+  .report-brief > div {display: block}
+  .report-brief > div > div, .report-brief > div > div:first-child {border: 0; padding: 0}
+  .report-brief > div > div + div {margin-top: 17px}
+  .report-intro h1 {font-size: clamp(35px, 7.5vw, 46px)}.report-intro {padding-bottom: 19px}
+}
