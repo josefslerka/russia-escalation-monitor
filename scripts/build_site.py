@@ -320,7 +320,8 @@ def build():
     files["data/evaluation.json"] = public_text(json.dumps(monitoring.evaluation(bundle), ensure_ascii=False, indent=2) + "\n")
     fixed_data = forecasting.evaluate(bundle, forecasting.instant(forecasting.as_of(bundle, state)))
     files["data/fixed-evaluation.json"] = public_text(json.dumps(fixed_data, ensure_ascii=False, indent=2) + "\n")
-    files["forecasts.html"] = page("Pevné prognózy a výsledky", forecasting.content(bundle, fixed_data), active="Prognózy")
+    files["forecasts.html"] = page("Prognózy", forecasting.content(bundle, fixed_data), active="Prognózy",
+                                  extra_assets=("assets/forecasts.css", "assets/forecasts.js"))
     files["coverage.html"] = page("Pokrytí zdrojů", monitoring.coverage_content(monitor_data, state, bundle, read_json(DATA / 'watchlist.json')), active="Pokrytí")
     files["quality.html"] = page("Kvalita a výsledky", monitoring.quality_content(monitor_data, bundle, state, LABELS), active="Kvalita")
     society, _ = render_markdown((ROOT / 'site/society.md').read_text(), known_reports, '.')

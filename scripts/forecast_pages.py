@@ -5,6 +5,7 @@ from zoneinfo import ZoneInfo
 
 import forecasting as f
 import forecast_methods as fm
+from forecast_overview import overview, pct
 
 
 BASELINE_LABELS = {
@@ -14,18 +15,20 @@ BASELINE_LABELS = {
 }
 
 
+def score(value):
+    if value is None:
+        return '—'
+    # Keep small positive losses visible for low-probability events.
+    number = format(Decimal(f'{value:.3g}'), 'f') if 0 < value < .001 else f'{value:.4f}'
+    return number.replace('.', ',')
+
+
 def baseline_section(data, definitions, effective_date):
     from monitoring import table
-
-    def loss(value):
-        # Keep small positive losses visible for low-probability events.
-        number = format(Decimal(f'{value:.3g}'), 'f') if 0 < value < .001 else f'{value:.4f}'
-        return number.replace('.', ',')
-
     def pair_cell(pair):
         if not pair['n']:
             return '—'
-        return (f"{loss(pair['monitor_brier'])} / {loss(pair['baseline_brier'])}"
+        return (f"{score(pair['monitor_brier'])} / {score(pair['baseline_brier'])}"
                 f"<br><small>n = {pair['n']}</small>")
 
     parts = ['<section class="section" id="srovnani-podle-oblasti"><h2>Srovnání podle oblastí</h2>',
@@ -67,8 +70,6 @@ def content(bundle,data):
         dt=f.instant(value).astimezone(ZoneInfo('Europe/Prague'))
         day=f'{dt.day}. {dt.month}. {dt.year}'; clock=f'{dt:%H:%M} {dt.tzname()}'
         return (f'<time datetime="{e(value,quote=True)}"><span class="forecast-time">{day}</span><br><span class="forecast-time">{clock}</span></time>' if compact else day+' '+clock)
-    def score(value):return '—' if value is None else f'{value:.4f}'
-    def pct(value):return f'{value*100:g}'.replace('.',',')+' %'
     def links(urls):return ' · '.join(f'<a href="{e(u,quote=True)}">Zdroj</a>' for u in urls)
     def version_days(row):return e(row['protocol'])+'<br>'+str(row['horizon_days'])+' dnů'
     states={'awaiting_issue':'Čeká na vydání','missed':'Nevydáno před začátkem','abstained':'Zdržení se odhadu',
@@ -80,7 +81,8 @@ def content(bundle,data):
     questions={q['id']:q for p in fm.protocols(bundle) for q in p['questions']}
     def result(row):
         original=issued.get(row['id'])
-        if original is None or row['issued_at'] is None:return e(states[row['status']])
+        anchor=e(row['id'],quote=True)
+        if original is None or row['issued_at'] is None:return f'<span id="{anchor}">{e(states[row["status"]])}</span>'
         detail=f'<p>Vydáno {e(time(original["issued_at"]))}; uzávěrka zdrojů {e(time(original["source_cutoff"]))}.</p><p>{e(original["rationale"])}</p><p>Alternativa: {e(original["alternative"])}</p><p>{links(original["source_urls"])}</p>'
         if original.get('abstention_reason'):
             detail+='<p>Důvod zdržení: '+e(original['abstention_reason'])+'</p>'
@@ -114,7 +116,7 @@ def content(bundle,data):
         for benchmark in bundle.get(fm.BENCHMARKS,[]):
             if benchmark['forecast_id']==row['id'] and f.instant(benchmark['recorded_at'])<=f.instant(data['as_of']):
                 detail+='<p>Externí srovnání '+e(benchmark['provider'])+' — '+e(benchmark['status'])+(': '+e(pct(benchmark['p'])) if benchmark['p'] is not None else '')+'. '+e(benchmark['rationale'])+' '+links(benchmark['source_urls'])+'</p>'
-        return e(states[row['status']])+'<details><summary>Podklady a posouzení</summary>'+detail+'</details>'
+        return e(states[row['status']])+f'<details id="{anchor}"><summary>Podklady a posouzení</summary>'+detail+'</details>'
     summaries=[];sensitivities=[];dependence=[]
     for s in data['summaries']:
         summaries.append([version_days(s),f'{s["planned"]} / {s["issued"]}',f'{s["counts"]["yes"]} / {s["counts"]["no"]}',
@@ -128,11 +130,16 @@ def content(bundle,data):
                               str(s['counts']['missed'])+' / '+str(s['counts']['abstained'])])
         dependence.append([version_days(s),str(s['scored']),str(s['dependency_groups']),str(s['distinct_windows']),
                            score(s['brier'])+'<br>všechny dosud rozhodnuté', 'Nelze určit'])
-    parts=[f'''<div class="hero"><div><p class="eyebrow">Pevná prognostická okna · {e(time(data['as_of']))}</p><h1>Krátké prognózy a jejich výsledky</h1><p class="lede">Vydané pravděpodobnosti zůstávají uložené se svými pravidly. Nová metodika platí pro další dosud nevydaná okna.</p></div></div>''']
-    successor=bundle.get(fm.V2)
-    if successor and 'fixed-v2' in data['protocols']:
-        parts.append(f'''<div class="archive-notice"><strong>Metodika v2 — záznam změny {e(time(successor['introduced_at']))}.</strong> První nové 7denní okno začíná {e(time(successor['transition']['7']))}, první nové 30denní {e(time(successor['transition']['30']))}. Původních 18 odhadů a jejich pravidla fixed-v1 se nemění. Výsledky obou verzí se vykazují samostatně. <a href="methodology.html#metodika-v2">Změny a přesná pravidla →</a></div>''')
-    parts.append('<section class="section"><h2>Výsledky dospělých kohort</h2><p>Kohorta je sada otázek stejné verze, délky a počátku okna. Souhrnné skóre níže počká na konec okna a nejdelší doběh hlášení celé sady. Dříve potvrzené ano zůstává viditelné. Sedm hlavních otázek vstupuje do souhrnu; česká a pobaltská podotázka jsou diagnostické.</p>'+table(['Verze / horizont','Plán / vydáno','Ano / ne','Unknown / void','Dospělé: vyřešeno / odhadů','Brier dospělých','Vždy ne'],summaries)+'<p>Brier = průměr (p − výsledek)², ano = 1 a ne = 0; nižší je lepší. Srovnání „vždy ne“ používá stejné vyřešené otázky. Stálých 50 % má Brier 0,25. Pomlčka znamená chybějící výsledek, nikoli nulové riziko.</p></section>')
+    parts=[overview(data, questions, issued),
+           '<section class="forecast-audit" id="presnost"><h2>Přesnost a podklady</h2>'
+           '<p>Přesnost počítáme z odhadů s ověřeným výsledkem ano nebo ne. '
+           'Každou délku období a verzi pravidel vyhodnocujeme samostatně.</p>'
+           '<details class="forecast-disclosure"><summary>Jak přesné byly odhady?</summary><div>']
+    parts.append('<section class="section"><h2>Výsledky po lhůtě pro ověření</h2><p>Souhrnné skóre počítáme, až skončí sledované období a uplyne lhůta pro hlášení u všech otázek dané sady. '
+                 'Do souhrnu patří sedm hlavních otázek. Českou a pobaltskou podotázku vykazujeme zvlášť.</p>'
+                 +table(['Verze / období','Plán / vydáno','Ano / ne','Zatím neurčeno / uzavřeno bez výsledku','Po lhůtě: ano či ne / číselné odhady','Brier po lhůtě','Vždy ne'],summaries)+
+                 '<p>Brierovo skóre je průměr (p − výsledek)². Výsledek ano má hodnotu 1, ne má hodnotu 0. Nižší skóre je lepší. '
+                 'Čísla srovnáváme s odhadem „vždy ne“ u stejných případů. Stálý odhad 50 % má skóre 0,25. Pomlčka značí, že výsledek zatím chybí.</p></section>')
     baselines = data['question_baselines']
     parts.append(baseline_section(baselines, questions, time(baselines['prospective_from'])))
     parts.append('<section class="section"><h2>Citlivost na nevyřešené výsledky</h2><p>Po dospění kohorty ukazujeme také meze, které zahrnují každý vydaný číselný odhad s neznámým výsledkem nebo stavem void. Nejlepší a nejhorší možnost se volí pro každý případ zvlášť. „Vše ano“ a „vše ne“ jsou další scénáře, nejsou to obecné krajní meze. Jde o hypotetickou citlivost, nikoli zjištěné výsledky.</p>'+table(['Verze / horizont','Dospělé odhady','Nevyřešené','Nejlepší / nejhorší Brier','Vše ano / vše ne','Se zdržením za 0,5: meze','Nevydáno / zdržení'],sensitivities)+'<p>Ve zvláštní citlivosti dostává zdržení se odhadu hodnotu 0,5 a ztrátu 0,25. Primární skóre se tím nemění. Nevydané odhady zůstávají ve veřejném počtu plánovaných úloh; nedoplňujeme jim smyšlenou pravděpodobnost.</p></section>')
@@ -140,6 +147,16 @@ def content(bundle,data):
     external=[[version_days(s),e(s['provider']),str(s['n']),score(s['own_brier']),score(s['external_brier'])] for s in data['external_comparisons']]
     parts.append('<section class="section"><h2>Externí srovnání</h2><p>Nejprve se uloží vlastní odhad, potom externí hodnota. Srovnáváme první vyhovující záznam každého poskytovatele na přesně stejné podmnožině vyřešených dospělých případů. Odlišné definice nebo pozdější hodnoty slouží jen jako kontext.</p>'+
                  (table(['Verze / horizont','Poskytovatel','Společné případy','Vlastní Brier','Externí Brier'],external) if external else '<p>Dosud není skórovatelný společný soubor s externím benchmarkem.</p>')+'</section>')
+    question_scores=[]
+    for s in data['by_question']:
+        q=questions[s['question_id']]
+        question_scores.append([e(q['label'])+f'<br>v{q["version"]} · {s["horizon_days"]} dnů',
+                                f'{s["planned"]} / {s["issued"]}',f'{s["counts"]["yes"]} / {s["counts"]["no"]}',
+                                f'{s["counts"]["unknown"]} / {s["counts"]["void"]}',
+                                f'{s["counts"]["missed"]} / {s["counts"]["abstained"]}',score(s['brier']),score(s['matured_brier']),
+                                score(s['matured_always_no_brier'])])
+    parts.append('<section class="section"><details><summary>Skóre po jednotlivých otázkách a verzích</summary>'+table(['Otázka','Plán / vydáno','Ano / ne','Unknown / void','Nevydáno / zdržení','Průběžný Brier','Brier dospělých','Vždy ne u dospělých'],question_scores)+'</details></section>')
+    parts.append('</div></details><details class="forecast-disclosure" id="vsechna-vydani"><summary>Všechna vydání, zdroje a výsledky</summary><div>')
     for protocol in fm.protocols(bundle):
         if protocol['id'] not in data['protocols']:continue
         rows=[]
@@ -151,6 +168,10 @@ def content(bundle,data):
                          result(r),time(r['settle_after'],True),score(r['brier'])])
         body=table(['Otázka','Horizont','Pevné okno','Odhad','Stav','Nejdříve ne','Brier případu'],rows) if rows else '<p>V této verzi ještě nebyl vydán žádný odhad. Vydávání se otevírá 24 hodin před začátkem každého okna.</p>'
         parts.append('<section class="section"><h2>Odhady '+e(protocol['id'])+'</h2>'+body+'</section>')
+    parts.append('</div></details><details class="forecast-disclosure"><summary>Definice, metodika a opravy</summary><div>')
+    successor=bundle.get(fm.V2)
+    if successor and 'fixed-v2' in data['protocols']:
+        parts.append(f'''<p>Metodiku v2 jsme zavedli {e(time(successor['introduced_at']))}. Začátek prvního týdenního období podle nových pravidel připadá na {e(time(successor['transition']['7']))}, u 30denního období na {e(time(successor['transition']['30']))}. Pro původních 18 odhadů platí jejich vydaná pravidla fixed-v1. <a href="methodology.html#metodika-v2">Změny metodiky</a></p>''')
     diagnostics=[]
     for c in data['coherence']:
         diagnostics.append([e(questions[c['question_id']]['label']),pct(c['p7']),pct(c['p30']),pct(c['constant_hazard_p30']),
@@ -164,15 +185,6 @@ def content(bundle,data):
                         pct(c['long_p']),e(c['explanation'] or 'Původní v1 neukládalo zvláštní poznámku k tomuto vztahu. Definice a časová období se liší.')])
     if related:
         parts.append('<section class="section"><details><summary>Související dlouhé a krátké prognózy</summary><p>Porovnání používá poslední dlouhý odhad dostupný při uzávěrce krátkého. Příbuznost neznamená logickou podmnožinu. Zejména dlouhá nátlaková jaderná demonstrace a krátká otázka skutečné neútočné jaderné detonace či zkoušky mají rozdílná kritéria. Otevřená válka může v dlouhé definici vzniknout eskalací omezených incidentů; nejde automaticky o stejnou událost jako větší konvenční útok.</p>'+table(['Krátká otázka','Okno','Krátké p','Původní dlouhá definice','Dlouhé p','Vysvětlení'],related)+'</details></section>')
-    question_scores=[]
-    for s in data['by_question']:
-        q=questions[s['question_id']]
-        question_scores.append([e(q['label'])+f'<br>v{q["version"]} · {s["horizon_days"]} dnů',
-                                f'{s["planned"]} / {s["issued"]}',f'{s["counts"]["yes"]} / {s["counts"]["no"]}',
-                                f'{s["counts"]["unknown"]} / {s["counts"]["void"]}',
-                                f'{s["counts"]["missed"]} / {s["counts"]["abstained"]}',score(s['brier']),score(s['matured_brier']),
-                                score(s['matured_always_no_brier'])])
-    parts.append('<section class="section"><details><summary>Skóre po jednotlivých otázkách a verzích</summary>'+table(['Otázka','Plán / vydáno','Ano / ne','Unknown / void','Nevydáno / zdržení','Průběžný Brier','Brier dospělých','Vždy ne u dospělých'],question_scores)+'</details></section>')
     for protocol in fm.protocols(bundle):
         if protocol['id'] not in data['protocols']:continue
         definitions=[]
@@ -189,4 +201,5 @@ def content(bundle,data):
     parts.append('<section class="section" id="opravy"><h2>Opravy konečných závěrů</h2>'+('<ul>'+changes+'</ul>' if changes else '<p>Dosud nejsou zaznamenány opravy konečného ano/ne podle nové politiky.</p>')+'<p>Oprava se připojuje s důvodem a odkazem na předchozí rozhodnutí. Původní záznam zůstává dostupný; nevzniká tím další nezávislý vzorek.</p></section>')
     parts.append('''<section class="section"><h2>Časová neurčitost a konečný stav</h2><p>V1 vyžaduje celý nejistý čas uvnitř okna. Datum na hraničním dni proto může zůstat nerozhodnutelné; tento limit zveřejňujeme a staré výsledky nepřiřazujeme podle nové konvence. V2 přiřadí celý kalendářní den zdroje oknu s největším časovým překryvem, při shodě pozdějšímu. Původní datum, jeho časové pásmo a neurčitost zůstávají uložené. Známý přesný čas má přednost.</p><p>Unknown je průběžná nejistota. Void ve v2 je konečný nevyhodnotitelný výsledek s důvodem po předepsaném termínu; do Brierova skóre se nemění na nulu. Zmeškané konečné rozhodnutí zůstane viditelně po termínu. Nový důkaz může vyvolat výslovnou opravu.</p><p>Před výsledkem ne se nově porovnává seznam otevřených tvrzení s případy a evidencí. Potenciální kandidát potřebuje posouzení vůči konkrétním kritériím otázky; obecné uzavření vyšetřování nestačí. Relevantní nález použitý v záporném auditu musí mít vysvětlení, proč nevyhověl.</p></section>''')
     parts.append('<p><a href="data/forecast-protocol.json">Pravidla v1</a> · <a href="data/forecast-protocol-v2.json">Pravidla v2</a> · <a href="data/forecast-review-policy.json">Politika kontroly výsledků</a> · <a href="data/forecast-rounds.jsonl">Neměnná vydání</a> · <a href="data/forecast-outcomes.jsonl">Výsledky a opravy</a> · <a href="data/forecast-candidate-reviews.jsonl">Posouzení kandidátů</a> · <a href="data/forecast-benchmarks.jsonl">Externí srovnání</a> · <a href="data/fixed-evaluation.json">Výpočty</a></p>')
+    parts.append('</div></details></section>')
     return '\n'.join(parts)
