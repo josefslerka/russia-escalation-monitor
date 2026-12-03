@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-02T07:16:29+01:00",
+  "reviewed_at": "2026-12-03T08:21:01+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -6082,7 +6082,7 @@
         "NATO",
         "UKR"
       ],
-      "summary": "Rutte potvrdil, že spojenci nemají shodu na sestřelování střel či dronů nad Ukrajinou. Uvedl autorizaci předsunutí letounu AWACS po incidentech a zvažování dalších prostředků. Současně trvá na pokračování podpory Ukrajině.",
+      "summary": "Rutte potvrdil, že spojenci nemají shodu na sestřelování střel či dronů nad Ukrajinou. Uvedl autorizaci předsunutí letounu AWACS po incidentech a zvažování dalších prostředků. Současně trvá na pokračování podpory Ukrajině. Rutte nyní uvádí nasazování AWACS; na sestřelování nad Ukrajinou podle něj shoda spojenců stále není. Popisuje omezené zásoby PVO a pokračování podpory. Jde o výrok představitele NATO o realizaci, ne nezávislý operační audit ani schválení zásahů nad Ukrajinou.",
       "russian_involvement": "russian_caused",
       "attribution_basis": "Autorizace není důkaz uskutečněného rozmístění a zvažování není rozhodnutí. Dlouhodobá neshoda o rozšíření operace neprokazuje nově zrušenou pomoc ani její příčinu v ruských hrozbách.",
       "links": [
@@ -6092,9 +6092,16 @@
           "line_id": "case-nato-air-defence-response-20261201-primary",
           "claim": "Rutte potvrdil, že spojenci nemají shodu na sestřelování střel či dronů nad Ukrajinou. Uvedl autorizaci předsunutí letounu AWACS po incidentech a zvažování dalších prostředků. Současně trvá na pokračování podpory Ukrajině.",
           "independence_basis": "Jedna přímá institucionální linie z přepisu NATO; mediální opakování téhož výroku nepřidává nezávislé potvrzení. Datum samotné autorizace není určeno."
+        },
+        {
+          "evidence_id": "followup-20261202-nato-awacs-no-interception-consensus",
+          "role": "followup",
+          "line_id": "case-nato-air-defence-response-20261201-primary",
+          "claim": "Rutte nyní uvádí nasazování AWACS; na sestřelování nad Ukrajinou podle něj shoda spojenců stále není. Popisuje omezené zásoby PVO a pokračování podpory. Jde o výrok představitele NATO o realizaci, ne nezávislý operační audit ani schválení zásahů nad Ukrajinou.",
+          "independence_basis": "Pokračování stejné institucionální linie jako 1. prosince; převzetí AP není další potvrzení rozmístění."
         }
       ],
-      "reviewed_at": "2026-12-02T07:16:29+01:00",
+      "reviewed_at": "2026-12-03T08:21:01+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-03T07:16:29+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -6129,7 +6136,128 @@
       "case_status": "open",
       "next_check_by": "2026-12-03T07:16:29+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-energy-emergency-20261202",
+      "title": "Ukrenergo: nouzová omezení 2. prosince",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo 2. prosince potvrzuje skutečná nouzová omezení v Kyjevě, Kyjevské a Charkovské oblasti v důsledku ruských útoků a poškození soustavy. Pozdější zpráva popisuje rozsáhlý výpadek na Černihivsku; večerní rozpis na 3. prosince je plán, nikoli nově doložená nouze.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Pokračování kampaně a neopravené škody; další den sám neprokazuje nový strategický zlom.",
+      "links": [
+        {
+          "evidence_id": "evt-20261202-ukrenergo-actual-emergency",
+          "role": "first_report",
+          "line_id": "case-ukraine-energy-emergency-20261202-primary",
+          "claim": "Ukrenergo 2. prosince potvrzuje skutečná nouzová omezení v Kyjevě, Kyjevské a Charkovské oblasti v důsledku ruských útoků a poškození soustavy. Pozdější zpráva popisuje rozsáhlý výpadek na Černihivsku; večerní rozpis na 3. prosince je plán, nikoli nově doložená nouze.",
+          "independence_basis": "Jedna provozní linie Ukrenerga; příspěvky 5705–5708 nejsou čtyři nezávislá potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-03T08:21:01+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-atalanta-soufia1-20261201",
+      "title": "ATALANTA: spolupracující kontrola vlajky podezřelého plavidla",
+      "kind": "incident",
+      "areas": [
+        "GLOBAL"
+      ],
+      "summary": "ATALANTA oznámila spolupracující kontrolu vlajky plavidla SOUFIA 1 v Arabském moři ráno 1. prosince. Plavidlo je na sankčním seznamu EU a je podezřelé z vazby na ruskou stínovou flotilu. Posádka spolupracovala, loď plula v balastu; bez zranění a poškození.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Právní ověření vlajky se souhlasem kapitána není boj s ruským námořnictvem, zabavení ropného nákladu ani potvrzení každé tvrzené vazby na Rusko.",
+      "links": [
+        {
+          "evidence_id": "evt-20261201-atalanta-soufia1-flag-verification",
+          "role": "first_report",
+          "line_id": "case-atalanta-soufia1-20261201-primary",
+          "claim": "ATALANTA oznámila spolupracující kontrolu vlajky plavidla SOUFIA 1 v Arabském moři ráno 1. prosince. Plavidlo je na sankčním seznamu EU a je podezřelé z vazby na ruskou stínovou flotilu. Posádka spolupracovala, loď plula v balastu; bez zranění a poškození.",
+          "independence_basis": "Primární operační sdělení; Rutteho pozdější popis není další nezávislý důkaz. Přesné datum 1. prosince má přednost před jeho formulací dnes. "
+        }
+      ],
+      "reviewed_at": "2026-12-03T08:21:01+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-uk-space-procurement-sanctions-20261202",
+      "title": "Británie oznámila nové sankce na vojenské zásobování",
+      "kind": "policy",
+      "areas": [
+        "GBR",
+        "RUS"
+      ],
+      "summary": "Britská vláda oznámila 17 nových sankčních položek: 16 subjektů a jednu osobu. Pět firem souvisí s vývojem Rassvetu; další s vojenským zásobováním a financováním. Budoucí satelitní systém je popisován podmíněně, nikoli jako prokázaně funkční.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Právní opatření samo nedokládá účinnost sankcí nebo uskutečněné omezení výroby. Rassvet nelze zaměnit se zprávou o údajném jaderném Sputnik-S.",
+      "links": [
+        {
+          "evidence_id": "evt-20261202-uk-space-procurement-sanctions",
+          "role": "first_report",
+          "line_id": "case-uk-space-procurement-sanctions-20261202-primary",
+          "claim": "Britská vláda oznámila 17 nových sankčních položek: 16 subjektů a jednu osobu. Pět firem souvisí s vývojem Rassvetu; další s vojenským zásobováním a financováním. Budoucí satelitní systém je popisován podmíněně, nikoli jako prokázaně funkční.",
+          "independence_basis": "Jedna britská vládní linie, mediální citace sankcí není další nezávislý zdroj."
+        }
+      ],
+      "reviewed_at": "2026-12-03T08:21:01+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-iditelesom-coercion-november2026",
+      "title": "NGO zveřejnila listopadový souhrn hlášení nátlaku",
+      "kind": "series",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "NGO za listopad uvádí 18 klientských hlášení únosu či nuceného podpisu kontraktu a v navazujícím souhrnu 51 hlášení o kontraktech/nátlaku na brance. Jde o počty kontaktů organizace, ne reprezentativní incidenci, nezávisle potvrzené osoby ani počet nové mobilizační vlny.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Výběrové zkreslení klientské základny, různé doby incidentů a možné překryvy kategorií; počty se nesčítají a nelze je extrapolovat na celou zemi.",
+      "links": [
+        {
+          "evidence_id": "claim-20261202-iditelesom-november-coercion",
+          "role": "first_report",
+          "line_id": "case-iditelesom-coercion-november2026-primary",
+          "claim": "NGO za listopad uvádí 18 klientských hlášení únosu či nuceného podpisu kontraktu a v navazujícím souhrnu 51 hlášení o kontraktech/nátlaku na brance. Jde o počty kontaktů organizace, ne reprezentativní incidenci, nezávisle potvrzené osoby ani počet nové mobilizační vlny.",
+          "independence_basis": "Jedna NGO rodina a její klientská svědectví; počet regionů či hlášení nenahrazuje nezávislé ověření."
+        }
+      ],
+      "reviewed_at": "2026-12-03T08:21:01+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-04T08:21:01+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-belarus-militia-check-20261202",
+      "title": "Běloruské MO hlásí prověrku lidové domobrany",
+      "kind": "assessment",
+      "areas": [
+        "BLR"
+      ],
+      "summary": "MO Běloruska popisuje prověrku připravenosti dobrovolnických formací lidové domobrany a praktický výcvik. Potvrzeno je veřejné sdělení ministerstva; nejde o doklad bojového vstupu pravidelných běloruských jednotek na Ukrajinu.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Domácí prověrka a výcvik dobrovolnické složky; bez doložené přeshraniční bojové činnosti či nové ruské koncentrace.",
+      "links": [
+        {
+          "evidence_id": "announced-20261202-belarus-militia-readiness",
+          "role": "first_report",
+          "line_id": "case-belarus-militia-check-20261202-primary",
+          "claim": "MO Běloruska popisuje prověrku připravenosti dobrovolnických formací lidové domobrany a praktický výcvik. Potvrzeno je veřejné sdělení ministerstva; nejde o doklad bojového vstupu pravidelných běloruských jednotek na Ukrajinu.",
+          "independence_basis": "Jedna oficiální běloruská linie, bez nezávislého operačního ověření."
+        }
+      ],
+      "reviewed_at": "2026-12-03T08:21:01+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-04T08:21:01+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 2. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 3. prosince. Staré anotace a historie evidence zachovány."
 }

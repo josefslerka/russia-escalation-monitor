@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-02T07:16:29+01:00",
+  "reviewed_at": "2026-12-03T08:21:01+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4328,6 +4328,48 @@
       ],
       "title": "Redakce hlásí delší výpadek než technickou dobu operátora",
       "note": "Geografický předmět události; anotace sama nepotvrzuje ruskou atribuci. "
+    },
+    "evt-20261202-ukrenergo-actual-emergency": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo: nouzová omezení 2. prosince",
+      "note": "Geografický předmět události; nejde o další nezávislou linii ani samostatnou atribuci."
+    },
+    "followup-20261202-nato-awacs-no-interception-consensus": {
+      "areas": [
+        "NATO",
+        "UKR"
+      ],
+      "title": "NATO hlásí nasazování AWACS; zásahy nad Ukrajinou bez shody",
+      "note": "Geografický předmět události; nejde o další nezávislou linii ani samostatnou atribuci."
+    },
+    "evt-20261201-atalanta-soufia1-flag-verification": {
+      "areas": [],
+      "title": "ATALANTA: spolupracující kontrola vlajky podezřelého plavidla",
+      "note": "Arabské moře není mezi podporovanými regiony mapy; není to Perský záliv ani území EU. Souřadnice neurčujeme."
+    },
+    "evt-20261202-uk-space-procurement-sanctions": {
+      "areas": [
+        "GBR",
+        "RUS"
+      ],
+      "title": "Británie oznámila nové sankce na vojenské zásobování",
+      "note": "Geografický předmět události; nejde o další nezávislou linii ani samostatnou atribuci."
+    },
+    "claim-20261202-iditelesom-november-coercion": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "NGO zveřejnila listopadový souhrn hlášení nátlaku",
+      "note": "Geografický předmět události; nejde o další nezávislou linii ani samostatnou atribuci."
+    },
+    "announced-20261202-belarus-militia-readiness": {
+      "areas": [
+        "BLR"
+      ],
+      "title": "Běloruské MO hlásí prověrku lidové domobrany",
+      "note": "Geografický předmět události; nejde o další nezávislou linii ani samostatnou atribuci."
     }
   },
   "review_scope": [

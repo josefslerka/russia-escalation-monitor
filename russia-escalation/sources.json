@@ -5979,6 +5979,517 @@
       "tier": 2,
       "cadence_days": 7,
       "priority": 2
+    },
+    {
+      "id": "doc-dabc3951f264",
+      "name": "www.nato.int",
+      "url": "https://www.nato.int/en/news-and-events/articles/news",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-2bfe18ce81c2",
+      "name": "www.nato.int",
+      "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/02/doorstep-statement-by-the-nato-secretary-general",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-f21f3f8a6b7f",
+      "name": "www.gov.pl",
+      "url": "https://www.gov.pl/web/po-lublin/aktualnosci",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-79952f8ec10e",
+      "name": "www.aivd.nl",
+      "url": "https://www.aivd.nl/actueel/nieuws.rss",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-c3acdb7e4643",
+      "name": "via.tt.se",
+      "url": "https://via.tt.se/pressrum/3235296/sakerhetspolisen",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-b3d35e72bcbb",
+      "name": "eunavfor.eu",
+      "url": "https://eunavfor.eu/news/flag-verification-boarding-conducted-operation-atalanta-forces",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-a722db13f30c",
+      "name": "www.gov.uk",
+      "url": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-ef902f085af7",
+      "name": "www.rferl.org",
+      "url": "https://www.rferl.org/a/nato-rubio-ukraine-russia-war/33912063.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-e67f1183bcae",
+      "name": "nukib.gov.cz",
+      "url": "https://nukib.gov.cz/cs/infoservis/aktuality/2487-vydali-jsme-prehled-kybernetickych-incidentu-za-rijen-2026",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-e601233aa939",
+      "name": "t.me",
+      "url": "https://t.me/air_alert_ua/338381",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-fb24687c6e23",
+      "name": "t.me",
+      "url": "https://t.me/air_alert_ua/338383",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-cbb174097b08",
+      "name": "t.me",
+      "url": "https://t.me/mchs_official/35047",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-45b0c60b581d",
+      "name": "t.me",
+      "url": "https://t.me/mchs_official/35049",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-24ca2c5876ab",
+      "name": "t.me",
+      "url": "https://t.me/mod_russia/68595",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-aa84a19f5a6c",
+      "name": "nukib.gov.cz",
+      "url": "https://nukib.gov.cz/cs/infoservis/aktuality/2492-jednani-cyris-v-brne-ukazalo-vyznam-vyzkumu-a-vyvoje-pro-kybernetickou-odolnost",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-649d59297108",
+      "name": "nukib.gov.cz",
+      "url": "https://nukib.gov.cz/cs/infoservis/aktuality/2491-nukib-a-cz-nic-podepsaly-smlouvu-o-provozovani-narodniho-cert",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-5cc68619b0b4",
+      "name": "nukib.gov.cz",
+      "url": "https://nukib.gov.cz/cs/infoservis/aktuality/2490-nukib-spustil-kurz-train-the-trainer-organizace-se-nauci-pripravovat-vlastni-kyberneticka-cviceni",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-da0ab29429e4",
+      "name": "nukib.gov.cz",
+      "url": "https://nukib.gov.cz/cs/infoservis/aktuality/2488-delegace-z-bosny-a-hercegoviny-se-v-praze-seznamila-s-ceskym-systemem-kyberneticke-bezpecnosti",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-9f56b2ea842a",
+      "name": "nukib.gov.cz",
+      "url": "https://nukib.gov.cz/cs/infoservis/aktuality/2485-ceska-republika-podporila-mezinarodni-ramec-pro-boj-s-ransomwarem",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-c73eac412fa6",
+      "name": "nukib.gov.cz",
+      "url": "https://nukib.gov.cz/cs/infoservis/aktuality/2484-vydali-jsme-ctvrtletni-prehled-hrozeb-nukib-q3-2026",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-28a3e47a80b3",
+      "name": "nukib.gov.cz",
+      "url": "https://nukib.gov.cz/cs/infoservis/aktuality/2481-nukib-popisuje-postupy-ruskych-statem-sponzorovanych-akteru-i-moznosti-obrany",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-8c5af94c2c98",
+      "name": "t.me",
+      "url": "https://t.me/air_alert_ua/338381?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-b242d8d866ae",
+      "name": "t.me",
+      "url": "https://t.me/air_alert_ua/338383?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-ce5772ea7037",
+      "name": "t.me",
+      "url": "https://t.me/mchs_official/35047?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-3e792de9497d",
+      "name": "t.me",
+      "url": "https://t.me/mchs_official/35049?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-5af984d61d9c",
+      "name": "t.me",
+      "url": "https://t.me/mod_russia/68595?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-cc56257366c7",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5706",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-6d5401803a6e",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5705",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-8f96cf1b959b",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5707",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-db0de6347ea3",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5708",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-f0d846c3c8e4",
+      "name": "www.nato.int",
+      "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/02/press-conference-by-nato-secretary-general-following-the-meeting-of-nato-ministers-of-foreign-affairs",
+      "areas": [
+        "NATO",
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-52d694b776fb",
+      "name": "t.me",
+      "url": "https://t.me/iditelesom_help/8384",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-4d26a8933d0f",
+      "name": "t.me",
+      "url": "https://t.me/iditelesom_help/8385",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-af9affd5c96d",
+      "name": "t.me",
+      "url": "https://t.me/modmilby/60550",
+      "areas": [
+        "BLR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",
