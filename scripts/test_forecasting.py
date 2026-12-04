@@ -382,6 +382,34 @@ class FixedForecastTests(unittest.TestCase):
         self.assertTrue(all(s['brier'] is None and s['issued']==0 for s in data['summaries']))
         self.assertTrue(all(r['p'] is None for r in data['rows']))
 
+    def test_reader_moves_an_early_yes_out_of_open_estimates_without_changing_its_probability(self):
+        forecast = self.issue(p=.18)
+        decision = self.outcome(forecast, 'yes')
+        at = self.start + timedelta(days=3)
+        decision['resolved_at'] = at.isoformat()
+        page = f.content(self.bundle, f.evaluate(self.bundle, at))
+        weekly = page.split('id="odhady-7"', 1)[1].split('id="odhady-30"', 1)[0]
+        settled, pending = weekly.split('<section class="forecast-list">', 1)
+        self.assertNotIn(forecast['id'], pending)
+        self.assertIn('Původní odhad <strong>18 %</strong>', settled)
+        self.assertIn(f'href="#{forecast["id"]}"', settled)
+        self.assertIn(f'<details id="{forecast["id"]}">', page)
+        self.assertIn('Bez čísla', pending)
+
+    def test_reader_distinguishes_next_period_from_an_active_or_ended_one_at_boundary(self):
+        forecast = self.issue()
+        end = f.instant(forecast['window_end'])
+        before = f.content(self.bundle, f.evaluate(self.bundle, end - timedelta(seconds=1)))
+        weekly = before.split('id="odhady-7"', 1)[1].split('id="odhady-30"', 1)[0]
+        current, following = weekly.split('<details class="forecast-next">', 1)
+        self.assertIn(f'href="#{forecast["id"]}"', current)
+        self.assertNotIn(forecast['id'], following)
+        after = f.content(self.bundle, f.evaluate(self.bundle, end))
+        weekly = after.split('id="odhady-7"', 1)[1].split('id="odhady-30"', 1)[0]
+        self.assertNotIn(forecast['id'], weekly)
+        history = after.split('id="predchozi-obdobi"', 1)[1].split('id="presnost"', 1)[0]
+        self.assertIn(f'href="#{forecast["id"]}"', history)
+
     def test_completed_issuance_satisfies_its_research_task_without_inventing_a_check(self):
         forecast=self.issue()
         cid=forecast['check_ids'][0]

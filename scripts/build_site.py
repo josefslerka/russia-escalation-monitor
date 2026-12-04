@@ -18,6 +18,7 @@ from bilingual import REPORT_NAME, TRANSLATION_NAME, english_path, validate_tran
 from signals import geography as load_geography, payload as signals_payload, content as signals_content
 import monitoring
 import forecasting
+import reader
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "russia-escalation"
@@ -147,10 +148,10 @@ def page(title: str, content: str, prefix: str = ".", active: str = "", lang: st
     en = lang == "en"
     navigation = "".join(
         f'<a href="{prefix}/{path}" hreflang="cs"' + (' aria-current="page"' if active == label else "") + f'>{english if en else label}</a>'
-        for path, label, english in (("index.html", "Přehled", "Overview (Czech)"), ("signals.html", "Mapa a signály", "Map and signals (Czech)"), ("forecasts.html", "Prognózy", "Forecast evaluation (Czech)"), ("coverage.html", "Pokrytí", "Coverage (Czech)"), ("quality.html", "Kvalita", "Quality (Czech)"), ("society.html", "Dopady", "Effects (Czech)"), ("archive.html", "Archiv", "Archive (Czech)"), ("methodology.html", "Metodika", "Methodology (Czech)"))
+        for path, label, english in (("index.html", "Dnes", "Today (Czech)"), ("archive.html", "Zprávy", "Reports (Czech)"), ("signals.html", "Mapa", "Map (Czech)"), ("forecasts.html", "Prognózy", "Forecasts (Czech)"), ("methodology.html", "O monitoru", "About (Czech)"))
     )
     asset_tags = []
-    for asset in extra_assets:
+    for asset in ("assets/reader.css", *extra_assets):
         version = sha256((ROOT / "site" / asset).read_bytes()).hexdigest()[:12]
         url = escape(f"{prefix}/{asset}?v={version}", quote=True)
         asset_tags.append(f'<link rel="stylesheet" href="{url}">' if asset.endswith(".css") else f'<script src="{url}" defer></script>')
@@ -165,9 +166,9 @@ def page(title: str, content: str, prefix: str = ".", active: str = "", lang: st
 <meta name="color-scheme" content="light"><meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="stylesheet" href="{prefix}/assets/site.css?v={css_version}"><script src="{prefix}/assets/site.js?v={js_version}" defer></script>{''.join(asset_tags)}</head>
 <body><a class="skip" href="#main">{'Skip to content' if en else 'Přejít na obsah'}</a><header class="masthead"><div class="shell">
-<a class="brand" href="{prefix}/index.html"><span aria-hidden="true">◉</span> {name.upper()}</a><nav class="nav" aria-label="{'Main navigation' if en else 'Hlavní navigace'}">{navigation}</nav></div></header>
+<a class="brand" href="{prefix}/index.html"><span class="reader-mark" aria-hidden="true"></span>{name}</a><nav class="nav" aria-label="{'Main navigation' if en else 'Hlavní navigace'}">{navigation}</nav></div></header>
 <main id="main" class="shell">{content}</main><footer class="footer"><div class="shell">
-<p>{disclaimer}</p>
+<div><p>{disclaimer}</p><nav class="reader-footer" aria-label="{'More about the monitor' if en else 'Další části monitoru'}"><a href="{prefix}/coverage.html">{'Source coverage (Czech)' if en else 'Pokrytí zdrojů'}</a><a href="{prefix}/quality.html">{'Evidence quality (Czech)' if en else 'Kvalita podkladů'}</a><a href="{prefix}/society.html">{'Czech society (Czech)' if en else 'Dopady na Česko'}</a></nav></div>
 <p><a href="{REPOSITORY}">{'GitHub and revision history' if en else 'GitHub a historie změn'} ↗</a><br><a href="{prefix}/data/state.json">{'Current data (JSON)' if en else 'Aktuální data JSON'}</a></p></div></footer></body></html>'''
 
 
@@ -218,20 +219,6 @@ def render_markdown(source: str, known_reports: set[str], prefix: str = "..", la
     return html, toc
 
 
-def archive_cards(reports):
-    return '<div class="archive-list">' + "".join(
-        f'<article class="archive-item" data-archive-item><time datetime="{r["time"]}">{day(r["time"][:10])}<br><small>{timestamp(r["time"]).split(", ")[1]}</small></time>'
-        f'<div><a href="reports/{r["id"]}.html">{escape(r["judgment"])}</a>{archive_languages(r)}</div>{badge(r["level"])}</article>'
-        for r in reports
-    ) + "</div>"
-
-
-def archive_languages(report):
-    if "en" not in report.get("languages", {}):
-        return ""
-    return f'<div class="archive-languages"><a href="reports/{report["id"]}.html" lang="cs" hreflang="cs">Čeština</a><span aria-hidden="true"> / </span><a href="reports/{report["id"]}.en.html" lang="en" hreflang="en">English</a></div>'
-
-
 def language_switch(report, lang):
     if "en" not in report["languages"]:
         return ""
@@ -241,7 +228,7 @@ def language_switch(report, lang):
     return f'<div class="report-toolbar"><nav class="language-switch" aria-label="{"Report language" if lang == "en" else "Jazyk zprávy"}">{links}</nav></div>'
 
 
-def dashboard(state, reports, evidence_count):
+def dashboard(state, reports, editors, annotations):
     rows = []
     for key, h in state["hypotheses"].items():
         if h.get("status", "active") != "active":
@@ -256,14 +243,12 @@ def dashboard(state, reports, evidence_count):
     watch = "".join(f"<li>{escape(text)}</li>" for text in state.get("watch_24_72h", []))
     basis = escape(state["overall_level_basis"])
     latest = Path(state["last_report"]).stem
-    english_link = f'<a class="button secondary" href="reports/{latest}.en.html" lang="en" hreflang="en">Read in English →</a>' if "en" in reports[0].get("languages", {}) else ""
-    return f'''<div class="hero"><div><p class="eyebrow">Hodnocení k <time datetime="{escape(state['assessment_time'])}">{timestamp(state['assessment_time'])}</time></p><h1>Rizika ruské eskalace</h1>
-<p class="lede">{escape(state['one_line_judgment'])}</p><div class="actions"><a class="button" href="reports/{latest}.html">Číst aktuální zprávu →</a>{english_link}<a class="button secondary" href="signals.html">Mapa a signály →</a><a class="button secondary" href="archive.html">Procházet archiv</a></div></div>
-<aside class="status-card" aria-label="Celkové hodnocení"><p class="status-label">Celkový stupeň varování</p>{badge(state['overall_level'])}<span class="trend">{escape(TRENDS[state['overall_trend']])}</span><p class="meta">Kvalitativní hodnocení. Význam stupně a podklady jsou vysvětleny ve zprávě.</p></aside></div>
-<p class="freshness" data-assessment-time="{escape(state['assessment_time'])}" hidden></p>
-<p class="note">Datum hodnocení není zárukou stejně čerstvých podkladů ve všech doménách. <a href="coverage.html">Rozsah a mezery rešerše →</a> · <a href="quality.html">Provenance a výsledky předpovědí →</a> · <a href="society.html">Účinky a česká společnost →</a></p>
-<div class="data-strip"><span>Odhady do <strong>{day(state['forecast_horizon'])}</strong></span><span><strong>{len(reports)}</strong> zpráv v archivu · <strong>{evidence_count}</strong> záznamů evidence</span></div>
-<section class="section"><div class="section-head"><h2>Aktuální pravděpodobnosti</h2><p>Odhad · pásmo nejistoty · změna vůči prioru</p></div>
+    cover = reader.cover(state, reports, editors, annotations, ROOT, TRENDS[state['overall_trend']])
+    recent = reader.recent_editions(reports, editors)
+    return f'''{cover}{recent}
+<details class="reader-details"><summary>Dlouhodobý výhled do {day(state['forecast_horizon'])} a další ukazatele</summary>
+<p class="note">Podklady mají různá data uzávěrky. <a href="coverage.html">Pokrytí zdrojů</a> · <a href="quality.html">Kvalita podkladů</a> · <a href="society.html">Dopady na Česko</a></p>
+<section class="section"><div class="section-head"><h2>Aktuální pravděpodobnosti</h2><p>Odhad · pásmo nejistoty · změna od minulého odhadu</p></div>
 <div class="table-wrap"><table><thead><tr><th scope="col">Událost</th><th scope="col">Do kdy</th><th scope="col">Odhad / pásmo</th><th scope="col">Změna</th><th scope="col">Důvěra</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>
 <p class="note">Odhady se vztahují k dalším událostem po uzávěrce. Události se mohou překrývat a jejich pravděpodobnosti se nesčítají do 100 %. Pásma vyjadřují úsudkovou nejistotu.</p></section>
 <section class="section two-column"><div class="panel"><p class="eyebrow">WDPI</p><h2>Tlak na západní rozhodování</h2><p class="metric">{wdpi['total']}<small> / 100 · {escape(TRENDS[wdpi['trend']])}</small></p>
@@ -271,12 +256,13 @@ def dashboard(state, reports, evidence_count):
 <p class="formula">{escape(wdpi.get('derivation', wdpi['formula']))}</p><p>WDPI je index tlaku na rozhodování, nikoli pravděpodobnost války. Ruské nátlakové úsilí se hodnotí samostatně ve zprávě.</p></div>
 <div class="panel"><p class="eyebrow">Celkové hodnocení</p><h2>Zdůvodnění stupně {escape(state['overall_level'])}</h2><p>{basis}</p><a href="reports/{latest}.html">Podklady pro i proti eskalaci →</a></div></section>
 <section class="section"><h2>Co sledovat v dalších 24–72 hodinách</h2><div class="panel"><ul>{watch}</ul></div></section>
-<section class="section"><div class="section-head"><h2>Poslední hodnocení</h2><a href="archive.html">Všech {len(reports)} zpráv →</a></div>{archive_cards(reports[:3])}</section>'''
+</details>'''
 
 
-def report_page(report, text, lang, known_reports, reports, index):
+def report_page(report, text, lang, known_reports, reports, index, editors):
     en = lang == "en"
     html, toc = render_markdown(text, known_reports, lang=lang)
+    html = re.sub(r'<h1>(.*?)</h1>', r'<p class="document-title">\1</p>', html, count=1, flags=re.S)
 
     def adjacent(position, label):
         other = reports[position]
@@ -293,9 +279,15 @@ def report_page(report, text, lang, known_reports, reports, index):
         notice = "Latest saved assessment. Its cutoff marks the end of research, not the time this page was opened." if en else "Aktuální uložené hodnocení. Datum uzávěrky označuje konec rešerše, ne okamžik otevření této stránky."
     suffix = ".en" if en else ""
     contents_label = "Contents" if en else "Obsah zprávy"
-    contents = language_switch(report, lang) + f'<div class="article-layout"><aside class="toc" aria-label="{contents_label}"><p class="eyebrow">{contents_label}</p>{toc}<a href="{report["id"]}{suffix}.md">{"Download Markdown" if en else "Stáhnout Markdown"} ↓</a></aside><article class="report"><div class="archive-notice">{notice}</div>{html}<nav class="report-nav" aria-label="{"Other assessments" if en else "Další zprávy"}">{older}{newer}</nav></article></div>'
+    heading = reader.report_heading(report, editors, lang, text, archived=index > 0)
+    download = f'<a href="{report["id"]}{suffix}.md">{"Download Markdown" if en else "Stáhnout původní zprávu"} ↓</a>'
+    contents = (f'<div class="reader-report">{language_switch(report, lang)}{heading}'
+                f'<details class="mobile-toc"><summary>{contents_label}</summary><nav>{toc}{download}</nav></details>'
+                f'<div class="article-layout"><aside class="toc" aria-label="{contents_label}"><p class="eyebrow">{contents_label}</p>{toc}{download}</aside>'
+                f'<article class="report"><h2>{"Full assessment" if en else "Úplné znění zprávy"}</h2><div class="archive-notice">{notice}</div>{html}'
+                f'<nav class="report-nav" aria-label="{"Other assessments" if en else "Další zprávy"}">{older}{newer}</nav></article></div></div>')
     alternates = {language: f'{report["id"]}{".en" if language == "en" else ""}.html' for language in report["languages"]} if len(report["languages"]) > 1 else None
-    return page(timestamp(report["time"], lang), contents, "..", "Archiv", lang, alternates)
+    return page(reader.edition(report, editors, lang)["title"], contents, "..", "Zprávy", lang, alternates)
 
 
 def build():
@@ -305,6 +297,7 @@ def build():
     monitor_data = monitoring.payload(bundle, evidence, state)
     signals = signals_payload(state, evidence, annotations, monitor_data)
     signals_json = public_text(json.dumps(signals, ensure_ascii=False, separators=(",", ":")) + "\n")
+    editors = read_json(ROOT / "site/reader-editions.json")
     reports = [report_metadata(path) for path in paths]
     known_reports = {path.name for path in paths}
     translations = {}
@@ -317,8 +310,9 @@ def build():
             known_reports.add(translation.name)
             report["languages"]["en"] = {"html": f'reports/{translation.stem}.html', "markdown": f'reports/{translation.name}', "judgment": metadata["judgment"]}
     files = {}
-    files["index.html"] = page("Aktuální předpověď", dashboard(state, reports, len(evidence)), active="Přehled")
-    files["signals.html"] = page("Mapa a signály", signals_content(signals, timestamp(state["assessment_time"]), sha256(signals_json.encode()).hexdigest()[:12]), active="Mapa a signály",
+    files["index.html"] = page("Dnešní situace", dashboard(state, reports, editors, annotations), active="Dnes",
+                               extra_assets=("assets/vendor/d3-7.9.0.min.js", "assets/edition-map.js"))
+    files["signals.html"] = page("Mapa a signály", signals_content(signals, timestamp(state["assessment_time"]), sha256(signals_json.encode()).hexdigest()[:12]), active="Mapa",
                                  extra_assets=("assets/signals.css", "assets/vendor/d3-7.9.0.min.js", "assets/signals-core.js", "assets/signals.js"))
     files["data/signals.json"] = signals_json
     files["data/geography.json"] = public_text(json.dumps(annotations, ensure_ascii=False, indent=2) + "\n")
@@ -326,25 +320,24 @@ def build():
     files["data/evaluation.json"] = public_text(json.dumps(monitoring.evaluation(bundle), ensure_ascii=False, indent=2) + "\n")
     fixed_data = forecasting.evaluate(bundle, forecasting.instant(forecasting.as_of(bundle, state)))
     files["data/fixed-evaluation.json"] = public_text(json.dumps(fixed_data, ensure_ascii=False, indent=2) + "\n")
-    files["forecasts.html"] = page("Pevné prognózy a výsledky", forecasting.content(bundle, fixed_data), active="Prognózy")
+    files["forecasts.html"] = page("Prognózy", forecasting.content(bundle, fixed_data), active="Prognózy",
+                                  extra_assets=("assets/forecasts.css", "assets/forecasts.js"))
     files["coverage.html"] = page("Pokrytí zdrojů", monitoring.coverage_content(monitor_data, state, bundle, read_json(DATA / 'watchlist.json')), active="Pokrytí")
     files["quality.html"] = page("Kvalita a výsledky", monitoring.quality_content(monitor_data, bundle, state, LABELS), active="Kvalita")
     society, _ = render_markdown((ROOT / 'site/society.md').read_text(), known_reports, '.')
     files["society.html"] = page("Účinky a česká společnost", monitoring.effects_content(bundle, state, monitor_data['as_of']) + f'<article class="report society-scenarios">{society}</article>', active="Dopady")
-    files["archive.html"] = page("Archiv zpráv", f'''<div class="hero"><div><p class="eyebrow">{len(reports)} zpráv od {day(reports[-1]['time'][:10])}</p><h1>Archiv hodnocení</h1><p class="lede">Zprávy od nejnovější po nejstarší. Každá obsahuje tehdejší odhady, zdroje a zdůvodnění změn.</p></div></div>
-<div class="archive-toolbar"><label for="archive-search" class="meta">Hledat v datu a shrnutí</label><input id="archive-search" data-archive-search type="search" placeholder="Například: mobilizace, 29. 9., NATO"><span class="meta" data-archive-count aria-live="polite">{len(reports)} zpráv</span></div>
-<section class="section">{archive_cards(reports)}</section>''', active="Archiv")
+    files["archive.html"] = page("Archiv zpráv", reader.archive(reports, editors), active="Zprávy")
     for i, report in enumerate(reports):
-        files[f'reports/{report["id"]}.html'] = report_page(report, report["text"], "cs", known_reports, reports, i)
+        files[f'reports/{report["id"]}.html'] = report_page(report, report["text"], "cs", known_reports, reports, i, editors)
         files[f'reports/{report["id"]}.md'] = report["text"]
         if report["id"] in translations:
             text = translations[report["id"]]
-            files[f'reports/{report["id"]}.en.html'] = report_page(report, text, "en", known_reports, reports, i)
+            files[f'reports/{report["id"]}.en.html'] = report_page(report, text, "en", known_reports, reports, i, editors)
             files[f'reports/{report["id"]}.en.md'] = text
     methodology, _ = render_markdown((ROOT / "site/methodology.md").read_text(), known_reports, ".",
                                      heading_ids={"Změna metodiky 4. listopadu 2026 — fixed-v2": "metodika-v2",
                                                   "Jednoduché odhady podle oblastí": "srovnavaci-odhady"})
-    files["methodology.html"] = page("Metodika", f'<article class="method report">{methodology}</article>', active="Metodika")
+    files["methodology.html"] = page("Metodika", f'<article class="method report">{methodology}</article>', active="O monitoru")
     for name in ("state.json", "watchlist.json", "evidence.jsonl", *monitoring.FILES):
         files[f"data/{name}"] = public_text((DATA / name).read_text())
     for snapshot in sorted((DATA / "snapshots").glob("*.json")):
