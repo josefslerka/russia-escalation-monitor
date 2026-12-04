@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-03T08:21:01+01:00",
+  "reviewed_at": "2026-12-04T07:27:06+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -6257,7 +6257,250 @@
       "case_status": "open",
       "next_check_by": "2026-12-04T08:21:01+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-energy-emergency-20261203",
+      "title": "Ukrenergo potvrzuje nouzová omezení 3. prosince",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo 3. prosince potvrzuje skutečná nouzová omezení v Charkovské oblasti kvůli poškození soustavy ruskými útoky. Ranní sdělení uvádí také Kyjev a Kyjevskou oblast. Večerní rozpis na 4. prosince je plán.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Nový operační den pokračující kampaně a neopravených škod, sám neprokazuje kvalitativní zlom.",
+      "links": [
+        {
+          "evidence_id": "evt-20261203-ukrenergo-actual-emergency",
+          "role": "first_report",
+          "line_id": "case-ukraine-energy-emergency-20261203-primary",
+          "claim": "Ukrenergo 3. prosince potvrzuje skutečná nouzová omezení v Charkovské oblasti kvůli poškození soustavy ruskými útoky. Ranní sdělení uvádí také Kyjev a Kyjevskou oblast. Večerní rozpis na 4. prosince je plán.",
+          "independence_basis": "Jedna provozní linie Ukrenerga. DTEK přebírající dispečerský příkaz není další nezávislé potvrzení příčiny."
+        }
+      ],
+      "reviewed_at": "2026-12-04T07:27:06+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-rus-kaliningrad-allegation-20261203",
+      "title": "Ruské MO tvrdí, že Evropa plánuje izolovat Kaliningrad",
+      "kind": "assessment",
+      "areas": [
+        "RUS",
+        "BALTIC_SEA"
+      ],
+      "summary": "Ruské MO veřejně obvinilo evropské země z plánu izolovat Kaliningrad počátkem roku 2027 a pohrozilo použitím dostupných sil. Potvrzeno je vydání výroku; předložený příspěvek nedokládá tvrzený evropský plán ani nové ruské rozmístění.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Nátlak a snaha oslabit evropskou pozici v jednáních mohou vysvětlovat sdělení bez rozhodnutí zahájit vojenskou akci.",
+      "links": [
+        {
+          "evidence_id": "claim-20261203-rus-mod-kaliningrad-blockade",
+          "role": "first_report",
+          "line_id": "case-rus-kaliningrad-allegation-20261203-primary",
+          "claim": "Ruské MO veřejně obvinilo evropské země z plánu izolovat Kaliningrad počátkem roku 2027 a pohrozilo použitím dostupných sil. Potvrzeno je vydání výroku; předložený příspěvek nedokládá tvrzený evropský plán ani nové ruské rozmístění.",
+          "independence_basis": "Primární ministerský výrok; údajný přepis hovoru šířený anonymním účtem, Z-kanály a státními médii není řadou nezávislých potvrzení. Mediazona mapuje přebírání; Meduza přidává anonymní tvrzení o původci, které není veřejně prokázanou atribucí."
+        }
+      ],
+      "reviewed_at": "2026-12-04T07:27:06+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-05T07:27:06+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-estonia-okas-20261202",
+      "title": "Estonsko označuje Okas za předem plánované cvičení",
+      "kind": "assessment",
+      "areas": [
+        "EST"
+      ],
+      "summary": "Estonské obranné síly oznámily povolání až 245 záložníků na Okas 26-1 v termínu 3.–7. prosince. Výslovně uvádějí předem plánovaný výcvik, nesouvisející s nedávnými incidenty či uzavřením hranice, a nepřítomnost bezprostředního ohrožení.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Krátká lhůta povolání je součástí výcviku; není sama o sobě mimořádnou mobilizací proti Rusku.",
+      "links": [
+        {
+          "evidence_id": "announced-20261202-estonia-okas-preplanned",
+          "role": "first_report",
+          "line_id": "case-estonia-okas-20261202-primary",
+          "claim": "Estonské obranné síly oznámily povolání až 245 záložníků na Okas 26-1 v termínu 3.–7. prosince. Výslovně uvádějí předem plánovaný výcvik, nesouvisející s nedávnými incidenty či uzavřením hranice, a nepřítomnost bezprostředního ohrožení.",
+          "independence_basis": "Jedna primární obranná instituce; dnešní přečtení nemění datum jejího hodnocení z 2. prosince."
+        }
+      ],
+      "reviewed_at": "2026-12-04T07:27:06+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-estonia-lawmakers-interview-20261203",
+      "title": "Estonští poslanci rozlišují současné síly a budoucí kapacitu",
+      "kind": "assessment",
+      "areas": [
+        "EST",
+        "RUS"
+      ],
+      "summary": "Peeter Tali v rozhovoru tvrdí, že ruské základny u estonské hranice mají nyní málo jednotek a výcvik směřuje na Ukrajinu, zatímco infrastruktura roste pro budoucnost. Marko Mihkelson varuje před politickým a informačním tlakem.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Budoucí rozšíření kapacity není aktuální koncentrace pro útok. Tvrzení poslance není nezávislá satelitní kontrola ani nové stanovisko zpravodajské služby.",
+      "links": [
+        {
+          "evidence_id": "assessment-20261203-estonia-lawmakers-russian-force-posture",
+          "role": "first_report",
+          "line_id": "case-estonia-lawmakers-interview-20261203-primary",
+          "claim": "Peeter Tali v rozhovoru tvrdí, že ruské základny u estonské hranice mají nyní málo jednotek a výcvik směřuje na Ukrajinu, zatímco infrastruktura roste pro budoucnost. Marko Mihkelson varuje před politickým a informačním tlakem.",
+          "independence_basis": "Přímý rozhovor, dva jmenovaní aktéři uvnitř jedné zveřejněné zdrojové rodiny; nejde o dvě nezávislá operační potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-04T07:27:06+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-pst-traveller-warning-20261203",
+      "title": "PST varuje cestující do Ruska před zpravodajským nátlakem",
+      "kind": "assessment",
+      "areas": [
+        "NOR",
+        "RUS"
+      ],
+      "summary": "PST varuje návštěvníky Ruska před nátlakem a pokusy o zpravodajské získání; od 3. prosince rozdává cestujícím informační materiály. Zpráva neoznamuje konkrétní ruský fyzický sabotážní pokus v Norsku.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Preventivní reakce na zpravodajskou činnost; nelze ji změnit na potvrzení uskutečněné sabotáže.",
+      "links": [
+        {
+          "evidence_id": "assessment-20261203-pst-traveller-recruitment-risk",
+          "role": "first_report",
+          "line_id": "case-pst-traveller-warning-20261203-primary",
+          "claim": "PST varuje návštěvníky Ruska před nátlakem a pokusy o zpravodajské získání; od 3. prosince rozdává cestujícím informační materiály. Zpráva neoznamuje konkrétní ruský fyzický sabotážní pokus v Norsku.",
+          "independence_basis": "Jedna norská služba a její preventivní opatření; starší listopadové hodnocení má vlastní datum."
+        }
+      ],
+      "reviewed_at": "2026-12-04T07:27:06+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-eu-visa-agreement-20261203",
+      "title": "Ministři EU dohodli přísnější vízový přístup",
+      "kind": "policy",
+      "areas": [
+        "EU"
+      ],
+      "summary": "Ministři se dohodli na přísnějším přístupu k nepotřebným cestám ruských občanů a přípravě restrikcí pro bývalé bojovníky. Jde o shodu na politickém postupu, nikoli doložené plošné zavedení všech zákazů nebo změřený pokles víz.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Bezpečnostní a správní opatření nepředstavují nové omezení podpory Ukrajiny.",
+      "links": [
+        {
+          "evidence_id": "policy-20261203-eu-russian-visa-agreement",
+          "role": "first_report",
+          "line_id": "case-eu-visa-agreement-20261203-primary",
+          "claim": "Ministři se dohodli na přísnějším přístupu k nepotřebným cestám ruských občanů a přípravě restrikcí pro bývalé bojovníky. Jde o shodu na politickém postupu, nikoli doložené plošné zavedení všech zákazů nebo změřený pokles víz.",
+          "independence_basis": "Primární závěry Rady, veřejně přečtené webovým nástrojem; přímé HTTP blokování evidováno samostatně."
+        }
+      ],
+      "reviewed_at": "2026-12-04T07:27:06+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-german-embassy-kyiv-20261202",
+      "title": "Hlášeno poškození německé ambasády v Kyjevě; úmysl nejasný",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Reuters cituje německého ministra, podle něhož středeční ruské útoky poškodily německé velvyslanectví v Kyjevě; Německo předvolalo ruského velvyslance. Úmyslné zaměření přímo na německou misi není v tomto podkladu prokázáno.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Vedlejší poškození při útoku na okolí zůstává alternativou. Diplomatický objekt leží na Ukrajině, což samo neuzavírá otázku úmyslu vůči spojenci.",
+      "links": [
+        {
+          "evidence_id": "reported-20261202-german-embassy-kyiv-damage",
+          "role": "first_report",
+          "line_id": "case-german-embassy-kyiv-20261202-primary",
+          "claim": "Reuters cituje německého ministra, podle něhož středeční ruské útoky poškodily německé velvyslanectví v Kyjevě; Německo předvolalo ruského velvyslance. Úmyslné zaměření přímo na německou misi není v tomto podkladu prokázáno.",
+          "independence_basis": "Reuters referuje výrok ministra; další média citující stejného ministra nejsou druhou nezávislou linií k úmyslu útoku."
+        }
+      ],
+      "reviewed_at": "2026-12-04T07:27:06+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-05T07:27:06+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-omsk-coercion-20261203",
+      "title": "NGO hlásí údajný vynucený kontrakt v Omsku",
+      "kind": "incident",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "NGO zveřejnila rodinné tvrzení, že v Omsku byl 63letý muž odveden a donucen k vojenskému kontraktu. Samostatné ověření incidentu ani datum nejsou v dostupném příspěvku doloženy.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Jednotlivý případ nátlaku nebo náborového zneužití bez důkazu nové synchronizované federální mobilizační vlny.",
+      "links": [
+        {
+          "evidence_id": "claim-20261203-omsk-coerced-contract",
+          "role": "first_report",
+          "line_id": "case-omsk-coercion-20261203-primary",
+          "claim": "NGO zveřejnila rodinné tvrzení, že v Omsku byl 63letý muž odveden a donucen k vojenskému kontraktu. Samostatné ověření incidentu ani datum nejsou v dostupném příspěvku doloženy.",
+          "independence_basis": "Jedna klientská linie NGO; nelze ji sčítat s měsíční statistikou jako automaticky nezávislý případ."
+        }
+      ],
+      "reviewed_at": "2026-12-04T07:27:06+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-05T07:27:06+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-threod-second-attempt-20261130",
+      "title": "Další pokus proti Threod zmařen, ruská vazba neuzavřena",
+      "kind": "incident",
+      "areas": [
+        "EST"
+      ],
+      "summary": "ERR cituje úřady: v noci na 30. listopadu byl zmařen další pokus proti Threod. Nikdo nebyl zraněn a škoda nevznikla. KAPO a prokuratura dosud neurčily pachatele, motiv ani ruské zadání; vyšetřují ruskou zpravodajskou hypotézu.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Možný pokračující ruský tlak, ale rovněž jiný motiv či nesouvisející pachatel. Atribuci útoku z 14. listopadu nelze převést na tento případ.",
+      "links": [
+        {
+          "evidence_id": "reported-20261130-threod-second-attempt-unattributed",
+          "role": "first_report",
+          "line_id": "case-threod-second-attempt-20261130-primary",
+          "claim": "ERR cituje úřady: v noci na 30. listopadu byl zmařen další pokus proti Threod. Nikdo nebyl zraněn a škoda nevznikla. KAPO a prokuratura dosud neurčily pachatele, motiv ani ruské zadání; vyšetřují ruskou zpravodajskou hypotézu.",
+          "independence_basis": "KAPO a prokuratura v jednom probíhajícím vyšetřování; ERR, Bloomberg a přetisky nejsou nezávislá potvrzení ruského řízení."
+        }
+      ],
+      "reviewed_at": "2026-12-04T07:27:06+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-05T07:27:06+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-gba-drone-supplier-surveillance-2026",
+      "title": "GBA zveřejnila obžalobu ve starším případu sledování dodavatele",
+      "kind": "incident",
+      "areas": [
+        "DEU"
+      ],
+      "summary": "Prokuratura 1. prosince zveřejnila obžalobu podanou 12. listopadu kvůli sledování dodavatele dronů pro ruskou službu. Označuje jednání za přípravu zabití; popsané sledování je z prosince 2025 a března 2026, zatčení bylo oznámeno již v březnu.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Obžaloba je nová procesní fáze, nikoli nový fyzický útok. Popsané fotografování samo nedokládá získané prostředky pro pokročilý fyzický pokus.",
+      "links": [
+        {
+          "evidence_id": "followup-20261201-gba-drone-supplier-indictment",
+          "role": "first_report",
+          "line_id": "case-gba-drone-supplier-surveillance-2026-primary",
+          "claim": "Prokuratura 1. prosince zveřejnila obžalobu podanou 12. listopadu kvůli sledování dodavatele dronů pro ruskou službu. Označuje jednání za přípravu zabití; popsané sledování je z prosince 2025 a března 2026, zatčení bylo oznámeno již v březnu.",
+          "independence_basis": "Vlastní sdělení GBA distribuované Presseportalem. Březnová i prosincová zpráva patří k témuž případu; mediální přetisky nejsou další atribuce."
+        }
+      ],
+      "reviewed_at": "2026-12-04T07:27:06+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-05T07:27:06+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 3. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 4. prosince. Staré anotace a historie evidence zachovány."
 }

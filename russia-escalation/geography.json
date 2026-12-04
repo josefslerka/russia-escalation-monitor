@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-03T08:21:01+01:00",
+  "reviewed_at": "2026-12-04T07:27:06+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4370,6 +4370,79 @@
       ],
       "title": "Běloruské MO hlásí prověrku lidové domobrany",
       "note": "Geografický předmět události; nejde o další nezávislou linii ani samostatnou atribuci."
+    },
+    "evt-20261203-ukrenergo-actual-emergency": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo potvrzuje nouzová omezení 3. prosince",
+      "note": "Zeměpisný předmět události; poloha sama neprokazuje ruskou atribuci. "
+    },
+    "claim-20261203-rus-mod-kaliningrad-blockade": {
+      "areas": [
+        "RUS",
+        "BALTIC_SEA"
+      ],
+      "title": "Ruské MO tvrdí, že Evropa plánuje izolovat Kaliningrad",
+      "note": "Zeměpisný předmět události; poloha sama neprokazuje ruskou atribuci. "
+    },
+    "announced-20261202-estonia-okas-preplanned": {
+      "areas": [
+        "EST"
+      ],
+      "title": "Estonsko označuje Okas za předem plánované cvičení",
+      "note": "Zeměpisný předmět události; poloha sama neprokazuje ruskou atribuci. "
+    },
+    "assessment-20261203-estonia-lawmakers-russian-force-posture": {
+      "areas": [
+        "EST",
+        "RUS"
+      ],
+      "title": "Estonští poslanci rozlišují současné síly a budoucí kapacitu",
+      "note": "Zeměpisný předmět události; poloha sama neprokazuje ruskou atribuci. "
+    },
+    "assessment-20261203-pst-traveller-recruitment-risk": {
+      "areas": [
+        "NOR",
+        "RUS"
+      ],
+      "title": "PST varuje cestující do Ruska před zpravodajským nátlakem",
+      "note": "Zeměpisný předmět události; poloha sama neprokazuje ruskou atribuci. "
+    },
+    "policy-20261203-eu-russian-visa-agreement": {
+      "areas": [
+        "EU"
+      ],
+      "title": "Ministři EU dohodli přísnější vízový přístup",
+      "note": "Zeměpisný předmět události; poloha sama neprokazuje ruskou atribuci. "
+    },
+    "reported-20261202-german-embassy-kyiv-damage": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Hlášeno poškození německé ambasády v Kyjevě; úmysl nejasný",
+      "note": "Zeměpisný předmět události; poloha sama neprokazuje ruskou atribuci. "
+    },
+    "claim-20261203-omsk-coerced-contract": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "NGO hlásí údajný vynucený kontrakt v Omsku",
+      "note": "Zeměpisný předmět události; poloha sama neprokazuje ruskou atribuci. "
+    },
+    "reported-20261130-threod-second-attempt-unattributed": {
+      "areas": [
+        "EST"
+      ],
+      "title": "Další pokus proti Threod zmařen, ruská vazba neuzavřena",
+      "note": "Zeměpisný předmět události; poloha sama neprokazuje ruskou atribuci. "
+    },
+    "followup-20261201-gba-drone-supplier-indictment": {
+      "areas": [
+        "DEU"
+      ],
+      "title": "GBA zveřejnila obžalobu ve starším případu sledování dodavatele",
+      "note": "Zeměpisný předmět události; poloha sama neprokazuje ruskou atribuci. "
     }
   },
   "review_scope": [

@@ -6490,6 +6490,412 @@
       "tier": 2,
       "cadence_days": 7,
       "priority": 2
+    },
+    {
+      "id": "doc-91da620207d1",
+      "name": "zona.media",
+      "url": "https://zona.media/news",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-ab2835c6cc65",
+      "name": "www.auswaertiges-amt.de",
+      "url": "https://www.auswaertiges-amt.de/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-c5dcc1d02a5a",
+      "name": "www.deutschlandfunk.de",
+      "url": "https://www.deutschlandfunk.de/bundesaussenminister-wadephul-bezeichnet-nato-als-geschlossene-allianz-102.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-4c6b7597a31d",
+      "name": "zona.media",
+      "url": "https://zona.media/news/2026/12/03/stenogramma",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-18847df2fee2",
+      "name": "www.auswaertiges-amt.de",
+      "url": "https://www.auswaertiges-amt.de/de/newsroom/2814078-2814078",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-336c30268908",
+      "name": "www.err.ee",
+      "url": "https://www.err.ee/1610212870/threod-systemsit-tabas-jarjekordne-runnakukatse",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-642dbef19517",
+      "name": "www.presseportal.de",
+      "url": "https://www.presseportal.de/blaulicht/pm/14981/6401616",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-bdb6ab4af9c8",
+      "name": "www.presseportal.de",
+      "url": "https://www.presseportal.de/blaulicht/pm/14981/6242630",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-2f9beeccdc6e",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5710",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-9fa42beace4d",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5709",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-4af4017346d5",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5711",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-c97e9d9e9f9b",
+      "name": "t.me",
+      "url": "https://t.me/mod_russia/69562",
+      "areas": [
+        "RUS",
+        "BALTIC_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-91b0b277cea8",
+      "name": "meduza.io",
+      "url": "https://meduza.io/en/feature/2026/12/03/meduza-traces-a-fake-macron-burnham-transcript-about-blockading-kaliningrad-to-kremlin-linked-consultants-a-source-says-it-was-meant-to-sideline-europe-in-ukraine-peace-talks",
+      "areas": [
+        "RUS",
+        "BALTIC_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-b7c14ba26462",
+      "name": "mil.ee",
+      "url": "https://mil.ee/en/news/the-government-of-the-republic-of-estonia-has-given-permission-to-call-up-245-reservists-for-defence-readiness-exercise-okas-26-1/",
+      "areas": [
+        "EST"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-3d3415213335",
+      "name": "www.rferl.org",
+      "url": "https://www.rferl.org/a/russia-covert-war-estonia-nato-europe/33913067.html",
+      "areas": [
+        "EST",
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-5cb82061a40f",
+      "name": "www.pst.no",
+      "url": "https://www.pst.no/personer-pa-reise-i-russland-kan-bli-utsatt-for-russisk-etterretning/",
+      "areas": [
+        "NOR",
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-460483e05f95",
+      "name": "www.consilium.europa.eu",
+      "url": "https://www.consilium.europa.eu/en/meetings/jha/2026/12/03/",
+      "areas": [
+        "EU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-8b5566f73a49",
+      "name": "www.streetinsider.com",
+      "url": "https://www.streetinsider.com/Reuters/OSCE%2Bmeets%2Bin%2BSwitzerland%2Bwith%2Bfuture%2Bclouded%2Bby%2BUkraine%2Bwar%2Bdeadlock/27430097.html",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-c84dd033ed3a",
+      "name": "t.me",
+      "url": "https://t.me/iditelesom_help/8393",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-8e6e34152e1b",
+      "name": "www.mil.lv",
+      "url": "https://www.mil.lv/en/node/7429",
+      "areas": [
+        "BALTICS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-dc0e1b78ca6f",
+      "name": "mocr.mo.gov.cz",
+      "url": "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/cesko-a-polsko-posiluji-spolupraci-v-bezpecnosti--energetice-i-dopravnim-propojeni-267053/",
+      "areas": [
+        "CZE",
+        "POL",
+        "GBR",
+        "NOR",
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-bd1229894998",
+      "name": "mocr.mo.gov.cz",
+      "url": "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/vyrazeni-tanku-t-72m4cz-z-vyzbroje-armady-nikdo-nebrzdi-267052/",
+      "areas": [
+        "CZE",
+        "POL",
+        "GBR",
+        "NOR",
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-134282dea8d7",
+      "name": "www.gov.uk",
+      "url": "https://www.gov.uk/government/publications/lunna-house-first-anniversary-joint-ministerial-statement/lunna-house-first-anniversary-joint-ministerial-statement",
+      "areas": [
+        "CZE",
+        "POL",
+        "GBR",
+        "NOR",
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-543b4f3ce08b",
+      "name": "t.me",
+      "url": "https://t.me/modmilby/59947?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-7245598afcef",
+      "name": "t.me",
+      "url": "https://t.me/modmilby/59971?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-32e09b67b11f",
+      "name": "t.me",
+      "url": "https://t.me/modmilby/60016?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",
