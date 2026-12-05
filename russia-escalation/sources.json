@@ -6896,6 +6896,702 @@
       "tier": 1,
       "cadence_days": 7,
       "priority": 2
+    },
+    {
+      "id": "doc-423a244ea939",
+      "name": "www.abw.gov.pl",
+      "url": "https://www.abw.gov.pl/pl/aktualnosci",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-47f22eebb2df",
+      "name": "www.abw.gov.pl",
+      "url": "https://www.abw.gov.pl/pl/aktualnosci/2859,ABW-udaremnila-atak-Zatrzymano-14-latka.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-2fb84b5e35b7",
+      "name": "www.mil.lv",
+      "url": "https://www.mil.lv/en/news",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-d96a4e518691",
+      "name": "www.mod.gov.lv",
+      "url": "https://www.mod.gov.lv/en/news/latvia-and-canada-sign-agreement-infrastructure-development-military-needs",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-f855d40741b1",
+      "name": "www.nato.int",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-096fce357487",
+      "name": "www.nato.int",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/01/nato-secretary-general-previews-meeting-of-allied-foreign-ministers",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-a6e6ae77040c",
+      "name": "www.nato.int",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/03/nato-allies-and-partners-strengthen-cooperation-on-resilience-and-civil-preparedness",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-33ae6edef2e6",
+      "name": "www.gov.uk",
+      "url": "https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-7c0b723268d0",
+      "name": "www.gov.uk",
+      "url": "https://www.gov.uk/government/news/ministerial-conference-on-combatting-the-shadow-fleet-and-the-circumvention-of-sanctions",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-c2ef21713644",
+      "name": "kremlin.ru",
+      "url": "http://kremlin.ru/acts/bank",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-beb137db83a7",
+      "name": "www.interfax.ru",
+      "url": "https://www.interfax.ru/russia/1133356",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-05499f6abe57",
+      "name": "www.isinucleare.it",
+      "url": "https://www.isinucleare.it/sites/default/files/contenuto_redazione/Comunicato%20stampa%20ISIN%20SAROV.pdf",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-cfbba91a4d15",
+      "name": "apnews.com",
+      "url": "https://apnews.com/article/d0cea32447d316c4ee474f552e3dbb7b",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-a40e7a6e9a57",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5712",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-8bd53a6b7345",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5713",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-543053562e09",
+      "name": "t.me",
+      "url": "https://t.me/Ukrenergo/5714",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "tier": 1,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-893846cffa08",
+      "name": "www.diplomatie.gouv.fr",
+      "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/convocation-charge-d-affaires",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-248d167b6dec",
+      "name": "apnews.com",
+      "url": "https://apnews.com/article/c606fcae1792b753814ccee4c27555ee",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-943f6dded63d",
+      "name": "apnews.com",
+      "url": "https://apnews.com/article/1ac499830e322741ba81105fbfa8ab52",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-e590581f24e2",
+      "name": "t.me",
+      "url": "https://t.me/modmilby/59971",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-1245f4bf7e29",
+      "name": "t.me",
+      "url": "https://t.me/modmilby/60016",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-2034e16e4a8e",
+      "name": "t.me",
+      "url": "https://t.me/s/modmilby?before=59948",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-93f3428fa9d5",
+      "name": "t.me",
+      "url": "https://t.me/s/modmilby?before=59972",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-7dd719a23277",
+      "name": "t.me",
+      "url": "https://t.me/s/modmilby?before=60017",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-0be33224285e",
+      "name": "cvvm.soc.cas.cz",
+      "url": "https://cvvm.soc.cas.cz/images/articles/files/6273/ob261201.pdf",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-1f4879694ffd",
+      "name": "cvvm.soc.cas.cz",
+      "url": "https://cvvm.soc.cas.cz/cz/tiskove-zpravy/ostatni/negativni-jevy-bezpecnost/6273-verejnost-o-bezpecnostnich-rizicich-pro-ceskou-republiku-rijen-2026",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-ddd8360d322d",
+      "name": "www.investing.com",
+      "url": "https://www.investing.com/news/world-news/analysisrussia-expands-military-sites-near-finland-as-tensions-with-europe-mount-5066397",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-be58e5276580",
+      "name": "www.onvista.de",
+      "url": "https://www.onvista.de/news/2026/12-03-pistorius-kein-bundestagsmandat-fuer-kontrolle-russischer-schattenflotte-noetig-0-20-26585870",
+      "areas": [
+        "DEU",
+        "BALTIC_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-5319048a2264",
+      "name": "www.onvista.de",
+      "url": "https://www.onvista.de/news/2026/12-04-dobrindt-deutschland-geht-bereits-gegen-russische-schattenflotte-vor-0-20-26587024",
+      "areas": [
+        "DEU",
+        "BALTIC_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-ae959a639cb2",
+      "name": "news.err.ee",
+      "url": "https://news.err.ee/1610206390/defense-minister-in-parliament-ukraine-not-using-estonian-airspace-to-attack-russia",
+      "areas": [
+        "EST"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-69c3d152ef88",
+      "name": "defmin.fi",
+      "url": "https://defmin.fi/-/venalaisen-helikopterin-epaillaan-loukanneen-suomen-ilmatilaa",
+      "areas": [
+        "FIN"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-368b4fdcab98",
+      "name": "x.com",
+      "url": "https://x.com/DowOperSZ/status/2124999855361691673",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-9dd07dc0b69e",
+      "name": "t.me",
+      "url": "https://t.me/iditelesom_help/8333",
+      "areas": [
+        "RUS",
+        "BLR"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-8a2f1ce4aa6d",
+      "name": "t.me",
+      "url": "https://t.me/mod_russia/69281",
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-33df4b6659d0",
+      "name": "news.err.ee",
+      "url": "https://news.err.ee/1610212750/over-30-ukrainian-drones-breached-estonia-s-airspace-in-2026",
+      "areas": [
+        "EST"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-71cf039267c6",
+      "name": "news.err.ee",
+      "url": "https://news.err.ee/1610215897/edf-colonel-no-increase-in-military-threat-other-side-of-the-russian-border",
+      "areas": [
+        "EST",
+        "RUS"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-7eb761796702",
+      "name": "www.pagegiai.lt",
+      "url": "https://www.pagegiai.lt/2026/10/14/pagegiu-savivaldybes-teritorijoje-vyks-lietuvos-kariuomenes-ir-nato-sajungininku-pratybos-budri-peleda/",
+      "areas": [
+        "LTU"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-970a9fd5e483",
+      "name": "www.mod.gov.lv",
+      "url": "https://www.mod.gov.lv/lv/zinas/latvijas-austrumu-dala-notiks-nato-daudznacionalas-brigades-latvija-rikotas-militaras-macibas",
+      "areas": [
+        "LVA"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-40f9ff20b98e",
+      "name": "t.me",
+      "url": "https://t.me/DIUkraine/9630",
+      "areas": [
+        "EU",
+        "NATO"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-46b58f5d98c8",
+      "name": "www.mod.gov.lv",
+      "url": "https://www.mod.gov.lv/lv/zinas/aizsardzibas-ministrs-pateicas-turcijas-gaisa-spekiem-par-ieguldijumu-latvijas-gaisa-telpas",
+      "areas": [
+        "LVA"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-cf4ab16e6731",
+      "name": "www.elfinanciero.com.mx",
+      "url": "https://www.elfinanciero.com.mx/mundo/2026/10/21/mano-negra-de-putin-italia-sospecha-que-rusia-tuvo-relacion-con-protestas-y-disturbios/",
+      "areas": [
+        "ITA"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-2ad60620504d",
+      "name": "tvrinfo.ro",
+      "url": "https://tvrinfo.ro/resturile-unei-drone-au-fost-gasite-pe-un-camp-din-judetul-buzau/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-337748889819",
+      "name": "gazeta.policja.pl",
+      "url": "https://gazeta.policja.pl/997/aktualne-wydanie/284457,Bohaterstwo-wpisane-w-sluzbe.html",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-6e71702ce581",
+      "name": "cbsp.policja.pl",
+      "url": "https://cbsp.policja.pl/cbs/aktualnosci/283794%2CAkt-oskarzenia-w-sprawie-dywersji-na-torach-kolejowych-Wazna-rola-funkcjonariusz.html",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "doc-3b8110ee8cfa",
+      "name": "www.gov.pl",
+      "url": "https://www.gov.pl/web/prokuratura-krajowa/akty-dywersji",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "tier": 2,
+      "cadence_days": 7,
+      "priority": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

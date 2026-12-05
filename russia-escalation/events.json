@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-04T07:27:06+01:00",
+  "reviewed_at": "2026-12-05T08:04:13+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -6290,7 +6290,7 @@
         "RUS",
         "BALTIC_SEA"
       ],
-      "summary": "Ruské MO veřejně obvinilo evropské země z plánu izolovat Kaliningrad počátkem roku 2027 a pohrozilo použitím dostupných sil. Potvrzeno je vydání výroku; předložený příspěvek nedokládá tvrzený evropský plán ani nové ruské rozmístění.",
+      "summary": "Ruské MO veřejně obvinilo evropské země z plánu izolovat Kaliningrad počátkem roku 2027 a pohrozilo použitím dostupných sil. Potvrzeno je vydání výroku; předložený příspěvek nedokládá tvrzený evropský plán ani nové ruské rozmístění. Britská a francouzská vláda společně popírají existenci údajného hovoru použitého Ruskem k obvinění z plánů blokády. Francie potvrzuje předvolání ruského chargé d’affaires 4. prosince. Potvrzeny jsou odpověď a diplomatický krok, nikoli nezávislý technický posudek nahrávky.",
       "russian_involvement": "russian_caused",
       "attribution_basis": "Nátlak a snaha oslabit evropskou pozici v jednáních mohou vysvětlovat sdělení bez rozhodnutí zahájit vojenskou akci.",
       "links": [
@@ -6300,9 +6300,16 @@
           "line_id": "case-rus-kaliningrad-allegation-20261203-primary",
           "claim": "Ruské MO veřejně obvinilo evropské země z plánu izolovat Kaliningrad počátkem roku 2027 a pohrozilo použitím dostupných sil. Potvrzeno je vydání výroku; předložený příspěvek nedokládá tvrzený evropský plán ani nové ruské rozmístění.",
           "independence_basis": "Primární ministerský výrok; údajný přepis hovoru šířený anonymním účtem, Z-kanály a státními médii není řadou nezávislých potvrzení. Mediazona mapuje přebírání; Meduza přidává anonymní tvrzení o původci, které není veřejně prokázanou atribucí."
+        },
+        {
+          "evidence_id": "statement-20261204-france-uk-deny-alleged-call",
+          "role": "followup",
+          "line_id": "case-rus-kaliningrad-allegation-20261203-primary",
+          "claim": "Britská a francouzská vláda společně popírají existenci údajného hovoru použitého Ruskem k obvinění z plánů blokády. Francie potvrzuje předvolání ruského chargé d’affaires 4. prosince. Potvrzeny jsou odpověď a diplomatický krok, nikoli nezávislý technický posudek nahrávky.",
+          "independence_basis": "Společné vládní sdělení a navazující francouzský postup tvoří koordinovanou zdrojovou rodinu k odpovědi. Nejde o dvě nezávislá technická ověření neexistence hovoru."
         }
       ],
-      "reviewed_at": "2026-12-04T07:27:06+01:00",
+      "reviewed_at": "2026-12-05T07:12:37+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-05T07:27:06+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -6500,7 +6507,193 @@
       "case_status": "open",
       "next_check_by": "2026-12-05T07:27:06+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-energy-emergency-20261204",
+      "title": "Ukrenergo potvrzuje skutečná nouzová omezení 4. prosince",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo potvrzuje 4. prosince skutečná nouzová omezení v Dnipru, Dnipropetrovské a Charkovské oblasti po poškození soustavy. Pozdější sdělení téhož dne výslovně připisuje nouzová omezení v Charkovské a Poltavské oblasti nepřátelským útokům. Večerní rozpis na 5. prosince je pouze plán.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Nový operační den pokračujících škod a útoků, nikoli nutně kvalitativní změna kampaně.",
+      "links": [
+        {
+          "evidence_id": "evt-20261204-ukrenergo-actual-emergency",
+          "role": "first_report",
+          "line_id": "case-ukraine-energy-emergency-20261204-primary",
+          "claim": "Ukrenergo potvrzuje 4. prosince skutečná nouzová omezení v Dnipru, Dnipropetrovské a Charkovské oblasti po poškození soustavy. Pozdější sdělení téhož dne výslovně připisuje nouzová omezení v Charkovské a Poltavské oblasti nepřátelským útokům. Večerní rozpis na 5. prosince je pouze plán.",
+          "independence_basis": "Jedna provozní zdrojová linie Ukrenerga; příspěvky 5712 a 5713 jsou spojeny podle operačního dne, nikoli počítány jako nezávislá potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-05T07:12:37+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-shadow-fleet-conference-20261204",
+      "title": "Ministři dohodli posílení koordinace proti stínové flotile",
+      "kind": "policy",
+      "areas": [
+        "EU",
+        "GBR",
+        "RUS"
+      ],
+      "summary": "Účastníci pařížské konference se dohodli posílit sankční politiku, koordinaci kontrol a výměnu informací o stínové flotile. Deklarují podporu Ukrajině. Jde o politický závazek a plán dalších opatření; dokument nedokládá provedení nové blokády nebo nových kontrol konkrétních lodí.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Pokračování vymáhání sankcí v právním rámci, nikoli důkaz rozhodnutí zahájit vojenskou blokádu. Příslib nelze zaměnit za realizovaný výsledek nebo změřené omezení ruských příjmů.",
+      "links": [
+        {
+          "evidence_id": "policy-20261204-shadow-fleet-coordination",
+          "role": "first_report",
+          "line_id": "case-shadow-fleet-conference-20261204-primary",
+          "claim": "Účastníci pařížské konference se dohodli posílit sankční politiku, koordinaci kontrol a výměnu informací o stínové flotile. Deklarují podporu Ukrajině. Jde o politický závazek a plán dalších opatření; dokument nedokládá provedení nové blokády nebo nových kontrol konkrétních lodí.",
+          "independence_basis": "Jedno společné ministerské sdělení; počet signatářů není počet nezávislých pozorování účinku."
+        }
+      ],
+      "reviewed_at": "2026-12-05T07:12:37+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-sarov-accident-20261203",
+      "title": "Úřady hlásí nehodu v nejaderném provozu v Sarově",
+      "kind": "incident",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "Ruské úřady oznámily pět úmrtí při požáru po incidentu v nejaderném průmyslovém provozu výzkumného centra v Sarově. MČS uvádí normální radiační pozadí. Dostupná zpráva nedokládá výbuch jaderné zbraně; příčina nehody se vyšetřuje. ISIN 4. prosince uvádí, že jeho stanice nezjistily radiologické anomálie, anomálie nevidí ani v IRMIS a EURDEP a nedostal havarijní oznámení z evropských či IAEA kanálů. Pozorování se týká dostupných měření a časového řezu, nikoli všech možných typů jaderné aktivity.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Průmyslová nehoda s konvenční výbušninou v komplexu, který zároveň pracuje na jaderných zbraních. Název zařízení není mechanismem výbuchu.",
+      "links": [
+        {
+          "evidence_id": "reported-20261203-sarov-conventional-accident",
+          "role": "first_report",
+          "line_id": "case-sarov-accident-20261203-primary",
+          "claim": "Ruské úřady oznámily pět úmrtí při požáru po incidentu v nejaderném průmyslovém provozu výzkumného centra v Sarově. MČS uvádí normální radiační pozadí. Dostupná zpráva nedokládá výbuch jaderné zbraně; příčina nehody se vyšetřuje.",
+          "independence_basis": "Interfax, AP a Reuters zde reprodukují úřady a provozovatele; nejsou třemi nezávislými měřeními. Oddělená zpráva ISIN poskytuje vlastní omezený radiologický protidůkaz."
+        },
+        {
+          "evidence_id": "obs-20261204-isin-no-radiological-anomaly",
+          "role": "followup",
+          "line_id": "isin-radiological-monitoring-20261204",
+          "claim": "ISIN 4. prosince uvádí, že jeho stanice nezjistily radiologické anomálie, anomálie nevidí ani v IRMIS a EURDEP a nedostal havarijní oznámení z evropských či IAEA kanálů. Pozorování se týká dostupných měření a časového řezu, nikoli všech možných typů jaderné aktivity.",
+          "independence_basis": "Samostatná technická instituce a její monitoring; pasáž o pěti obětech přebírá ruské zdroje, není nezávislou linií k obětem."
+        }
+      ],
+      "reviewed_at": "2026-12-05T07:12:37+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-06T07:12:37+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-cvvm-pns-2610-2",
+      "title": "CVVM: říjnové a listopadové postoje, zveřejněné 1. prosince",
+      "kind": "assessment",
+      "areas": [
+        "CZE"
+      ],
+      "summary": "Rusko uvedlo jako první bezpečnostní hrozbu 42 % respondentů. Metadata a odlišnost otázky jsou u samostatného metrického pozorování.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Vnímání ohrožení není změna politiky, panika ani důkaz účinnosti ruského nátlaku.",
+      "links": [
+        {
+          "evidence_id": "poll-20261201-cvvm-russia-threat-october",
+          "role": "first_report",
+          "line_id": "cvvm-pns-2610-2",
+          "claim": "Rusko uvedlo jako první bezpečnostní hrozbu 42 % respondentů. Metadata a odlišnost otázky jsou u samostatného metrického pozorování.",
+          "independence_basis": "Jedno panelové šetření; tisková zpráva a PDF nejsou dvě nezávislé linie."
+        }
+      ],
+      "reviewed_at": "2026-12-05T07:23:57+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-russia-northwest-construction-20261204",
+      "title": "Reuters podle komerčních snímků a analytiků popisuje rozšíření pěti vojenských areálů na severozápadě Ruska",
+      "kind": "assessment",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "Reuters podle komerčních snímků a analytiků popisuje rozšíření pěti vojenských areálů na severozápadě Ruska.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Reorganizace a budoucí kapacita; Kastehelmi uvádí, že další očekávané jednotky zatím bojují na Ukrajině. Nejde o doloženou současnou koncentraci k útoku.",
+      "links": [
+        {
+          "evidence_id": "reported-20261204-russia-northwest-construction",
+          "role": "first_report",
+          "line_id": "reuters-satellite-northwest-20261204",
+          "claim": "Reuters podle komerčních snímků a analytiků popisuje rozšíření pěti vojenských areálů na severozápadě Ruska.",
+          "independence_basis": "Jedna analýza Reuters, přístupná přes syndikaci; další přetisky nejsou nová potvrzení. Vlastní interpretace surových snímků neprovedena."
+        }
+      ],
+      "reviewed_at": "2026-12-05T07:25:25+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-06T07:25:25+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-german-shadow-fleet-policy-20261203",
+      "title": "Reuters popisuje spor německých resortů o kontroly stínové flotily a z vládních kruhů uvádí eskalační obavy",
+      "kind": "policy",
+      "areas": [
+        "DEU",
+        "BALTIC_SEA"
+      ],
+      "summary": "Reuters popisuje spor německých resortů o kontroly stínové flotily a z vládních kruhů uvádí eskalační obavy. Dobrindt podle Reuters uvádí asi 150 opatření od roku 2025, včetně zákazů průjezdu; odmítá výklad úplné nečinnosti.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Roli mají také pravomoci a právní mandát. Přípravy kontrol ani spor samy neprokazují omezení vojenské pomoci Ukrajině.",
+      "links": [
+        {
+          "evidence_id": "reported-20261203-germany-shadow-fleet-restraint",
+          "role": "first_report",
+          "line_id": "reuters-german-ministry-dispute-20261203",
+          "claim": "Reuters popisuje spor německých resortů o kontroly stínové flotily a z vládních kruhů uvádí eskalační obavy.",
+          "independence_basis": "Reuters cituje ministry a anonymní vládní zdroje, jejich počet neuvádí. Veřejné protokoly interního rozhodnutí nejsou doloženy; Spiegel/ntv linie není vydávána za samostatné potvrzení téhož interního mechanismu."
+        },
+        {
+          "evidence_id": "reported-20261204-dobrindt-enforcement-claim",
+          "role": "followup",
+          "line_id": "dobrindt-public-response-20261204",
+          "claim": "Dobrindt podle Reuters uvádí asi 150 opatření od roku 2025, včetně zákazů průjezdu; odmítá výklad úplné nečinnosti.",
+          "independence_basis": "Samostatné veřejné vyjádření ministra v témže politickém případu; potvrzuje, co ministr tvrdí, nikoli nezávisle všechna opatření."
+        }
+      ],
+      "reviewed_at": "2026-12-05T07:25:25+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-06T07:25:25+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-edf-border-threat-assessment-20261204",
+      "title": "EDF: ohrožení u estonské hranice podle Kalmuse nevzrostlo",
+      "kind": "assessment",
+      "areas": [
+        "EST",
+        "RUS"
+      ],
+      "summary": "Zástupce velitele estonské divize Aron Kalmus řekl ERR 4. prosince, že vojenské ohrožení za estonskou hranicí nevzrostlo. Izolované těžební, lesní a silniční práce nepokládá za souvislou přípravu vojenské operace. Výrok se týká pozorované situace u Estonska, nikoli všech ruských kapacit nebo nulového budoucího rizika.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Stavební a lesnické práce mohou mít civilní hospodářské důvody; současně lze dlouhodobě rozšiřovat vojenskou kapacitu bez aktuálního rozhodnutí zaútočit. Veřejné uklidnění může mít i komunikační účel.",
+      "links": [
+        {
+          "evidence_id": "assessment-20261204-edf-no-increased-border-threat",
+          "role": "first_report",
+          "line_id": "edf-kalmus-err-interview-20261204",
+          "claim": "Zástupce velitele estonské divize Aron Kalmus řekl ERR 4. prosince, že vojenské ohrožení za estonskou hranicí nevzrostlo. Izolované těžební, lesní a silniční práce nepokládá za souvislou přípravu vojenské operace. Výrok se týká pozorované situace u Estonska, nikoli všech ruských kapacit nebo nulového budoucího rizika.",
+          "independence_basis": "Přímé výroky Kalmuse pro ERR tvoří jednu linii. Připojený komentář ICDS ani další přetisky nejsou zde počítány jako nezávislá potvrzení. Jde o jiný předmět a geografický rozsah než všech pět areálů z Reuters."
+        }
+      ],
+      "reviewed_at": "2026-12-05T08:04:13+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 4. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "5. prosince doplněno konkrétní místní oficiální hodnocení; stará evidence a anotace zachovány."
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-04T07:27:06+01:00",
+  "reviewed_at": "2026-12-05T08:04:13+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4443,6 +4443,83 @@
       ],
       "title": "GBA zveřejnila obžalobu ve starším případu sledování dodavatele",
       "note": "Zeměpisný předmět události; poloha sama neprokazuje ruskou atribuci. "
+    },
+    "evt-20261204-ukrenergo-actual-emergency": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo potvrzuje skutečná nouzová omezení 4. prosince",
+      "note": "Zeměpisný předmět; mapové zařazení neurčuje původce ani úmysl."
+    },
+    "statement-20261204-france-uk-deny-alleged-call": {
+      "areas": [
+        "FRA",
+        "GBR",
+        "RUS"
+      ],
+      "title": "Francie a Británie popírají údajný hovor; diplomatické předvolání",
+      "note": "Zeměpisný předmět; mapové zařazení neurčuje původce ani úmysl."
+    },
+    "policy-20261204-shadow-fleet-coordination": {
+      "areas": [
+        "EU",
+        "GBR",
+        "RUS"
+      ],
+      "title": "Ministři dohodli posílení koordinace proti stínové flotile",
+      "note": "Zeměpisný předmět; mapové zařazení neurčuje původce ani úmysl."
+    },
+    "reported-20261203-sarov-conventional-accident": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Úřady hlásí nehodu v nejaderném provozu v Sarově",
+      "note": "Zeměpisný předmět; mapové zařazení neurčuje původce ani úmysl."
+    },
+    "obs-20261204-isin-no-radiological-anomaly": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "ISIN po Sarovu nehlásí radiologické anomálie",
+      "note": "Zeměpisný předmět; mapové zařazení neurčuje původce ani úmysl."
+    },
+    "poll-20261201-cvvm-russia-threat-october": {
+      "areas": [
+        "CZE"
+      ],
+      "title": "CVVM: říjnové a listopadové postoje, zveřejněné 1. prosince",
+      "note": "Předmětem je česká veřejnost; datum grafu zachovává celý sběr."
+    },
+    "reported-20261204-russia-northwest-construction": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Reuters podle komerčních snímků a analytiků popisuje rozšíření pěti vojenských areálů na severozápadě Ruska",
+      "note": "Geografický předmět na úrovni země/regionu; bez konkrétních vojenských míst."
+    },
+    "reported-20261203-germany-shadow-fleet-restraint": {
+      "areas": [
+        "DEU",
+        "BALTIC_SEA"
+      ],
+      "title": "Reuters popisuje spor německých resortů o kontroly stínové flotily a z vládních kruhů uvádí eskalační obavy",
+      "note": "Geografický předmět na úrovni země/regionu; bez konkrétních vojenských míst."
+    },
+    "reported-20261204-dobrindt-enforcement-claim": {
+      "areas": [
+        "DEU",
+        "BALTIC_SEA"
+      ],
+      "title": "Dobrindt podle Reuters uvádí asi 150 opatření od roku 2025, včetně zákazů průjezdu; odmítá výklad úplné nečinnosti",
+      "note": "Geografický předmět na úrovni země/regionu; bez konkrétních vojenských míst."
+    },
+    "assessment-20261204-edf-no-increased-border-threat": {
+      "areas": [
+        "EST",
+        "RUS"
+      ],
+      "title": "EDF: ohrožení u estonské hranice podle Kalmuse nevzrostlo",
+      "note": "Místní hodnocení bezpečnosti estonsko-ruského pohraničí; nikoli popření veškeré ruské výstavby nebo záruka budoucí bezpečnosti."
     }
   },
   "review_scope": [

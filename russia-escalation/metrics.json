@@ -115,6 +115,18 @@
       ],
       "method_version": "nato-purl-fms-reported-cumulative-v1",
       "fresh_days": 7
+    },
+    {
+      "id": "cze-russia-threat-first-mention-cvvm",
+      "label": "Rusko jako spontánně první uvedená bezpečnostní hrozba",
+      "kind": "poll",
+      "unit": "percent",
+      "definition": "První odpověď na otevřenou otázku CVVM o státu či státech ohrožujících ČR; není mírou ochoty nést náklady ani podporou Ukrajiny.",
+      "source_ids": [
+        "cze-cvvm"
+      ],
+      "method_version": "cvvm-threat-state-first-2026-v1",
+      "fresh_days": 45
     }
   ],
   "wdpi": {
