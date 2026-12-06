@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-05T08:04:13+01:00",
+  "reviewed_at": "2026-12-06T08:59:18+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -6693,7 +6693,180 @@
       "case_status": "closed",
       "next_check_by": null,
       "next_action": null
+    },
+    {
+      "id": "case-ukraine-grid-emergency-20261205",
+      "title": "Ukrenergo potvrzuje skutečná nouzová omezení 5. prosince",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo 5. prosince v 11:29:47 UTC potvrdilo skutečně zavedená nouzová omezení v Charkovské oblasti po útoku na energetickou infrastrukturu. Běžné rozpisy v oblasti přestaly platit. Večerní plán na 6. prosince je jiný typ sdělení.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Omezení odpovídá pokračující energetické kampani; jednotlivý provozní den sám nezakládá novou kvalitativní eskalaci mimo Ukrajinu.",
+      "links": [
+        {
+          "evidence_id": "evt-20261205-ukrenergo-actual-emergency",
+          "role": "first_report",
+          "line_id": "case-ukraine-grid-emergency-20261205-primary",
+          "claim": "Ukrenergo 5. prosince v 11:29:47 UTC potvrdilo skutečně zavedená nouzová omezení v Charkovské oblasti po útoku na energetickou infrastrukturu. Běžné rozpisy v oblasti přestaly platit. Večerní plán na 6. prosince je jiný typ sdělení.",
+          "independence_basis": "Jedna zdrojová linie; přetisky ani další jazykové nebo technické podoby téhož sdělení nepřidávají nezávislé potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-06T07:08:29+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ukraine-air-strike-20261206",
+      "title": "Ukrajinské letectvo předběžně hlásí další noční útok",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrajinské letectvo v předběžném ranním hlášení uvádí 127 útočných a klamných dronů, z toho 54 proudových, a 117 zneškodněných cílů. Zásahy hlásí na šesti místech; v době hlášení útok pokračoval. Jde o tvrzení válčící strany bez nezávislého ověření všech počtů.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Další noc v pokračující kampani; změna směsi prostředků sama neprokazuje nový strategický záměr vůči NATO.",
+      "links": [
+        {
+          "evidence_id": "reported-20261206-ukraine-airforce-overnight-strike",
+          "role": "first_report",
+          "line_id": "case-ukraine-air-strike-20261206-primary",
+          "claim": "Ukrajinské letectvo v předběžném ranním hlášení uvádí 127 útočných a klamných dronů, z toho 54 proudových, a 117 zneškodněných cílů. Zásahy hlásí na šesti místech; v době hlášení útok pokračoval. Jde o tvrzení válčící strany bez nezávislého ověření všech počtů.",
+          "independence_basis": "Jedna zdrojová linie; přetisky ani další jazykové nebo technické podoby téhož sdělení nepřidávají nezávislé potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-06T07:08:29+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-sis-doha-assessment-20261205",
+      "title": "SIS varuje před ruským tlakem a odmítá nevyhnutelnost války",
+      "kind": "assessment",
+      "areas": [
+        "EU",
+        "NATO",
+        "UKR"
+      ],
+      "summary": "Šéfka SIS popisuje pokračující sabotážní a informační tlak v Evropě. Současně odmítá nevyhnutelnost velkého konfliktu a říká, že Británie nechce Rusku způsobit strategickou porážku ani se nechat odradit od podpory Ukrajiny. Potvrzen je její veřejný výrok; neveřejné zpravodajské podklady a úplné ztráty nelze nezávisle ověřit.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Veřejný projev slouží odstrašení i uklidnění. Není novou případovou atribucí, operačním rozkazem ani důkazem změny dodávek pomoci.",
+      "links": [
+        {
+          "evidence_id": "assessment-20261205-sis-russia-pressure-and-deterrence",
+          "role": "first_report",
+          "line_id": "case-sis-doha-assessment-20261205-primary",
+          "claim": "Šéfka SIS popisuje pokračující sabotážní a informační tlak v Evropě. Současně odmítá nevyhnutelnost velkého konfliktu a říká, že Británie nechce Rusku způsobit strategickou porážku ani se nechat odradit od podpory Ukrajiny. Potvrzen je její veřejný výrok; neveřejné zpravodajské podklady a úplné ztráty nelze nezávisle ověřit.",
+          "independence_basis": "Jedna zdrojová linie; přetisky ani další jazykové nebo technické podoby téhož sdělení nepřidávají nezávislé potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-06T07:08:29+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-russian-contract-bonus-draft-20261204",
+      "title": "Podle Kommersantu byl návrh kontraktního bonusu stažen",
+      "kind": "policy",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "Kommersant uvádí návrh zvýšit federální vstupní platbu kontraktním vojákům ze 400 na 600 tisíc rublů od ledna 2027 a jeho následné stažení 4. prosince. Přímý portál návrhu dnes nebyl dostupný. Není to přijatý dekret ani nucená mobilizace.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Může jít o rozpočtové či administrativní vyjednávání, nikoli důkaz rozhodnutí přejít k masové nucené mobilizaci.",
+      "links": [
+        {
+          "evidence_id": "reported-20261204-contract-bonus-draft-withdrawn",
+          "role": "first_report",
+          "line_id": "case-russian-contract-bonus-draft-20261204-primary",
+          "claim": "Kommersant uvádí návrh zvýšit federální vstupní platbu kontraktním vojákům ze 400 na 600 tisíc rublů od ledna 2027 a jeho následné stažení 4. prosince. Přímý portál návrhu dnes nebyl dostupný. Není to přijatý dekret ani nucená mobilizace.",
+          "independence_basis": "Kommersant a Meduza odkazují na jediný projekt 173564; nejsou zde počítány jako dvě nezávislé události. Originální návrh při dnešní kontrole nedostupný."
+        }
+      ],
+      "reviewed_at": "2026-12-06T07:08:29+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-russian-expat-registration-20261203",
+      "title": "Organizace hlásí starší jednotlivé případy opětovné registrace",
+      "kind": "policy",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "Právní organizace popisuje dva případy opětovné vojenské registrace po návštěvě Ruska: dospělého v listopadu a mladistvého registrovaného 23. září s říjnovým předvoláním. Sama uvádí, že zatím nemá masová hlášení. Automatické předávání údajů je její hypotéza, nikoli potvrzená celostátní praxe.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Registrace a kontrola údajů se mohou týkat běžné evidence či testování systémů; nedokládají rozsáhlé nucené odvedení ani veřejný příkaz pro nejméně 100 000 osob.",
+      "links": [
+        {
+          "evidence_id": "claim-20261203-expat-reregistration",
+          "role": "first_report",
+          "line_id": "case-russian-expat-registration-20261203-primary",
+          "claim": "Právní organizace popisuje dva případy opětovné vojenské registrace po návštěvě Ruska: dospělého v listopadu a mladistvého registrovaného 23. září s říjnovým předvoláním. Sama uvádí, že zatím nemá masová hlášení. Automatické předávání údajů je její hypotéza, nikoli potvrzená celostátní praxe.",
+          "independence_basis": "Dohledaný originál je z 3. prosince, nikoli z data přetisku Meduzy 5. prosince. Meduza nepřidává nezávislou linii; původní případ mladistvého je ze září/října, nikoli nová prosincová mobilizace."
+        }
+      ],
+      "reviewed_at": "2026-12-06T07:08:29+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-07T07:08:29+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-peace-security-consultation-20261204",
+      "title": "E5, EU, NATO a Ukrajina zveřejňují připravenost k jednáním",
+      "kind": "policy",
+      "areas": [
+        "EU",
+        "NATO",
+        "UKR"
+      ],
+      "summary": "Společné prohlášení po konzultaci s americkými zástupci potvrzuje připravenost E5, EU, NATO a Ukrajiny k jednáním a vyzývá Rusko k dohodě na termínu. Američtí účastníci jsou uvedeni v textu, USA nejsou mezi vydavateli v současném nadpisu.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Společný text je diplomacie, nikoli uzavřené příměří nebo prokázaná shoda na všech podmínkách. Rozdíl mezi účastníkem a signatářem nedokazuje ukončení americké podpory.",
+      "links": [
+        {
+          "evidence_id": "statement-20261204-e5-eu-nato-ukraine-consultation",
+          "role": "first_report",
+          "line_id": "case-peace-security-consultation-20261204-primary",
+          "claim": "Společné prohlášení po konzultaci s americkými zástupci potvrzuje připravenost E5, EU, NATO a Ukrajiny k jednáním a vyzývá Rusko k dohodě na termínu. Američtí účastníci jsou uvedeni v textu, USA nejsou mezi vydavateli v současném nadpisu.",
+          "independence_basis": "Jedna zdrojová linie; přetisky ani další jazykové nebo technické podoby téhož sdělení nepřidávají nezávislé potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-06T07:08:29+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-dpsu-belarus-assessment-20261202",
+      "title": "DPSU 2. prosince nepozoruje úderné uskupení v Bělorusku",
+      "kind": "assessment",
+      "areas": [
+        "BLR",
+        "UKR"
+      ],
+      "summary": "Demčenko 2. prosince uvádí, že u ukrajinské hranice nepozoruje běloruské úderné uskupení ani nové ruské síly k jeho vytvoření; za uplynulý týden nepozoruje dříve zachycené retranslační prostředky. Jde o místní a časově omezené veřejné pozorování.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Prostředky mohou měnit režim a trasy; veřejné pozorování nevylučuje neveřejné přípravy. Výcvik a infrastruktura nejsou samy bojovým vstupem.",
+      "links": [
+        {
+          "evidence_id": "assessment-20261202-dpsu-belarus-no-strike-group",
+          "role": "first_report",
+          "line_id": "case-dpsu-belarus-assessment-20261202-primary",
+          "claim": "Demčenko 2. prosince uvádí, že u ukrajinské hranice nepozoruje běloruské úderné uskupení ani nové ruské síly k jeho vytvoření; za uplynulý týden nepozoruje dříve zachycené retranslační prostředky. Jde o místní a časově omezené veřejné pozorování.",
+          "independence_basis": "Jedna zdrojová linie; přetisky ani další jazykové nebo technické podoby téhož sdělení nepřidávají nezávislé potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-06T07:08:29+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
     }
   ],
-  "review_note": "5. prosince doplněno konkrétní místní oficiální hodnocení; stará evidence a anotace zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 6. prosince. Staré anotace a historie evidence zachovány."
 }

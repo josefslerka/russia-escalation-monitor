@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-05T08:04:13+01:00",
+  "reviewed_at": "2026-12-06T08:59:18+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4520,6 +4520,60 @@
       ],
       "title": "EDF: ohrožení u estonské hranice podle Kalmuse nevzrostlo",
       "note": "Místní hodnocení bezpečnosti estonsko-ruského pohraničí; nikoli popření veškeré ruské výstavby nebo záruka budoucí bezpečnosti."
+    },
+    "evt-20261205-ukrenergo-actual-emergency": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo potvrzuje skutečná nouzová omezení 5. prosince",
+      "note": "Geografický předmět události; bez odvození z místa publikace a bez taktických souřadnic. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "reported-20261206-ukraine-airforce-overnight-strike": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské letectvo předběžně hlásí další noční útok",
+      "note": "Geografický předmět události; bez odvození z místa publikace a bez taktických souřadnic. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "assessment-20261205-sis-russia-pressure-and-deterrence": {
+      "areas": [
+        "EU",
+        "NATO",
+        "UKR"
+      ],
+      "title": "SIS varuje před ruským tlakem a odmítá nevyhnutelnost války",
+      "note": "Geografický předmět události; bez odvození z místa publikace a bez taktických souřadnic. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "reported-20261204-contract-bonus-draft-withdrawn": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Podle Kommersantu byl návrh kontraktního bonusu stažen",
+      "note": "Geografický předmět události; bez odvození z místa publikace a bez taktických souřadnic. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "claim-20261203-expat-reregistration": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Organizace hlásí starší jednotlivé případy opětovné registrace",
+      "note": "Geografický předmět události; bez odvození z místa publikace a bez taktických souřadnic. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "statement-20261204-e5-eu-nato-ukraine-consultation": {
+      "areas": [
+        "EU",
+        "NATO",
+        "UKR"
+      ],
+      "title": "E5, EU, NATO a Ukrajina zveřejňují připravenost k jednáním",
+      "note": "Geografický předmět události; bez odvození z místa publikace a bez taktických souřadnic. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "assessment-20261202-dpsu-belarus-no-strike-group": {
+      "areas": [
+        "BLR",
+        "UKR"
+      ],
+      "title": "DPSU 2. prosince nepozoruje úderné uskupení v Bělorusku",
+      "note": "Geografický předmět události; bez odvození z místa publikace a bez taktických souřadnic. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
     }
   },
   "review_scope": [

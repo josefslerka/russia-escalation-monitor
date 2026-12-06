@@ -7592,6 +7592,326 @@
       "tier": 2,
       "cadence_days": 7,
       "priority": 2
+    },
+    {
+      "id": "doc-f1e279e013aa",
+      "name": "Veřejný dokument: www.gov.uk",
+      "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-4dcf9efc107b",
+      "name": "Veřejný dokument: www.kommersant.ru",
+      "url": "https://www.kommersant.ru/doc/9163869",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-bc62aec7d820",
+      "name": "Veřejný dokument: apnews.com",
+      "url": "https://apnews.com/article/21e5dbd1accf1235548f3487fea4590b",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-64ad5f09d5ed",
+      "name": "Veřejný dokument: www.nato.int",
+      "url": "https://www.nato.int/en/news-and-events",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-872d347f9da5",
+      "name": "Veřejný dokument: www.gov.uk",
+      "url": "https://www.gov.uk/government/organisations/department-for-work-pensions",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-7fca7d0db429",
+      "name": "Veřejný dokument: www.ctbto.org",
+      "url": "https://www.ctbto.org/our-mission",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-a595cd6498c9",
+      "name": "Veřejný dokument: meduza.io",
+      "url": "https://meduza.io/news/2026/12/05/postoyanno-prozhivayuschih-za-granitsey-rossiyan-nachali-zaochno-stavit-na-voinskiy-uchet-posle-poezdok-v-rf",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-7806228a566d",
+      "name": "Veřejný dokument: meduza.io",
+      "url": "https://meduza.io/news/2026/12/05/es-nato-i-ukraina-zayavili-o-polnoy-gotovnosti-k-mirnym-peregovoram-s-rossiey-ssha-k-etomu-zayavleniyu-ne-prisoedinilis",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-e620aecb788f",
+      "name": "Veřejný dokument: meduza.io",
+      "url": "https://meduza.io/news/2026/12/04/minoborony-rf-predlozhilo-podnyat-vyplatu-za-kontrakt-do-600-tysyach-rubley-no-srazu-zhe-otozvalo-svoe-predlozhenie",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-5a2e9eecc1ae",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/s/Ukrenergo?after=5714",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-fb7a7ce9988b",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/Ukrenergo/5715?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-18e365a2ce85",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/kpszsu/102372?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-a915d241dc8a",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/netprizyvu/4705",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-6724f3f43c29",
+      "name": "Veřejný dokument: www.bundesregierung.de",
+      "url": "https://www.bundesregierung.de/breg-de/suche/e5-nato-eu-ukraine-statement-on-today-s-ukraine-peace-and-security-consultation-2463910",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-7180bab20aa1",
+      "name": "Veřejný dokument: regulation.gov.ru",
+      "url": "https://regulation.gov.ru/projects/173564/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-ede079dd224d",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/s/netprizyvu?before=4706",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-701ba940287a",
+      "name": "Veřejný dokument: www.consilium.europa.eu",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-2b9e4fe08806",
+      "name": "Veřejný dokument: www.consilium.europa.eu",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/ukraine-statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-continued-attacks-against-civilians-and-civilian-infrastructure-in-ukraine/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-abe44e1b9f65",
+      "name": "Veřejný dokument: www.isinucleare.it",
+      "url": "https://www.isinucleare.it/en/node/6290",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-7c7d5d64a60d",
+      "name": "Veřejný dokument: www.ukrinform.ua",
+      "url": "https://www.ukrinform.ua/amp/rubric-presshall/4189958-operativna-situacia-na-kordonah-ta-na-linii-frontu-de-vouut-prikordonniki.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",
