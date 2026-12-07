@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-06T08:59:18+01:00",
+  "reviewed_at": "2026-12-07T07:18:36+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -6866,7 +6866,154 @@
       "case_status": "closed",
       "next_check_by": null,
       "next_action": null
+    },
+    {
+      "id": "case-ukraine-air-strike-20261207",
+      "title": "Ukrajinské letectvo předběžně hlásí 114 dronů",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrajinské letectvo předběžně hlásí 114 útočných a klamných dronů, z toho 78 proudových, a 88 zneškodněných cílů. Uvádí zásahy na 19 místech a pád trosek na šesti; v době hlášení útok pokračoval. Počty válčící strany nebyly nezávisle ověřeny.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Další noc známé útočné kampaně. Rozdíl oproti včerejšímu předběžnému součtu sám nedokazuje novou strategii nebo eskalaci proti NATO.",
+      "links": [
+        {
+          "evidence_id": "reported-20261207-ukraine-airforce-overnight-strike",
+          "role": "first_report",
+          "line_id": "case-ukraine-air-strike-20261207-primary",
+          "claim": "Ukrajinské letectvo předběžně hlásí 114 útočných a klamných dronů, z toho 78 proudových, a 88 zneškodněných cílů. Uvádí zásahy na 19 místech a pád trosek na šesti; v době hlášení útok pokračoval. Počty válčící strany nebyly nezávisle ověřeny.",
+          "independence_basis": "Jedna zdrojová linie; přetisky a jazykové či technické podoby téhož sdělení nejsou nezávislá potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-07T07:13:34+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-polish-il20-interception-20261206",
+      "title": "Polský ministr: Il-20 nenarušil polský vzdušný prostor",
+      "kind": "incident",
+      "areas": [
+        "BALTIC_SEA"
+      ],
+      "summary": "Polský ministr obrany oznámil zachycení ruského Il-20 nad Baltským mořem a výslovně uvedl, že letoun nenarušil polský vzdušný prostor; podle ministra ohrožoval ostatní letecký provoz a poté odletěl směrem k Rusku. Zveřejněné sdělení nepopisuje střelbu ani škodu.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Air policing a nebezpečný průzkumný let nejsou samy ozbrojeným útokem. Umožňují i vysvětlení běžným průzkumem; konkrétní záměr vyvolat krizi není doložen.",
+      "links": [
+        {
+          "evidence_id": "statement-20261206-polish-il20-no-airspace-violation",
+          "role": "first_report",
+          "line_id": "case-polish-il20-interception-20261206-primary",
+          "claim": "Polský ministr obrany oznámil zachycení ruského Il-20 nad Baltským mořem a výslovně uvedl, že letoun nenarušil polský vzdušný prostor; podle ministra ohrožoval ostatní letecký provoz a poté odletěl směrem k Rusku. Zveřejněné sdělení nepopisuje střelbu ani škodu.",
+          "independence_basis": "Ministrovo původní X sdělení přečteno. Euronews a AOL jsou přetisky téže oficiální linie; nezvyšují počet nezávislých potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-07T07:13:34+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-russian-contract-coercion-november2026",
+      "title": "NGO hlásí 24 listopadových stížností na nucení ke kontraktům",
+      "kind": "series",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "Právní organizace uvádí 24 listopadových podnětů k donucování ke kontraktům nejméně ze 13 regionů. Jde o výběr stížností přijatých jednou organizací, bez celostátního jmenovatele a nezávislého ověření všech případů; sama uvádí i pět úspěšných odmítnutí.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Výběrový soubor může zachycovat pokračující nátlak při průběžném náboru, nikoli novou koordinovanou významnou mobilizační vlnu. Počet regionů ani stížností není počet nezávislých zdrojových linií.",
+      "links": [
+        {
+          "evidence_id": "claim-20261202-ngo-november-contract-coercion",
+          "role": "first_report",
+          "line_id": "case-russian-contract-coercion-november2026-primary",
+          "claim": "Právní organizace uvádí 24 listopadových podnětů k donucování ke kontraktům nejméně ze 13 regionů. Jde o výběr stížností přijatých jednou organizací, bez celostátního jmenovatele a nezávislého ověření všech případů; sama uvádí i pět úspěšných odmítnutí.",
+          "independence_basis": "Jedna NGO a její klientský výběr. Další příspěvek 4712 o listopadovém transportu a týdenní souhrn 4713 nebyly přidány jako nezávislé potvrzení; jejich překryv s tímto souborem není vyloučen."
+        }
+      ],
+      "reviewed_at": "2026-12-07T07:13:34+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-08T07:13:34+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ratcliffe-rndf-assessment-20261205",
+      "title": "Ratcliffe podle Reuters očekává pokračování války přes zimu",
+      "kind": "assessment",
+      "areas": [
+        "RUS",
+        "UKR"
+      ],
+      "summary": "Reuters uvádí Ratcliffův názor, že Putin bude pokračovat ve válce přes zimu a před jarem patrně nezváží diplomatické ukončení. Současně předpokládá, že Ukrajina udrží pozice a ruský neúspěch může motivaci změnit. Jde o veřejné zpravodajské hodnocení, nikoli zveřejněný ruský rozkaz.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Výrok může být i diplomatickým tlakem a podmíněným scénářem. Neprokazuje, že dřívější dohoda není možná, ani nezávisle neměří ruské rozhodnutí.",
+      "links": [
+        {
+          "evidence_id": "reported-20261205-ratcliffe-winter-war-assessment",
+          "role": "first_report",
+          "line_id": "case-ratcliffe-rndf-assessment-20261205-primary",
+          "claim": "Reuters uvádí Ratcliffův názor, že Putin bude pokračovat ve válce přes zimu a před jarem patrně nezváží diplomatické ukončení. Současně předpokládá, že Ukrajina udrží pozice a ruský neúspěch může motivaci změnit. Jde o veřejné zpravodajské hodnocení, nikoli zveřejněný ruský rozkaz.",
+          "independence_basis": "Reuters je linie reportáže o jediném veřejném výroku. Pořadatel potvrzuje místo Simi Valley a datum 5. prosince, nikoli obsah řeči. Přímý přístup Reuters přes Investing selhal, obsah byl přečten webovým extraktorem. AP nebylo plně dostupné a nepřidáváme je jako zkontrolovanou nezávislou linii."
+        }
+      ],
+      "reviewed_at": "2026-12-07T07:13:34+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-uk-interception-policy-discussion-20261204",
+      "title": "Britský ministr podpořil diskusi o zachycování střel nad Ukrajinou",
+      "kind": "policy",
+      "areas": [
+        "NATO",
+        "UKR"
+      ],
+      "summary": "V původním rozhovoru Streeting podpořil polský argument pro ochranu vzdušného prostoru a vyzval ke společnému zvážení další PVO podpory Ukrajiny. Článek popisuje podporu návrhu zachycovat ruské střely nad Ukrajinou, ale zároveň uvádí absenci konsensu NATO. Nebyl doložen schválený operační režim nebo jeho provedení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Politické odstrašení a vyjednávání o podpoře se mohou obejít bez nové bojové mise. Silnější titulek není důkazem přijatého společného rozkazu.",
+      "links": [
+        {
+          "evidence_id": "reported-20261204-streeting-interception-policy-discussion",
+          "role": "first_report",
+          "line_id": "case-uk-interception-policy-discussion-20261204-primary",
+          "claim": "V původním rozhovoru Streeting podpořil polský argument pro ochranu vzdušného prostoru a vyzval ke společnému zvážení další PVO podpory Ukrajiny. Článek popisuje podporu návrhu zachycovat ruské střely nad Ukrajinou, ale zároveň uvádí absenci konsensu NATO. Nebyl doložen schválený operační režim nebo jeho provedení.",
+          "independence_basis": "Přečten vlastní rozhovor The i Paper. PA/ITV a NV dědí jeho výrok; nejde o další nezávislé potvrzení rozhodnutí."
+        }
+      ],
+      "reviewed_at": "2026-12-07T07:13:34+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-french-baltic-hybrid-cooperation-20261204",
+      "title": "Francie a Pobaltí deklarují záměr posílit spolupráci proti hybridním operacím",
+      "kind": "policy",
+      "areas": [
+        "FRA",
+        "BALTICS"
+      ],
+      "summary": "Francie a tři pobaltské státy zveřejnily záměr koordinovat sdílení informací, atribuci, diplomatické odpovědi a sankce proti hybridním operacím. Dokument podporuje odolnost a spolupráci; nedokládá již uskutečněné nové sankce či potlačení konkrétní operace.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Deklarace může být pokračováním existující spolupráce. Není měřením účinku na podporu Ukrajiny ani novým nezávislým důkazem u každého připomenutého staršího sabotážního případu.",
+      "links": [
+        {
+          "evidence_id": "statement-20261204-french-baltic-hybrid-cooperation",
+          "role": "first_report",
+          "line_id": "case-french-baltic-hybrid-cooperation-20261204-primary",
+          "claim": "Francie a tři pobaltské státy zveřejnily záměr koordinovat sdílení informací, atribuci, diplomatické odpovědi a sankce proti hybridním operacím. Dokument podporuje odolnost a spolupráci; nedokládá již uskutečněné nové sankce či potlačení konkrétní operace.",
+          "independence_basis": "Jedna zdrojová linie; přetisky a jazykové či technické podoby téhož sdělení nejsou nezávislá potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-07T07:13:34+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 6. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 7. prosince. Staré anotace a historie evidence zachovány."
 }

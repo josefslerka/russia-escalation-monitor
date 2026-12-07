@@ -7912,6 +7912,326 @@
       "priority": 2,
       "cadence_days": 7,
       "tier": 2
+    },
+    {
+      "id": "doc-07cbdf88dbd4",
+      "name": "Veřejný dokument: www.president.gov.ua",
+      "url": "https://www.president.gov.ua/news/last",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-c17492a8d5bc",
+      "name": "Veřejný dokument: news.err.ee",
+      "url": "https://news.err.ee/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-8d46aa1a7cb2",
+      "name": "Veřejný dokument: regulation.gov.ru",
+      "url": "https://regulation.gov.ru/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-69f56b4a3e8c",
+      "name": "Veřejný dokument: www.generalbundesanwalt.de",
+      "url": "https://www.generalbundesanwalt.de/DE/Service/Presse/presse_node.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-dd8e41671dec",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/s/netprizyvu",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-10d8522cf45b",
+      "name": "Veřejný dokument: mil.ee",
+      "url": "https://mil.ee/en/news/multinational-exercise-pikne-2026-enters-to-the-field-training-phase/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-49fe05f3114e",
+      "name": "Veřejný dokument: www.investing.com",
+      "url": "https://www.investing.com/news/world-news/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief-says-5069380",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-b45d83aa3409",
+      "name": "Veřejný dokument: apnews.com",
+      "url": "https://apnews.com/article/c94182c9d487e53d61d7f8af4516e247",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-cbfb47f295a9",
+      "name": "Veřejný dokument: www.aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/poland-intercepts-russian-il-20-143856000.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-53e2d4637b93",
+      "name": "Veřejný dokument: news.err.ee",
+      "url": "https://news.err.ee/1610216539/baltic-states-and-france-agree-to-boost-cooperation-against-hybrid-threats",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-96d2bdebdbd4",
+      "name": "Veřejný dokument: www.president.gov.ua",
+      "url": "https://www.president.gov.ua/news/last?date-from=06-12-2025&date-to=06-12-2026&page=1",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-d187c730e3e8",
+      "name": "Veřejný dokument: www.reaganfoundation.org",
+      "url": "https://www.reaganfoundation.org/reagan-institute/press-releases/omb-director-russell-vought-cia-director-john-ratcliffe-to-speak-during-saturday",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-e2ec4872fc75",
+      "name": "Veřejný dokument: vm.ee",
+      "url": "https://vm.ee/en/news/declaration-intent-french-baltic-cooperation-expose-discourage-and-disrupt-hybrid-operations",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-8713ca53e891",
+      "name": "Veřejný dokument: www.itv.com",
+      "url": "https://www.itv.com/news/2026-12-04/streeting-says-poland-is-right-amid-call-to-shoot-down-missiles-over-ukraine",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-f3e8e46d54ff",
+      "name": "Veřejný dokument: inews.co.uk",
+      "url": "https://inews.co.uk/news/politics/wes-streeting-nato-shoot-down-russian-missiles-ukraine-4947111",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-3f4fe0bbd219",
+      "name": "Veřejný dokument: www.euronews.com",
+      "url": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-616c1e6496cd",
+      "name": "Veřejný dokument: x.com",
+      "url": "https://x.com/KosiniakKamysz/status/2129548038871867629",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-98eeab342770",
+      "name": "Veřejný dokument: www.dgsi.interieur.gouv.fr",
+      "url": "https://www.dgsi.interieur.gouv.fr/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-47a32eb5f8bf",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/kpszsu/102782?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-31d77300c039",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/netprizyvu/4701?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

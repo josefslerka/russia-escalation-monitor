@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-06T08:59:18+01:00",
+  "reviewed_at": "2026-12-07T07:18:36+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4574,6 +4574,51 @@
       ],
       "title": "DPSU 2. prosince nepozoruje úderné uskupení v Bělorusku",
       "note": "Geografický předmět události; bez odvození z místa publikace a bez taktických souřadnic. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "reported-20261207-ukraine-airforce-overnight-strike": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské letectvo předběžně hlásí 114 dronů",
+      "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "statement-20261206-polish-il20-no-airspace-violation": {
+      "areas": [
+        "BALTIC_SEA"
+      ],
+      "title": "Polský ministr: Il-20 nenarušil polský vzdušný prostor",
+      "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "claim-20261202-ngo-november-contract-coercion": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "NGO hlásí 24 listopadových stížností na nucení ke kontraktům",
+      "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "reported-20261205-ratcliffe-winter-war-assessment": {
+      "areas": [
+        "RUS",
+        "UKR"
+      ],
+      "title": "Ratcliffe podle Reuters očekává pokračování války přes zimu",
+      "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "reported-20261204-streeting-interception-policy-discussion": {
+      "areas": [
+        "NATO",
+        "UKR"
+      ],
+      "title": "Britský ministr podpořil diskusi o zachycování střel nad Ukrajinou",
+      "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "statement-20261204-french-baltic-hybrid-cooperation": {
+      "areas": [
+        "FRA",
+        "BALTICS"
+      ],
+      "title": "Francie a Pobaltí deklarují záměr posílit spolupráci proti hybridním operacím",
+      "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
     }
   },
   "review_scope": [
