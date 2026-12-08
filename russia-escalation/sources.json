@@ -8232,6 +8232,438 @@
       "priority": 2,
       "cadence_days": 7,
       "tier": 2
+    },
+    {
+      "id": "doc-aabe375fb7d7",
+      "name": "Veřejný dokument: www.gov.uk",
+      "url": "https://www.gov.uk/government/news/uk-steps-up-support-for-ukraine-as-leaders-meet-inspiring-brits-benefitting-from-joint-partnership",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-6394bd040069",
+      "name": "Veřejný dokument: www.sis.gov.uk",
+      "url": "https://www.sis.gov.uk/news/2026-speech-blaise-metreweli-chief-mi6/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-b7ac91c45fa7",
+      "name": "Veřejný dokument: www.telegraph.co.uk",
+      "url": "https://www.telegraph.co.uk/world-news/2026/12/06/zelensky-warns-that-putin-hates-britain/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-74507efcccf8",
+      "name": "Veřejný dokument: www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=nf75lkYUoAk",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-4a9a61088626",
+      "name": "Veřejný dokument: subotica.vjt.rs",
+      "url": "https://subotica.vjt.rs/saopstenja/?language=sr_lat",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-22b51b39fa1d",
+      "name": "Veřejný dokument: apnews.com",
+      "url": "https://apnews.com/article/851432c258669eabb6429a2535e3c8e0",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-1651d9a10c8a",
+      "name": "Veřejný dokument: www.rtvbn.com",
+      "url": "https://www.rtvbn.com/cirilica/4100080/podignuta-optuznica-protiv-ruskih-agenata-zbog-transpororta-dronova-iz-rusije-u-srbiju",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-5f5a52e47cae",
+      "name": "Veřejný dokument: en.vijesti.me",
+      "url": "https://en.vijesti.me/amp/840169/Serbia%3A-Seven-people-charged-with-transporting-explosives-and-combat-drones-from-Russia-to-the-EU",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-e5d38299e159",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/Ukrenergo/5720?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-20aba793ba38",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/Ukrenergo/5721?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-cc7dfde9fda3",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/kpszsu/103050?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-c61d75448511",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/netprizyvu/4714?embed=1&mode=tme",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-88b9880bd393",
+      "name": "Veřejný dokument: www.ctbto.org",
+      "url": "https://www.ctbto.org/our-work/news-events",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-26914b0e5118",
+      "name": "Veřejný dokument: www.presseportal.de",
+      "url": "https://www.presseportal.de/blaulicht/nr/14981",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-0b99b8b1c68c",
+      "name": "Veřejný dokument: storage.googleapis.com",
+      "url": "https://storage.googleapis.com/peaceplea/nhqw5d00",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-405d42dfc482",
+      "name": "Veřejný dokument: www.president.gov.ua",
+      "url": "https://www.president.gov.ua/en/news/velika-britaniya-nadaye-ukrayini-novij-paket-raket-storm-sha-107693",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-163d0894d79f",
+      "name": "Veřejný dokument: new.streetinsider.com",
+      "url": "https://new.streetinsider.com/Reuters/In%2BLondon%2C%2BZelenskiy%2Bsays%2BRussia%2Bwants%2Bto%2Bdestroy%2BUK%27s%2Bfinancial%2Bcentre/27441434.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-c31121f50861",
+      "name": "Veřejný dokument: www.prokuratuur.ee",
+      "url": "https://www.prokuratuur.ee/uudised",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-a381a9114fa8",
+      "name": "Veřejný dokument: www.tagesschau.de",
+      "url": "https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-17a6ac0a4a04",
+      "name": "Veřejný dokument: www.mdr.de",
+      "url": "https://www.mdr.de/nachrichten/welt/osteuropa/politik/russland-krieg-ruestung-bnd%2Cukraine-news-kw-50-100.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-ffcfa366883a",
+      "name": "Veřejný dokument: new.streetinsider.com",
+      "url": "https://new.streetinsider.com/Reuters/Pentagon%2Breadies%2BUkraine%2Baid%2Bhalt%2C%2BEuropean%2Btroop%2Bdrawdown%2Bif%2Bno%2Bbudget%2Bdeal%2Bin%2BCongress%2C%2Bmemo%2Bsays/27446667.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-f039229da458",
+      "name": "Veřejný dokument: www.streetinsider.com",
+      "url": "https://www.streetinsider.com/Reuters/As%2Bshutdown%2Bapproaches%2C%2BUS%2BHouse%2Band%2BSenate%2Bsplit%2Bover%2Bhow%2Bto%2Bkeep%2Bfederal%2Bagencies%2Bafloat/27446191.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-2f5eb7723fa2",
+      "name": "Veřejný dokument: abc17news.com",
+      "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/12/07/trump-threatens-to-cut-off-ukraine-pull-troops-from-around-world-if-government-shuts-down/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-2df46743bbdb",
+      "name": "Veřejný dokument: www.investing.com",
+      "url": "https://www.investing.com/news/world-news/usregistered-government-plane-lands-in-moscow-without-announced-visit-flight-data-show-5069689",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-0627b90a610a",
+      "name": "Veřejný dokument: www.axios.com",
+      "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-b1eee1d22a7e",
+      "name": "Veřejný dokument: truthsocial.com",
+      "url": "https://truthsocial.com/@realDonaldTrump/posts/117746419851110130",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-c912109e288b",
+      "name": "Veřejný dokument: www.wsj.com",
+      "url": "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

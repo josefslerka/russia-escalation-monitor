@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-07T07:18:36+01:00",
+  "reviewed_at": "2026-12-08T07:19:27+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -6922,7 +6922,7 @@
       "areas": [
         "RUS"
       ],
-      "summary": "Právní organizace uvádí 24 listopadových podnětů k donucování ke kontraktům nejméně ze 13 regionů. Jde o výběr stížností přijatých jednou organizací, bez celostátního jmenovatele a nezávislého ověření všech případů; sama uvádí i pět úspěšných odmítnutí.",
+      "summary": "Právní organizace uvádí 24 listopadových podnětů k donucování ke kontraktům nejméně ze 13 regionů. Jde o výběr stížností přijatých jednou organizací, bez celostátního jmenovatele a nezávislého ověření všech případů; sama uvádí i pět úspěšných odmítnutí. Společný listopadový soubor čtyř právních organizací uvádí 131 podnětů k donucování ke kontraktům, včetně dříve evidovaných 24; 46 se týká branců a 20 násilného odvezení z ulice či domova. Podle organizací se 12 lidí ubránilo nebo kontrakt odvolalo. Všechny případy nejsou nezávisle ověřeny a chybí srovnatelný celostátní jmenovatel.",
       "russian_involvement": "unknown",
       "attribution_basis": "Výběrový soubor může zachycovat pokračující nátlak při průběžném náboru, nikoli novou koordinovanou významnou mobilizační vlnu. Počet regionů ani stížností není počet nezávislých zdrojových linií.",
       "links": [
@@ -6932,9 +6932,16 @@
           "line_id": "case-russian-contract-coercion-november2026-primary",
           "claim": "Právní organizace uvádí 24 listopadových podnětů k donucování ke kontraktům nejméně ze 13 regionů. Jde o výběr stížností přijatých jednou organizací, bez celostátního jmenovatele a nezávislého ověření všech případů; sama uvádí i pět úspěšných odmítnutí.",
           "independence_basis": "Jedna NGO a její klientský výběr. Další příspěvek 4712 o listopadovém transportu a týdenní souhrn 4713 nebyly přidány jako nezávislé potvrzení; jejich překryv s tímto souborem není vyloučen."
+        },
+        {
+          "evidence_id": "followup-20261207-ngo-november-coercion-joint-sample",
+          "role": "followup",
+          "line_id": "case-russian-contract-coercion-november2026-primary",
+          "claim": "Společný listopadový soubor čtyř právních organizací uvádí 131 podnětů k donucování ke kontraktům, včetně dříve evidovaných 24; 46 se týká branců a 20 násilného odvezení z ulice či domova. Podle organizací se 12 lidí ubránilo nebo kontrakt odvolalo. Všechny případy nejsou nezávisle ověřeny a chybí srovnatelný celostátní jmenovatel.",
+          "independence_basis": "Navazující společný soubor výslovně obsahuje 24 podnětů ze záznamu claim-20261202-ngo-november-contract-coercion. Stejná kanonická linie, nezvyšuje počet nezávislých potvrzení. Plný odkazovaný přehled vracel pouze načítací stránku; přečten původní úplný příspěvek organizace."
         }
       ],
-      "reviewed_at": "2026-12-07T07:13:34+01:00",
+      "reviewed_at": "2026-12-08T07:16:41+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-08T07:13:34+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -7013,7 +7020,206 @@
       "case_status": "closed",
       "next_check_by": null,
       "next_action": null
+    },
+    {
+      "id": "case-ukraine-grid-20261207",
+      "title": "Ukrenergo potvrzuje nouzová omezení v Charkivské oblasti",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo 7. prosince potvrzuje skutečná nouzová omezení v Charkivské oblasti po poškození energetických zařízení a poklesu napětí. Výpadky po útocích uvádí v pěti oblastech, ale to nejsou tři jmenované oblasti s nouzovými omezeními.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Pokračování známé útočné kampaně a oprav sítě; nejde o nový útok proti NATO ani nový nezávislý případ každým přetiskem. Plán 5721 na 8. prosince není zprávou o uskutečněném nouzovém omezení.",
+      "links": [
+        {
+          "evidence_id": "evt-20261207-ukrenergo-kharkiv-emergency",
+          "role": "first_report",
+          "line_id": "case-ukraine-grid-20261207-primary",
+          "claim": "Ukrenergo 7. prosince potvrzuje skutečná nouzová omezení v Charkivské oblasti po poškození energetických zařízení a poklesu napětí. Výpadky po útocích uvádí v pěti oblastech, ale to nejsou tři jmenované oblasti s nouzovými omezeními.",
+          "independence_basis": "Jedna zdrojová linie; přetisky nejsou novými nezávislými potvrzeními."
+        }
+      ],
+      "reviewed_at": "2026-12-08T07:16:41+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ukraine-air-strike-20261208",
+      "title": "Ukrajinské letectvo předběžně hlásí 129 dronů",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrajinské letectvo předběžně hlásí 129 útočných a klamných dronů, z toho 76 proudových, a 96 zneškodněných cílů. Uvádí zásahy na 15 místech a pád trosek na osmi; v době hlášení útok pokračoval. Počty válčící strany nebyly nezávisle ověřeny.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Jedna noc pokračující kampaně. Rozdíl mezi předběžnými denními počty sám nedokazuje novou strategii nebo eskalaci proti NATO.",
+      "links": [
+        {
+          "evidence_id": "reported-20261208-ukraine-airforce-overnight-strike",
+          "role": "first_report",
+          "line_id": "case-ukraine-air-strike-20261208-primary",
+          "claim": "Ukrajinské letectvo předběžně hlásí 129 útočných a klamných dronů, z toho 76 proudových, a 96 zneškodněných cílů. Uvádí zásahy na 15 místech a pád trosek na osmi; v době hlášení útok pokračoval. Počty válčící strany nebyly nezávisle ověřeny.",
+          "independence_basis": "Jedna zdrojová linie; přetisky nejsou novými nezávislými potvrzeními."
+        }
+      ],
+      "reviewed_at": "2026-12-08T07:16:41+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-uk-storm-shadow-package-20261207",
+      "title": "Británie oznámila další Storm Shadow s dodávkami od ledna",
+      "kind": "policy",
+      "areas": [
+        "GBR",
+        "UKR"
+      ],
+      "summary": "Britská vláda oznámila další balík střel Storm Shadow s dodávkami od ledna 2027. Potvrzen je příslib a zamýšlený termín, nikoli již uskutečněná prosincová dodávka.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Pokračování dosavadní podpory. Oznámení zpochybňuje jednoduchý závěr o plošném sebeodstrašení, samo však neměří všechny skutečné dodávky, domácí náklady ani celý WDPI.",
+      "links": [
+        {
+          "evidence_id": "statement-20261207-uk-storm-shadow-january-package",
+          "role": "first_report",
+          "line_id": "case-uk-storm-shadow-package-20261207-primary",
+          "claim": "Britská vláda oznámila další balík střel Storm Shadow s dodávkami od ledna 2027. Potvrzen je příslib a zamýšlený termín, nikoli již uskutečněná prosincová dodávka.",
+          "independence_basis": "Jedna zdrojová linie; přetisky nejsou novými nezávislými potvrzeními."
+        }
+      ],
+      "reviewed_at": "2026-12-08T07:16:41+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-09T07:16:41+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-mi6-doha-assessment-20261205",
+      "title": "MI6 varuje před hybridním tlakem a odmítá nevyhnutelnost války",
+      "kind": "assessment",
+      "areas": [
+        "EUROPE",
+        "UKR"
+      ],
+      "summary": "Šéfka MI6 v projevu 5. prosince popsala ruské sabotáže, pokusy o atentáty, špionáž a kybernetické útoky v Evropě a očekává další informační tlak. Současně odmítla nevyhnutelnost velkého konfliktu a potvrdila pokračující podporu Ukrajiny. Potvrzeno je veřejné hodnocení; jeho neveřejné zpravodajské podklady nebyly zveřejněny.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Strategické varování a odstrašující komunikace nejsou konkrétním novým operačním rozkazem. Dříve známé případy se tím nestávají dalšími nezávislými incidenty.",
+      "links": [
+        {
+          "evidence_id": "assessment-20261205-mi6-europe-pressure",
+          "role": "first_report",
+          "line_id": "case-mi6-doha-assessment-20261205-primary",
+          "claim": "Šéfka MI6 v projevu 5. prosince popsala ruské sabotáže, pokusy o atentáty, špionáž a kybernetické útoky v Evropě a očekává další informační tlak. Současně odmítla nevyhnutelnost velkého konfliktu a potvrdila pokračující podporu Ukrajiny. Potvrzeno je veřejné hodnocení; jeho neveřejné zpravodajské podklady nebyly zveřejněny.",
+          "independence_basis": "Jedna zdrojová linie; přetisky nejsou novými nezávislými potvrzeními."
+        }
+      ],
+      "reviewed_at": "2026-12-08T07:16:41+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-zelensky-uk-warning-20261206",
+      "title": "Zelenskyj varoval před hybridními útoky na Británii",
+      "kind": "assessment",
+      "areas": [
+        "GBR"
+      ],
+      "summary": "Reuters reprodukuje Zelenského varování před dalšími ruskými hybridními útoky proti Británii včetně finančního sektoru z rozhovoru pro Telegraph. Veřejný podklad konkrétního operačního plánu ani jeho provádění zpráva nepředkládá.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Varování může zároveň podporovat vyjednávání o pomoci. Politický výrok a obecné hodnocení MI6 nejsou dvěma nezávislými potvrzeními konkrétního plánu proti Londýnu.",
+      "links": [
+        {
+          "evidence_id": "reported-20261206-zelensky-uk-hybrid-warning",
+          "role": "first_report",
+          "line_id": "case-zelensky-uk-warning-20261206-primary",
+          "claim": "Reuters reprodukuje Zelenského varování před dalšími ruskými hybridními útoky proti Británii včetně finančního sektoru z rozhovoru pro Telegraph. Veřejný podklad konkrétního operačního plánu ani jeho provádění zpráva nepředkládá.",
+          "independence_basis": "Telegraph interview → Reuters → přetisky. Původní placený text nedostupný, přečtená Reuters reportáž má jednu zdrojovou linii výroku, nikoli novou potvrzenou ruskou operaci."
+        }
+      ],
+      "reviewed_at": "2026-12-08T07:16:41+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-serbia-arms-transport-indictment-20261207",
+      "title": "Zpráva o srbské obžalobě za starší přepravy zbraní do EU",
+      "kind": "incident",
+      "areas": [
+        "RUS",
+        "EUROPE",
+        "EU"
+      ],
+      "summary": "Podle RFE/RL prokuratura v Subotici obžalovala sedm osob kvůli přepravě výbušnin a bojových dronů z Ruska přes Srbsko do EU v období prosinec 2025 až říjen 2026. Nová je procesní zpráva, nikoli prosincové provedení těchto přeprav. Ruské státní zadání a konkrétní navazující operace nejsou samotnou dostupnou zprávou o obžalobě doloženy.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Zbrojní kriminalita a starší investigativní podezření nejsou automaticky novým státem řízeným sabotážním pokusem. Srbská prokuratura nepatří do zmrazeného panelu institučních oznámení EU pro krátkou otázku.",
+      "links": [
+        {
+          "evidence_id": "reported-20261207-serbia-arms-transport-indictment",
+          "role": "first_report",
+          "line_id": "case-serbia-arms-transport-indictment-20261207-primary",
+          "claim": "Podle RFE/RL prokuratura v Subotici obžalovala sedm osob kvůli přepravě výbušnin a bojových dronů z Ruska přes Srbsko do EU v období prosinec 2025 až říjen 2026. Nová je procesní zpráva, nikoli prosincové provedení těchto přeprav. Ruské státní zadání a konkrétní navazující operace nejsou samotnou dostupnou zprávou o obžalobě doloženy.",
+          "independence_basis": "AP a RFE/RL citují tutéž prokuraturu. Původní web prokuratury nebyl dostupný kvůli TLS chybě; aktuální obžaloba se neztotožňuje s dřívějšími německými mediálními atribucemi."
+        }
+      ],
+      "reviewed_at": "2026-12-08T07:16:41+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-09T07:16:41+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-us-shutdown-ukraine-contingency-20261207",
+      "title": "CNN a Reuters: nepodepsaný návrh omezení pomoci při shutdownu",
+      "kind": "policy",
+      "areas": [
+        "USA",
+        "NATO",
+        "UKR"
+      ],
+      "summary": "CNN a Reuters samostatně uvedly, že četly nepodepsaný návrh memoranda o zastavení podpory Ukrajiny a přesunu amerických sil z Evropy při rozpočtové odstávce. CNN nedoložila praktické kroky k provedení ani prezidentovo schválení. Jde o podmíněnou přípravu během domácího rozpočtového sporu, nikoli již zastavenou pomoc.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Vyjednávací tlak na Kongres může skončit rozpočtovou dohodou bez provedení. Ruské vyvolání sporu nebo ústup kvůli ruským výhrůžkám nejsou doloženy; Moskva by mohla nezávislou mezeru využít.",
+      "links": [
+        {
+          "evidence_id": "reported-20261207-us-conditional-ukraine-aid-halt-draft",
+          "role": "first_report",
+          "line_id": "case-us-shutdown-ukraine-contingency-20261207-primary",
+          "claim": "CNN a Reuters samostatně uvedly, že četly nepodepsaný návrh memoranda o zastavení podpory Ukrajiny a přesunu amerických sil z Evropy při rozpočtové odstávce. CNN nedoložila praktické kroky k provedení ani prezidentovo schválení. Jde o podmíněnou přípravu během domácího rozpočtového sporu, nikoli již zastavenou pomoc.",
+          "independence_basis": "WSJ první reportáž; CNN a Reuters deklarují vlastní čtení kopie. Stále tentýž návrh dokumentu. Oběma jej poskytl nejmenovaný představitel Pentagonu; nezávislost osob nelze ověřit. CNN navíc cituje jiného neurčeného amerického představitele o rozpočtovém tlaku. Originální Trumpův post v přímé cestě vracel jen JS; nepotvrzuje samostatně realizaci."
+        }
+      ],
+      "reviewed_at": "2026-12-08T07:16:41+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-09T07:16:41+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-bnd-ukraine-support-plan-20261207",
+      "title": "WDR: příprava širší podpory Ukrajiny BND od roku 2027",
+      "kind": "policy",
+      "areas": [
+        "DEU",
+        "UKR"
+      ],
+      "summary": "WDR informuje o přípravě širší německé zpravodajské podpory Ukrajiny pod budoucími pravomocemi od ledna 2027. BND plán v reportáži věcně nepotvrdila; následná reakce varuje před veřejným rozebíráním činnosti. Doložena je reportáž o přípravě, nikoli uskutečněná nová mise.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Organizační příprava a budoucí zákonné možnosti nemusejí znamenat okamžité nasazení. Jde také o posílení evropské samostatnosti; není to důkaz ruského rozhodnutí zaútočit na NATO v prosincovém okně.",
+      "links": [
+        {
+          "evidence_id": "reported-20261207-bnd-ukraine-support-preparations",
+          "role": "first_report",
+          "line_id": "case-bnd-ukraine-support-plan-20261207-primary",
+          "claim": "WDR informuje o přípravě širší německé zpravodajské podpory Ukrajiny pod budoucími pravomocemi od ledna 2027. BND plán v reportáži věcně nepotvrdila; následná reakce varuje před veřejným rozebíráním činnosti. Doložena je reportáž o přípravě, nikoli uskutečněná nová mise.",
+          "independence_basis": "Vlastní reportáž WDR s nezveřejněným počtem interních zdrojů. Odvozené zprávy nepřidávají potvrzení; citovaná reakce BND neposkytuje věcné potvrzení plánu. Budoucí právní režim zde přebíráme jako tvrzení reportáže, nikoli samostatný právní rozbor."
+        }
+      ],
+      "reviewed_at": "2026-12-08T07:16:41+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-09T07:16:41+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 7. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 8. prosince. Staré anotace a historie evidence zachovány."
 }

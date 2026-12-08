@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-07T07:18:36+01:00",
+  "reviewed_at": "2026-12-08T07:19:27+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4618,6 +4618,76 @@
         "BALTICS"
       ],
       "title": "Francie a Pobaltí deklarují záměr posílit spolupráci proti hybridním operacím",
+      "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "evt-20261207-ukrenergo-kharkiv-emergency": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo potvrzuje nouzová omezení v Charkivské oblasti",
+      "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "reported-20261208-ukraine-airforce-overnight-strike": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské letectvo předběžně hlásí 129 dronů",
+      "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "followup-20261207-ngo-november-coercion-joint-sample": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "NGO: společný soubor 131 podnětů zahrnuje dřívějších 24",
+      "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "statement-20261207-uk-storm-shadow-january-package": {
+      "areas": [
+        "GBR",
+        "UKR"
+      ],
+      "title": "Británie oznámila další Storm Shadow s dodávkami od ledna",
+      "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "assessment-20261205-mi6-europe-pressure": {
+      "areas": [
+        "EUROPE",
+        "UKR"
+      ],
+      "title": "MI6 varuje před hybridním tlakem a odmítá nevyhnutelnost války",
+      "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "reported-20261206-zelensky-uk-hybrid-warning": {
+      "areas": [
+        "GBR"
+      ],
+      "title": "Zelenskyj varoval před hybridními útoky na Británii",
+      "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "reported-20261207-serbia-arms-transport-indictment": {
+      "areas": [
+        "RUS",
+        "EUROPE",
+        "EU"
+      ],
+      "title": "Zpráva o srbské obžalobě za starší přepravy zbraní do EU",
+      "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Srbsko není v podporovaných kódech; přeshraniční evropský předmět zachycen regionálně, ne přiřazen sousednímu státu. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "reported-20261207-us-conditional-ukraine-aid-halt-draft": {
+      "areas": [
+        "USA",
+        "NATO",
+        "UKR"
+      ],
+      "title": "CNN a Reuters: nepodepsaný návrh omezení pomoci při shutdownu",
+      "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "reported-20261207-bnd-ukraine-support-preparations": {
+      "areas": [
+        "DEU",
+        "UKR"
+      ],
+      "title": "WDR: příprava širší podpory Ukrajiny BND od roku 2027",
       "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
     }
   },
