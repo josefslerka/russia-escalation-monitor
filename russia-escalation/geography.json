@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-08T07:19:27+01:00",
+  "reviewed_at": "2026-12-09T07:14:28+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4689,6 +4689,70 @@
       ],
       "title": "WDR: příprava širší podpory Ukrajiny BND od roku 2027",
       "note": "Geografický předmět podkladu; bez taktických souřadnic. Datum objevení není datum události. Titulek ručně zkontrolován v témže běhu; starší anotace zachovány."
+    },
+    "evt-20261208-ukrenergo-three-region-emergency": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo: nouzová omezení 8. prosince ve třech oblastech",
+      "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
+    },
+    "reported-20261209-ukraine-airforce-overnight-strike": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské letectvo předběžně hlásí 76 proudových Shahedů",
+      "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
+    },
+    "statement-20261208-russian-training-capacity": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Ruské ministerstvo obrany tvrdí růst výcvikové kapacity",
+      "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
+    },
+    "reported-20261207-nato-mobilisation-undecided": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "NV: anonymní představitel NATO tvrdí, že mobilizační rozhodnutí nepadlo",
+      "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
+    },
+    "reported-20261203-meduza-fabricated-call-origin": {
+      "areas": [
+        "RUS",
+        "NATO",
+        "UKR"
+      ],
+      "title": "Meduza připisuje falešný hovor kremelským konzultantům",
+      "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
+    },
+    "reported-20261207-fake-call-raised-in-talks": {
+      "areas": [
+        "USA",
+        "NATO",
+        "UKR"
+      ],
+      "title": "Kyiv Independent: falešný hovor otevřeli američtí vyslanci na jednání",
+      "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
+    },
+    "reported-20261208-npr-patriot-withholding": {
+      "areas": [
+        "USA",
+        "UKR",
+        "NATO"
+      ],
+      "title": "NPR hlásí pokračující prodlevy dodávek Patriotů",
+      "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
+    },
+    "document-20261208-ndaa-europe-ukraine-draft": {
+      "areas": [
+        "USA",
+        "NATO",
+        "UKR"
+      ],
+      "title": "Návrh NDAA obsahuje podmínky pro snižování sil v Evropě",
+      "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
     }
   },
   "review_scope": [

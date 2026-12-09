@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-08T07:19:27+01:00",
+  "reviewed_at": "2026-12-09T07:14:28+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -5450,7 +5450,7 @@
         "USA",
         "NATO"
       ],
-      "summary": "Suspilne přenáší Zelenského sdělení z 25. listopadu, že urychlení amerických dodávek Patriot zatím nenastalo. Současně uvádí nové přísliby PURL. Prodleva dodávky a finanční příslib jsou různé fáze; příčinu prodlevy nelze bez dalšího připsat ruskému odstrašení.",
+      "summary": "Suspilne přenáší Zelenského sdělení z 25. listopadu, že urychlení amerických dodávek Patriot zatím nenastalo. Současně uvádí nové přísliby PURL. Prodleva dodávky a finanční příslib jsou různé fáze; příčinu prodlevy nelze bez dalšího připsat ruskému odstrašení. NPR uvádí pokračující zadržování Patriotů i souhlasů k předání od spojenců. Zdrojovou cestu tohoto tvrzení nerozepisuje. Není to doklad nového plošného zastavení pomoci; prodlevy jsou v prioru od listopadu. Reuters 2. prosince zachytil odlišně vymezené výroky Sybihy a Rutteho o dodávkách přes PURL.",
       "russian_involvement": "unknown",
       "attribution_basis": "Administrativní rozhodování, kapacitní omezení i politické priority jsou alternativami; samy dostupné výroky neurčují jejich váhu. Příslib peněz neznamená dodání interceptorů.",
       "links": [
@@ -5460,9 +5460,16 @@
           "line_id": "zelensky-delivery-update-20261125",
           "claim": "Suspilne přenáší Zelenského sdělení z 25. listopadu, že urychlení amerických dodávek Patriot zatím nenastalo. Současně uvádí nové přísliby PURL. Prodleva dodávky a finanční příslib jsou různé fáze; příčinu prodlevy nelze bez dalšího připsat ruskému odstrašení.",
           "independence_basis": "Dva přetisky téhož prezidentova sdělení nejsou nezávislá americká potvrzení. Nové upřesnění smlouvy na 48 střel pochází z briefingu 24. listopadu, nikoli z dnes dodané výzbroje."
+        },
+        {
+          "evidence_id": "reported-20261208-npr-patriot-withholding",
+          "role": "followup",
+          "line_id": "case-patriot-delivery-delay-20261125-patriot",
+          "claim": "NPR uvádí pokračující zadržování Patriotů i souhlasů k předání od spojenců. Zdrojovou cestu tohoto tvrzení nerozepisuje. Není to doklad nového plošného zastavení pomoci; prodlevy jsou v prioru od listopadu. Reuters 2. prosince zachytil odlišně vymezené výroky Sybihy a Rutteho o dodávkách přes PURL.",
+          "independence_basis": "Nový přímý reportérský výrok NPR, jeho nezávislost na dřívějších zdrojích není doložena. WWNO je přetisk téže NPR linie. Stávající prodlevy již částečně v prioru; nejde o další nezávislou ztrátu téže dodávky."
         }
       ],
-      "reviewed_at": "2026-11-26T07:16:02+01:00",
+      "reviewed_at": "2026-12-09T07:11:30+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-27T07:16:02+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -6290,7 +6297,7 @@
         "RUS",
         "BALTIC_SEA"
       ],
-      "summary": "Ruské MO veřejně obvinilo evropské země z plánu izolovat Kaliningrad počátkem roku 2027 a pohrozilo použitím dostupných sil. Potvrzeno je vydání výroku; předložený příspěvek nedokládá tvrzený evropský plán ani nové ruské rozmístění. Britská a francouzská vláda společně popírají existenci údajného hovoru použitého Ruskem k obvinění z plánů blokády. Francie potvrzuje předvolání ruského chargé d’affaires 4. prosince. Potvrzeny jsou odpověď a diplomatický krok, nikoli nezávislý technický posudek nahrávky.",
+      "summary": "Ruské MO veřejně obvinilo evropské země z plánu izolovat Kaliningrad počátkem roku 2027 a pohrozilo použitím dostupných sil. Potvrzeno je vydání výroku; předložený příspěvek nedokládá tvrzený evropský plán ani nové ruské rozmístění. Britská a francouzská vláda společně popírají existenci údajného hovoru použitého Ruskem k obvinění z plánů blokády. Francie potvrzuje předvolání ruského chargé d’affaires 4. prosince. Potvrzeny jsou odpověď a diplomatický krok, nikoli nezávislý technický posudek nahrávky. Meduza připsala zveřejnění falešného přepisu hovoru Macron–Burnham konzultantům Social Design Agency na základě dvou zdrojů blízkých kremelským vnitropolitickým činitelům. Jeden uvedl záměr vytlačit Evropany z jednání. Veřejný doklad zadání reportáž nepředkládá. Kyiv Independent podle anonymních osob obeznámených s jednáním uvádí, že američtí vyslanci 4. prosince otevřeli falešný hovor Macron–Burnham před evropskými poradci. Není jasné, zda mu věřili; jedna výpověď říká, že zřejmě nevěřili, druhá popisuje žádost o veřejné vyvrácení. Ústupek v politice doložen není.",
       "russian_involvement": "russian_caused",
       "attribution_basis": "Nátlak a snaha oslabit evropskou pozici v jednáních mohou vysvětlovat sdělení bez rozhodnutí zahájit vojenskou akci.",
       "links": [
@@ -6307,9 +6314,23 @@
           "line_id": "case-rus-kaliningrad-allegation-20261203-primary",
           "claim": "Britská a francouzská vláda společně popírají existenci údajného hovoru použitého Ruskem k obvinění z plánů blokády. Francie potvrzuje předvolání ruského chargé d’affaires 4. prosince. Potvrzeny jsou odpověď a diplomatický krok, nikoli nezávislý technický posudek nahrávky.",
           "independence_basis": "Společné vládní sdělení a navazující francouzský postup tvoří koordinovanou zdrojovou rodinu k odpovědi. Nejde o dvě nezávislá technická ověření neexistence hovoru."
+        },
+        {
+          "evidence_id": "reported-20261203-meduza-fabricated-call-origin",
+          "role": "attribution",
+          "line_id": "case-rus-kaliningrad-allegation-20261203-origin",
+          "claim": "Meduza připsala zveřejnění falešného přepisu hovoru Macron–Burnham konzultantům Social Design Agency na základě dvou zdrojů blízkých kremelským vnitropolitickým činitelům. Jeden uvedl záměr vytlačit Evropany z jednání. Veřejný doklad zadání reportáž nepředkládá.",
+          "independence_basis": "Dvě anonymní osoby blízké stejnému politickému okruhu tvoří jednu reportážní linii; jejich nezávislost nelze ověřit. Medium 1. prosince nebylo bezpečně doloženo jako absolutně první publikace: článek uvádí dřívější jihoafrickou cestu."
+        },
+        {
+          "evidence_id": "reported-20261207-fake-call-raised-in-talks",
+          "role": "followup",
+          "line_id": "case-rus-kaliningrad-allegation-20261203-effect",
+          "claim": "Kyiv Independent podle anonymních osob obeznámených s jednáním uvádí, že američtí vyslanci 4. prosince otevřeli falešný hovor Macron–Burnham před evropskými poradci. Není jasné, zda mu věřili; jedna výpověď říká, že zřejmě nevěřili, druhá popisuje žádost o veřejné vyvrácení. Ústupek v politice doložen není.",
+          "independence_basis": "Vlastní anonymní zdrojová linie k jednání, odlišná od Meduzy k původu. Stejný kanonický případ, nikoli další nezávislá operace. Článek obsahuje nejméně dvě odlišně popsané výpovědi; celkový počet a funkce zdrojů neudává."
         }
       ],
-      "reviewed_at": "2026-12-05T07:12:37+01:00",
+      "reviewed_at": "2026-12-09T07:11:30+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-05T07:27:06+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -7219,7 +7240,129 @@
       "case_status": "open",
       "next_check_by": "2026-12-09T07:16:41+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-grid-20261208",
+      "title": "Ukrenergo: nouzová omezení 8. prosince ve třech oblastech",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo potvrdilo skutečná nouzová omezení 8. prosince v Sumské, Poltavské a Charkivské oblasti po ruských útocích. Večer oznámilo obnovu většiny odběrů v Černihivské oblasti a postupné obnovování v Dnipropetrovské; plán na 9. prosince je jiná informace než uskutečněné omezení.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Pokračování známé útočné kampaně a oprav. Prosincové tři oblasti nelze vložit do již skončeného listopadového v1 okna. Obnova většiny odběrů není úplné zotavení celé sítě.",
+      "links": [
+        {
+          "evidence_id": "evt-20261208-ukrenergo-three-region-emergency",
+          "role": "first_report",
+          "line_id": "case-ukraine-grid-20261208-energy",
+          "claim": "Ukrenergo potvrdilo skutečná nouzová omezení 8. prosince v Sumské, Poltavské a Charkivské oblasti po ruských útocích. Večer oznámilo obnovu většiny odběrů v Černihivské oblasti a postupné obnovování v Dnipropetrovské; plán na 9. prosince je jiná informace než uskutečněné omezení.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; přetisky nejsou novými nezávislými potvrzeními."
+        }
+      ],
+      "reviewed_at": "2026-12-09T07:11:30+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ukraine-air-strike-20261209",
+      "title": "Ukrajinské letectvo předběžně hlásí 76 proudových Shahedů",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrajinské letectvo předběžně hlásí 76 proudových Shahedů a použití balistických střel; 50 dronů podle něj zneškodnilo. Uvádí zásahy na 24 místech a trosky na čtyřech. V době bilance 07:30 ukrajinského času útok pokračoval; počty nejsou nezávisle ověřeny.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Jedna noc pokračující kampaně a předběžná bilance nedokazují samy novou strategii nebo eskalaci proti NATO.",
+      "links": [
+        {
+          "evidence_id": "reported-20261209-ukraine-airforce-overnight-strike",
+          "role": "first_report",
+          "line_id": "case-ukraine-air-strike-20261209-air",
+          "claim": "Ukrajinské letectvo předběžně hlásí 76 proudových Shahedů a použití balistických střel; 50 dronů podle něj zneškodnilo. Uvádí zásahy na 24 místech a trosky na čtyřech. V době bilance 07:30 ukrajinského času útok pokračoval; počty nejsou nezávisle ověřeny.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; přetisky nejsou novými nezávislými potvrzeními."
+        }
+      ],
+      "reviewed_at": "2026-12-09T07:11:30+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-russian-training-capacity-20261208",
+      "title": "Ruské ministerstvo obrany tvrdí růst výcvikové kapacity",
+      "kind": "assessment",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "Ruské ministerstvo obrany tvrdí, že od začátku války zvýšilo počet výcvikových míst a objektů téměř o 80 %. Uvádí také letošní počty vyškolených specialistů. Jde o vlastní kumulativní statistiku bez nezávislého auditu a bez nového příkazu k nucenému povolání.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Rozšiřování schopností a běžná náhrada válečných ztrát nejsou rozhodnutím o nové významné mobilizační vlně. Chybí srovnatelný základ i údaj o nově nuceně povolaných.",
+      "links": [
+        {
+          "evidence_id": "statement-20261208-russian-training-capacity",
+          "role": "first_report",
+          "line_id": "case-russian-training-capacity-20261208-training",
+          "claim": "Ruské ministerstvo obrany tvrdí, že od začátku války zvýšilo počet výcvikových míst a objektů téměř o 80 %. Uvádí také letošní počty vyškolených specialistů. Jde o vlastní kumulativní statistiku bez nezávislého auditu a bez nového příkazu k nucenému povolání.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; přetisky nejsou novými nezávislými potvrzeními."
+        }
+      ],
+      "reviewed_at": "2026-12-09T07:11:30+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-nato-anonymous-mobilisation-20261207",
+      "title": "NV: anonymní představitel NATO tvrdí, že mobilizační rozhodnutí nepadlo",
+      "kind": "assessment",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "NV cituje jednoho nejmenovaného vysokého představitele NATO: Kreml podle hodnocení dosud nepřijal konečné rozhodnutí o další velké mobilizaci, ale možnost neopustil. Úvaha o následném rozhodnutí po zimním tlaku na Ukrajinu je scénář; původní neveřejné podklady nejsou dostupné.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Předchozí očekávání rozhodnutí po zářijových volbách se podle stejného zdroje nenaplnilo. Nedostatek personálu lze řešit kontrakty a změnou tempa operací; poválečná či pozimní úvaha nemusí patřit do horizontu 31. prosince.",
+      "links": [
+        {
+          "evidence_id": "reported-20261207-nato-mobilisation-undecided",
+          "role": "first_report",
+          "line_id": "case-nato-anonymous-mobilisation-20261207-natointel",
+          "claim": "NV cituje jednoho nejmenovaného vysokého představitele NATO: Kreml podle hodnocení dosud nepřijal konečné rozhodnutí o další velké mobilizaci, ale možnost neopustil. Úvaha o následném rozhodnutí po zimním tlaku na Ukrajinu je scénář; původní neveřejné podklady nejsou dostupné.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; přetisky nejsou novými nezávislými potvrzeními."
+        }
+      ],
+      "reviewed_at": "2026-12-09T07:11:30+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-us-ndaa27-europe-ukraine-20261208",
+      "title": "Návrh NDAA obsahuje podmínky pro snižování sil v Evropě",
+      "kind": "policy",
+      "areas": [
+        "USA",
+        "NATO",
+        "UKR"
+      ],
+      "summary": "Veřejný návrh NDAA27 obsahuje podmínky pro dlouhodobější snížení amerických sil v Evropě pod 76 000 a prodloužení ustanovení o zpravodajské podpoře Ukrajiny do konce 2028. Přečten byl návrh, nikoli doklad účinného nového zákona nebo uskutečněné dodávky.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Návrh ukazuje institucionální protiváhu hrozbě ústupu, sám však neprokazuje, že rozpočtová či muniční prodleva skončila. Přijetí, výjimky a praktické provedení se musí ověřit zvlášť.",
+      "links": [
+        {
+          "evidence_id": "document-20261208-ndaa-europe-ukraine-draft",
+          "role": "first_report",
+          "line_id": "case-us-ndaa27-europe-ukraine-20261208-ndaa",
+          "claim": "Veřejný návrh NDAA27 obsahuje podmínky pro dlouhodobější snížení amerických sil v Evropě pod 76 000 a prodloužení ustanovení o zpravodajské podpoře Ukrajiny do konce 2028. Přečten byl návrh, nikoli doklad účinného nového zákona nebo uskutečněné dodávky.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; přetisky nejsou novými nezávislými potvrzeními."
+        }
+      ],
+      "reviewed_at": "2026-12-09T07:11:30+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-10T07:11:30+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 8. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 9. prosince. Staré anotace a historie evidence zachovány."
 }

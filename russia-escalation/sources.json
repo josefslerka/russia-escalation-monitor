@@ -8664,6 +8664,278 @@
       "priority": 2,
       "cadence_days": 7,
       "tier": 2
+    },
+    {
+      "id": "doc-1f9fd467597b",
+      "name": "Veřejný dokument: meduza.io",
+      "url": "https://meduza.io/en",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-cde0343d2265",
+      "name": "Veřejný dokument: kremlin.ru",
+      "url": "https://kremlin.ru/events/president/news",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-2297eb0a43a2",
+      "name": "Veřejný dokument: english.nv.ua",
+      "url": "https://english.nv.ua/russian-war/kremlin-undecided-on-new-major-mobilization-50666008.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-fa67af9a4199",
+      "name": "Veřejný dokument: kyivindependent.com",
+      "url": "https://kyivindependent.com/exclusive-everyone-was-in-shock-trump-envoys-raised-fake-macron-burnham-call-in-ukraine-peace-talks/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-4d3a6d675f1c",
+      "name": "Veřejný dokument: www.wwno.org",
+      "url": "https://www.wwno.org/2026-12-08/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-7433e5439fd1",
+      "name": "Veřejný dokument: apnews.com",
+      "url": "https://apnews.com/article/62b1e79b0b03b0775d2ca2f34086e1d1",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-740e060a1b94",
+      "name": "Veřejný dokument: apnews.com",
+      "url": "https://apnews.com/article/09c3fe6632439d9496e7b5ee6468b804",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-b84692ededef",
+      "name": "Veřejný dokument: www.nato.int",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/08/nato-adopts-first-ever-research-security-policy",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-6b26e3e7f6e2",
+      "name": "Veřejný dokument: regulation.gov.ru",
+      "url": "https://regulation.gov.ru/projects/171657/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-39815c748b68",
+      "name": "Veřejný dokument: mocr.mo.gov.cz",
+      "url": "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-100616b9ec7d",
+      "name": "Veřejný dokument: www.abw.gov.pl",
+      "url": "https://www.abw.gov.pl/pl/aktualnosci/2860,Chcial-szpiegowac-dla-Rosji-ABW-rozpoznala-jego-zamiary-i-udaremnila-wspolprace-.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-c3ea680f7875",
+      "name": "Veřejný dokument: meduza.io",
+      "url": "https://meduza.io/en/news/2026/12/08/russia-s-state-duma-allows-russians-who-sign-defense-ministry-contracts-to-write-off-massive-debts",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-f13967075420",
+      "name": "Veřejný dokument: www.streetinsider.com",
+      "url": "https://www.streetinsider.com/Reuters/Ukraine%2Bis%2Bstill%2Bwaiting%2Bfor%2Binterceptor%2Bdeliveries%2C%2Bminister%2Bsays/27423591.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-870f51fb9a29",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/Ukrenergo/5723",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-a333959ae8ed",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/mod_russia/69702",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-4dbd282ed35c",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/kpszsu/103235",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-9c1a8f9cadfb",
+      "name": "Veřejný dokument: docs.house.gov",
+      "url": "https://docs.house.gov/billsthisweek/20261207/NDAA27_HR_xml.pdf",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",
