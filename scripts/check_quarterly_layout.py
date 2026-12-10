@@ -22,7 +22,8 @@ window.addEventListener('load', () => {
     const wrappers = doc.querySelectorAll('.quarterly .table-wrap');
     if (!wrappers.length) issues.push(frame.title + ' missing tables');
     for (const wrapper of wrappers) {
-      if (wrapper.scrollWidth > wrapper.clientWidth + 1) issues.push(frame.title + ' horizontal overflow');
+      if (wrapper.scrollWidth > wrapper.clientWidth + 1)
+        issues.push(frame.title + ' horizontal overflow (' + wrapper.scrollWidth + 'px in ' + wrapper.clientWidth + 'px)');
       const bounds = wrapper.getBoundingClientRect();
       for (const row of wrapper.querySelectorAll('tr')) {
         const [question, estimate] = row.cells;
@@ -39,7 +40,7 @@ window.addEventListener('load', () => {
       }
     }
   }
-  document.querySelector('output').textContent = issues[0] || 'pass';
+  document.querySelector('output').textContent = [...new Set(issues)].slice(0, 6).join(' | ') || 'pass';
 });
 </script>"""
 
