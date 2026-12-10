@@ -150,7 +150,7 @@ def content(issue, lang, supplement=None):
             short = pct(options[0]['p'])
         else:
             top = max(options, key=lambda x:x['p'])
-            short = outcome_name(top) + ' (' + pct(top['p']) + ')'
+            short = f"<span>{outcome_name(top)}</span> <span>({pct(top['p'])})</span>"
         groups[q.get('group', 'original')].append(f'<tr><th scope="row"><a href="#{escape(q["id"])}">{question}</a></th><td><strong>{short}</strong></td></tr>')
         estimates = ' · '.join(f'{outcome_name(o)} <strong>{pct(o["p"])}</strong>' for o in options)
         conf = {'low':label('nízká','low'), 'medium-low':label('střední až nižší','medium-low')}[q['confidence']]
@@ -180,7 +180,7 @@ def content(issue, lang, supplement=None):
             continue
         fragment, title = group_titles[group]
         subheading = f'<h2 id="{fragment}">{title}</h2>' if supplement else ''
-        overviews.append(f'''{subheading}<div class="table-wrap"><table><thead><tr><th scope="col">{label("Otázka", "Question")}</th><th scope="col">{label("První odhad", "Initial estimate")}</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>''')
+        overviews.append(f'''{subheading}<div class="table-wrap"><table class="quarterly-estimates"><thead><tr><th scope="col">{label("Otázka", "Question")}</th><th scope="col">{label("První odhad", "Initial estimate")}</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>''')
     def byline(edition, title):
         return f'<p>{title} · {stamp(edition, "issued_at")}<br>{label("Uzávěrka podkladů", "Evidence cutoff")} · {stamp(edition, "source_cutoff")}</p>'
 
