@@ -8936,6 +8936,182 @@
       "priority": 2,
       "cadence_days": 7,
       "tier": 2
+    },
+    {
+      "id": "doc-f6e12ad902fa",
+      "name": "Veřejný dokument: www.gov.pl",
+      "url": "https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-atakiem-z-powietrza-0912",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-9129b8559b0e",
+      "name": "Veřejný dokument: www.gov.pl",
+      "url": "https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-0912",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-76fab3224735",
+      "name": "Veřejný dokument: defence24.pl",
+      "url": "https://defence24.pl/sily-zbrojne/alarm-na-lubelszczyznie-samoloty-wczesnego-ostrzegania-nad-polska",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-72c59fa7ed16",
+      "name": "Veřejný dokument: appropriations.house.gov",
+      "url": "https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-94028d36df93",
+      "name": "Veřejný dokument: apnews.com",
+      "url": "https://apnews.com/article/25d0f8323d264b4e7de389261d9cbdbf",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-d2bbd0b0f38f",
+      "name": "Veřejný dokument: apnews.com",
+      "url": "https://apnews.com/article/693b65b84ecc5608107fc0de20ac6197",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-9d1b26f86f35",
+      "name": "Veřejný dokument: apnews.com",
+      "url": "https://apnews.com/article/5d2a74b96dc631f635f292c504b1c45b",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-47c1529e0ed8",
+      "name": "Veřejný dokument: mod.gov.ua",
+      "url": "https://mod.gov.ua/en/news/ukraine-france-air-defence-joint-defence-projects",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-bf5ac2ca3d8b",
+      "name": "Veřejný dokument: www.dailypress.senate.gov",
+      "url": "https://www.dailypress.senate.gov/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-fb6378b0af3c",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/Ukrenergo/5727",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-254ef73ddc68",
+      "name": "Veřejný dokument: www.dailypress.senate.gov",
+      "url": "https://www.dailypress.senate.gov/wednesday-december-9-2026/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

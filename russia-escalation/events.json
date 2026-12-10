@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-09T07:14:28+01:00",
+  "reviewed_at": "2026-12-10T07:12:20+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -7362,7 +7362,119 @@
       "case_status": "open",
       "next_check_by": "2026-12-10T07:11:30+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-grid-20261209",
+      "title": "Ukrenergo: nouzová omezení 9. prosince ve čtyřech oblastech",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo 9. prosince potvrzuje skutečná nouzová omezení po útocích v Dnipropetrovské, Charkivské, Sumské a Poltavské oblasti. Opravy probíhají tam, kde to dovoluje bezpečnost. Večer zůstala hlášena nouzová omezení v Charkivské oblasti; plán omezení na 10. prosince není uskutečněný výsledek.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Pokračování známé útočné kampaně a oprav, nikoli samo o sobě nová strategická kategorie. Další provozní den nepřepisuje již kladné prosincové energetické kontrakty ani nevyplňuje staré listopadové okno.",
+      "links": [
+        {
+          "evidence_id": "evt-20261209-ukrenergo-four-region-emergency",
+          "role": "first_report",
+          "line_id": "case-ukraine-grid-20261209-energy",
+          "claim": "Ukrenergo 9. prosince potvrzuje skutečná nouzová omezení po útocích v Dnipropetrovské, Charkivské, Sumské a Poltavské oblasti. Opravy probíhají tam, kde to dovoluje bezpečnost. Večer zůstala hlášena nouzová omezení v Charkivské oblasti; plán omezení na 10. prosince není uskutečněný výsledek.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; přetisky nejsou novými nezávislými potvrzeními."
+        }
+      ],
+      "reviewed_at": "2026-12-10T07:11:24+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-poland-air-alerts-20261209",
+      "title": "Polsko: RCB odvolalo dva ochranné alerty 9. prosince",
+      "kind": "incident",
+      "areas": [
+        "POL",
+        "UKR"
+      ],
+      "summary": "RCB zveřejnilo dva samostatné alerty pro část východního Polska: ranní 10:32 odvolalo v 10:53; odpoledne v 16:06 oznámilo zvýšení pohotovosti PVO kvůli ruskému útoku na Ukrajinu a v 18:37 oznámilo konec útoku a nepřítomnost ohrožení v Polsku. Časy jsou Europe/Warsaw. Defence24 cituje polské operační velitelství: po ranním alertu nezpozorovalo narušení vzdušného prostoru a analýza radarových dat pokračuje. Jmenovaný mluvčí redakci potvrdil, že polední mise AWACS byla naplánovaná předem a s alarmem nesouvisela.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Preventivní ochranná opatření při ukrajinském útoku a pozdější odvolání varování neprokazují ruský úmyslný útok na Polsko; samotný alert není potvrzené narušení vzdušného prostoru.",
+      "links": [
+        {
+          "evidence_id": "evt-20261209-poland-rcb-alerts",
+          "role": "first_report",
+          "line_id": "case-poland-air-alerts-20261209-alert",
+          "claim": "RCB zveřejnilo dva samostatné alerty pro část východního Polska: ranní 10:32 odvolalo v 10:53; odpoledne v 16:06 oznámilo zvýšení pohotovosti PVO kvůli ruskému útoku na Ukrajinu a v 18:37 oznámilo konec útoku a nepřítomnost ohrožení v Polsku. Časy jsou Europe/Warsaw.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; přetisky nejsou novými nezávislými potvrzeními."
+        },
+        {
+          "evidence_id": "reported-20261209-poland-no-breach-planned-awacs",
+          "role": "followup",
+          "line_id": "case-poland-air-alerts-20261209-awacs",
+          "claim": "Defence24 cituje polské operační velitelství: po ranním alertu nezpozorovalo narušení vzdušného prostoru a analýza radarových dat pokračuje. Jmenovaný mluvčí redakci potvrdil, že polední mise AWACS byla naplánovaná předem a s alarmem nesouvisela.",
+          "independence_basis": "DORSZ → přímá reportáž Defence24; zveřejněné vojenské sdělení a jmenovaný rozhovor jsou jedna polská institucionální rodina pro různé výroky. RCB potvrzuje pouze vlastní varování, nikoli nezávisle absenci narušení."
+        }
+      ],
+      "reviewed_at": "2026-12-10T07:11:24+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-11T07:11:24+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-us-funding-extension-20261209",
+      "title": "Sněmovna USA schválila návrh financování; další postup zůstává otevřený",
+      "kind": "policy",
+      "areas": [
+        "USA"
+      ],
+      "summary": "Sněmovna schválila poměrem 344–74 návrh financování většiny federálních institucí do 19. března 2027 a celoroční financování dvou rozpočtových oblastí. Vlastní výbor zároveň požaduje další postup Senátu a předložení prezidentovi. Jde o schválení jednou komorou, nikoli doložené nabytí účinnosti. Senátní protokol zaznamenává v 18:48 EST neúspěšné procedurální hlasování 45–50 o postupu H.R.2913 a v 19:46 EST podání návrhu na ukončení rozpravy k souhlasu se sněmovním pozměněním H.R.1520. Přijetí financování oběma komorami ani podpis prezidenta tento záznam nedokládá.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Domácí rozpočtový proces vytváří možnost odvrátit přerušení financování, ale sám nezaručuje přijetí ani dodání zadržovaných interceptorů. Není prokázána ruská příčina rozpočtového sporu.",
+      "links": [
+        {
+          "evidence_id": "document-20261209-house-funding-vote",
+          "role": "first_report",
+          "line_id": "case-us-funding-extension-20261209-house",
+          "claim": "Sněmovna schválila poměrem 344–74 návrh financování většiny federálních institucí do 19. března 2027 a celoroční financování dvou rozpočtových oblastí. Vlastní výbor zároveň požaduje další postup Senátu a předložení prezidentovi. Jde o schválení jednou komorou, nikoli doložené nabytí účinnosti.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; přetisky nejsou novými nezávislými potvrzeními."
+        },
+        {
+          "evidence_id": "document-20261209-senate-funding-procedure",
+          "role": "followup",
+          "line_id": "case-us-funding-extension-20261209-senate",
+          "claim": "Senátní protokol zaznamenává v 18:48 EST neúspěšné procedurální hlasování 45–50 o postupu H.R.2913 a v 19:46 EST podání návrhu na ukončení rozpravy k souhlasu se sněmovním pozměněním H.R.1520. Přijetí financování oběma komorami ani podpis prezidenta tento záznam nedokládá.",
+          "independence_basis": "Vlastní zápis Senátu o jeho procedurách, samostatný od sněmovního výboru; dvě komory jsou části stejného rozpočtového případu, nikoli dvě nezávislé události přerušení pomoci."
+        }
+      ],
+      "reviewed_at": "2026-12-10T07:11:24+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-11T07:11:24+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-france-ukraine-deliveries-20261209",
+      "title": "Ukrajinský ministr uvádí příjem Mirage; Astery mají slíbené urychlení",
+      "kind": "policy",
+      "areas": [
+        "UKR",
+        "FRA"
+      ],
+      "summary": "Ukrajinský ministr jako příjemce uvádí nedávné dodání dalších Mirage a munice pro ně. Zvlášť děkuje Francii za rozhodnutí urychlit dodávky Asterů a jedná o dalších dodávkách. Veřejný dokument nerozepisuje počty a přesné dodací dny; rozhodnutí o urychlení Asterů není potvrzením jejich přijetí.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Příjem jedné kategorie francouzské pomoci je protiváhou zobecnění, že veškerá západní pomoc stojí. Nevyvrací prodlevy amerických Patriotů ani nezměří celkovou dostatečnost zásob a WDPI.",
+      "links": [
+        {
+          "evidence_id": "statement-20261209-ukraine-french-deliveries",
+          "role": "first_report",
+          "line_id": "case-france-ukraine-deliveries-20261209-france",
+          "claim": "Ukrajinský ministr jako příjemce uvádí nedávné dodání dalších Mirage a munice pro ně. Zvlášť děkuje Francii za rozhodnutí urychlit dodávky Asterů a jedná o dalších dodávkách. Veřejný dokument nerozepisuje počty a přesné dodací dny; rozhodnutí o urychlení Asterů není potvrzením jejich přijetí.",
+          "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; přetisky nejsou novými nezávislými potvrzeními."
+        }
+      ],
+      "reviewed_at": "2026-12-10T07:11:24+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-11T07:11:24+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 9. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 10. prosince. Staré anotace a historie evidence zachovány."
 }

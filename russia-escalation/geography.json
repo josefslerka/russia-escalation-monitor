@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-09T07:14:28+01:00",
+  "reviewed_at": "2026-12-10T07:12:20+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4752,6 +4752,50 @@
         "UKR"
       ],
       "title": "Návrh NDAA obsahuje podmínky pro snižování sil v Evropě",
+      "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
+    },
+    "evt-20261209-ukrenergo-four-region-emergency": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo: nouzová omezení 9. prosince ve čtyřech oblastech",
+      "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
+    },
+    "evt-20261209-poland-rcb-alerts": {
+      "areas": [
+        "POL",
+        "UKR"
+      ],
+      "title": "Polsko: RCB odvolalo dva ochranné alerty 9. prosince",
+      "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
+    },
+    "reported-20261209-poland-no-breach-planned-awacs": {
+      "areas": [
+        "POL"
+      ],
+      "title": "Defence24: ráno bez zpozorovaného narušení, AWACS předem plánovaný",
+      "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
+    },
+    "document-20261209-house-funding-vote": {
+      "areas": [
+        "USA"
+      ],
+      "title": "Sněmovna USA schválila návrh financování; další postup zůstává otevřený",
+      "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
+    },
+    "document-20261209-senate-funding-procedure": {
+      "areas": [
+        "USA"
+      ],
+      "title": "Senát USA: neúspěšný procedurální hlas a nový návrh k financování",
+      "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
+    },
+    "statement-20261209-ukraine-french-deliveries": {
+      "areas": [
+        "UKR",
+        "FRA"
+      ],
+      "title": "Ukrajinský ministr uvádí příjem Mirage; Astery mají slíbené urychlení",
       "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
     }
   },
