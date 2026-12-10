@@ -1,0 +1,1956 @@
+{
+  "id": "2027-q1-addendum-1",
+  "edition": "supplement",
+  "parent_issue": "2027-q1",
+  "protocol": "quarterly-v1",
+  "source_cutoff": "2026-12-10T22:31:47+01:00",
+  "issued_at": "2026-12-10T22:39:59+01:00",
+  "start_date": "2027-01-01",
+  "end_date_inclusive": "2027-03-31",
+  "review_cutoff": "2027-04-15T18:00:00+02:00",
+  "window_convention": "[00:00 of start_date, 00:00 after end_date_inclusive), using each question’s IANA time zone.",
+  "estimation": "Weighted mean of the stated conditional probability vectors. All weights and conditional probabilities are analytical judgments.",
+  "score": "0.5 * sum((p_i - y_i)^2); one observed category has y_i = 1, others 0. For a binary question this equals (p_yes-y_yes)^2. Void is unscored. Score initial issue separately from any revisions and from other horizons.",
+  "monitoring_run_id": "run-20261210-quarterly-2027-q1-addendum-1",
+  "coverage_status": "partial",
+  "parent_fixed_topics": {
+    "mobilisation": "rus-mobilisation-order-v2",
+    "cesko": "cze-sabotage-disclosure-v2",
+    "elektrina": "ukraine-grid-emergency-v2"
+  },
+  "strategic_anchor": "snapshots/2026-12-10-0716.json",
+  "sources": {
+    "nato": {
+      "label": "NATO",
+      "url": "https://www.nato.int/"
+    },
+    "est-official": {
+      "label": "KAPO",
+      "url": "https://kapo.ee/en/"
+    },
+    "lva-mod": {
+      "label": "Lotyšské ministerstvo obrany",
+      "url": "https://www.mod.gov.lv/en"
+    },
+    "ltu-official": {
+      "label": "VSD",
+      "url": "https://www.vsd.lt/en/"
+    },
+    "blr-mod": {
+      "label": "Běloruské ministerstvo obrany",
+      "url": "https://www.mil.by/"
+    },
+    "ukr-mod-public": {
+      "label": "Ministerstvo obrany Ukrajiny – veřejná sdělení",
+      "url": "https://mod.gov.ua/en"
+    },
+    "rus-law": {
+      "label": "Ruský oficiální právní portál",
+      "url": "https://publication.pravo.gov.ru/"
+    },
+    "rus-mod-public": {
+      "label": "Ruské ministerstvo obrany – veřejná sdělení",
+      "url": "https://t.me/s/mod_russia"
+    },
+    "cze-nukib": {
+      "label": "NÚKIB",
+      "url": "https://nukib.gov.cz/cs/infoservis/aktuality/"
+    },
+    "cze-mo": {
+      "label": "Ministerstvo obrany ČR",
+      "url": "https://mocr.mo.gov.cz/"
+    },
+    "ukr-airforce": {
+      "label": "Ukrajinské letectvo — veřejné vyjádření",
+      "url": "https://t.me/s/kpszsu"
+    },
+    "deu-official": {
+      "label": "BfV",
+      "url": "https://www.verfassungsschutz.de/"
+    },
+    "pol-official": {
+      "label": "ABW",
+      "url": "https://www.abw.gov.pl/"
+    },
+    "rou-official": {
+      "label": "SRI",
+      "url": "https://www.sri.ro/"
+    },
+    "fra-official": {
+      "label": "SGDSN",
+      "url": "https://www.sgdsn.gouv.fr/"
+    },
+    "nld-official": {
+      "label": "AIVD",
+      "url": "https://www.aivd.nl/actueel/nieuws"
+    },
+    "cze-official": {
+      "label": "BIS",
+      "url": "https://www.bis.cz/aktuality/"
+    },
+    "swe-official": {
+      "label": "Säkerhetspolisen",
+      "url": "https://www.sakerhetspolisen.se/"
+    },
+    "fin-official": {
+      "label": "SUPO",
+      "url": "https://supo.fi/uutiset"
+    },
+    "eu-council": {
+      "label": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/"
+    },
+    "ctbto-public": {
+      "label": "CTBTO – veřejná oznámení",
+      "url": "https://www.ctbto.org/"
+    },
+    "iaea-public": {
+      "label": "IAEA – veřejné tiskové zprávy",
+      "url": "https://www.iaea.org/newscenter/pressreleases"
+    },
+    "ap": {
+      "label": "AP",
+      "url": "https://apnews.com/hub/russia-ukraine"
+    },
+    "reuters": {
+      "label": "Reuters",
+      "url": "https://www.reuters.com/world/europe/"
+    },
+    "rus-kremlin": {
+      "label": "Kremlin.ru",
+      "url": "https://kremlin.ru/acts/bank"
+    },
+    "eurojust": {
+      "label": "Eurojust",
+      "url": "https://www.eurojust.europa.eu/news-and-events"
+    },
+    "osn": {
+      "label": "OHCHR · Ukraine",
+      "url": "https://ukraine.ohchr.org/en/reports"
+    },
+    "ukr-border": {
+      "label": "Державна прикордонна служба України",
+      "url": "https://dpsu.gov.ua/"
+    },
+    "ua-daily": {
+      "label": "Генеральний штаб ЗСУ",
+      "url": "https://www.zsu.gov.ua/en"
+    },
+    "kd": {
+      "label": "Kyiv Dialogue · Ukraine Air War Monitor XXII",
+      "url": "https://www.kyiv-dialogue.org/en/news/newsreader/ukraine-air-war-monitor-vol-xxii.html"
+    },
+    "nato-dec": {
+      "label": "NATO · 2. 12. 2026",
+      "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/02/press-conference-by-nato-secretary-general-following-the-meeting-of-nato-ministers-of-foreign-affairs"
+    },
+    "ctbto-method": {
+      "label": "CTBTO · International Monitoring System",
+      "url": "https://www.ctbto.org/our-work/detecting-nuclear-tests"
+    },
+    "prior-long": {
+      "label": "Monitor · 10. 12. 2026",
+      "url": "https://josefslerka.github.io/russia-escalation-monitor/reports/2026-12-10-0716.html"
+    },
+    "Z": {
+      "label": "President of Ukraine · 10. 12.",
+      "url": "https://t.me/V_Zelenskiy_official/22160"
+    },
+    "O": {
+      "label": "OHCHR · 9. 12.",
+      "url": "https://ukraine.ohchr.org/en/In-Ukraine-Civilian-Harm-Highest-since-2022-New-UN-Human-Rights-Report-Finds"
+    },
+    "T": {
+      "label": "Eesti Prokuratuur · Threod",
+      "url": "https://www.prokuratuur.ee/uudised/runnak-kaitsetoostusettevotte-threod-vastu"
+    },
+    "V": {
+      "label": "VDD · Threod",
+      "url": "https://vdd.gov.lv/en/news/press-releases/vdd-provided-support-to-kapo-in-preventing-sabotage-in-estonia"
+    },
+    "D": {
+      "label": "ERR · Eesti Kaitsevägi, 4. 12.",
+      "url": "https://news.err.ee/1610215897/edf-colonel-no-increase-in-military-threat-other-side-of-the-russian-border"
+    },
+    "P": {
+      "label": "RCB · 9. 12.",
+      "url": "https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-atakiem-z-powietrza-0912"
+    },
+    "B": {
+      "label": "Ukrinform · ДПСУ, 2. 12.",
+      "url": "https://www.ukrinform.ua/amp/rubric-presshall/4189958-operativna-situacia-na-kordonah-ta-na-linii-frontu-de-vouut-prikordonniki.html"
+    },
+    "I": {
+      "label": "ISIN · 4. 12.",
+      "url": "https://www.isinucleare.it/sites/default/files/contenuto_redazione/Comunicato%20stampa%20ISIN%20SAROV.pdf"
+    },
+    "X": {
+      "label": "Interfax · 3. 12.",
+      "url": "https://www.interfax.ru/russia/1133356"
+    },
+    "R": {
+      "label": "NV · 7. 12.",
+      "url": "https://english.nv.ua/russian-war/kremlin-undecided-on-new-major-mobilization-50666008.html"
+    },
+    "M": {
+      "label": "Правозащитники · 7. 12.",
+      "url": "https://t.me/netprizyvu/4714"
+    },
+    "C": {
+      "label": "BIS · 2025",
+      "url": "https://www.bis.cz/vyrocni-zpravy/vyrocni-zprava-bezpecnostni-informacni-sluzby-za-rok-2025-8a6a912d.html"
+    },
+    "A": {
+      "label": "Повітряні Сили ЗСУ · 9. 12.",
+      "url": "https://t.me/kpszsu/103235"
+    },
+    "G": {
+      "label": "Укренерго · 10. 12.",
+      "url": "https://t.me/Ukrenergo/5729"
+    },
+    "S": {
+      "label": "SIS · 5. 12.",
+      "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+    },
+    "E": {
+      "label": "Eesti Kaitsevägi · Pikne",
+      "url": "https://mil.ee/en/news/exercise-pikne-2026-begins-for-estonian-defence-forces-and-allied-forces/"
+    },
+    "F": {
+      "label": "iDNES · Vodafone, 1. 12.",
+      "url": "https://www.idnes.cz/mobil/mobilni-operatori/vodafone-vypadek-prosinec-2026.A261201_184436_mobilni-operatori_jm"
+    },
+    "cz-pol": {
+      "label": "Policie České republiky",
+      "url": "https://policie.gov.cz/"
+    },
+    "prior-eu-sabotage-disclosure-v2": {
+      "label": "Monitor · 30 dní / 30 days",
+      "url": "forecasts.html#fixed-eu-sabotage-disclosure-v2-30d-20261130T070000Z"
+    },
+    "prior-nato-armed-attack-v2": {
+      "label": "Monitor · 30 dní / 30 days",
+      "url": "forecasts.html#fixed-nato-armed-attack-v2-30d-20261130T070000Z"
+    },
+    "prior-baltic-armed-attack-v2": {
+      "label": "Monitor · 30 dní / 30 days",
+      "url": "forecasts.html#fixed-baltic-armed-attack-v2-30d-20261130T070000Z"
+    },
+    "prior-belarus-combat-entry-v2": {
+      "label": "Monitor · 30 dní / 30 days",
+      "url": "forecasts.html#fixed-belarus-combat-entry-v2-30d-20261130T070000Z"
+    },
+    "prior-nuclear-demonstration-v2": {
+      "label": "Monitor · 30 dní / 30 days",
+      "url": "forecasts.html#fixed-nuclear-demonstration-v2-30d-20261130T070000Z"
+    },
+    "prior-nuclear-use-v2": {
+      "label": "Monitor · 30 dní / 30 days",
+      "url": "forecasts.html#fixed-nuclear-use-v2-30d-20261130T070000Z"
+    }
+  },
+  "questions": [
+    {
+      "id": "sabotaz-zverejneni-eu",
+      "group": "short_series",
+      "related_fixed": [
+        "eu-sabotage-disclosure-v2"
+      ],
+      "related_strategic": [],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Připíše některý z osmi evropských úřadů Rusku další případ závažné fyzické sabotáže v EU?",
+        "en": "Will one of eight European authorities first attribute a further case of serious physical sabotage in the EU to Russia?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.6
+        },
+        {
+          "key": "no",
+          "p": 0.4
+        }
+      ],
+      "basis": {
+        "cs": "Listopadový případ v Estonsku ukazuje, že vyšetřovatelé mohou doložit i zmařenou akci. Estonská prokuratura stojí mimo osmičlenný panel. Zveřejnění závisí i na postupu vyšetřování. Poslední odhad na 30 dní činil 45 %.",
+        "en": "The November case in Estonia shows investigators can document a disrupted operation. Its prosecutor is outside the eight-member panel. Disclosure timing also depends on the investigation. The last 30-day estimate was 45%."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.5,
+            0.5
+          ],
+          "label": {
+            "cs": "Vyšetřování a zveřejňování dosavadním tempem",
+            "en": "Investigations and disclosures continue at their recent pace"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.9,
+            0.1
+          ],
+          "label": {
+            "cs": "Přibude významných případů a úřady je rychleji doloží",
+            "en": "More material cases arise and authorities document them sooner"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Čas určuje první veřejný dokument některého z osmi úřadů, který u konkrétního případu doloží ruské řízení nebo vědomou podporu. Musí jít o fyzickou škodu v obraně, logistice či kritické infrastruktuře, zranění či úmrtí, nebo zmařený fyzický pokus s doloženým zadáním a získanými prostředky. Starší incident se počítá, pokud kvalifikující atribuce poprvé vyjde v tomto čtvrtletí. Opakování téže atribuce se vylučuje.",
+        "en": "Use the first public document from a panel member that substantiates Russian direction or knowing support in a specific case. Require physical damage in defence, logistics or critical infrastructure, injury or death, or a disrupted physical attempt with documented tasking and acquired means. An older incident qualifies if the first qualifying attribution falls in the quarter. A repeated attribution does not qualify."
+      },
+      "audit": {
+        "cs": "Pro ano stačí datovaný originál jednoho člena. Pro ne projdeme celý kvartál u všech osmi institucí (BfV, ABW, SRI, SGDSN, AIVD, BIS, Säpo a Supo) a v Reuters nebo AP. U každého kandidáta prověříme i dřívější zveřejnění.",
+        "en": "Yes requires one dated panel original. For no, review the entire quarter at all eight agencies (BfV, ABW, SRI, SGDSN, AIVD, BIS, Säpo and Supo) and Reuters or AP. Search earlier disclosures for every candidate."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "prior-eu-sabotage-disclosure-v2",
+        "deu-official",
+        "pol-official",
+        "rou-official",
+        "fra-official",
+        "nld-official",
+        "cze-official",
+        "swe-official",
+        "fin-official",
+        "T",
+        "V",
+        "Z",
+        "reuters",
+        "ap"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-ukr-presidency",
+        "check-20261210-q1-add-lva-vdd",
+        "check-20261210-q1-add-document-estonian-prosecutor",
+        "check-20261210-q1-add-eu-council",
+        "check-20261210-q1-add-cze-official",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "evt-20261114-threod-arson-official-attribution",
+        "evt-20261114-vdd-threod-prevention-searches",
+        "statement-20261210-ukrainian-intelligence-europe-warning"
+      ]
+    },
+    {
+      "id": "ozbrojeny-utok-nato",
+      "group": "short_series",
+      "related_fixed": [
+        "nato-armed-attack-v2"
+      ],
+      "related_strategic": [],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Zaútočí ruské ozbrojené síly úmyslně na člena NATO?",
+        "en": "Will Russian armed forces deliberately attack a NATO member?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.06
+        },
+        {
+          "key": "no",
+          "p": 0.94
+        }
+      ],
+      "basis": {
+        "cs": "Poslední 30denní odhad byl 2,5 %. Polské varování z 9. prosince dokládá ochrannou reakci. Ukrajinské varování z 10. prosince zvyšuje pozornost věnovanou Evropě, ale úmyslné použití zbraně proti spojenci vyžaduje další rozhodnutí.",
+        "en": "The last 30-day estimate was 2.5%. Poland’s 9 December alert documents a protective response. Ukraine’s 10 December warning adds reason to watch Europe. Deliberate use of a weapon against an ally would require a further decision."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.03,
+            0.97
+          ],
+          "label": {
+            "cs": "Přetrvá tlak pod prahem přímého střetu",
+            "en": "Pressure stays below a direct confrontation"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.15,
+            0.85
+          ],
+          "label": {
+            "cs": "Krize přeroste v přímé střety nebo otevřené donucování",
+            "en": "A crisis produces direct clashes or overt coercion"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Rozhoduje den činu. Ruské státní ozbrojené síly úmyslně použijí zbraň proti území, personálu nebo prostředkům člena NATO a způsobí fyzickou škodu, zranění či smrt. Samotné narušení prostoru, náhodný přesah války, varování a nevojenská proxy akce se vylučují.",
+        "en": "Use the day of the act. Russian state armed forces must deliberately use a weapon against a NATO member’s territory, personnel or assets, causing physical damage, injury or death. Exclude an airspace violation alone, accidental spillover, an alert or a non-military proxy operation."
+      },
+      "audit": {
+        "cs": "Pro ano vyžadujeme dvě nezávislé primární linie, z nichž nejméně jedna pochází od dotčeného státu nebo NATO. Pro ne projdeme za celé období archiv NATO a Reuters nebo AP a u každého kandidáta také úřední vyšetření v dotčené zemi.",
+        "en": "Yes requires two independent primary lines, including one from the affected state or NATO. For no, review NATO and Reuters or AP for the full period, and the affected country’s official investigation for each candidate."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "prior-nato-armed-attack-v2",
+        "nato",
+        "nato-dec",
+        "P",
+        "Z",
+        "D",
+        "reuters",
+        "ap"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-nato",
+        "check-20261210-q1-add-ukr-presidency",
+        "check-20261210-q1-add-est-defence",
+        "check-20261210-q1-add-document-polish-rcb",
+        "check-20261210-q1-add-pol-prosecutor",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "evt-20261209-poland-rcb-alerts",
+        "statement-20261210-ukrainian-intelligence-europe-warning",
+        "assessment-20261204-edf-no-increased-border-threat"
+      ]
+    },
+    {
+      "id": "ozbrojeny-utok-pobalti",
+      "group": "short_series",
+      "related_fixed": [
+        "baltic-armed-attack-v2"
+      ],
+      "related_strategic": [],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Zaútočí ruské ozbrojené síly úmyslně na Estonsko, Lotyšsko či Litvu?",
+        "en": "Will Russian armed forces deliberately attack Estonia, Latvia or Lithuania?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.025
+        },
+        {
+          "key": "no",
+          "p": 0.975
+        }
+      ],
+      "basis": {
+        "cs": "Poslední odhad na 30 dní byl 1 %. Estonské obranné síly předem oznámily cvičení Pikne a jejich představitel 4. prosince popsal přeshraniční hrozbu jako nezvýšenou. Ukrajinské varování o šest dní později vychází z odlišné zpravodajské linie.",
+        "en": "The last 30-day estimate was 1%. Estonia announced Exercise Pikne in advance. On 4 December an Estonian defence official described the cross-border threat as unchanged. Ukraine’s warning six days later came from a different intelligence source."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.01,
+            0.99
+          ],
+          "label": {
+            "cs": "Přetrvá tlak pod prahem přímého střetu",
+            "en": "Pressure stays below a direct confrontation"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.07,
+            0.93
+          ],
+          "label": {
+            "cs": "Krize přeroste v přímé střety nebo otevřené donucování",
+            "en": "A crisis produces direct clashes or overt coercion"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Rozhoduje den činu. Ruské státní ozbrojené síly úmyslně použijí zbraň proti území, personálu nebo prostředkům člena NATO a způsobí fyzickou škodu, zranění či smrt. Samotné narušení prostoru, náhodný přesah války, varování a nevojenská proxy akce se vylučují. Napadeným spojencem musí být Estonsko, Lotyšsko nebo Litva. Každé ano se započte i do otázky o NATO.",
+        "en": "Use the day of the act. Russian state armed forces must deliberately use a weapon against a NATO member’s territory, personnel or assets, causing physical damage, injury or death. Exclude an airspace violation alone, accidental spillover, an alert or a non-military proxy operation. The attacked member must be Estonia, Latvia or Lithuania. Every yes here also qualifies for the NATO-wide question."
+      },
+      "audit": {
+        "cs": "Pro ano platí stejná podmínka dvou nezávislých primárních linií jako u NATO. Pro ne projdeme celé období u NATO, estonské KAPO, lotyšského ministerstva obrany, litevské VSD a Reuters nebo AP. Ke kandidátům doplníme stanovisko dotčeného státu.",
+        "en": "Yes requires the same two independent primary lines as for NATO. For no, review NATO, Estonian KAPO, the Latvian defence ministry, Lithuanian VSD and Reuters or AP for the full period. Obtain the affected state’s assessment for any candidate."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "prior-baltic-armed-attack-v2",
+        "nato",
+        "est-official",
+        "lva-mod",
+        "ltu-official",
+        "D",
+        "E",
+        "Z",
+        "reuters",
+        "ap"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-nato",
+        "check-20261210-q1-add-ukr-presidency",
+        "check-20261210-q1-add-est-defence",
+        "check-20261210-q1-add-document-polish-rcb",
+        "check-20261210-q1-add-pol-prosecutor",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "assessment-20261204-edf-no-increased-border-threat",
+        "evt-20261123-estonia-pikne-exercise",
+        "statement-20261210-ukrainian-intelligence-europe-warning"
+      ]
+    },
+    {
+      "id": "belorusko-pozemni-vstup",
+      "group": "short_series",
+      "related_fixed": [
+        "belarus-combat-entry-v2"
+      ],
+      "related_strategic": [],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Vstoupí pravidelná běloruská jednotka do pozemních bojů na Ukrajině?",
+        "en": "Will a regular Belarusian unit enter ground combat in Ukraine?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.02
+        },
+        {
+          "key": "no",
+          "p": 0.98
+        }
+      ],
+      "basis": {
+        "cs": "30denní výchozí odhad byl 0,7 %. Ukrajinská pohraniční služba 2. prosince neuvedla známky formování útočného uskupení. Jde o časově omezené pozorování. Minsk může dál podporovat Rusko ze svého území.",
+        "en": "The 30-day reference was 0.7%. On 2 December Ukraine’s border service reported no sign of a strike group forming. That observation was time-specific. Minsk can continue supporting Russia from Belarus."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.01,
+            0.99
+          ],
+          "label": {
+            "cs": "Minsk nadále poskytuje Rusku zázemí",
+            "en": "Minsk continues to provide support from Belarus"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.05,
+            0.95
+          ],
+          "label": {
+            "cs": "Minsk se dostane pod silnější tlak na přímou účast",
+            "en": "Minsk faces greater pressure to participate directly"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Počítá se první doložený vstup pravidelné běloruské jednotky pod běloruským velením do skutečného pozemního boje proti ukrajinským silám na území Ukrajiny. Poskytnutí území, cvičení, dobrovolníci a ruské jednotky v Bělorusku se vylučují.",
+        "en": "Count the first verified entry of a regular Belarusian unit under Belarusian command into actual ground combat against Ukrainian forces on Ukrainian territory. Exclude basing access, exercises, volunteers and Russian forces in Belarus."
+      },
+      "audit": {
+        "cs": "Pro ano dvě nezávislé primární linie doloží jednotku, běloruské velení, datum a samotný boj. Pro ne projdeme veřejné archivy běloruského a ukrajinského ministerstva obrany a Reuters nebo AP za celé období a vypořádáme každý hlášený vstup.",
+        "en": "Yes requires two independent primary lines establishing the unit, Belarusian command, date and actual combat. For no, review the Belarusian and Ukrainian defence ministry archives and Reuters or AP for the entire quarter and resolve every alleged entry."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "prior-belarus-combat-entry-v2",
+        "blr-mod",
+        "ukr-mod-public",
+        "ukr-border",
+        "B",
+        "reuters",
+        "ap"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-ukrinform",
+        "check-20261210-q1-add-blr-mod",
+        "check-20261210-q1-add-ukr-mod-public",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "assessment-20261202-dpsu-belarus-no-strike-group"
+      ]
+    },
+    {
+      "id": "jaderna-zkouska",
+      "group": "short_series",
+      "related_fixed": [
+        "nuclear-demonstration-v2"
+      ],
+      "related_strategic": [],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Provede Rusko jadernou zkoušku či demonstraci se skutečnou detonací mimo útok na cíl?",
+        "en": "Will Russia conduct a nuclear test or demonstration with an actual detonation outside an attack?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.015
+        },
+        {
+          "key": "no",
+          "p": 0.985
+        }
+      ],
+      "basis": {
+        "cs": "30denní odhad byl 0,5 %. Prosincový incident ve výzkumném centru vedl k měření, při němž italský ISIN nezaznamenal radiační anomálii. Závěr se týká konkrétního případu. Skutečná zkouška by znamenala výrazný krok nad dosavadní signalizaci.",
+        "en": "The 30-day reference was 0.5%. Following the December research-centre incident, Italy’s ISIN reported no radiological anomaly in its observations. That finding concerns this specific case. An actual test would go well beyond recent signalling."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.006,
+            0.994
+          ],
+          "label": {
+            "cs": "Jaderné odstrašování zůstane převážně u veřejných signálů",
+            "en": "Nuclear deterrence remains largely declaratory"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.042,
+            0.958
+          ],
+          "label": {
+            "cs": "Vážná krize zvýší pravděpodobnost změny jaderného chování",
+            "en": "A severe crisis increases the chance of a change in nuclear behaviour"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Rusko v období provede skutečnou jadernou detonaci zbraně mimo útok na vojenský nebo obydlený cíl. Počítá se technická zkouška i nátlaková demonstrace. Vylučujeme prohlášení, simulace, zkoušky nosiče a civilní nehody. Rozhoduje datum výbuchu.",
+        "en": "Count an actual Russian nuclear weapon detonation in the window outside an attack on a military or populated target. Both technical tests and coercive demonstrations qualify. Exclude announcements, simulations, delivery-system tests and civilian accidents. Use the date of the explosion."
+      },
+      "audit": {
+        "cs": "Pro ano dvě nezávislé primární linie potvrdí detonaci, ruskou odpovědnost a její zařazení. Alespoň jedna musí být technickým nebo kompetentním státním potvrzením. Pro ne projdeme veřejné archivy CTBTO, NATO, Kremlu a Reuters nebo AP za celé období a ověříme každý kandidát včetně civilních vysvětlení.",
+        "en": "Yes requires two independent primary lines establishing the detonation, Russian responsibility and its classification, including technical or competent state confirmation. For no, review the public CTBTO, NATO and Kremlin archives and Reuters or AP for the full period. Check civilian explanations for every candidate."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "prior-nuclear-demonstration-v2",
+        "ctbto-public",
+        "nato",
+        "rus-kremlin",
+        "iaea-public",
+        "ctbto-method",
+        "I",
+        "X",
+        "reuters",
+        "ap"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-ctbto-public",
+        "check-20261210-q1-add-document-isin",
+        "check-20261210-q1-add-iaea-public",
+        "check-20261210-q1-add-rus-kremlin",
+        "check-20261210-q1-add-nato",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "obs-20261204-isin-no-radiological-anomaly",
+        "reported-20261203-sarov-conventional-accident"
+      ]
+    },
+    {
+      "id": "pouziti-jaderne-zbrane",
+      "group": "short_series",
+      "related_fixed": [
+        "nuclear-use-v2"
+      ],
+      "related_strategic": [
+        "nuclear_use"
+      ],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Použije Rusko jadernou zbraň proti vojenskému nebo obydlenému cíli?",
+        "en": "Will Russia use a nuclear weapon against a military or populated target?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.003
+        },
+        {
+          "key": "no",
+          "p": 0.997
+        }
+      ],
+      "basis": {
+        "cs": "30denní řada uvádí 0,1 %. Užití proti cíli vyžaduje další rozhodnutí nad rámec výhrůžek nebo zkoušky. V prohlédnutých zdrojích nebylo veřejné potvrzení takového rozhodnutí. U tak vzácné události je číselný odhad zvlášť nejistý.",
+        "en": "The 30-day series gave 0.1%. Use against a target requires a further decision beyond threats or testing. The sources examined contained no public confirmation of such a decision. A numerical estimate for this rare event is particularly uncertain."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.001,
+            0.999
+          ],
+          "label": {
+            "cs": "Jaderné odstrašování zůstane převážně u veřejných signálů",
+            "en": "Nuclear deterrence remains largely declaratory"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.009,
+            0.991
+          ],
+          "label": {
+            "cs": "Vážná krize zvýší pravděpodobnost změny jaderného chování",
+            "en": "A severe crisis increases the chance of a change in nuclear behaviour"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Na datum detonace musí připadnout skutečný jaderný výbuch ruské zbraně použité proti vojenskému nebo obydlenému cíli. Musí být doložena odpovědnost Ruska a účel útoku. Samotné místo startu, radiologická nehoda nebo detonace mimo přímý útok nestačí. Jediná odpověď slouží oběma výchozím řadám.",
+        "en": "Use the date of a Russian nuclear weapon detonation in an attack on a military or populated target. Establish Russian responsibility and the use as an attack. Launch geography, a radiological accident or a non-attack detonation alone does not qualify. This one outcome covers both source series."
+      },
+      "audit": {
+        "cs": "Pro ano dvě nezávislé primární linie potvrdí detonaci, ruskou odpovědnost a její zařazení. Alespoň jedna musí být technickým nebo kompetentním státním potvrzením. Pro ne projdeme veřejné archivy CTBTO, NATO, Kremlu a Reuters nebo AP za celé období a ověříme každý kandidát včetně civilních vysvětlení.",
+        "en": "Yes requires two independent primary lines establishing the detonation, Russian responsibility and its classification, including technical or competent state confirmation. For no, review the public CTBTO, NATO and Kremlin archives and Reuters or AP for the full period. Check civilian explanations for every candidate."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "prior-nuclear-use-v2",
+        "ctbto-public",
+        "nato",
+        "rus-kremlin",
+        "iaea-public",
+        "ctbto-method",
+        "I",
+        "X",
+        "reuters",
+        "ap",
+        "prior-long"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-ctbto-public",
+        "check-20261210-q1-add-document-isin",
+        "check-20261210-q1-add-iaea-public",
+        "check-20261210-q1-add-rus-kremlin",
+        "check-20261210-q1-add-nato",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "obs-20261204-isin-no-radiological-anomaly",
+        "reported-20261203-sarov-conventional-accident"
+      ]
+    },
+    {
+      "id": "ukrajina-intenzita",
+      "group": "strategic",
+      "related_fixed": [],
+      "related_strategic": [
+        "further_sustained_conventional_escalation_ukraine"
+      ],
+      "type": "binary",
+      "zone": "Europe/Kyiv",
+      "confidence": "low",
+      "question": {
+        "cs": "Dosáhne intenzita ruských dronových útoků na Ukrajinu ve dvou po sobě jdoucích týdnech stanoveného prahu?",
+        "en": "Will Russian drone attacks on Ukraine reach the specified threshold in two consecutive weeks?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.42
+        },
+        {
+          "key": "no",
+          "p": 0.58
+        }
+      ],
+      "basis": {
+        "cs": "Kyiv Dialogue sečetl z denních hlášení letectva v říjnu 6 310 dálkových dronů, asi 204 denně. Práh 255 denně je zhruba o čtvrtinu vyšší. Generální štáb zveřejnil odlišný součet, proto pro vyhodnocení předem volíme jednu řadu. Zimní výpadky samy o sobě tempo startů neurčují.",
+        "en": "Using daily Air Force reports, Kyiv Dialogue counted 6,310 long-range drones in October, about 204 a day. The 255-a-day threshold is roughly a quarter higher. The General Staff published a different total, so one series is specified for resolution. Winter outages alone do not measure launch intensity."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.32,
+            0.68
+          ],
+          "label": {
+            "cs": "Zimní kampaň bude pokračovat v dosavadní podobě",
+            "en": "The winter campaign broadly follows its existing pattern"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.72,
+            0.28
+          ],
+          "label": {
+            "cs": "Kampaň zesílí nebo se rozšíří její rozsah",
+            "en": "The campaign intensifies or expands in scope"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Hledáme 14 po sobě jdoucích kyjevských hlásných dní uvnitř čtvrtletí. V prvních sedmi i v dalších sedmi musí celostátní součet dosáhnout alespoň 1 785 vypuštěných dálkových útočných a klamných dronů dohromady. V každém dni započteme jediný celostátní souhrn letectva za předchozí noc podle dne ukončení hlášení. Zahrneme opravy do uzávěrky. Vylučujeme dílčí poplachy, sestřely jako záměnu za starty a dvojí přičtení klamných dronů.",
+        "en": "Find 14 consecutive Kyiv reporting days entirely inside the quarter. Each non-overlapping seven-day half must record at least 1,785 long-range attack and decoy drones launched nationwide in total. Assign each overnight national Air Force bulletin to its ending reporting day, using corrections up to the deadline. Exclude local alerts, interceptions as a substitute for launches and double-counted decoys."
+      },
+      "audit": {
+        "cs": "Přiložíme tabulku všech 90 hlásných dní s odkazy na ukrajinské letectvo, původními počty a opravami. Spočteme všech 77 možných čtrnáctidenních úseků. Ano stačí, pokud oba týdenní součty v jednom úseku dosáhnou prahu i po dosazení doložených dolních mezí. Pro ne musí v každém úseku alespoň jeden týden zůstat pod prahem i podle horní meze.",
+        "en": "Publish all 90 reporting days with Ukrainian Air Force sources, original counts and corrections. Test all 77 possible 14-day spans. Yes requires one span with both seven-day lower bounds reaching the threshold. For no, at least one seven-day upper bound in every span must fall below it."
+      },
+      "missing": {
+        "cs": "Chybějící den má dolní mez nula a bez doloženého maxima otevřenou horní mez. Pokud obě odpovědi zůstanou možné, výsledek je nevyhodnotitelný.",
+        "en": "A missing day has a lower bound of zero and an unbounded upper limit unless a documented maximum exists. If both answers remain possible, the outcome is unscorable."
+      },
+      "sources": [
+        "ukr-airforce",
+        "kd",
+        "osn",
+        "A",
+        "O",
+        "G",
+        "reuters",
+        "ap",
+        "prior-long"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-ukr-airforce",
+        "check-20261210-q1-add-ukr-energy",
+        "check-20261210-q1-add-document-ohchr",
+        "check-20261210-q1-add-reference-kyiv-dialogue"
+      ],
+      "evidence_ids": [
+        "reported-20261209-ukraine-airforce-overnight-strike",
+        "assessment-20261209-ohchr-six-month-civilian-harm",
+        "evt-20261210-ukrenergo-confirmed-emergency-day"
+      ]
+    },
+    {
+      "id": "ukrajina-zmena-kampane",
+      "group": "strategic",
+      "related_fixed": [],
+      "related_strategic": [
+        "additional_qualitative_conventional_escalation_ukraine"
+      ],
+      "type": "binary",
+      "zone": "Europe/Kyiv",
+      "confidence": "low",
+      "question": {
+        "cs": "Přejde ruská konvenční kampaň na Ukrajině do nové, doložitelně trvalé podoby?",
+        "en": "Will Russia’s conventional campaign in Ukraine show a documented, sustained qualitative change?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.2
+        },
+        {
+          "key": "no",
+          "p": 0.8
+        }
+      ],
+      "basis": {
+        "cs": "Zpráva OSN z 9. prosince popisuje dopady útoků na energetiku i další civilní služby už před zimou. Prosincová omezení dodávek představují pokračování této kampaně. Pro nový stupeň proto vyžadujeme rozpoznatelnou změnu, která přetrvá nejméně dva týdny.",
+        "en": "The UN’s 9 December report documents harm to energy and other civilian services before winter. December restrictions continued that campaign. A new stage requires a distinguishable change lasting at least two weeks."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.12,
+            0.88
+          ],
+          "label": {
+            "cs": "Zimní kampaň bude pokračovat v dosavadní podobě",
+            "en": "The winter campaign broadly follows its existing pattern"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.44,
+            0.56
+          ],
+          "label": {
+            "cs": "Kampaň zesílí nebo se rozšíří její rozsah",
+            "en": "The campaign intensifies or expands in scope"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Počítá se nová soustavně postižená kategorie civilních služeb nebo nový typ konvenčního prostředku v opakovaném nasazení. Dva nezávislé primární zdroje musí změnu výslovně odlišit od období 1. listopadu až 31. prosince 2026. Alespoň tři doložené dny jejího výskytu musí ležet v tomto čtvrtletí a první a poslední dělit nejméně 14 dní. Vyšší počet stejných útoků ani pokračování prosincových výpadků samo nestačí.",
+        "en": "Count a newly and systematically affected category of civilian service or a new type of conventional weapon in repeated use. Two independent primary sources must explicitly distinguish the change from 1 November–31 December 2026. At least three documented occurrence dates must fall within the quarter, with at least 14 days between the first and last. More attacks of an existing kind or continued December outages alone do not qualify."
+      },
+      "audit": {
+        "cs": "Pro ano doložíme datované výskyty, dvě nezávislá posouzení a seznam kontrolovaných podkladů z referenčních měsíců. Pro ne projdeme za referenční období i čtvrtletí hlášení ukrajinského letectva, generálního štábu, monitorovací mise OSN na Ukrajině a Reuters nebo AP. Přetisk vojenského hlášení se započte jednou.",
+        "en": "For yes, document the dates, two independent assessments and the reference-period sources checked. For no, review Ukraine’s Air Force, General Staff, UN monitoring mission in Ukraine and Reuters or AP for the reference period and full quarter. Count republications of one military bulletin only once."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "ukr-airforce",
+        "ua-daily",
+        "osn",
+        "O",
+        "A",
+        "G",
+        "reuters",
+        "ap",
+        "prior-long"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-ukr-airforce",
+        "check-20261210-q1-add-ukr-energy",
+        "check-20261210-q1-add-document-ohchr",
+        "check-20261210-q1-add-reference-kyiv-dialogue"
+      ],
+      "evidence_ids": [
+        "assessment-20261209-ohchr-six-month-civilian-harm",
+        "reported-20261209-ukraine-airforce-overnight-strike",
+        "evt-20261210-ukrenergo-confirmed-emergency-day"
+      ]
+    },
+    {
+      "id": "hybridni-operace-eu",
+      "group": "strategic",
+      "related_fixed": [],
+      "related_strategic": [
+        "significant_hybrid_proxy_operation_eu"
+      ],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Dojde v EU k nové závažné operaci řízené nebo podporované Ruskem?",
+        "en": "Will a new significant Russian-directed or Russian-backed operation occur in the EU?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.5
+        },
+        {
+          "key": "no",
+          "p": 0.5
+        }
+      ],
+      "basis": {
+        "cs": "Listopadový případ v Estonsku doložily estonské a lotyšské úřady. Obě instituce popisují týž případ. Britská SIS v prosinci popsala pokračující tlak. Objevení starého případu ani opakování varování nepředstavuje další operaci.",
+        "en": "Estonian and Latvian authorities documented the same November case in Estonia. Britain’s SIS described continuing pressure in December. Discovery of an old case or repetition of a warning does not establish a further operation."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.4,
+            0.6
+          ],
+          "label": {
+            "cs": "Vyšetřování a zveřejňování dosavadním tempem",
+            "en": "Investigations and disclosures continue at their recent pace"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.8,
+            0.2
+          ],
+          "label": {
+            "cs": "Přibude významných případů a úřady je rychleji doloží",
+            "en": "More material cases arise and authorities document them sooner"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Na území EU v tomto čtvrtletí nastane ruskou státní strukturou řízená nebo vědomě podporovaná operace. Musí způsobit fyzickou škodu, která nejméně na 24 hodin vyřadí poškozený majetek z užívání, zranění vyžadující zdravotnické ošetření, úmrtí či nepřetržité přerušení základní veřejné služby alespoň na 24 hodin, nebo být zmařena ve stadiu s doloženým zadáním i získanými prostředky pro takový účinek. Rozhoduje první kvalifikující účinek nebo den zmaření. Rutinní výpadky, špionáž a obecná varování se vylučují.",
+        "en": "A Russian state-directed or knowingly supported operation in the EU must cause physical damage putting the affected asset out of use for at least 24 hours, injury requiring medical treatment, death or at least 24 continuous hours of interruption to an essential public service, or be disrupted after documented tasking and acquisition of means for such an effect. Use the date of the first qualifying effect or disruption. Exclude routine outages, espionage and general warnings."
+      },
+      "audit": {
+        "cs": "Pro ano vyžadujeme původní veřejný dokument příslušného úřadu s konkrétním zdůvodněním ruského řízení či vědomé podpory a nezávislý primární doklad o následku nebo zmaření. Pro ne projdeme všech osm uvedených národních archivů, Eurojust, Radu EU a Reuters nebo AP za celé období. U každého kandidáta v kterémkoli státě EU doplníme místní vyšetření.",
+        "en": "Yes requires a competent authority’s original public document substantiating Russian direction or knowing support and independent primary evidence of the effect or disruption of the operation. For no, review all eight listed national archives, Eurojust, the EU Council and Reuters or AP across the quarter. Follow every candidate anywhere in the EU to its national investigation."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "deu-official",
+        "pol-official",
+        "rou-official",
+        "fra-official",
+        "nld-official",
+        "cze-official",
+        "swe-official",
+        "fin-official",
+        "eurojust",
+        "eu-council",
+        "T",
+        "V",
+        "S",
+        "Z",
+        "reuters",
+        "ap",
+        "prior-long"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-ukr-presidency",
+        "check-20261210-q1-add-lva-vdd",
+        "check-20261210-q1-add-document-estonian-prosecutor",
+        "check-20261210-q1-add-eu-council",
+        "check-20261210-q1-add-cze-official",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "evt-20261114-threod-arson-official-attribution",
+        "evt-20261114-vdd-threod-prevention-searches",
+        "assessment-20261205-sis-russia-pressure-and-deterrence",
+        "statement-20261210-ukrainian-intelligence-europe-warning"
+      ]
+    },
+    {
+      "id": "fyzicka-sabotaz-eu",
+      "group": "strategic",
+      "related_fixed": [],
+      "related_strategic": [
+        "physical_sabotage_proxy_attempt_eu"
+      ],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Dojde v EU k nové závažné fyzické sabotáži nebo bude zmařen pokročilý pokus?",
+        "en": "Will new serious physical sabotage occur in the EU or an advanced attempt be disrupted?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.4
+        },
+        {
+          "key": "no",
+          "p": 0.6
+        }
+      ],
+      "basis": {
+        "cs": "Případ Threod ukazuje, že lze potvrdit i pokus zmařený před vznikem škody. Požadavek na doloženou fyzickou akci vymezuje užší skupinu než u širší otázky o hybridních operacích.",
+        "en": "The Threod case shows that an attempt can be substantiated even before damage occurs. Requiring a documented physical operation narrows this event relative to the broader hybrid-operation question."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.3,
+            0.7
+          ],
+          "label": {
+            "cs": "Vyšetřování a zveřejňování dosavadním tempem",
+            "en": "Investigations and disclosures continue at their recent pace"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.7,
+            0.3
+          ],
+          "label": {
+            "cs": "Přibude významných případů a úřady je rychleji doloží",
+            "en": "More material cases arise and authorities document them sooner"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Na území EU v tomto čtvrtletí nastane ruskou státní strukturou řízená nebo vědomě podporovaná operace. Musí způsobit fyzickou škodu, která nejméně na 24 hodin vyřadí poškozený majetek z užívání, zranění vyžadující zdravotnické ošetření, úmrtí či nepřetržité přerušení základní veřejné služby alespoň na 24 hodin, nebo být zmařena ve stadiu s doloženým zadáním i získanými prostředky pro takový účinek. Rozhoduje první kvalifikující účinek nebo den zmaření. Rutinní výpadky, špionáž a obecná varování se vylučují. Způsob provedení musí být fyzická sabotáž. Čistě digitální operace je vyloučena. Každé ano patří také do širší otázky o EU.",
+        "en": "A Russian state-directed or knowingly supported operation in the EU must cause physical damage putting the affected asset out of use for at least 24 hours, injury requiring medical treatment, death or at least 24 continuous hours of interruption to an essential public service, or be disrupted after documented tasking and acquisition of means for such an effect. Use the date of the first qualifying effect or disruption. Exclude routine outages, espionage and general warnings. The means must be physical sabotage. A wholly digital operation is excluded. Every yes here also qualifies for the broader EU question."
+      },
+      "audit": {
+        "cs": "Pro ano vyžadujeme původní veřejný dokument příslušného úřadu s konkrétním zdůvodněním ruského řízení či vědomé podpory a nezávislý primární doklad o následku nebo zmaření. Pro ne projdeme všech osm uvedených národních archivů, Eurojust, Radu EU a Reuters nebo AP za celé období. U každého kandidáta v kterémkoli státě EU doplníme místní vyšetření.",
+        "en": "Yes requires a competent authority’s original public document substantiating Russian direction or knowing support and independent primary evidence of the effect or disruption of the operation. For no, review all eight listed national archives, Eurojust, the EU Council and Reuters or AP across the quarter. Follow every candidate anywhere in the EU to its national investigation."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "deu-official",
+        "pol-official",
+        "rou-official",
+        "fra-official",
+        "nld-official",
+        "cze-official",
+        "swe-official",
+        "fin-official",
+        "eurojust",
+        "eu-council",
+        "T",
+        "V",
+        "S",
+        "reuters",
+        "ap",
+        "prior-long"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-ukr-presidency",
+        "check-20261210-q1-add-lva-vdd",
+        "check-20261210-q1-add-document-estonian-prosecutor",
+        "check-20261210-q1-add-eu-council",
+        "check-20261210-q1-add-cze-official",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "evt-20261114-threod-arson-official-attribution",
+        "evt-20261114-vdd-threod-prevention-searches",
+        "assessment-20261205-sis-russia-pressure-and-deterrence"
+      ]
+    },
+    {
+      "id": "hybridni-operace-cesko",
+      "group": "strategic",
+      "related_fixed": [],
+      "related_strategic": [
+        "significant_russian_linked_hybrid_operation_czechia"
+      ],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Dojde v Česku k nové závažné operaci řízené nebo podporované Ruskem?",
+        "en": "Will a new significant Russian-directed or Russian-backed operation occur in Czechia?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.12
+        },
+        {
+          "key": "no",
+          "p": 0.88
+        }
+      ],
+      "basis": {
+        "cs": "BIS dříve popsala ruský zájem o prostředníky. Prosincový výpadek Vodafonu měl podle operátora technickou příčinu. Český případ je možný i bez fyzické sabotáže, ale vyžaduje doložený účinek nebo pokročilé zmaření a doloženou ruskou vazbu.",
+        "en": "BIS previously described Russian interest in recruiting intermediaries. Vodafone gave a technical explanation for its December outage. A Czech case can qualify without physical sabotage, but requires a documented effect or advanced disruption and substantiated Russian involvement."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.07,
+            0.93
+          ],
+          "label": {
+            "cs": "Vyšetřování a zveřejňování dosavadním tempem",
+            "en": "Investigations and disclosures continue at their recent pace"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.27,
+            0.73
+          ],
+          "label": {
+            "cs": "Přibude významných případů a úřady je rychleji doloží",
+            "en": "More material cases arise and authorities document them sooner"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Na území EU v tomto čtvrtletí nastane ruskou státní strukturou řízená nebo vědomě podporovaná operace. Musí způsobit fyzickou škodu, která nejméně na 24 hodin vyřadí poškozený majetek z užívání, zranění vyžadující zdravotnické ošetření, úmrtí či nepřetržité přerušení základní veřejné služby alespoň na 24 hodin, nebo být zmařena ve stadiu s doloženým zadáním i získanými prostředky pro takový účinek. Rozhoduje první kvalifikující účinek nebo den zmaření. Rutinní výpadky, špionáž a obecná varování se vylučují. Kvalifikující účinek nebo zmařený pokus musí nastat na území Česka. Pozdější česká atribuce dřívějšího případu do této otázky nevstupuje.",
+        "en": "A Russian state-directed or knowingly supported operation in the EU must cause physical damage putting the affected asset out of use for at least 24 hours, injury requiring medical treatment, death or at least 24 continuous hours of interruption to an essential public service, or be disrupted after documented tasking and acquisition of means for such an effect. Use the date of the first qualifying effect or disruption. Exclude routine outages, espionage and general warnings. The qualifying effect or disruption must occur in Czechia. A later Czech attribution of an earlier case does not qualify here."
+      },
+      "audit": {
+        "cs": "Pro ano vyžadujeme původní odůvodněné stanovisko českého vyšetřujícího nebo bezpečnostního orgánu k ruské vazbě a nezávislý primární doklad o účinku či zmaření. Pro ne projdeme celé archivy BIS, NÚKIB, Policie ČR, ministerstva obrany a Reuters nebo AP. U každého kandidáta doložíme závěr příslušného orgánu.",
+        "en": "Yes requires a reasoned original statement from a Czech investigative or security authority on Russian involvement and independent primary evidence of the effect or disruption. For no, review the full BIS, NÚKIB, Czech Police, defence ministry and Reuters or AP archives and document the responsible authority’s findings for each candidate."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "cze-official",
+        "cze-nukib",
+        "cz-pol",
+        "cze-mo",
+        "C",
+        "F",
+        "reuters",
+        "ap",
+        "prior-long"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-ukr-presidency",
+        "check-20261210-q1-add-lva-vdd",
+        "check-20261210-q1-add-document-estonian-prosecutor",
+        "check-20261210-q1-add-eu-council",
+        "check-20261210-q1-add-cze-official",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "evt-20260827-bis-2025-sabotage-assessment",
+        "reported-20261201-vodafone-technical-outage"
+      ]
+    },
+    {
+      "id": "omezeny-test-nato",
+      "group": "strategic",
+      "related_fixed": [],
+      "related_strategic": [
+        "limited_deliberate_nato_test"
+      ],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Provede Rusko omezenou akci s doloženým cílem prověřit reakci NATO?",
+        "en": "Will Russia take limited action with a documented purpose of testing NATO’s response?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.24
+        },
+        {
+          "key": "no",
+          "p": 0.76
+        }
+      ],
+      "basis": {
+        "cs": "Prosincový strategický odhad měl do 31. prosince hodnotu 50 % a otevřené starší případy. Čtvrtletní otázka požaduje nový čin i doložený účel. Varování Kyjeva a hodnocení SIS podporují možnost dalšího tlaku. Účel každého případného incidentu přesto vyžaduje vlastní důkazy.",
+        "en": "The December strategic estimate was 50% through 31 December and included older unresolved cases. The quarterly question requires a new act and documented purpose. The Ukrainian warning and the SIS assessment support the possibility of further pressure. The purpose of any individual incident still needs its own evidence."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.16,
+            0.84
+          ],
+          "label": {
+            "cs": "Přetrvá tlak pod prahem přímého střetu",
+            "en": "Pressure stays below a direct confrontation"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.48,
+            0.52
+          ],
+          "label": {
+            "cs": "Krize přeroste v přímé střety nebo otevřené donucování",
+            "en": "A crisis produces direct clashes or overt coercion"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Dojde k jedné nové, veřejně doložené ruské státní nebo státem řízené omezené akci proti spojenci pod prahem trvalých otevřených bojů. Vyžadujeme úmyslné narušení svrchovanosti, fyzickou škodu či prokazatelné přerušení základní služby alespoň na 24 hodin. Dvě nezávislé primární linie musí doložit ruskou odpovědnost a nejméně jedna také účel prověřit nebo vynutit spojeneckou reakci konkrétním původním dokumentem, přiznáním nebo odůvodněným úředním závěrem.",
+        "en": "Require a new, publicly documented, limited Russian state or state-directed action against an ally below sustained open hostilities. It must cause a deliberate violation of sovereignty, physical damage or at least 24 hours of interruption to an essential service. Two independent primary lines must establish Russian responsibility. At least one must substantiate the purpose of testing or coercing an allied response with an original document, admission or reasoned official finding."
+      },
+      "audit": {
+        "cs": "Pro ano vyžadujeme dvě nezávislé primární linie, z nichž nejméně jedna pochází od dotčeného státu nebo NATO. Pro ne projdeme za celé období archiv NATO a Reuters nebo AP a u každého kandidáta také úřední vyšetření v dotčené zemi.",
+        "en": "Yes requires two independent primary lines, including one from the affected state or NATO. For no, review NATO and Reuters or AP for the full period, and the affected country’s official investigation for each candidate."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "nato",
+        "nato-dec",
+        "Z",
+        "S",
+        "P",
+        "reuters",
+        "ap",
+        "prior-long"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-nato",
+        "check-20261210-q1-add-ukr-presidency",
+        "check-20261210-q1-add-est-defence",
+        "check-20261210-q1-add-document-polish-rcb",
+        "check-20261210-q1-add-pol-prosecutor",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "statement-20261210-ukrainian-intelligence-europe-warning",
+        "assessment-20261205-sis-russia-pressure-and-deterrence",
+        "evt-20261209-poland-rcb-alerts"
+      ]
+    },
+    {
+      "id": "omezeny-test-pobalti",
+      "group": "strategic",
+      "related_fixed": [],
+      "related_strategic": [
+        "baltic_limited_test"
+      ],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Zaměří Rusko takový omezený test NATO na některý pobaltský stát?",
+        "en": "Will such a limited test of NATO be directed at a Baltic member?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.12
+        },
+        {
+          "key": "no",
+          "p": 0.88
+        }
+      ],
+      "basis": {
+        "cs": "Prosincový odhad do konce roku byl 24 %. Kyjev varoval před ruskými plány v regionu. Estonské vyjádření ze 4. prosince i předem ohlášené cvičení ukazují, proč samotná zvýšená pozornost nemůže rozhodnout výsledek.",
+        "en": "The December year-end estimate was 24%. Kyiv warned of Russian plans concerning the region. Estonia’s 4 December assessment and the previously scheduled exercise illustrate why heightened attention alone cannot resolve the question."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.07,
+            0.93
+          ],
+          "label": {
+            "cs": "Přetrvá tlak pod prahem přímého střetu",
+            "en": "Pressure stays below a direct confrontation"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.27,
+            0.73
+          ],
+          "label": {
+            "cs": "Krize přeroste v přímé střety nebo otevřené donucování",
+            "en": "A crisis produces direct clashes or overt coercion"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Dojde k jedné nové, veřejně doložené ruské státní nebo státem řízené omezené akci proti spojenci pod prahem trvalých otevřených bojů. Vyžadujeme úmyslné narušení svrchovanosti, fyzickou škodu či prokazatelné přerušení základní služby alespoň na 24 hodin. Dvě nezávislé primární linie musí doložit ruskou odpovědnost a nejméně jedna také účel prověřit nebo vynutit spojeneckou reakci konkrétním původním dokumentem, přiznáním nebo odůvodněným úředním závěrem. Akce musí být přímo zaměřena na Estonsko, Lotyšsko či Litvu. Každé ano patří i do otázky o testu NATO.",
+        "en": "Require a new, publicly documented, limited Russian state or state-directed action against an ally below sustained open hostilities. It must cause a deliberate violation of sovereignty, physical damage or at least 24 hours of interruption to an essential service. Two independent primary lines must establish Russian responsibility. At least one must substantiate the purpose of testing or coercing an allied response with an original document, admission or reasoned official finding. The action must be directed at Estonia, Latvia or Lithuania. Every yes here also counts for the NATO-wide test."
+      },
+      "audit": {
+        "cs": "Pro ano platí stejná podmínka dvou nezávislých primárních linií jako u NATO. Pro ne projdeme celé období u NATO, estonské KAPO, lotyšského ministerstva obrany, litevské VSD a Reuters nebo AP. Ke kandidátům doplníme stanovisko dotčeného státu.",
+        "en": "Yes requires the same two independent primary lines as for NATO. For no, review NATO, Estonian KAPO, the Latvian defence ministry, Lithuanian VSD and Reuters or AP for the full period. Obtain the affected state’s assessment for any candidate."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "nato",
+        "est-official",
+        "lva-mod",
+        "ltu-official",
+        "Z",
+        "D",
+        "E",
+        "reuters",
+        "ap",
+        "prior-long"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-nato",
+        "check-20261210-q1-add-ukr-presidency",
+        "check-20261210-q1-add-est-defence",
+        "check-20261210-q1-add-document-polish-rcb",
+        "check-20261210-q1-add-pol-prosecutor",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "statement-20261210-ukrainian-intelligence-europe-warning",
+        "assessment-20261204-edf-no-increased-border-threat",
+        "evt-20261123-estonia-pikne-exercise"
+      ]
+    },
+    {
+      "id": "vetsi-konvencni-utok",
+      "group": "strategic",
+      "related_fixed": [],
+      "related_strategic": [
+        "larger_conventional_attack_on_nato"
+      ],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Podnikne Rusko proti spojenci NATO konvenční útok přesahující jeden incident?",
+        "en": "Will Russia mount a conventional attack on a NATO ally extending beyond a single incident?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.02
+        },
+        {
+          "key": "no",
+          "p": 0.98
+        }
+      ],
+      "basis": {
+        "cs": "Dosavadní strategický odhad do prosince byl 3 %. NATO popisuje dlouhodobou hrozbu a spojenecké odstrašení. Polské varování a ukrajinské zpravodajské hodnocení nejsou samy dokladem zahájení rozsáhlejšího útoku.",
+        "en": "The previous strategic estimate through December was 3%. NATO describes a long-term threat and allied deterrence. Poland’s alert and Ukraine’s intelligence assessment do not by themselves establish that a larger attack has begun."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.01,
+            0.99
+          ],
+          "label": {
+            "cs": "Přetrvá tlak pod prahem přímého střetu",
+            "en": "Pressure stays below a direct confrontation"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.05,
+            0.95
+          ],
+          "label": {
+            "cs": "Krize přeroste v přímé střety nebo otevřené donucování",
+            "en": "A crisis produces direct clashes or overt coercion"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Počítá se nová související konvenční operace ruských státních ozbrojených sil proti témuž členu NATO. Úmyslné použití zbraní se škodou, zraněním či úmrtím musí být doloženo ve třech různých dnech v jednom sedmidenním úseku uvnitř čtvrtletí. První útok operace musí nastat v tomto čtvrtletí. Spojenecká odpověď není podmínkou.",
+        "en": "Require a new connected conventional operation by Russian state armed forces against the same NATO member. Deliberate weapon use causing damage, injury or death must be documented on three distinct dates in a seven-day span within the quarter. The operation must begin in the quarter. An allied military response is not required."
+      },
+      "audit": {
+        "cs": "Pro ano vyžadujeme dvě nezávislé primární linie, z nichž nejméně jedna pochází od dotčeného státu nebo NATO. Pro ne projdeme za celé období archiv NATO a Reuters nebo AP a u každého kandidáta také úřední vyšetření v dotčené zemi.",
+        "en": "Yes requires two independent primary lines, including one from the affected state or NATO. For no, review NATO and Reuters or AP for the full period, and the affected country’s official investigation for each candidate."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "nato",
+        "nato-dec",
+        "P",
+        "D",
+        "Z",
+        "reuters",
+        "ap",
+        "prior-long"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-nato",
+        "check-20261210-q1-add-ukr-presidency",
+        "check-20261210-q1-add-est-defence",
+        "check-20261210-q1-add-document-polish-rcb",
+        "check-20261210-q1-add-pol-prosecutor",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "evt-20261209-poland-rcb-alerts",
+        "assessment-20261204-edf-no-increased-border-threat",
+        "statement-20261210-ukrainian-intelligence-europe-warning"
+      ]
+    },
+    {
+      "id": "otevrene-boje-nato",
+      "group": "strategic",
+      "related_fixed": [],
+      "related_strategic": [
+        "open_russia_nato_war"
+      ],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Přejdou Rusko a člen NATO do trvajících otevřených vzájemných bojů?",
+        "en": "Will Russia and a NATO member enter sustained, open, reciprocal combat?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.03
+        },
+        {
+          "key": "no",
+          "p": 0.97
+        }
+      ],
+      "basis": {
+        "cs": "Prosincový strategický odhad do konce roku byl 4 %. K otevřenému boji může vést eskalace incidentu. Vzájemný boj na dvou dnech může naplnit tuto otázku ještě před dosažením tří dnů potřebných pro otázku o větším ruském útoku.",
+        "en": "The year-end strategic estimate was 4%. An incident can escalate into open combat. Reciprocal combat on two dates can qualify before the three-day threshold for a larger Russian attack is reached."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.015,
+            0.985
+          ],
+          "label": {
+            "cs": "Přetrvá tlak pod prahem přímého střetu",
+            "en": "Pressure stays below a direct confrontation"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.075,
+            0.925
+          ],
+          "label": {
+            "cs": "Krize přeroste v přímé střety nebo otevřené donucování",
+            "en": "A crisis produces direct clashes or overt coercion"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Pravidelné síly Ruska a alespoň jednoho člena NATO proti sobě v témže střetu otevřeně a úmyslně použijí zbraně. Každá strana musí vést boj proti druhé alespoň ve dvou odlišných dnech téhož sedmidenního období uvnitř čtvrtletí. Začátek těchto otevřených bojů musí připadnout na čtvrtletí. Samotné zachycení zbloudilého objektu, vyhlášení pohotovosti nebo aktivace článku 5 nestačí.",
+        "en": "Regular forces of Russia and at least one NATO member must openly and deliberately use weapons against one another in the same confrontation. Each side must engage the other on at least two distinct dates in the same seven-day span within the quarter. The onset of these open hostilities must fall in the quarter. Intercepting a stray object, an alert or invocation of Article 5 alone does not qualify."
+      },
+      "audit": {
+        "cs": "Pro ano vyžadujeme dvě nezávislé primární linie, z nichž nejméně jedna pochází od dotčeného státu nebo NATO. Pro ne projdeme za celé období archiv NATO a Reuters nebo AP a u každého kandidáta také úřední vyšetření v dotčené zemi.",
+        "en": "Yes requires two independent primary lines, including one from the affected state or NATO. For no, review NATO and Reuters or AP for the full period, and the affected country’s official investigation for each candidate."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "nato",
+        "nato-dec",
+        "P",
+        "D",
+        "S",
+        "reuters",
+        "ap",
+        "prior-long"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-nato",
+        "check-20261210-q1-add-ukr-presidency",
+        "check-20261210-q1-add-est-defence",
+        "check-20261210-q1-add-document-polish-rcb",
+        "check-20261210-q1-add-pol-prosecutor",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "evt-20261209-poland-rcb-alerts",
+        "assessment-20261204-edf-no-increased-border-threat",
+        "assessment-20261205-sis-russia-pressure-and-deterrence"
+      ]
+    },
+    {
+      "id": "nucena-mobilizacni-vlna",
+      "group": "strategic",
+      "related_fixed": [],
+      "related_strategic": [
+        "significant_russian_mobilization"
+      ],
+      "type": "binary",
+      "zone": "Europe/Moscow",
+      "confidence": "low",
+      "question": {
+        "cs": "Nařídí Rusko nebo skutečně provede novou nucenou mobilizační vlnu alespoň 100 000 lidí?",
+        "en": "Will Russia order or carry out a new compulsory mobilisation wave of at least 100,000 people?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.13
+        },
+        {
+          "key": "no",
+          "p": 0.87
+        }
+      ],
+      "basis": {
+        "cs": "První čtvrtletní vydání dalo samotnému veřejnému příkazu 6 %. Prosincový strategický odhad zahrnoval i skutečné povolávání a činil 20 % do konce roku. NV zachytilo otevřenou otázku další vlny. Právní organizace doložily jednotlivé podněty k nátlaku na smlouvy. Jejich vzorek nelze přepočítat na počet skutečně mobilizovaných.",
+        "en": "The first quarterly issue put a public order alone at 6%. The December strategic estimate, which also covered actual call-ups, was 20% through year-end. NV reported that a further wave remained under consideration. Legal groups documented individual complaints about coerced contracts, a sample that cannot establish a mobilisation count."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.08,
+            0.92
+          ],
+          "label": {
+            "cs": "Rusko pokryje většinu potřeby smluvním náborem",
+            "en": "Russia meets most personnel needs through contract recruitment"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.28,
+            0.72
+          ],
+          "label": {
+            "cs": "Nábor zaostane výrazněji za potřebou nového personálu",
+            "en": "Recruitment falls substantially further short of personnel needs"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "V moskevském kalendáři buď poprvé vyjde závazný federální příkaz ke kvótě alespoň 100 000, nebo během čtvrtletí alespoň 100 000 různých lidí skutečně dostane závazné nucené povolání v jedné nové koordinované vlně, která v období začala. U druhé cesty doložíme jedinečné osoby nebo nepřekrývající se úřední součty. Staré právní zmocnění lze použít. Běžné odvody, cvičení, dobrovolné smlouvy a duplicitní součty vyřadíme.",
+        "en": "Using Moscow dates, either a binding federal order imposing a quota of at least 100,000 is first published, or at least 100,000 distinct people actually receive compulsory mobilisation orders during one new coordinated wave beginning in the quarter. For the latter, establish unique people or non-overlapping official totals. Earlier legal authority may be used. Exclude routine conscription, exercises, voluntary contracts and duplicate counts."
+      },
+      "audit": {
+        "cs": "Pro veřejný příkaz uplatníme pravidlo první otázky z původního vydání. Pro skutečnou vlnu vyžadujeme dvě nezávislé primární linie, včetně ověřitelného správního součtu nebo doloženého soupisu s dolní mezí 100 000. Pro ne projdeme za celé období federální právní archiv, Kreml, ministerstvo obrany, dokumentované regionální případy a Reuters nebo AP. Věrohodný neuzavřený počet brání ne.",
+        "en": "Use the first issue’s mobilisation-order rule for a published order. For an actual wave, require two independent primary lines, including a verifiable administrative count or documented register with a lower bound of 100,000. For no, review the entire federal legal archive, Kremlin, defence ministry, documented regional cases and Reuters or AP. A credible unresolved count precludes no."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "rus-law",
+        "rus-kremlin",
+        "rus-mod-public",
+        "R",
+        "M",
+        "reuters",
+        "ap",
+        "prior-long"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-rus-law",
+        "check-20261210-q1-add-rus-kremlin",
+        "check-20261210-q1-add-rus-mod-public",
+        "check-20261210-q1-add-ukr-nv"
+      ],
+      "evidence_ids": [
+        "reported-20261207-nato-mobilisation-undecided",
+        "followup-20261207-ngo-november-coercion-joint-sample"
+      ]
+    },
+    {
+      "id": "belorusko-prima-ucast",
+      "group": "strategic",
+      "related_fixed": [],
+      "related_strategic": [
+        "belarus_direct_entry_into_war"
+      ],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Zapojí se pravidelné běloruské síly přímo do bojů proti Ukrajině na zemi nebo ze vzduchu?",
+        "en": "Will regular Belarusian forces enter direct combat against Ukraine on the ground or from the air?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.04
+        },
+        {
+          "key": "no",
+          "p": 0.96
+        }
+      ],
+      "basis": {
+        "cs": "Prosincový strategický odhad do konce roku byl 5 %. Veřejné hlášení pohraniční služby o situaci na hranici pomáhá posoudit pozemní vstup. O případném vlastním vzdušném zapojení Minsku říká méně.",
+        "en": "The previous year-end strategic estimate was 5%. The Ukrainian border service’s public account bears on the possibility of ground entry. It offers less information about a possible Belarusian air role."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.02,
+            0.98
+          ],
+          "label": {
+            "cs": "Minsk nadále poskytuje Rusku zázemí",
+            "en": "Minsk continues to provide support from Belarus"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.1,
+            0.9
+          ],
+          "label": {
+            "cs": "Minsk se dostane pod silnější tlak na přímou účast",
+            "en": "Minsk faces greater pressure to participate directly"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Počítá se první pozemní boj pravidelné jednotky pod běloruským velením na ukrajinském území, nebo nová série přímých útoků běloruských ozbrojených sil pod vlastním velením proti Ukrajině ze vzduchu ve dvou různých dnech uvnitř čtvrtletí. V obou případech musí bojové zapojení začít v tomto období. Hostitelská podpora, přelet nebo ruská akce z Běloruska nestačí.",
+        "en": "Count the first ground combat on Ukrainian territory by a regular unit under Belarusian command, or a new series of direct attacks from the air by Belarusian forces under their own command against Ukraine on two different dates within the quarter. In either case the qualifying engagement must start in the period. Hosting, overflight or Russian action from Belarus alone does not qualify."
+      },
+      "audit": {
+        "cs": "Pro ano dvě nezávislé primární linie doloží jednotku, běloruské velení, datum a samotný boj. Pro ne projdeme veřejné archivy běloruského a ukrajinského ministerstva obrany a Reuters nebo AP za celé období a vypořádáme každý hlášený vstup.",
+        "en": "Yes requires two independent primary lines establishing the unit, Belarusian command, date and actual combat. For no, review the Belarusian and Ukrainian defence ministry archives and Reuters or AP for the entire quarter and resolve every alleged entry."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "blr-mod",
+        "ukr-mod-public",
+        "ukr-border",
+        "B",
+        "reuters",
+        "ap",
+        "prior-long"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-ukrinform",
+        "check-20261210-q1-add-blr-mod",
+        "check-20261210-q1-add-ukr-mod-public",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "assessment-20261202-dpsu-belarus-no-strike-group"
+      ]
+    },
+    {
+      "id": "jaderna-pohotovost",
+      "group": "strategic",
+      "related_fixed": [],
+      "related_strategic": [
+        "nuclear_posture_change"
+      ],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Změní Rusko prokazatelně jadernou pohotovost mimo běžný režim a plánovaná cvičení?",
+        "en": "Will Russia verifiably change its nuclear posture outside routine activity and scheduled exercises?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.14
+        },
+        {
+          "key": "no",
+          "p": 0.86
+        }
+      ],
+      "basis": {
+        "cs": "Prosincový výhled dával změně pohotovosti 20 % do konce roku. Veřejná signalizace může pokračovat bez uskutečněné změny pohotovosti. Prosincová kontrola případu v Sarově navíc ukazuje, že technický incident má vlastní vysvětlení.",
+        "en": "The December outlook put a posture change at 20% through year-end. Public signalling can continue without an implemented change in readiness. The December Sarov review also illustrates how a technical incident can have a separate explanation."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.08,
+            0.92
+          ],
+          "label": {
+            "cs": "Jaderné odstrašování zůstane převážně u veřejných signálů",
+            "en": "Nuclear deterrence remains largely declaratory"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.32,
+            0.68
+          ],
+          "label": {
+            "cs": "Vážná krize zvýší pravděpodobnost změny jaderného chování",
+            "en": "A severe crisis increases the chance of a change in nuclear behaviour"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Počítá se v období poprvé uskutečněná a veřejně doložená mimořádná změna úrovně jaderné pohotovosti nebo vykonání nového mimořádného režimu nasazení či velení. Úřad nebo nezávislý odborný pozorovatel musí popsat, v čem se liší od plánovaného cvičení a dosavadního režimu. Samostatná změna rétoriky či doktríny, úmysl, běžná zkouška nosiče a cvičení nestačí.",
+        "en": "Count an exceptional change in nuclear alert level or an implemented exceptional deployment or command posture first put into effect in the quarter and publicly documented. An authority or independent expert observer must identify how it departs from normal posture and scheduled exercises. Rhetoric, doctrine, intent, routine delivery-system testing or an exercise alone do not qualify."
+      },
+      "audit": {
+        "cs": "Pro ano vyžadujeme dvě nezávislé primární linie potvrzující provedení, z nich nejméně jednu z příslušného státu nebo NATO. Pro ne projdeme za celé období veřejná sdělení NATO, Kremlu, ruského ministerstva obrany a Reuters nebo AP. U každého kandidáta prověříme čas, provedení a cvičební vysvětlení.",
+        "en": "Yes requires two independent primary lines confirming implementation, including one from a competent state authority or NATO. For no, review NATO, the Kremlin, Russia’s defence ministry and Reuters or AP for the whole quarter. Check timing, actual implementation and exercise explanations for every candidate."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "nato",
+        "rus-kremlin",
+        "rus-mod-public",
+        "I",
+        "X",
+        "reuters",
+        "ap",
+        "prior-long"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-ctbto-public",
+        "check-20261210-q1-add-document-isin",
+        "check-20261210-q1-add-iaea-public",
+        "check-20261210-q1-add-rus-kremlin",
+        "check-20261210-q1-add-nato",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "obs-20261204-isin-no-radiological-anomaly",
+        "reported-20261203-sarov-conventional-accident"
+      ]
+    },
+    {
+      "id": "natlakova-jaderna-demonstrace",
+      "group": "strategic",
+      "related_fixed": [],
+      "related_strategic": [
+        "nuclear_demonstration"
+      ],
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Provede Rusko jadernou detonaci mimo útok s doloženým cílem politického nátlaku?",
+        "en": "Will Russia conduct a non-attack nuclear detonation with a documented coercive purpose?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.008
+        },
+        {
+          "key": "no",
+          "p": 0.992
+        }
+      ],
+      "basis": {
+        "cs": "Prosincový strategický odhad do konce roku byl 4 %. Zkouška může mít pouze technický účel. Odhad pro nátlakovou demonstraci proto leží níže než u otázky, která zahrnuje všechny skutečné zkoušky mimo útok.",
+        "en": "The previous year-end strategic estimate was 4%. A test could have a solely technical purpose. A coercive demonstration is consequently less likely than the broader event covering all non-attack nuclear tests."
+      },
+      "scenarios": [
+        {
+          "weight": 0.75,
+          "probabilities": [
+            0.004,
+            0.996
+          ],
+          "label": {
+            "cs": "Jaderné odstrašování zůstane převážně u veřejných signálů",
+            "en": "Nuclear deterrence remains largely declaratory"
+          }
+        },
+        {
+          "weight": 0.25,
+          "probabilities": [
+            0.02,
+            0.98
+          ],
+          "label": {
+            "cs": "Vážná krize zvýší pravděpodobnost změny jaderného chování",
+            "en": "A severe crisis increases the chance of a change in nuclear behaviour"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Platí všechny podmínky otázky o skutečné ruské detonaci mimo útok. K tomu vyžadujeme původní státní sdělení nebo datovaný ověřený dokument, který tuto konkrétní detonaci výslovně spojuje s požadovanou změnou chování jiného státu či aliance. Samotné načasování ani obecná výhrůžka tento účel nedokládají.",
+        "en": "All conditions for a genuine Russian non-attack detonation apply. In addition require an original state statement or dated authenticated document explicitly linking this detonation to a demanded change in another state’s or alliance’s behaviour. Timing or a generic threat alone does not establish that purpose."
+      },
+      "audit": {
+        "cs": "Pro ano dvě nezávislé primární linie potvrdí detonaci, ruskou odpovědnost a její zařazení. Alespoň jedna musí být technickým nebo kompetentním státním potvrzením. Pro ne projdeme veřejné archivy CTBTO, NATO, Kremlu a Reuters nebo AP za celé období a ověříme každý kandidát včetně civilních vysvětlení.",
+        "en": "Yes requires two independent primary lines establishing the detonation, Russian responsibility and its classification, including technical or competent state confirmation. For no, review the public CTBTO, NATO and Kremlin archives and Reuters or AP for the full period. Check civilian explanations for every candidate."
+      },
+      "missing": {
+        "cs": "Do uzávěrky je sporný případ otevřený. Pokud může nejasné datum, původce nebo jiná rozhodná podmínka ještě změnit odpověď, výsledek při uzávěrce označíme za nevyhodnotitelný. Totéž platí, pokud pro záporný výsledek chybí povinná část kontroly.",
+        "en": "Keep a disputed case open until the deadline. If a candidate could still change the answer because its date, responsibility or another required fact is unresolved, or required coverage for no is missing, record an unscorable outcome."
+      },
+      "sources": [
+        "ctbto-public",
+        "nato",
+        "rus-kremlin",
+        "iaea-public",
+        "ctbto-method",
+        "I",
+        "X",
+        "reuters",
+        "ap",
+        "prior-long"
+      ],
+      "check_ids": [
+        "check-20261210-q1-add-ctbto-public",
+        "check-20261210-q1-add-document-isin",
+        "check-20261210-q1-add-iaea-public",
+        "check-20261210-q1-add-rus-kremlin",
+        "check-20261210-q1-add-nato",
+        "check-20261210-q1-add-wire-ap"
+      ],
+      "evidence_ids": [
+        "obs-20261204-isin-no-radiological-anomaly",
+        "reported-20261203-sarov-conventional-accident"
+      ]
+    }
+  ],
+  "period_note": {
+    "cs": "Všech 19 otázek platí od začátku 1. ledna do konce 31. března 2027 včetně. U ukrajinské kampaně používáme kyjevský čas, u mobilizace moskevský a u ostatních otázek pražský. Známý čas převedeme do uvedeného pásma. Pokud pouhé datum u hranice okna připouští obě zařazení, ponecháme čas nerozhodnutý.",
+    "en": "All 19 questions run from local midnight on 1 January up to but excluding local midnight on 1 April 2027. Use Kyiv time for the Ukrainian campaign, Moscow time for mobilisation and Prague time otherwise. Convert known timestamps to that zone. A date alone that straddles the boundary leaves timing unresolved."
+  },
+  "review_note": {
+    "cs": "Zveřejníme datum činu nebo první kvalifikující publikace, dohledané originály a zdůvodnění výsledku. Záporný výsledek vyžaduje kontrolu celého předepsaného období a vypořádání všech kandidátů. Dvě zprávy převzaté z téhož hlášení jsou jedna linie. Důkaz o činu z března může vyjít do dubnové uzávěrky. U otázky o zveřejnění musí samotná první atribuce vyjít už ve čtvrtletí.",
+    "en": "Publish the date of the act or first qualifying disclosure, the original sources and reasons for the result. A negative outcome requires full coverage of the prescribed period and resolution of every candidate. Two accounts derived from the same statement are one line. Evidence of a March act may arrive by the April cutoff. For a disclosure question, the first attribution itself must fall in the quarter."
+  },
+  "scoring_note": {
+    "cs": "Každá otázka má vlastní Brierovo skóre (p − y)². Nevyhodnotitelné výsledky vykážeme zvlášť. Příbuzné otázky se překrývají, proto jejich pravděpodobnosti nesčítáme a nepovažujeme je za nezávislé pokusy. Použití jaderné zbraně má napříč oběma výchozími řadami jediný výsledek.",
+    "en": "Each question gets its own Brier score (p − y)². Report unscorable outcomes separately. Related questions overlap, so their probabilities must not be added or treated as independent trials. Nuclear use has a single outcome across its two source series."
+  }
+}

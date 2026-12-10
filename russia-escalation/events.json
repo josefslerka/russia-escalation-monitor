@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-10T21:48:15+01:00",
+  "reviewed_at": "2026-12-10T22:31:47+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -7495,6 +7495,55 @@
         }
       ],
       "reviewed_at": "2026-12-10T21:48:15+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ukr-europe-warning-20261210",
+      "title": "Ukrajinský prezident zveřejnil varování rozvědky o Evropě",
+      "kind": "assessment",
+      "areas": [
+        "EUROPE",
+        "RUS"
+      ],
+      "summary": "Volodymyr Zelenskyj po jednání s šéfem ukrajinské vojenské rozvědky veřejně varoval před další destabilizací Evropy a popsal ruské plány týkající se Kaliningradu. Ověřen je jeho výrok. AP odkazuje na stejné sdělení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Jediná ukrajinská zpravodajská linie. Zmíněné interní dokumenty nejsou v příspěvku dostupné k nezávislému ověření.",
+      "links": [
+        {
+          "evidence_id": "statement-20261210-ukrainian-intelligence-europe-warning",
+          "line_id": "ukr-presidency-gur-20261210",
+          "role": "first_report",
+          "claim": "Volodymyr Zelenskyj po jednání s šéfem ukrajinské vojenské rozvědky veřejně varoval před další destabilizací Evropy a popsal ruské plány týkající se Kaliningradu. Ověřen je jeho výrok. AP odkazuje na stejné sdělení.",
+          "independence_basis": "Jediná ukrajinská zpravodajská linie. Zmíněné interní dokumenty nejsou v příspěvku dostupné k nezávislému ověření."
+        }
+      ],
+      "reviewed_at": "2026-12-10T22:31:47+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-12T12:00:00+01:00",
+      "next_action": "Porovnat s dalším samostatným veřejným vyhodnocením spojenců."
+    },
+    {
+      "id": "case-ohchr-civilian-harm-2026-jun-nov",
+      "title": "OSN popsala růst civilních škod na Ukrajině před zimou",
+      "kind": "assessment",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Monitorovací mise OSN ve zprávě za červen až listopad doložila růst počtu civilních obětí a rozsáhlé výpadky proudu na Ukrajině před zimou.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Jde o vyhodnocení civilních škod a útoků na Ukrajině z monitorování OSN. Datum je dnem vydání souhrnu.",
+      "links": [
+        {
+          "evidence_id": "assessment-20261209-ohchr-six-month-civilian-harm",
+          "line_id": "ohchr-six-month-report-20261209",
+          "role": "first_report",
+          "claim": "Monitorovací mise OSN ve zprávě za červen až listopad doložila růst počtu civilních obětí a rozsáhlé výpadky proudu na Ukrajině před zimou.",
+          "independence_basis": "Jde o vyhodnocení civilních škod a útoků na Ukrajině z monitorování OSN. Datum je dnem vydání souhrnu."
+        }
+      ],
+      "reviewed_at": "2026-12-10T22:31:47+01:00",
       "case_status": "closed",
       "next_check_by": null,
       "next_action": null

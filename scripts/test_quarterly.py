@@ -1,5 +1,6 @@
 """Regression checks for the frozen quarterly probabilities and resolution bands."""
 from copy import deepcopy
+from datetime import datetime
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -47,3 +48,43 @@ class QuarterlyIssueTests(unittest.TestCase):
         q['outcomes'][1]['p'] -= 0.01
         with self.assertRaisesRegex(ValueError, 'weighted scenarios'):
             self.validate(changed)
+
+    def test_supplement_covers_each_published_topic_once(self):
+        source = Path(__file__).resolve().parents[1] / 'russia-escalation'
+        original, supplement = quarterly.load_issues(source, self.evidence, self.bundle)
+        protocol = json.loads((source / 'forecast-protocol-v2.json').read_text())
+        anchor = json.loads((source / supplement['strategic_anchor']).read_text())
+        questions = supplement['questions']
+        self.assertEqual(len(original['questions']), 3)
+        self.assertEqual(len(questions), 19)
+        issued = datetime.fromisoformat(supplement['issued_at'])
+        self.assertCountEqual([q['id'] for q in protocol['questions'] if datetime.fromisoformat(q['active_from']) <= issued],
+                              list(supplement['parent_fixed_topics'].values()) +
+                              [topic for q in questions for topic in q['related_fixed']])
+        self.assertCountEqual([key.split('_by_')[0] for key in anchor['hypotheses']],
+                              [topic for q in questions for topic in q['related_strategic']])
+        p = {q['id']: q['outcomes'][0]['p'] for q in original['questions'] + questions}
+        for narrower, broader in (
+            ('ozbrojeny-utok-pobalti', 'ozbrojeny-utok-nato'),
+            ('omezeny-test-pobalti', 'omezeny-test-nato'),
+            ('vetsi-konvencni-utok', 'ozbrojeny-utok-nato'),
+            ('belorusko-pozemni-vstup', 'belorusko-prima-ucast'),
+            ('natlakova-jaderna-demonstrace', 'jaderna-zkouska'),
+            ('mobilisation', 'nucena-mobilizacni-vlna'),
+            ('fyzicka-sabotaz-eu', 'hybridni-operace-eu'),
+            ('hybridni-operace-cesko', 'hybridni-operace-eu'),
+        ):
+            with self.subTest(narrower=narrower):
+                self.assertLessEqual(p[narrower], p[broader])
+
+    def test_supplement_cannot_replace_an_issued_question(self):
+        source = Path(__file__).resolve().parents[1] / 'russia-escalation'
+        supplement = json.loads((source / quarterly.SUPPLEMENT_FILE).read_text())
+        supplement['questions'][0]['id'] = self.issue['questions'][0]['id']
+        with TemporaryDirectory() as name:
+            folder = Path(name)
+            (folder / quarterly.FILE).parent.mkdir()
+            (folder / quarterly.FILE).write_text(json.dumps(self.issue))
+            (folder / quarterly.SUPPLEMENT_FILE).write_text(json.dumps(supplement))
+            with self.assertRaisesRegex(ValueError, 'reuses a published question ID'):
+                quarterly.load_issues(folder, self.evidence, self.bundle)

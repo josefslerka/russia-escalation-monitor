@@ -1754,3 +1754,11 @@ the checked archive intervals and disposition of competing candidates. For the
 Ukraine electricity question attach the 90-day ledger, including unknown days,
 and apply the published lower/upper count rule. Report unscorable outcomes
 explicitly and score the initial edition separately from other horizons.
+
+The dated supplement is frozen in `russia-escalation/quarterly/2027-q1-addendum-1.json`.
+Use its own evidence cutoff and the April deadline above. For each of its 19
+questions retain the event or first-publication time, prescribed archives and
+disposition of every candidate. Check both half-windows for the Ukraine
+intensity question. One nuclear-use question covers the short and strategic
+series. Score it once. Keep the two original files unchanged and save any
+adjudication or correction in a separate dated record.

@@ -84,6 +84,9 @@ def check():
     if (source_data / quarterly.FILE).is_file():
         if (site / quarterly.PUBLIC_FILE).read_bytes() != (source_data / quarterly.FILE).read_bytes():
             problems.append('Published quarterly issue differs from the original')
+        addition = source_data / quarterly.SUPPLEMENT_FILE
+        if addition.is_file() and (site / quarterly.SUPPLEMENT_PUBLIC).read_bytes() != addition.read_bytes():
+            problems.append('Published quarterly supplement differs from its frozen record')
         for lang, name in quarterly.PAGES.items():
             parser = parsed.get((site / name).resolve())
             if not parser or parser.lang != lang or parser.alternates != quarterly.PAGES:
@@ -94,6 +97,10 @@ def check():
                 for code, href in quarterly.PAGES.items()
             ):
                 problems.append(f'Missing quarterly source or language switch: {name}')
+            if addition.is_file():
+                ids = {q['id'] for q in json.loads(addition.read_text())['questions']}
+                if quarterly.SUPPLEMENT_PUBLIC not in parser.links or not ids <= parser.ids or not all('#'+i in parser.links for i in ids):
+                    problems.append(f'Missing quarterly supplement data or question navigation: {name}')
         for name in ('index.html', 'forecasts.html'):
             if quarterly.PAGES['cs'] not in parsed[(site / name).resolve()].links:
                 problems.append(f'Missing public quarterly link on {name}')

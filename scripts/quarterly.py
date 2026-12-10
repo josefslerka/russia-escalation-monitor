@@ -11,6 +11,8 @@ from signals import safe_url
 STEM = 'quarterly-2027-q1'
 FILE = 'quarterly/2027-q1.json'
 PUBLIC_FILE = 'data/' + FILE
+SUPPLEMENT_FILE = 'quarterly/2027-q1-addendum-1.json'
+SUPPLEMENT_PUBLIC = 'data/' + SUPPLEMENT_FILE
 PAGES = {'cs': STEM + '.html', 'en': STEM + '.en.html'}
 TITLE = {'cs': 'Výhled na leden až březen 2027', 'en': 'Outlook for January to March 2027'}
 
@@ -19,8 +21,8 @@ def distribution(values):
     return all(type(p) in (float, int) and isfinite(p) and 0 <= p <= 1 for p in values) and isclose(sum(values), 1)
 
 
-def load_issue(folder, evidence, bundle):
-    path = folder / FILE
+def load_issue(folder, evidence, bundle, filename=FILE):
+    path = folder / filename
     if not path.exists():
         return None
     issue = json.loads(path.read_text())
@@ -84,7 +86,34 @@ def load_issue(folder, evidence, bundle):
     return issue
 
 
-def content(issue, lang):
+def load_issues(folder, evidence, bundle):
+    original = load_issue(folder, evidence, bundle)
+    supplement = load_issue(folder, evidence, bundle, SUPPLEMENT_FILE)
+    if supplement:
+        if not original or supplement.get('parent_issue') != original['id'] or supplement.get('edition') != 'supplement':
+            raise ValueError('Quarterly supplement requires its original issue')
+        if any(original[k] != supplement[k] for k in ('protocol', 'start_date', 'end_date_inclusive', 'review_cutoff')):
+            raise ValueError('Quarterly supplement must share the original period and review deadline')
+        if datetime.fromisoformat(supplement['source_cutoff']) <= datetime.fromisoformat(original['issued_at']):
+            raise ValueError('Quarterly supplement needs a separate later research cutoff')
+        old_ids = {q['id'] for q in original['questions']}
+        if old_ids.intersection(q['id'] for q in supplement['questions']):
+            raise ValueError('Quarterly supplement reuses a published question ID')
+        fixed = list(supplement['parent_fixed_topics'].values())
+        strategic = []
+        if set(supplement['parent_fixed_topics']) != old_ids:
+            raise ValueError('Quarterly supplement lacks the original topic mapping')
+        for q in supplement['questions']:
+            if q['group'] != ('short_series' if q['related_fixed'] else 'strategic') or not (q['related_fixed'] or q['related_strategic']):
+                raise ValueError('Quarterly question lacks a valid source topic')
+            fixed.extend(q['related_fixed'])
+            strategic.extend(q['related_strategic'])
+        if len(fixed) != len(set(fixed)) or len(strategic) != len(set(strategic)):
+            raise ValueError('Duplicate source topic in quarterly supplement')
+    return original, supplement
+
+
+def content(issue, lang, supplement=None):
     en = lang == 'en'
     def label(cs, english):
         return english if en else cs
@@ -93,8 +122,8 @@ def content(issue, lang):
         value = f'{100*p:g}'
         return value+'%' if en else value.replace('.', ',')+' %'
 
-    def stamp(key):
-        raw = issue[key]
+    def stamp(edition, key):
+        raw = edition[key]
         local = datetime.fromisoformat(raw).astimezone(ZoneInfo('Europe/Prague'))
         if en:
             shown = f'{local:%Y-%m-%d, %H:%M} {local.tzname()}'
@@ -111,8 +140,10 @@ def content(issue, lang):
         return f'{item["min_days"]}–{item["max_days"]} ' + label('dní', 'days')
 
     heading = escape(TITLE[lang])
-    sections, rows = [], []
-    for q in issue['questions']:
+    sections = []
+    groups = {'original': [], 'short_series': [], 'strategic': []}
+    editions = [issue, supplement] if supplement else [issue]
+    for edition, q in ((edition, q) for edition in editions for q in edition['questions']):
         question = escape(q['question'][lang])
         options = q['outcomes']
         if q['type'] == 'binary':
@@ -120,10 +151,10 @@ def content(issue, lang):
         else:
             top = max(options, key=lambda x:x['p'])
             short = outcome_name(top) + ' (' + pct(top['p']) + ')'
-        rows.append(f'<tr><th scope="row"><a href="#{escape(q["id"])}">{question}</a></th><td><strong>{short}</strong></td></tr>')
+        groups[q.get('group', 'original')].append(f'<tr><th scope="row"><a href="#{escape(q["id"])}">{question}</a></th><td><strong>{short}</strong></td></tr>')
         estimates = ' · '.join(f'{outcome_name(o)} <strong>{pct(o["p"])}</strong>' for o in options)
         conf = {'low':label('nízká','low'), 'medium-low':label('střední až nižší','medium-low')}[q['confidence']]
-        sources = ' · '.join(anchor(issue['sources'][k]['url'], issue['sources'][k]['label']) for k in q['sources'])
+        sources = ' · '.join(anchor(edition['sources'][k]['url'], edition['sources'][k]['label']) for k in q['sources'])
         scenarios = []
         for s in q['scenarios']:
             chances = ' · '.join(f'{outcome_name(o)} {pct(p)}' for o,p in zip(options, s['probabilities']))
@@ -138,10 +169,36 @@ def content(issue, lang):
 <h3>{label('Jak rozhodneme v dubnu', 'How we will resolve this in April')}</h3>
 <p>{escape(q['qualifies'][lang])}</p><p>{escape(q['audit'][lang])}</p><p>{escape(q['missing'][lang])}</p>
 <p class="note">{sources}</p>{historical}</section>''')
-    return f'''<article class="method report quarterly"><h1>{heading}</h1>
-<p>{label('První vydání', 'First issue')} · {stamp('issued_at')}<br>{label('Uzávěrka podkladů', 'Evidence cutoff')} · {stamp('source_cutoff')}</p>
-<p>{escape(issue['period_note'][lang])}</p><div class="table-wrap"><table><thead><tr><th scope="col">{label("Otázka", "Question")}</th><th scope="col">{label("První odhad", "Initial estimate")}</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>
+    group_titles = {
+        'original': ('prvni-otazky', label('První tři otázky', 'First three questions')),
+        'short_series': ('dalsi-otazky', label('Další otázky ze 7denní a 30denní řady', 'Further questions from the 7-day and 30-day series')),
+        'strategic': ('strategicke-otazky', label('Strategické otázky', 'Strategic questions')),
+    }
+    overviews = []
+    for group, rows in groups.items():
+        if not rows:
+            continue
+        fragment, title = group_titles[group]
+        subheading = f'<h2 id="{fragment}">{title}</h2>' if supplement else ''
+        overviews.append(f'''{subheading}<div class="table-wrap"><table><thead><tr><th scope="col">{label("Otázka", "Question")}</th><th scope="col">{label("První odhad", "Initial estimate")}</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>''')
+    def byline(edition, title):
+        return f'<p>{title} · {stamp(edition, "issued_at")}<br>{label("Uzávěrka podkladů", "Evidence cutoff")} · {stamp(edition, "source_cutoff")}</p>'
+
+    intro = byline(issue, label('První vydání', 'First issue'))
+    original_record = anchor(PUBLIC_FILE, label('Původní záznam, odhady a pravidla (JSON)', 'Original issue, probabilities and rules (JSON)'))
+    review = f'<p>{escape(issue["review_note"][lang])}</p><p>{escape(issue["scoring_note"][lang])}</p><p>{original_record}</p>'
+    if supplement:
+        count = sum(len(rows) for rows in groups.values())
+        intro = f'<p>{label(f"{count} otázek pro období od 1. ledna do 31. března. U každé najdete odhad a podmínky, podle kterých ji v dubnu vyhodnotíme.", f"{count} questions for 1 January through 31 March. Each has a probability and a rule for deciding the outcome in April.")}</p>' + intro
+        intro += byline(supplement, label('Doplněk', 'Supplement'))
+        intro += '<nav aria-label="' + label('Přehled otázek', 'Question groups') + '">' + ' · '.join(
+            anchor('#' + group_titles[key][0], f'{group_titles[key][1]} ({len(rows)})')
+            for key, rows in groups.items() if rows) + '</nav>'
+        supplement_record = anchor(SUPPLEMENT_PUBLIC, label('Datovaný doplněk, odhady a pravidla (JSON)', 'Dated supplement, probabilities and rules (JSON)'))
+        review = f'<h3>{label("První tři otázky", "First three questions")}</h3>' + review
+        review += f'<h3>{label("Doplněné otázky", "Additional questions")}</h3><p>{escape(supplement["review_note"][lang])}</p><p>{escape(supplement["scoring_note"][lang])}</p><p>{supplement_record}</p>'
+    return f'''<article class="method report quarterly"><h1>{heading}</h1>{intro}
+<p>{escape(issue['period_note'][lang])}</p>{('<p>' + escape(supplement['period_note'][lang]) + '</p>') if supplement else ''}{''.join(overviews)}
 {''.join(sections)}<section id="vyhodnoceni"><h2>{label('Dubnové vyhodnocení', 'April adjudication')}</h2>
-<p>{label('Uzávěrka pro důkazy a konečný výsledek', 'Deadline for evidence and the final outcome')} · {stamp('review_cutoff')}.</p>
-<p>{escape(issue['review_note'][lang])}</p><p>{escape(issue['scoring_note'][lang])}</p>
-<p>{anchor(PUBLIC_FILE, label('Původní záznam, odhady a pravidla (JSON)', 'Original issue, probabilities and rules (JSON)'))}</p></section></article>'''
+<p>{label('Uzávěrka pro důkazy a konečný výsledek', 'Deadline for evidence and the final outcome')} · {stamp(issue, 'review_cutoff')}.</p>
+{review}</section></article>'''

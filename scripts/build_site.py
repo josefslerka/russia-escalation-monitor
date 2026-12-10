@@ -129,7 +129,7 @@ def validate():
     read_json(DATA / "watchlist.json")
     bundle = monitoring.validate(monitoring.load(DATA), evidence, state)
     monitoring.validate_files(bundle, DATA)
-    quarterly.load_issue(DATA, evidence, bundle)
+    quarterly.load_issues(DATA, evidence, bundle)
     all_reports = list((DATA / "reports").glob("*.md"))
     reports = sorted((p for p in all_reports if REPORT_NAME.fullmatch(p.name)), reverse=True)
     if not reports or any(not (REPORT_NAME.fullmatch(p.name) or TRANSLATION_NAME.fullmatch(p.name)) for p in all_reports):
@@ -312,13 +312,15 @@ def build():
             known_reports.add(translation.name)
             report["languages"]["en"] = {"html": f'reports/{translation.stem}.html', "markdown": f'reports/{translation.name}', "judgment": metadata["judgment"]}
     files = {}
-    issue = quarterly.load_issue(DATA, evidence, bundle)
+    issue, supplement = quarterly.load_issues(DATA, evidence, bundle)
     quarterly_link = ""
     if issue:
         files[quarterly.PUBLIC_FILE] = (DATA / quarterly.FILE).read_text()
+        if supplement:
+            files[quarterly.SUPPLEMENT_PUBLIC] = (DATA / quarterly.SUPPLEMENT_FILE).read_text()
         for lang, url in quarterly.PAGES.items():
             switch = language_switch({"id": quarterly.STEM, "languages": quarterly.PAGES}, lang)
-            files[url] = page(quarterly.TITLE[lang], switch + quarterly.content(issue, lang),
+            files[url] = page(quarterly.TITLE[lang], switch + quarterly.content(issue, lang, supplement),
                               active="Prognózy", lang=lang, alternates=quarterly.PAGES)
         quarterly_link = f'<p><a href="{quarterly.PAGES["cs"]}">{quarterly.TITLE["cs"]}</a></p>'
     files["index.html"] = page("Dnešní situace", dashboard(state, reports, editors, annotations, quarterly_link), active="Dnes",

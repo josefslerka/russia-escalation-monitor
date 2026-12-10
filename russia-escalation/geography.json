@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-10T21:48:15+01:00",
+  "reviewed_at": "2026-12-10T22:31:47+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4804,6 +4804,21 @@
       ],
       "title": "Ukrenergo potvrdilo nouzová omezení 10. prosince",
       "note": "Předmětem je ukrajinská elektrizační soustava. Tři sdělení popisují tentýž provozní den."
+    },
+    "statement-20261210-ukrainian-intelligence-europe-warning": {
+      "areas": [
+        "EUROPE",
+        "RUS"
+      ],
+      "title": "Ukrajinský prezident zveřejnil varování rozvědky o Evropě",
+      "note": "Jediná ukrajinská zpravodajská linie. Zmíněné interní dokumenty nejsou v příspěvku dostupné k nezávislému ověření."
+    },
+    "assessment-20261209-ohchr-six-month-civilian-harm": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "OSN popsala růst civilních škod na Ukrajině před zimou",
+      "note": "Jde o vyhodnocení civilních škod a útoků na Ukrajině z monitorování OSN. Datum je dnem vydání souhrnu."
     }
   },
   "review_scope": [
