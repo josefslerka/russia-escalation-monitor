@@ -64,7 +64,7 @@ def baseline_section(data, definitions, effective_date):
     return ''.join(parts)
 
 
-def content(bundle,data):
+def content(bundle,data,quarterly_url=None):
     from monitoring import table
     def time(value,compact=False):
         dt=f.instant(value).astimezone(ZoneInfo('Europe/Prague'))
@@ -130,7 +130,7 @@ def content(bundle,data):
                               str(s['counts']['missed'])+' / '+str(s['counts']['abstained'])])
         dependence.append([version_days(s),str(s['scored']),str(s['dependency_groups']),str(s['distinct_windows']),
                            score(s['brier'])+'<br>všechny dosud rozhodnuté', 'Nelze určit'])
-    parts=[overview(data, questions, issued),
+    parts=[overview(data, questions, issued, quarterly_url),
            '<section class="forecast-audit" id="presnost"><h2>Přesnost a podklady</h2>'
            '<p>Přesnost počítáme z odhadů s ověřeným výsledkem ano nebo ne. '
            'Každou délku období a verzi pravidel vyhodnocujeme samostatně.</p>'

@@ -1738,3 +1738,19 @@ allowlist and guards every original contract and log prefix. A method-only
 release must preserve `state.json`, report/snapshot contents and assessment
 time, use the metadata guard, and verify the deployed method/evaluation pages
 and raw data. No new forecast is implied by this release.
+
+## First-quarter 2027 outlook
+
+The first issue for January through March 2027 is frozen in
+`russia-escalation/quarterly/2027-q1.json`. It has its own evidence cutoff,
+three question definitions, source requirements and local calendar boundaries.
+Use the published Czech or English quarterly page and the linked original JSON
+for a revision or for the April review. Save any revision, adjudication or later
+correction as a separate dated record linked to the original question.
+
+For the April review, use evidence available by 15 April 2027 at 18:00 in Prague.
+Record the first qualifying publication for the two binary questions and give
+the checked archive intervals and disposition of competing candidates. For the
+Ukraine electricity question attach the 90-day ledger, including unknown days,
+and apply the published lower/upper count rule. Report unscorable outcomes
+explicitly and score the initial edition separately from other horizons.

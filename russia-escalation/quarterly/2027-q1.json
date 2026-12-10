@@ -1,0 +1,372 @@
+{
+  "id": "2027-q1",
+  "edition": "initial",
+  "protocol": "quarterly-v1",
+  "source_cutoff": "2026-12-10T21:48:15+01:00",
+  "issued_at": "2026-12-10T21:52:59+01:00",
+  "start_date": "2027-01-01",
+  "end_date_inclusive": "2027-03-31",
+  "review_cutoff": "2027-04-15T18:00:00+02:00",
+  "window_convention": "[00:00 of start_date, 00:00 after end_date_inclusive), using each question’s IANA time zone.",
+  "estimation": "Weighted mean of the stated conditional probability vectors. All weights and conditional probabilities are analytical judgments.",
+  "score": "0.5 * sum((p_i - y_i)^2); one observed category has y_i = 1, others 0. For a binary question this equals (p_yes-y_yes)^2. Void is unscored. Score initial issue separately from any revisions and from other horizons.",
+  "monitoring_run_id": "run-20261210-quarterly-2027-q1",
+  "coverage_status": "partial",
+  "sources": {
+    "prior-mob": {
+      "label": "Monitor · 30 dní / 30 days",
+      "url": "forecasts.html#fixed-rus-mobilisation-order-v2-30d-20261130T070000Z"
+    },
+    "prior-cz": {
+      "label": "Monitor · 30 dní / 30 days",
+      "url": "forecasts.html#fixed-cze-sabotage-disclosure-v2-30d-20261130T070000Z"
+    },
+    "prior-grid": {
+      "label": "Monitor · 7 dní / 7 days",
+      "url": "forecasts.html#fixed-ukraine-grid-emergency-v2-7d-20261205T070000Z"
+    },
+    "nv": {
+      "label": "NV · 7. 12. 2026",
+      "url": "https://english.nv.ua/russian-war/kremlin-undecided-on-new-major-mobilization-50666008.html"
+    },
+    "rus-law": {
+      "label": "Pravo.gov.ru",
+      "url": "https://publication.pravo.gov.ru/"
+    },
+    "rus-kremlin": {
+      "label": "Kremlin.ru",
+      "url": "https://kremlin.ru/acts/bank"
+    },
+    "rus-mod": {
+      "label": "Минобороны России",
+      "url": "https://t.me/s/mod_russia"
+    },
+    "bis-report": {
+      "label": "BIS · 2025 (PDF)",
+      "url": "https://www.bis.cz/public/site/bis.cz/content/vyrocni-zpravy/2025-vz-cj.pdf"
+    },
+    "bis": {
+      "label": "BIS",
+      "url": "https://www.bis.cz/aktuality/"
+    },
+    "nukib": {
+      "label": "NÚKIB",
+      "url": "https://nukib.gov.cz/cs/infoservis/aktuality/"
+    },
+    "mo": {
+      "label": "MO ČR",
+      "url": "https://mocr.mo.gov.cz/"
+    },
+    "reuters": {
+      "label": "Reuters",
+      "url": "https://www.reuters.com/world/europe/"
+    },
+    "ap": {
+      "label": "AP",
+      "url": "https://apnews.com/hub/russia-ukraine"
+    },
+    "ukr-channel": {
+      "label": "Укренерго · Telegram",
+      "url": "https://t.me/s/Ukrenergo"
+    },
+    "ukr-web": {
+      "label": "Укренерго",
+      "url": "https://ua.energy/"
+    },
+    "grid-dec": {
+      "label": "Укренерго · 10. 12. 2026",
+      "url": "https://t.me/Ukrenergo/5730"
+    }
+  },
+  "questions": [
+    {
+      "id": "mobilisation",
+      "type": "binary",
+      "zone": "Europe/Moscow",
+      "confidence": "low",
+      "question": {
+        "cs": "Nařídí Rusko nucenou mobilizaci alespoň 100 000 lidí?",
+        "en": "Will Russia order the compulsory mobilisation of at least 100,000 people?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.06
+        },
+        {
+          "key": "no",
+          "p": 0.94
+        }
+      ],
+      "basis": {
+        "cs": "Pro stejný veřejný příkaz měl monitor v posledním 30denním vydání odhad 1,8 %. NV 7. prosince cituje jednoho nejmenovaného představitele NATO, podle kterého personální ztráty udržují možnost mobilizace otevřenou a rozhodnutí tehdy ještě nepadlo. Smluvní nábor dál nabízí Kremlu jinou cestu. Federální právní archiv se při večerní kontrole nepodařilo načíst.",
+        "en": "The monitor’s latest 30-day estimate for the same public order was 1.8%. On 7 December NV quoted one unnamed NATO official who said personnel losses kept mobilisation under consideration and that a decision was still pending. Contract recruitment remains another option for the Kremlin. The federal legal archive was inaccessible during the evening check."
+      },
+      "scenarios": [
+        {
+          "weight": 0.8,
+          "probabilities": [
+            0.025,
+            0.975
+          ],
+          "label": {
+            "cs": "Pokračuje převaha smluvního náboru",
+            "en": "Contract recruitment remains the main route"
+          }
+        },
+        {
+          "weight": 0.2,
+          "probabilities": [
+            0.2,
+            0.8
+          ],
+          "label": {
+            "cs": "Nedostatek personálu se výrazně prohloubí",
+            "en": "The personnel shortfall worsens substantially"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Za rozhodný den bereme první oficiální zveřejnění závazného federálního příkazu v moskevském čase. Z textu nebo z úřední přílohy k témuž příkazu musí vyplývat nová nucená kvóta nejméně 100 000 osob. Příkaz může využít starší právní zmocnění. Běžné odvody, cvičení, dobrovolné smlouvy a součet nesouvisejících regionálních kroků se vylučují.",
+        "en": "Use the date of the first official publication of a binding federal order, in Moscow time. The order or its official annex must establish a new compulsory quota of at least 100,000 people. It may rely on an earlier enabling law. Exclude routine conscription, exercises, voluntary contracts and sums of unrelated regional measures."
+      },
+      "audit": {
+        "cs": "Ano vyžaduje datovaný originál federálního právního portálu, Kremlu nebo ruského ministerstva obrany s doloženou kvótou. Pro ne projdeme za celé čtvrtletí federální právní portál, alespoň jeden z dalších dvou úředních archivů a archiv Reuters nebo AP. Každý nalezený kandidát musí mít vysvětlené datum, závaznost a rozsah.",
+        "en": "Yes requires a dated original from the federal legal portal, the Kremlin or the Russian defence ministry documenting the quota. For no, review the entire quarter in the legal portal, at least one of the other two official archives and either Reuters or AP. For every candidate, record its date, legal force and scope."
+      },
+      "missing": {
+        "cs": "Pokud může nerozhodnutý příkaz splnit práh, chybí ověřitelný originál nebo celý předepsaný archiv, výsledek po uzávěrce bude nevyhodnotitelný. Příkaz poprvé vydaný v prosinci se v lednu znovu nezapočítá.",
+        "en": "An unresolved potentially qualifying order, an unverifiable original or a gap in the required archive coverage makes the result unscorable at the deadline. A December order does not qualify again when implemented in January."
+      },
+      "sources": [
+        "prior-mob",
+        "nv",
+        "rus-law",
+        "rus-kremlin",
+        "rus-mod",
+        "reuters",
+        "ap"
+      ],
+      "check_ids": [
+        "check-20261210-quarterly-rus-law",
+        "check-20261210-quarterly-rus-kremlin",
+        "check-20261210-quarterly-rus-mod-public",
+        "check-20261210-quarterly-wire-ap",
+        "check-20261210-quarterly-wire-reuters"
+      ],
+      "evidence_ids": [
+        "reported-20261207-nato-mobilisation-undecided"
+      ]
+    },
+    {
+      "id": "cesko",
+      "type": "binary",
+      "zone": "Europe/Prague",
+      "confidence": "low",
+      "question": {
+        "cs": "Připíší české úřady Rusku konkrétní fyzickou sabotáž v Česku nebo pokročilý pokus?",
+        "en": "Will Czech authorities attribute a specific act of physical sabotage in Czechia, or an advanced attempt, to Russia?"
+      },
+      "outcomes": [
+        {
+          "key": "yes",
+          "p": 0.1
+        },
+        {
+          "key": "no",
+          "p": 0.9
+        }
+      ],
+      "basis": {
+        "cs": "Prosincový 30denní odhad stejného typu zveřejnění je 4 %. BIS ve výroční zprávě za rok 2025 popsala trvající riziko, ale u prověřovaných domácích případů tehdy nedokázala ruské řízení spolehlivě potvrdit. Mezi vznikem podezření a veřejným závěrem může uplynout dlouhá doba. Nové zjištění ve starší kauze může naopak vést k oznámení už během zimy.",
+        "en": "The December 30-day estimate for this type of disclosure is 4%. In its 2025 annual report, BIS described a continuing risk while saying it had been unable to substantiate Russian direction in the domestic cases it reviewed. Public attribution can take a long time. New findings in an earlier investigation could produce a disclosure this winter."
+      },
+      "scenarios": [
+        {
+          "weight": 0.8,
+          "probabilities": [
+            0.075,
+            0.925
+          ],
+          "label": {
+            "cs": "Vyšetřování postupují dosavadním tempem",
+            "en": "Investigations proceed at their usual pace"
+          }
+        },
+        {
+          "weight": 0.2,
+          "probabilities": [
+            0.2,
+            0.8
+          ],
+          "label": {
+            "cs": "Evropská spolupráce přinese nové podklady k českému případu",
+            "en": "European cooperation produces new evidence concerning a Czech case"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Rozhoduje den, kdy BIS, NÚKIB nebo Ministerstvo obrany ČR poprvé veřejně a výslovně připíše řízení či vědomou podporu jednotlivého českého případu ruskému státu nebo jeho službě. Vyžadujeme fyzickou škodu či zranění, nebo zmařený pokus s doloženým zadáním a konkrétní hmotnou přípravou. Událost může být starší. Pouhé podezření, špionáž, obecná hrozba a čistě digitální incident jsou vyloučeny.",
+        "en": "Use the first date on which BIS, NÚKIB or the Czech Ministry of Defence publicly and explicitly attributes direction or knowing support of an individual Czech case to the Russian state or one of its services. Physical damage, injury or a disrupted attempt with documented tasking and material preparation is required. The incident may predate the quarter. Exclude suspicion alone, espionage, general warnings and purely digital incidents."
+      },
+      "audit": {
+        "cs": "Ano vyžaduje datované sdělení jedné ze tří institucí nebo její dohledatelný úřední přepis. Zkontrolujeme i dřívější zprávy k témuž případu. Pro ne projdeme zprávy, veřejné dokumenty a výroční zprávy všech tří institucí za celé čtvrtletí a archiv Reuters nebo AP. Agenturní přetisk pomáhá dohledat originál.",
+        "en": "Yes requires a dated statement or traceable official transcript from one of the three institutions. Check earlier releases on the same case. For no, review the news, public documents and annual reports from all three institutions for the entire quarter, and either the Reuters or AP archive. Wire reports help locate the original."
+      },
+      "missing": {
+        "cs": "Při nejasné státní vazbě, sporném datu prvního zveřejnění nebo chybějícím povinném archivu zůstane potenciálně rozhodný případ po uzávěrce nevyhodnotitelný. Dubnové první připsání případu patří až do dalšího období.",
+        "en": "Unresolved attribution, an uncertain first publication date or missing required archive coverage makes an otherwise decisive case unscorable at the deadline. A first attribution made in April falls outside the quarter."
+      },
+      "sources": [
+        "prior-cz",
+        "bis-report",
+        "bis",
+        "nukib",
+        "mo",
+        "reuters",
+        "ap"
+      ],
+      "check_ids": [
+        "check-20261210-quarterly-cze-official",
+        "check-20261210-quarterly-cze-nukib",
+        "check-20261210-quarterly-cze-mo",
+        "check-20261210-quarterly-wire-ap",
+        "check-20261210-quarterly-wire-reuters"
+      ],
+      "evidence_ids": [
+        "evt-20260827-bis-2025-sabotage-assessment"
+      ]
+    },
+    {
+      "id": "elektrina",
+      "type": "day_bands",
+      "zone": "Europe/Kyiv",
+      "confidence": "medium-low",
+      "question": {
+        "cs": "V kolika dnech budou na Ukrajině platit nouzová omezení elektřiny po ruských útocích?",
+        "en": "On how many days will emergency electricity restrictions be in effect in Ukraine following Russian attacks?"
+      },
+      "outcomes": [
+        {
+          "min_days": 0,
+          "max_days": 9,
+          "p": 0.1
+        },
+        {
+          "min_days": 10,
+          "max_days": 29,
+          "p": 0.25
+        },
+        {
+          "min_days": 30,
+          "max_days": 59,
+          "p": 0.45
+        },
+        {
+          "min_days": 60,
+          "max_days": 90,
+          "p": 0.2
+        }
+      ],
+      "basis": {
+        "cs": "V originálních hlášeních Ukrenerga jsme dohledali nejméně 19 různých listopadových dnů a 9 z prvních 10 prosincových dnů s účinným nouzovým režimem po útocích. Několik hlášení z 10. prosince popisuje jediný den. Zimní poptávka a přetrvávající škody podporují delší omezení. Opravy a případné polevení útoků mohou jejich trvání výrazně zkrátit. Podzimní dny sdílejí následky stejných útoků a oprav.",
+        "en": "Ukrenergo’s original reports document at least 19 different November days and 9 of the first 10 December days with emergency restrictions in force after attacks. Several reports on 10 December describe a single day. Winter demand and persistent damage favour a longer period of restrictions. Repairs or a lull in attacks could substantially reduce the count. The autumn days share the effects of the same attacks and repairs."
+      },
+      "scenarios": [
+        {
+          "weight": 0.5,
+          "probabilities": [
+            0.02,
+            0.1,
+            0.53,
+            0.35
+          ],
+          "label": {
+            "cs": "Opakované útoky a pomalejší opravy",
+            "en": "Repeated attacks and slower repairs"
+          }
+        },
+        {
+          "weight": 0.5,
+          "probabilities": [
+            0.18,
+            0.4,
+            0.37,
+            0.05
+          ],
+          "label": {
+            "cs": "Opravy a postupná stabilizace dodávek",
+            "en": "Repairs and gradual stabilisation of supply"
+          }
+        }
+      ],
+      "qualifies": {
+        "cs": "Počítáme místní provozní dny v Kyjevě. Den získá hodnotu 1, pokud Ukrenergo přímo potvrdí skutečně zavedené nouzové omezení alespoň v jedné části Ukrajiny a výslovně je spojí s ruskými útoky nebo jejich následky. Duplicitní hlášení a více oblastí mají společnou jedničku. Při vícedenním trvání musí zpráva určit každý den nebo jednoznačný nepřerušený interval. Plánované hodinové rozpisy, samotný výpadek a jiné příčiny jsou vyloučeny.",
+        "en": "Count operating days in Kyiv local time. Assign 1 if Ukrenergo directly confirms emergency restrictions actually applied in at least one part of Ukraine and explicitly links them to Russian attacks or their effects. Repeated reports and multiple regions still count as one day. For a multi-day restriction, each day or an unbroken interval must be specified. Exclude advance schedules, a power outage by itself and other causes."
+      },
+      "audit": {
+        "cs": "V dubnu sestavíme seznam všech 90 dnů s odkazy na ukrajinská hlášení Ukrenerga. Kontrolujeme operátorův oficiální kanál i web. Příspěvek či oprava zveřejněné do dubnové uzávěrky mohou potvrdit březnový provozní den. Nulu přiřadíme jen při výslovném celostátním přehledu operátora, který za celý den vylučuje kvalifikující nouzový režim. Mlčení nebo zpráva z jedné oblasti ponechá den neznámý.",
+        "en": "In April, list all 90 days with links to Ukrenergo’s Ukrainian-language reports, checking its official channel and website. A release or correction available by the April cutoff can confirm a March operating day. Assign 0 only when an explicit nationwide operator account rules out qualifying restrictions for the whole day. Silence or a report covering one region leaves the day unknown."
+      },
+      "missing": {
+        "cs": "Dolní mez je počet potvrzených dnů. Horní mez k nim přičte všechny neznámé dny. Leží-li obě meze ve stejném pásmu, toto pásmo lze vyhodnotit i bez přesného počtu dnů. Zasahují-li do dvou či více pásem, výsledek bude nevyhodnotitelný.",
+        "en": "The lower bound is the number of confirmed days. Add all unknown days to obtain the upper bound. Score a band if both bounds lie in that same band, even if the exact count is unknown. If the bounds cross a band boundary, record an unscorable result."
+      },
+      "sources": [
+        "ukr-channel",
+        "ukr-web",
+        "grid-dec",
+        "prior-grid"
+      ],
+      "check_ids": [
+        "check-20261210-quarterly-ukr-energy"
+      ],
+      "evidence_ids": [
+        "evt-20261210-ukrenergo-confirmed-emergency-day",
+        "evt-20261209-ukrenergo-four-region-emergency"
+      ],
+      "reference_days": {
+        "2026-11-02": "https://t.me/Ukrenergo/5603",
+        "2026-11-03": "https://t.me/Ukrenergo/5607",
+        "2026-11-05": "https://t.me/Ukrenergo/5611",
+        "2026-11-06": "https://t.me/Ukrenergo/5616",
+        "2026-11-08": "https://t.me/Ukrenergo/5623",
+        "2026-11-09": "https://t.me/Ukrenergo/5627",
+        "2026-11-10": "https://t.me/Ukrenergo/5629",
+        "2026-11-11": "https://t.me/Ukrenergo/5631",
+        "2026-11-15": "https://t.me/Ukrenergo/5642",
+        "2026-11-16": "https://t.me/Ukrenergo/5644",
+        "2026-11-17": "https://t.me/Ukrenergo/5648",
+        "2026-11-18": "https://t.me/Ukrenergo/5651",
+        "2026-11-19": "https://t.me/Ukrenergo/5653",
+        "2026-11-20": "https://t.me/Ukrenergo/5657",
+        "2026-11-24": "https://t.me/Ukrenergo/5672",
+        "2026-11-25": "https://t.me/Ukrenergo/5674",
+        "2026-11-27": "https://t.me/Ukrenergo/5681",
+        "2026-11-28": "https://t.me/Ukrenergo/5685",
+        "2026-11-30": "https://t.me/Ukrenergo/5698",
+        "2026-12-01": "https://t.me/Ukrenergo/5700",
+        "2026-12-02": "https://t.me/Ukrenergo/5705",
+        "2026-12-03": "https://t.me/Ukrenergo/5709",
+        "2026-12-04": "https://t.me/Ukrenergo/5712",
+        "2026-12-05": "https://t.me/Ukrenergo/5715",
+        "2026-12-07": "https://t.me/Ukrenergo/5720",
+        "2026-12-08": "https://t.me/Ukrenergo/5722",
+        "2026-12-09": "https://t.me/Ukrenergo/5727",
+        "2026-12-10": "https://t.me/Ukrenergo/5730"
+      }
+    }
+  ],
+  "period_note": {
+    "cs": "Počítáme všech 90 kalendářních dnů od 1. ledna do 31. března 2027 včetně. Pro zveřejnění mobilizačního příkazu platí moskevské datum, pro české sdělení pražské a pro elektřinu kyjevský provozní den. Začínáme místní půlnocí 1. ledna a končíme před místní půlnocí 1. dubna.",
+    "en": "The window covers all 90 calendar days from 1 January through 31 March 2027. Use the Moscow publication date for a mobilisation order, the Prague publication date for a Czech disclosure and the Kyiv operating day for electricity. The window opens at local midnight on 1 January and excludes local midnight on 1 April."
+  },
+  "review_note": {
+    "cs": "Od 1. do 15. dubna prověříme i opožděná hlášení a opravy. U obou binárních otázek stačí pro ano jeden doložený případ. Ne vyžaduje kontrolu celého předepsaného období a vypořádání všech kandidátů. Do uzávěrky je nejasný případ otevřený, po ní je nevyhodnotitelný. Při pozdějším upřesnění zveřejníme samostatnou datovanou opravu s odkazem na původní výsledek.",
+    "en": "From 1 to 15 April we will review late reports and corrections. One verified case establishes yes on a binary question. No requires full coverage of the prescribed period and a decision on every candidate. A case that remains unresolved at the cutoff is unscorable. Later clarifications will be published as dated corrections linked to the earlier outcome."
+  },
+  "scoring_note": {
+    "cs": "Přesnost změříme pro každou otázku zvlášť. U odpovědi ano/ne použijeme Brierovo skóre (p − y)², kde y je 1 pro ano a 0 pro ne. U elektřiny použijeme polovinu součtu (p − y)² přes čtyři pásma. Jedničku dostane pozorované pásmo. Nula je nejlepší skóre. Uvedeme i počet nevyhodnotitelných otázek, které se do skóre nezahrnou. Každá případná revize má vlastní datum. První prosincový odhad se vyhodnotí samostatně.",
+    "en": "Score each question separately. For yes/no use the Brier score (p − y)² with y equal to 1 for yes and 0 for no. For electricity use half the sum of (p − y)² across the four bands, assigning 1 to the observed band. Zero is the best score. Report the number of unscorable questions and exclude those from scoring. Any revision carries its own date. The December initial estimate is scored separately."
+  }
+}

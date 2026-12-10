@@ -49,12 +49,12 @@ def preserve_history(ref="HEAD"):
                 raise ValueError(f"Evidence/audit history changed in {name}; append new records instead of rewriting old ones")
             if name == 'evidence.jsonl':
                 forecasting.methods().validate_new_evidence_labels([json.loads(line) for line in current[len(old.stdout):].splitlines() if line.strip()])
-    historic_paths = git("ls-tree", "-r", "--name-only", ref, "russia-escalation/reports", "russia-escalation/snapshots", check=False)
+    historic_paths = git("ls-tree", "-r", "--name-only", ref, "russia-escalation/reports", "russia-escalation/snapshots", "russia-escalation/quarterly", check=False)
     for name in historic_paths.stdout.splitlines():
         before = git("show", f"{ref}:{name}").stdout
         path = ROOT / name
         if not path.is_file() or path.read_text() != before:
-            raise ValueError(f"An archived report/snapshot changed or disappeared: {name}")
+            raise ValueError(f"An archived report/snapshot or quarterly issue changed or disappeared: {name}")
 
 
 def snapshot(state):

@@ -10,6 +10,7 @@ from signals import geography, payload as signals_payload
 from bilingual import english_path
 import monitoring
 import forecasting
+import quarterly
 
 
 class Links(HTMLParser):
@@ -80,6 +81,22 @@ def check():
     for name in ('coverage.html', 'quality.html', 'society.html', 'forecasts.html'):
         if (site / name).resolve() not in parsed:
             problems.append(f'Missing monitoring page: {name}')
+    if (source_data / quarterly.FILE).is_file():
+        if (site / quarterly.PUBLIC_FILE).read_bytes() != (source_data / quarterly.FILE).read_bytes():
+            problems.append('Published quarterly issue differs from the original')
+        for lang, name in quarterly.PAGES.items():
+            parser = parsed.get((site / name).resolve())
+            if not parser or parser.lang != lang or parser.alternates != quarterly.PAGES:
+                problems.append(f'Missing quarterly page or language alternate: {name}')
+                continue
+            if quarterly.PUBLIC_FILE not in parser.links or not all(
+                any(a.get('hreflang') == code and a.get('href') == href for a in parser.anchors)
+                for code, href in quarterly.PAGES.items()
+            ):
+                problems.append(f'Missing quarterly source or language switch: {name}')
+        for name in ('index.html', 'forecasts.html'):
+            if quarterly.PAGES['cs'] not in parsed[(site / name).resolve()].links:
+                problems.append(f'Missing public quarterly link on {name}')
     index = json.loads((site / "data/reports.json").read_text())
     if {r["id"] for r in index} != {p.stem for p in reports}:
         problems.append("Archive index does not match the report history")

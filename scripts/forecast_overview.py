@@ -133,7 +133,7 @@ def past_window(rows):
 <ul>{''.join(entries)}</ul></div></details>'''
 
 
-def overview(data, contracts, issues):
+def overview(data, contracts, issues, quarterly_url=None):
     as_of = instant(data['as_of'])
     windows = defaultdict(list)
     for row in data['rows']:
@@ -156,10 +156,11 @@ def overview(data, contracts, issues):
                   key=lambda rows: instant(rows[0]['window_end']), reverse=True)
     history = ''.join(past_window(rows) for rows in past[:3]) or '<p>První období ještě neskončilo.</p>'
     switches = ''.join(f'<a href="#odhady-{days}">{label}</a>' for days, label in HORIZONS.items())
+    quarter = f'<a href="{escape(quarterly_url, quote=True)}">Leden–březen 2027</a>' if quarterly_url else ''
     return f'''<header class="forecast-intro"><p>Stav k uzávěrce · {stamp(data['as_of'])}</p>
 <h1>Prognózy</h1><p>Odhady vydáváme před začátkem každého období. Jakmile známe výsledek, doplníme ho i se zdroji.</p></header>
 <div class="forecast-tools"><nav class="forecast-horizons" aria-label="Délka prognózy">{switches}</nav>
-<nav class="forecast-jumps" aria-label="Další části prognóz"><a href="#predchozi-obdobi">Předchozí období</a><a href="#presnost">Přesnost a podklady</a></nav></div>
+<nav class="forecast-jumps" aria-label="Další části prognóz">{quarter}<a href="#predchozi-obdobi">Předchozí období</a><a href="#presnost">Přesnost a podklady</a></nav></div>
 {''.join(panels)}
 <section class="forecast-past" id="predchozi-obdobi"><h2>Jak dopadly starší odhady</h2>
 <p>Poslední ukončená období včetně české a pobaltské podotázky. Některé výsledky čekají na ověření i po konci období.</p>

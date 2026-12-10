@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-10T07:12:20+01:00",
+  "reviewed_at": "2026-12-10T21:48:15+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4797,6 +4797,13 @@
       ],
       "title": "Ukrajinský ministr uvádí příjem Mirage; Astery mají slíbené urychlení",
       "note": "Geografický předmět; bez souřadnic. Nejistá a historická data se neposouvají na den objevení."
+    },
+    "evt-20261210-ukrenergo-confirmed-emergency-day": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo potvrdilo nouzová omezení 10. prosince",
+      "note": "Předmětem je ukrajinská elektrizační soustava. Tři sdělení popisují tentýž provozní den."
     }
   },
   "review_scope": [

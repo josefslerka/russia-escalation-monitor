@@ -427,6 +427,6 @@ def evaluate(bundle, at):
             'rule': 'Samostatně 7 a 30 dnů; první vydání před začátkem pevného okna. České a pobaltské podotázky jsou diagnostické a nevstupují do souhrnu. Nevydané, neznámé a nevyhodnocené otázky zůstávají viditelné.'}
 
 
-def content(bundle, data):
+def content(bundle, data, quarterly_url=None):
     from forecast_pages import content as render
-    return render(bundle, data)
+    return render(bundle, data, quarterly_url)

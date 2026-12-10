@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-10T07:12:20+01:00",
+  "reviewed_at": "2026-12-10T21:48:15+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -7474,6 +7474,30 @@
       "case_status": "open",
       "next_check_by": "2026-12-11T07:11:24+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-grid-20261210",
+      "title": "Ukrenergo potvrdilo nouzová omezení 10. prosince",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo 10. prosince nejprve potvrzuje nouzová omezení v Charkivské oblasti. Odpolední sdělení potvrzuje nouzový režim ve třech oblastech po ruských útocích. Jde o jeden provozní den a jednoho provozovatele.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Provozovatel výslovně spojuje omezení s následky ruských útoků.",
+      "links": [
+        {
+          "evidence_id": "evt-20261210-ukrenergo-confirmed-emergency-day",
+          "line_id": "ukrenergo-20261210-operational-day",
+          "role": "first_report",
+          "claim": "Ukrenergo 10. prosince nejprve potvrzuje nouzová omezení v Charkivské oblasti. Odpolední sdělení potvrzuje nouzový režim ve třech oblastech po ruských útocích. Jde o jeden provozní den a jednoho provozovatele.",
+          "independence_basis": "Ranní a dvě pozdější primární zprávy vydal tentýž operátor."
+        }
+      ],
+      "reviewed_at": "2026-12-10T21:48:15+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
     }
   ],
   "review_note": "Kontrola nově připojených zdrojových linií dne 10. prosince. Staré anotace a historie evidence zachovány."

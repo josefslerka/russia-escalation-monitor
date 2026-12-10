@@ -19,6 +19,7 @@ from signals import geography as load_geography, payload as signals_payload, con
 import monitoring
 import forecasting
 import reader
+import quarterly
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "russia-escalation"
@@ -128,6 +129,7 @@ def validate():
     read_json(DATA / "watchlist.json")
     bundle = monitoring.validate(monitoring.load(DATA), evidence, state)
     monitoring.validate_files(bundle, DATA)
+    quarterly.load_issue(DATA, evidence, bundle)
     all_reports = list((DATA / "reports").glob("*.md"))
     reports = sorted((p for p in all_reports if REPORT_NAME.fullmatch(p.name)), reverse=True)
     if not reports or any(not (REPORT_NAME.fullmatch(p.name) or TRANSLATION_NAME.fullmatch(p.name)) for p in all_reports):
@@ -228,7 +230,7 @@ def language_switch(report, lang):
     return f'<div class="report-toolbar"><nav class="language-switch" aria-label="{"Report language" if lang == "en" else "Jazyk zprávy"}">{links}</nav></div>'
 
 
-def dashboard(state, reports, editors, annotations):
+def dashboard(state, reports, editors, annotations, quarterly_link=""):
     rows = []
     for key, h in state["hypotheses"].items():
         if h.get("status", "active") != "active":
@@ -245,7 +247,7 @@ def dashboard(state, reports, editors, annotations):
     latest = Path(state["last_report"]).stem
     cover = reader.cover(state, reports, editors, annotations, ROOT, TRENDS[state['overall_trend']])
     recent = reader.recent_editions(reports, editors)
-    return f'''{cover}{recent}
+    return f'''{cover}{quarterly_link}{recent}
 <details class="reader-details"><summary>Dlouhodobý výhled do {day(state['forecast_horizon'])} a další ukazatele</summary>
 <p class="note">Podklady mají různá data uzávěrky. <a href="coverage.html">Pokrytí zdrojů</a> · <a href="quality.html">Kvalita podkladů</a> · <a href="society.html">Dopady na Česko</a></p>
 <section class="section"><div class="section-head"><h2>Aktuální pravděpodobnosti</h2><p>Odhad · pásmo nejistoty · změna od minulého odhadu</p></div>
@@ -310,7 +312,16 @@ def build():
             known_reports.add(translation.name)
             report["languages"]["en"] = {"html": f'reports/{translation.stem}.html', "markdown": f'reports/{translation.name}', "judgment": metadata["judgment"]}
     files = {}
-    files["index.html"] = page("Dnešní situace", dashboard(state, reports, editors, annotations), active="Dnes",
+    issue = quarterly.load_issue(DATA, evidence, bundle)
+    quarterly_link = ""
+    if issue:
+        files[quarterly.PUBLIC_FILE] = (DATA / quarterly.FILE).read_text()
+        for lang, url in quarterly.PAGES.items():
+            switch = language_switch({"id": quarterly.STEM, "languages": quarterly.PAGES}, lang)
+            files[url] = page(quarterly.TITLE[lang], switch + quarterly.content(issue, lang),
+                              active="Prognózy", lang=lang, alternates=quarterly.PAGES)
+        quarterly_link = f'<p><a href="{quarterly.PAGES["cs"]}">{quarterly.TITLE["cs"]}</a></p>'
+    files["index.html"] = page("Dnešní situace", dashboard(state, reports, editors, annotations, quarterly_link), active="Dnes",
                                extra_assets=("assets/vendor/d3-7.9.0.min.js", "assets/edition-map.js"))
     files["signals.html"] = page("Mapa a signály", signals_content(signals, timestamp(state["assessment_time"]), sha256(signals_json.encode()).hexdigest()[:12]), active="Mapa",
                                  extra_assets=("assets/signals.css", "assets/vendor/d3-7.9.0.min.js", "assets/signals-core.js", "assets/signals.js"))
@@ -320,7 +331,7 @@ def build():
     files["data/evaluation.json"] = public_text(json.dumps(monitoring.evaluation(bundle), ensure_ascii=False, indent=2) + "\n")
     fixed_data = forecasting.evaluate(bundle, forecasting.instant(forecasting.as_of(bundle, state)))
     files["data/fixed-evaluation.json"] = public_text(json.dumps(fixed_data, ensure_ascii=False, indent=2) + "\n")
-    files["forecasts.html"] = page("Prognózy", forecasting.content(bundle, fixed_data), active="Prognózy",
+    files["forecasts.html"] = page("Prognózy", forecasting.content(bundle, fixed_data, quarterly.PAGES["cs"] if issue else None), active="Prognózy",
                                   extra_assets=("assets/forecasts.css", "assets/forecasts.js"))
     files["coverage.html"] = page("Pokrytí zdrojů", monitoring.coverage_content(monitor_data, state, bundle, read_json(DATA / 'watchlist.json')), active="Pokrytí")
     files["quality.html"] = page("Kvalita a výsledky", monitoring.quality_content(monitor_data, bundle, state, LABELS), active="Kvalita")
