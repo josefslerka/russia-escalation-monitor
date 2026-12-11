@@ -9142,6 +9142,294 @@
       "priority": 2,
       "cadence_days": 30,
       "tier": 3
+    },
+    {
+      "id": "doc-f21412636c07",
+      "name": "Veřejný dokument: apnews.com",
+      "url": "https://apnews.com/article/7521281d02c9b62857019f89f89c70ca",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-aff41b1e2572",
+      "name": "Veřejný dokument: www.barrasso.senate.gov",
+      "url": "https://www.barrasso.senate.gov/barrasso-blasts-democrats-for-threatening-another-reckless-government-shutdown/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-1c8505be9a42",
+      "name": "Veřejný dokument: meduza.io",
+      "url": "https://meduza.io/en/news/2026/12/10/putin-demands-macron-and-british-prime-minister-andy-burnham-personally-deny-fake-transcript-of-them-plotting-to-blockade-kaliningrad",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-d17d14b5c351",
+      "name": "Veřejný dokument: www.err.ee",
+      "url": "https://www.err.ee/1610221837/pentagon-suunas-seni-euroopale-keskendunud-raketiuksuse-aasiasse",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-d6a5ace7a35f",
+      "name": "Veřejný dokument: www.interfax.ru",
+      "url": "https://www.interfax.ru/russia/1134655",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-28cf84f37249",
+      "name": "Veřejný dokument: www.interfax.ru",
+      "url": "https://www.interfax.ru/russia/1134695",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-19aa5dd426df",
+      "name": "Veřejný dokument: www.dailypress.senate.gov",
+      "url": "https://www.dailypress.senate.gov/thursday-december-10-2026/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-f243544a56cf",
+      "name": "Veřejný dokument: militarnyi.com",
+      "url": "https://militarnyi.com/en/news/lithuania-sees-no-threat-from-kaliningrad/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-9bff32abcc43",
+      "name": "Veřejný dokument: www.army.mil",
+      "url": "https://www.army.mil/article/297304/army_reflags_two_brigades_under_7th_infantry_division",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-af31ef11094f",
+      "name": "Veřejný dokument: abcnews.com",
+      "url": "https://abcnews.com/amp/US/wireStory/us-army-missile-unit-focused-europe-shifts-support-138822881",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-3781811c128d",
+      "name": "Veřejný dokument: www.delfi.lt",
+      "url": "https://www.delfi.lt/naujienos/politika/matulionis-siandien-is-kaliningrado-srities-nematome-jokios-konvencinio-karo-gresmes-120344868",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-a434d70c9c8e",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/Ukrenergo/5729",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-44f026af967d",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/Ukrenergo/5730",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-41074fcca30e",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/Ukrenergo/5731",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-ce98aa1ca821",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/V_Zelenskiy_official/22160",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-7ed83902b4b5",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/V_Zelenskiy_official/22161",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-1508a2a7f8b6",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/V_Zelenskiy_official/22163",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-4a918dca610b",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/V_Zelenskiy_official/22166",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

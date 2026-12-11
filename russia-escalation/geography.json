@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-10T22:31:47+01:00",
+  "reviewed_at": "2026-12-11T07:08:13+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4819,6 +4819,51 @@
       ],
       "title": "OSN popsala růst civilních škod na Ukrajině před zimou",
       "note": "Jde o vyhodnocení civilních škod a útoků na Ukrajině z monitorování OSN. Datum je dnem vydání souhrnu."
+    },
+    "statement-20261210-putin-kaliningrad-reinforcement": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Putin oznámil opatření pro Kaliningrad; realizace neověřena",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "reported-20261210-mchs-kaliningrad-long-term-project": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "MČS připomíná záchranný projekt s dokončením plánovaným na 2031",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "document-20261210-senate-plans-funding-vote": {
+      "areas": [
+        "USA"
+      ],
+      "title": "Senát naplánoval další hlasování o financování; výsledek zatím otevřený",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "statement-20261210-czech-ukraine-drone-talks": {
+      "areas": [
+        "CZE",
+        "UKR"
+      ],
+      "title": "Ukrajina a český Senát jednaly o obranné spolupráci",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "document-20261207-us-army-pacific-realignment": {
+      "areas": [
+        "USA",
+        "EUROPE"
+      ],
+      "title": "US Army oznámila změnu podřízenosti ve prospěch Pacifiku",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "reported-20261208-lithuania-no-conventional-threat": {
+      "areas": [
+        "LTU",
+        "RUS"
+      ],
+      "title": "Litevský poradce 8. prosince neviděl konvenční hrozbu z Kaliningradu",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
     }
   },
   "review_scope": [

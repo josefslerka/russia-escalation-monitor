@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "assessment_time": "2026-12-10T07:16:51+01:00",
-  "source_cutoff": "2026-12-10T07:16:51+01:00",
+  "assessment_time": "2026-12-11T07:14:25+01:00",
+  "source_cutoff": "2026-12-11T07:14:25+01:00",
   "forecast_horizon": "2026-12-31",
   "forecast_window_start": "2026-10-28T07:05:38+01:00",
   "baseline_run": false,
   "prior_available": true,
   "previous_assessment": {
-    "assessment_time": "2026-12-09T07:16:21+01:00",
-    "last_report": "reports/2026-12-09-0716.md",
+    "assessment_time": "2026-12-10T07:16:51+01:00",
+    "last_report": "reports/2026-12-10-0716.md",
     "overall_level": "ORANGE",
-    "elapsed_seconds": 86430
+    "elapsed_seconds": 86254
   },
   "overall_level": "ORANGE",
   "overall_trend": "flat",
-  "overall_level_basis": "ORANGE odráží skutečné energetické dopady na Ukrajině a dřívější pokročilý proxy pokus Threod připisovaný GRU. Dnešní polské ochranné alerty nepřidávají potvrzenou útočnou operační vrstvu; americký domácí rozpočtový proces a doložené sdělení o francouzské podpoře mají různý význam a neprokazují ruský politický úspěch.",
-  "one_line_judgment": "Ukrajinská síť zůstává pod útoky; polské alerty byly odvolány a francouzské dodávky pokračují, zatímco americké financování není uzavřené. Deset dlouhých odhadů beze změny.",
+  "overall_level_basis": "ORANGE odráží skutečné energetické dopady na Ukrajině a dřívější pokročilý proxy pokus Threod připisovaný GRU. Nové kaliningradské výroky nejsou nezávisle ověřené dokončené posílení a nespojují úmysl, logistiku a pohotovost pro bezprostřední útok na NATO.",
+  "one_line_judgment": "Přibyly závažné výroky o Kaliningradu a doklad americké reorganizace směrem k Pacifiku; rozsah ruského posílení ani ústup západní podpory tím ověřen není. Deset dlouhých odhadů beze změny.",
   "hypotheses": {
     "further_sustained_conventional_escalation_ukraine_by_2026_12_31": {
       "event_definition": "Nejméně dvoutýdenní zvýšení intenzity proti srpnovému standardu nebo kvalitativní rozšíření kategorií cílů či nasazených prostředků.",
@@ -276,20 +276,23 @@
       "trend": "flat",
       "prior": 0.5,
       "delta_pp": 0,
-      "change_basis": "RCB 9. prosince odvolalo oba polské alerty. Defence24 cituje nezpozorované narušení při ranním incidentu a jmenovaného mluvčího o předem plánovaném AWACS. Příčina ranního signálu neuzavřena, závěr se nepřenáší na odpoledne. Jde o protiváhu výkladu ochranné reakce jako doloženého ruského útoku. Staré lotyšské a polské případy neuzavřeny; EDF hodnocení ze 4. prosince není dnešní plošná garance. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
-      "assessment_time": "2026-12-10T07:16:51+01:00",
-      "source_cutoff": "2026-12-10T07:16:51+01:00",
+      "change_basis": "Putin oznámil opatření pro Kaliningrad; Zelenskyj uvádí neveřejné plány a narůstání sil. Samostatně ověřené jednotky, rozsah, logistika ani datum dokončení nové armády chybějí. MČS připomíná dlouhý projekt s dokončením 2031. Matulionis 8. prosince neviděl konvenční hrozbu, ale toto starší vyjádření nevylučuje provokace ani změnu po 10. prosinci. Americká změna podřízenosti je alokace kapacity, nikoli ruské rozhodnutí. Původní polské a lotyšské případy neuzavřeny. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
+      "assessment_time": "2026-12-11T07:14:25+01:00",
+      "source_cutoff": "2026-12-11T07:14:25+01:00",
       "review_status": "reassessed_partial_public_coverage",
       "forecast_window_start": "2026-10-28T07:05:38+01:00",
       "forecast_window_end": "2026-12-31T23:59:59+01:00",
       "change_type": "no_material_change",
       "review_evidence_ids": [
         "followup-20261103-nbs-differentiates-two-incidents",
-        "followup-20261123-polish-prosecutor-unresolved-mechanism",
         "assessment-20261204-edf-no-increased-border-threat",
-        "evt-20261123-estonia-pikne-exercise",
         "evt-20261209-poland-rcb-alerts",
-        "reported-20261209-poland-no-breach-planned-awacs"
+        "reported-20261209-poland-no-breach-planned-awacs",
+        "statement-20261210-putin-kaliningrad-reinforcement",
+        "reported-20261210-mchs-kaliningrad-long-term-project",
+        "document-20261207-us-army-pacific-realignment",
+        "reported-20261208-lithuania-no-conventional-threat",
+        "statement-20261210-ukrainian-intelligence-europe-warning"
       ],
       "review_source_urls": [
         "https://mil.ee/en/news/",
@@ -300,31 +303,47 @@
         "https://mil.ee/en/news/multinational-exercise-pikne-2026-enters-to-the-field-training-phase/",
         "https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-atakiem-z-powietrza-0912",
         "https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-0912",
-        "https://defence24.pl/sily-zbrojne/alarm-na-lubelszczyznie-samoloty-wczesnego-ostrzegania-nad-polska"
+        "https://defence24.pl/sily-zbrojne/alarm-na-lubelszczyznie-samoloty-wczesnego-ostrzegania-nad-polska",
+        "https://meduza.io/en/news/2026/12/10/putin-demands-macron-and-british-prime-minister-andy-burnham-personally-deny-fake-transcript-of-them-plotting-to-blockade-kaliningrad",
+        "https://www.interfax.ru/russia/1134655",
+        "https://www.interfax.ru/russia/1134695",
+        "https://militarnyi.com/en/news/lithuania-sees-no-threat-from-kaliningrad/",
+        "https://www.army.mil/article/297304/army_reflags_two_brigades_under_7th_infantry_division",
+        "https://abcnews.com/amp/US/wireStory/us-army-missile-unit-focused-europe-shifts-support-138822881",
+        "https://www.delfi.lt/naujienos/politika/matulionis-siandien-is-kaliningrado-srities-nematome-jokios-konvencinio-karo-gresmes-120344868",
+        "https://t.me/V_Zelenskiy_official/22160"
       ],
       "range_update_basis": "Zachováno; částečné veřejné pokrytí neodůvodňuje zúžení pásma.",
-      "last_reassessed_at": "2026-12-10T07:16:51+01:00",
+      "last_reassessed_at": "2026-12-11T07:14:25+01:00",
       "revision_decomposition": {
         "prior_p": 0.5,
-        "previous_as_of": "2026-12-09T07:16:21+01:00",
-        "as_of": "2026-12-10T07:16:51+01:00",
+        "previous_as_of": "2026-12-10T07:16:51+01:00",
+        "as_of": "2026-12-11T07:14:25+01:00",
         "time_model": "not_applied",
         "delta_time_pp": 0,
         "delta_evidence_pp": 0,
         "time_rationale": "Úplné pozorovatelné nenastání v původním okně není ověřeno; neúplný zdroj není absence. Konstantní denní riziko se nepředpokládá.",
-        "evidence_rationale": "RCB 9. prosince odvolalo oba polské alerty. Defence24 cituje nezpozorované narušení při ranním incidentu a jmenovaného mluvčího o předem plánovaném AWACS. Příčina ranního signálu neuzavřena, závěr se nepřenáší na odpoledne. Jde o protiváhu výkladu ochranné reakce jako doloženého ruského útoku. Staré lotyšské a polské případy neuzavřeny; EDF hodnocení ze 4. prosince není dnešní plošná garance. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
+        "evidence_rationale": "Putin oznámil opatření pro Kaliningrad; Zelenskyj uvádí neveřejné plány a narůstání sil. Samostatně ověřené jednotky, rozsah, logistika ani datum dokončení nové armády chybějí. MČS připomíná dlouhý projekt s dokončením 2031. Matulionis 8. prosince neviděl konvenční hrozbu, ale toto starší vyjádření nevylučuje provokace ani změnu po 10. prosinci. Americká změna podřízenosti je alokace kapacity, nikoli ruské rozhodnutí. Původní polské a lotyšské případy neuzavřeny. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
         "no_qualifying_event_confirmed": false,
         "check_ids": [
-          "check-20261210-read-038",
-          "check-20261210-read-040",
-          "check-20261210-read-047",
-          "check-20261210-read-048",
-          "check-20261210-read-050",
-          "check-20261210-read-055",
-          "check-20261210-read-062",
-          "check-20261210-read-063",
-          "check-20261210-read-064",
-          "check-20261210-watch-limited_nato_and_baltic_test"
+          "check-20261211-read-038",
+          "check-20261211-read-040",
+          "check-20261211-read-047",
+          "check-20261211-read-048",
+          "check-20261211-read-050",
+          "check-20261211-read-055",
+          "check-20261211-read-062",
+          "check-20261211-read-063",
+          "check-20261211-read-064",
+          "check-20261211-read-069",
+          "check-20261211-read-073",
+          "check-20261211-read-074",
+          "check-20261211-read-076",
+          "check-20261211-read-088",
+          "check-20261211-read-078",
+          "check-20261211-read-079",
+          "check-20261211-read-083",
+          "check-20261211-watch-limited_nato_and_baltic_test"
         ]
       },
       "candidate_audit": [
@@ -377,7 +396,7 @@
         {
           "candidate_id": "case-obs-20261101-latvia-airspace-intrusion",
           "decision": "unresolved",
-          "rationale": "NBS 3. listopadu hodnotí objekt 1. listopadu jako pravděpodobný Geran. Náplň neznají; zaznamenaný výbuch patřil vlastnímu záchytnému dronu. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "NBS 3. listopadu hodnotí objekt 1. listopadu jako pravděpodobný Geran. Náplň neznají; zaznamenaný výbuch patřil vlastnímu záchytnému dronu. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "evidence_ids": [
             "obs-20261101-latvia-airspace-intrusion",
             "followup-20261103-nbs-differentiates-two-incidents"
@@ -399,7 +418,7 @@
         {
           "candidate_id": "case-obs-20261103-latvia-unidentified-object-fall",
           "decision": "unresolved",
-          "rationale": "NBS popisují vizuální podobnost s ukrajinským dronem, ne potvrzený ruský původ; nález a typ nejsou uzavřeny. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "NBS popisují vizuální podobnost s ukrajinským dronem, ne potvrzený ruský původ; nález a typ nejsou uzavřeny. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "evidence_ids": [
             "obs-20261103-latvia-unidentified-object-fall",
             "followup-20261103-nbs-differentiates-two-incidents"
@@ -757,7 +776,7 @@
             "reported-20261130-threod-second-attempt-unattributed"
           ],
           "decision": "unresolved",
-          "rationale": "Samostatný pokus z 30. listopadu; KAPO v novém komentáři odmítá považovat ruskou vazbu za uzavřenou. Dřívější zadání GRU nelze převést na nový případ. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "Samostatný pokus z 30. listopadu; KAPO v novém komentáři odmítá považovat ruskou vazbu za uzavřenou. Dřívější zadání GRU nelze převést na nový případ. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "missing_evidence": "Nezávisle doložené ruské zadání a záměr testovat NATO podle původní definice; vyšetřovací hypotéza nestačí."
         },
         {
@@ -848,8 +867,17 @@
             "reported-20261209-poland-no-breach-planned-awacs"
           ],
           "decision": "non_qualifying",
-          "rationale": "Konkrétní nově přečtené podklady popisují ukrajinská energetická omezení, polská ochranná varování a plánovanou misi, francouzskou podporu nebo americké rozpočtové procedury. Samy neprokazují uskutečnění této původní dlouhé otázky: chybí její konkrétní ruský čin, bojový vstup, nucená vlna nebo jaderná událost. Nevylučuje to jiné dosud neověřené případy.",
+          "rationale": "Konkrétní nově přečtené podklady popisují ukrajinská energetická omezení, polská ochranná varování a plánovanou misi, francouzskou podporu nebo americké rozpočtové procedury. Samy neprokazují uskutečnění této původní dlouhé otázky: chybí její konkrétní ruský čin, bojový vstup, nucená vlna nebo jaderná událost. Nevylučuje to jiné dosud neověřené případy. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "failed_criterion": "Událost v podkladu má jiný předmět nebo chybí konkrétní realizace požadovaná původní definicí; ochranný alert není doklad úmyslného ruského testu."
+        },
+        {
+          "candidate_id": "case-czech-ukraine-drone-talks-20261210",
+          "evidence_ids": [
+            "statement-20261210-czech-ukraine-drone-talks"
+          ],
+          "decision": "non_qualifying",
+          "rationale": "Dnešní skutečné čtení odlišuje oznámené kaliningradské kroky a neveřejné ukrajinské zpravodajské tvrzení od nezávisle doložené realizace. Ostatní nové podklady popisují civilní projekt, americkou alokaci, legislativní postup, českou spolupráci, ukrajinskou energii či historický souhrn. Výroky a plány nejsou provedený ruský test NATO, ozbrojený střet či konvenční útok. Americká administrativní reorganizace není ruskou akcí; konkrétní uskutečnění původní otázky chybí.",
+          "failed_criterion": "Výroky a plány nejsou provedený ruský test NATO, ozbrojený střet či konvenční útok. Americká administrativní reorganizace není ruskou akcí; konkrétní uskutečnění původní otázky chybí."
         },
         {
           "candidate_id": "evidence:claim-20261002-hur-europe-sabotage-warning",
@@ -1019,7 +1047,7 @@
           "evidence_ids": [
             "disclosure-20261130-abw-paid-provocations"
           ],
-          "rationale": "ABW výslovně připisuje placené pomníkové provokace ruským službám. Uváděný protiukrajinský účel a nabídky dalšího násilí samy neprokazují záměr testovat kolektivní reakci NATO podle původní dlouhé definice. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "ABW výslovně připisuje placené pomníkové provokace ruským službám. Uváděný protiukrajinský účel a nabídky dalšího násilí samy neprokazují záměr testovat kolektivní reakci NATO podle původní dlouhé definice. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "missing_evidence": "Průkazný vztah konkrétní ruské akce k testování soudržnosti či reakce NATO; skutečná pokročilá realizace nabízeného násilí."
         },
         {
@@ -1064,7 +1092,7 @@
             "assessment-20261204-edf-no-increased-border-threat"
           ],
           "decision": "non_qualifying",
-          "rationale": "Přímý rozhovor Kalmuse pro ERR výslovně nehlásí zvýšení místního vojenského ohrožení. Výrok a civilní vysvětlení prací jsou protidůkazem, nikoli novým útokem; nejsou zárukou budoucí bezpečnosti. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "Přímý rozhovor Kalmuse pro ERR výslovně nehlásí zvýšení místního vojenského ohrožení. Výrok a civilní vysvětlení prací jsou protidůkazem, nikoli novým útokem; nejsou zárukou budoucí bezpečnosti. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "failed_criterion": "Nejde o uskutečněný záměrný test, větší útok ani otevřenou válku."
         },
         {
@@ -1102,6 +1130,15 @@
           "decision": "unresolved",
           "rationale": "Reportáže přidávají anonymní atribuci vzniku falešného hovoru a údajné otevření přepisu na jednání 4. prosince. Neprokazují evropský blokádní plán ani ruský konkrétní operační čin s účinkem podle původní dlouhé otázky. Otevření tématu není doložený politický ústupek.",
           "missing_evidence": "Veřejně ověřený konkrétní čin a jeho strategický účinek, úmysl testovat NATO a odpovídající čas podle původní definice; anonymní zpráva neuzavírá případ."
+        },
+        {
+          "candidate_id": "evidence:reported-20261208-lithuania-no-conventional-threat",
+          "evidence_ids": [
+            "reported-20261208-lithuania-no-conventional-threat"
+          ],
+          "decision": "non_qualifying",
+          "rationale": "Dnešní skutečné čtení odlišuje oznámené kaliningradské kroky a neveřejné ukrajinské zpravodajské tvrzení od nezávisle doložené realizace. Ostatní nové podklady popisují civilní projekt, americkou alokaci, legislativní postup, českou spolupráci, ukrajinskou energii či historický souhrn. Výroky a plány nejsou provedený ruský test NATO, ozbrojený střet či konvenční útok. Americká administrativní reorganizace není ruskou akcí; konkrétní uskutečnění původní otázky chybí.",
+          "failed_criterion": "Výroky a plány nejsou provedený ruský test NATO, ozbrojený střet či konvenční útok. Americká administrativní reorganizace není ruskou akcí; konkrétní uskutečnění původní otázky chybí."
         },
         {
           "candidate_id": "case-claimed-20261115-russian-maritime-strike",
@@ -1255,20 +1292,23 @@
       "trend": "flat",
       "prior": 0.24,
       "delta_pp": 0,
-      "change_basis": "RCB 9. prosince odvolalo oba polské alerty. Defence24 cituje nezpozorované narušení při ranním incidentu a jmenovaného mluvčího o předem plánovaném AWACS. Příčina ranního signálu neuzavřena, závěr se nepřenáší na odpoledne. Jde o protiváhu výkladu ochranné reakce jako doloženého ruského útoku. Staré lotyšské a polské případy neuzavřeny; EDF hodnocení ze 4. prosince není dnešní plošná garance. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
-      "assessment_time": "2026-12-10T07:16:51+01:00",
-      "source_cutoff": "2026-12-10T07:16:51+01:00",
+      "change_basis": "Putin oznámil opatření pro Kaliningrad; Zelenskyj uvádí neveřejné plány a narůstání sil. Samostatně ověřené jednotky, rozsah, logistika ani datum dokončení nové armády chybějí. MČS připomíná dlouhý projekt s dokončením 2031. Matulionis 8. prosince neviděl konvenční hrozbu, ale toto starší vyjádření nevylučuje provokace ani změnu po 10. prosinci. Americká změna podřízenosti je alokace kapacity, nikoli ruské rozhodnutí. Původní polské a lotyšské případy neuzavřeny. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
+      "assessment_time": "2026-12-11T07:14:25+01:00",
+      "source_cutoff": "2026-12-11T07:14:25+01:00",
       "review_status": "reassessed_partial_public_coverage",
       "forecast_window_start": "2026-10-28T07:05:38+01:00",
       "forecast_window_end": "2026-12-31T23:59:59+01:00",
       "change_type": "no_material_change",
       "review_evidence_ids": [
         "followup-20261103-nbs-differentiates-two-incidents",
-        "followup-20261123-polish-prosecutor-unresolved-mechanism",
         "assessment-20261204-edf-no-increased-border-threat",
-        "evt-20261123-estonia-pikne-exercise",
         "evt-20261209-poland-rcb-alerts",
-        "reported-20261209-poland-no-breach-planned-awacs"
+        "reported-20261209-poland-no-breach-planned-awacs",
+        "statement-20261210-putin-kaliningrad-reinforcement",
+        "reported-20261210-mchs-kaliningrad-long-term-project",
+        "document-20261207-us-army-pacific-realignment",
+        "reported-20261208-lithuania-no-conventional-threat",
+        "statement-20261210-ukrainian-intelligence-europe-warning"
       ],
       "review_source_urls": [
         "https://mil.ee/en/news/",
@@ -1279,31 +1319,47 @@
         "https://mil.ee/en/news/multinational-exercise-pikne-2026-enters-to-the-field-training-phase/",
         "https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-atakiem-z-powietrza-0912",
         "https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-0912",
-        "https://defence24.pl/sily-zbrojne/alarm-na-lubelszczyznie-samoloty-wczesnego-ostrzegania-nad-polska"
+        "https://defence24.pl/sily-zbrojne/alarm-na-lubelszczyznie-samoloty-wczesnego-ostrzegania-nad-polska",
+        "https://meduza.io/en/news/2026/12/10/putin-demands-macron-and-british-prime-minister-andy-burnham-personally-deny-fake-transcript-of-them-plotting-to-blockade-kaliningrad",
+        "https://www.interfax.ru/russia/1134655",
+        "https://www.interfax.ru/russia/1134695",
+        "https://militarnyi.com/en/news/lithuania-sees-no-threat-from-kaliningrad/",
+        "https://www.army.mil/article/297304/army_reflags_two_brigades_under_7th_infantry_division",
+        "https://abcnews.com/amp/US/wireStory/us-army-missile-unit-focused-europe-shifts-support-138822881",
+        "https://www.delfi.lt/naujienos/politika/matulionis-siandien-is-kaliningrado-srities-nematome-jokios-konvencinio-karo-gresmes-120344868",
+        "https://t.me/V_Zelenskiy_official/22160"
       ],
       "range_update_basis": "Zachováno; částečné veřejné pokrytí neodůvodňuje zúžení pásma.",
-      "last_reassessed_at": "2026-12-10T07:16:51+01:00",
+      "last_reassessed_at": "2026-12-11T07:14:25+01:00",
       "revision_decomposition": {
         "prior_p": 0.24,
-        "previous_as_of": "2026-12-09T07:16:21+01:00",
-        "as_of": "2026-12-10T07:16:51+01:00",
+        "previous_as_of": "2026-12-10T07:16:51+01:00",
+        "as_of": "2026-12-11T07:14:25+01:00",
         "time_model": "not_applied",
         "delta_time_pp": 0,
         "delta_evidence_pp": 0,
         "time_rationale": "Úplné pozorovatelné nenastání v původním okně není ověřeno; neúplný zdroj není absence. Konstantní denní riziko se nepředpokládá.",
-        "evidence_rationale": "RCB 9. prosince odvolalo oba polské alerty. Defence24 cituje nezpozorované narušení při ranním incidentu a jmenovaného mluvčího o předem plánovaném AWACS. Příčina ranního signálu neuzavřena, závěr se nepřenáší na odpoledne. Jde o protiváhu výkladu ochranné reakce jako doloženého ruského útoku. Staré lotyšské a polské případy neuzavřeny; EDF hodnocení ze 4. prosince není dnešní plošná garance. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
+        "evidence_rationale": "Putin oznámil opatření pro Kaliningrad; Zelenskyj uvádí neveřejné plány a narůstání sil. Samostatně ověřené jednotky, rozsah, logistika ani datum dokončení nové armády chybějí. MČS připomíná dlouhý projekt s dokončením 2031. Matulionis 8. prosince neviděl konvenční hrozbu, ale toto starší vyjádření nevylučuje provokace ani změnu po 10. prosinci. Americká změna podřízenosti je alokace kapacity, nikoli ruské rozhodnutí. Původní polské a lotyšské případy neuzavřeny. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
         "no_qualifying_event_confirmed": false,
         "check_ids": [
-          "check-20261210-read-038",
-          "check-20261210-read-040",
-          "check-20261210-read-047",
-          "check-20261210-read-048",
-          "check-20261210-read-050",
-          "check-20261210-read-055",
-          "check-20261210-read-062",
-          "check-20261210-read-063",
-          "check-20261210-read-064",
-          "check-20261210-watch-limited_nato_and_baltic_test"
+          "check-20261211-read-038",
+          "check-20261211-read-040",
+          "check-20261211-read-047",
+          "check-20261211-read-048",
+          "check-20261211-read-050",
+          "check-20261211-read-055",
+          "check-20261211-read-062",
+          "check-20261211-read-063",
+          "check-20261211-read-064",
+          "check-20261211-read-069",
+          "check-20261211-read-073",
+          "check-20261211-read-074",
+          "check-20261211-read-076",
+          "check-20261211-read-088",
+          "check-20261211-read-078",
+          "check-20261211-read-079",
+          "check-20261211-read-083",
+          "check-20261211-watch-limited_nato_and_baltic_test"
         ]
       },
       "candidate_audit": [
@@ -1338,7 +1394,7 @@
         {
           "candidate_id": "case-obs-20261101-latvia-airspace-intrusion",
           "decision": "unresolved",
-          "rationale": "NBS 3. listopadu hodnotí objekt 1. listopadu jako pravděpodobný Geran. Náplň neznají; zaznamenaný výbuch patřil vlastnímu záchytnému dronu. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "NBS 3. listopadu hodnotí objekt 1. listopadu jako pravděpodobný Geran. Náplň neznají; zaznamenaný výbuch patřil vlastnímu záchytnému dronu. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "evidence_ids": [
             "obs-20261101-latvia-airspace-intrusion",
             "followup-20261103-nbs-differentiates-two-incidents"
@@ -1357,7 +1413,7 @@
         {
           "candidate_id": "case-obs-20261103-latvia-unidentified-object-fall",
           "decision": "unresolved",
-          "rationale": "NBS popisují vizuální podobnost s ukrajinským dronem, ne potvrzený ruský původ; nález a typ nejsou uzavřeny. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "NBS popisují vizuální podobnost s ukrajinským dronem, ne potvrzený ruský původ; nález a typ nejsou uzavřeny. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "evidence_ids": [
             "obs-20261103-latvia-unidentified-object-fall",
             "followup-20261103-nbs-differentiates-two-incidents"
@@ -1507,7 +1563,7 @@
             "reported-20261130-threod-second-attempt-unattributed"
           ],
           "decision": "unresolved",
-          "rationale": "Samostatný pokus z 30. listopadu; KAPO v novém komentáři odmítá považovat ruskou vazbu za uzavřenou. Dřívější zadání GRU nelze převést na nový případ. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "Samostatný pokus z 30. listopadu; KAPO v novém komentáři odmítá považovat ruskou vazbu za uzavřenou. Dřívější zadání GRU nelze převést na nový případ. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "missing_evidence": "Nezávisle doložené ruské zadání a záměr testovat NATO podle původní definice; vyšetřovací hypotéza nestačí."
         },
         {
@@ -1642,8 +1698,17 @@
             "assessment-20261204-edf-no-increased-border-threat"
           ],
           "decision": "non_qualifying",
-          "rationale": "Přímý rozhovor Kalmuse pro ERR výslovně nehlásí zvýšení místního vojenského ohrožení. Výrok a civilní vysvětlení prací jsou protidůkazem, nikoli novým útokem; nejsou zárukou budoucí bezpečnosti. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "Přímý rozhovor Kalmuse pro ERR výslovně nehlásí zvýšení místního vojenského ohrožení. Výrok a civilní vysvětlení prací jsou protidůkazem, nikoli novým útokem; nejsou zárukou budoucí bezpečnosti. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "failed_criterion": "Nejde o uskutečněný záměrný test, větší útok ani otevřenou válku."
+        },
+        {
+          "candidate_id": "evidence:reported-20261208-lithuania-no-conventional-threat",
+          "evidence_ids": [
+            "reported-20261208-lithuania-no-conventional-threat"
+          ],
+          "decision": "non_qualifying",
+          "rationale": "Dnešní skutečné čtení odlišuje oznámené kaliningradské kroky a neveřejné ukrajinské zpravodajské tvrzení od nezávisle doložené realizace. Ostatní nové podklady popisují civilní projekt, americkou alokaci, legislativní postup, českou spolupráci, ukrajinskou energii či historický souhrn. Výroky a plány nejsou provedený ruský test NATO, ozbrojený střet či konvenční útok. Americká administrativní reorganizace není ruskou akcí; konkrétní uskutečnění původní otázky chybí.",
+          "failed_criterion": "Výroky a plány nejsou provedený ruský test NATO, ozbrojený střet či konvenční útok. Americká administrativní reorganizace není ruskou akcí; konkrétní uskutečnění původní otázky chybí."
         },
         {
           "candidate_id": "case-russia-northwest-construction-20261204",
@@ -1669,20 +1734,23 @@
       "trend": "flat",
       "prior": 0.03,
       "delta_pp": 0,
-      "change_basis": "RCB 9. prosince odvolalo oba polské alerty. Defence24 cituje nezpozorované narušení při ranním incidentu a jmenovaného mluvčího o předem plánovaném AWACS. Příčina ranního signálu neuzavřena, závěr se nepřenáší na odpoledne. Jde o protiváhu výkladu ochranné reakce jako doloženého ruského útoku. Staré lotyšské a polské případy neuzavřeny; EDF hodnocení ze 4. prosince není dnešní plošná garance. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
-      "assessment_time": "2026-12-10T07:16:51+01:00",
-      "source_cutoff": "2026-12-10T07:16:51+01:00",
+      "change_basis": "Putin oznámil opatření pro Kaliningrad; Zelenskyj uvádí neveřejné plány a narůstání sil. Samostatně ověřené jednotky, rozsah, logistika ani datum dokončení nové armády chybějí. MČS připomíná dlouhý projekt s dokončením 2031. Matulionis 8. prosince neviděl konvenční hrozbu, ale toto starší vyjádření nevylučuje provokace ani změnu po 10. prosinci. Americká změna podřízenosti je alokace kapacity, nikoli ruské rozhodnutí. Původní polské a lotyšské případy neuzavřeny. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
+      "assessment_time": "2026-12-11T07:14:25+01:00",
+      "source_cutoff": "2026-12-11T07:14:25+01:00",
       "review_status": "reassessed_partial_public_coverage",
       "forecast_window_start": "2026-10-28T07:05:38+01:00",
       "forecast_window_end": "2026-12-31T23:59:59+01:00",
       "change_type": "no_material_change",
       "review_evidence_ids": [
         "followup-20261103-nbs-differentiates-two-incidents",
-        "followup-20261123-polish-prosecutor-unresolved-mechanism",
         "assessment-20261204-edf-no-increased-border-threat",
-        "evt-20261123-estonia-pikne-exercise",
         "evt-20261209-poland-rcb-alerts",
-        "reported-20261209-poland-no-breach-planned-awacs"
+        "reported-20261209-poland-no-breach-planned-awacs",
+        "statement-20261210-putin-kaliningrad-reinforcement",
+        "reported-20261210-mchs-kaliningrad-long-term-project",
+        "document-20261207-us-army-pacific-realignment",
+        "reported-20261208-lithuania-no-conventional-threat",
+        "statement-20261210-ukrainian-intelligence-europe-warning"
       ],
       "review_source_urls": [
         "https://mil.ee/en/news/",
@@ -1693,31 +1761,47 @@
         "https://mil.ee/en/news/multinational-exercise-pikne-2026-enters-to-the-field-training-phase/",
         "https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-atakiem-z-powietrza-0912",
         "https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-0912",
-        "https://defence24.pl/sily-zbrojne/alarm-na-lubelszczyznie-samoloty-wczesnego-ostrzegania-nad-polska"
+        "https://defence24.pl/sily-zbrojne/alarm-na-lubelszczyznie-samoloty-wczesnego-ostrzegania-nad-polska",
+        "https://meduza.io/en/news/2026/12/10/putin-demands-macron-and-british-prime-minister-andy-burnham-personally-deny-fake-transcript-of-them-plotting-to-blockade-kaliningrad",
+        "https://www.interfax.ru/russia/1134655",
+        "https://www.interfax.ru/russia/1134695",
+        "https://militarnyi.com/en/news/lithuania-sees-no-threat-from-kaliningrad/",
+        "https://www.army.mil/article/297304/army_reflags_two_brigades_under_7th_infantry_division",
+        "https://abcnews.com/amp/US/wireStory/us-army-missile-unit-focused-europe-shifts-support-138822881",
+        "https://www.delfi.lt/naujienos/politika/matulionis-siandien-is-kaliningrado-srities-nematome-jokios-konvencinio-karo-gresmes-120344868",
+        "https://t.me/V_Zelenskiy_official/22160"
       ],
       "range_update_basis": "Zachováno; částečné veřejné pokrytí neodůvodňuje zúžení pásma.",
-      "last_reassessed_at": "2026-12-10T07:16:51+01:00",
+      "last_reassessed_at": "2026-12-11T07:14:25+01:00",
       "revision_decomposition": {
         "prior_p": 0.03,
-        "previous_as_of": "2026-12-09T07:16:21+01:00",
-        "as_of": "2026-12-10T07:16:51+01:00",
+        "previous_as_of": "2026-12-10T07:16:51+01:00",
+        "as_of": "2026-12-11T07:14:25+01:00",
         "time_model": "not_applied",
         "delta_time_pp": 0,
         "delta_evidence_pp": 0,
         "time_rationale": "Úplné pozorovatelné nenastání v původním okně není ověřeno; neúplný zdroj není absence. Konstantní denní riziko se nepředpokládá.",
-        "evidence_rationale": "RCB 9. prosince odvolalo oba polské alerty. Defence24 cituje nezpozorované narušení při ranním incidentu a jmenovaného mluvčího o předem plánovaném AWACS. Příčina ranního signálu neuzavřena, závěr se nepřenáší na odpoledne. Jde o protiváhu výkladu ochranné reakce jako doloženého ruského útoku. Staré lotyšské a polské případy neuzavřeny; EDF hodnocení ze 4. prosince není dnešní plošná garance. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
+        "evidence_rationale": "Putin oznámil opatření pro Kaliningrad; Zelenskyj uvádí neveřejné plány a narůstání sil. Samostatně ověřené jednotky, rozsah, logistika ani datum dokončení nové armády chybějí. MČS připomíná dlouhý projekt s dokončením 2031. Matulionis 8. prosince neviděl konvenční hrozbu, ale toto starší vyjádření nevylučuje provokace ani změnu po 10. prosinci. Americká změna podřízenosti je alokace kapacity, nikoli ruské rozhodnutí. Původní polské a lotyšské případy neuzavřeny. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
         "no_qualifying_event_confirmed": false,
         "check_ids": [
-          "check-20261210-read-038",
-          "check-20261210-read-040",
-          "check-20261210-read-047",
-          "check-20261210-read-048",
-          "check-20261210-read-050",
-          "check-20261210-read-055",
-          "check-20261210-read-062",
-          "check-20261210-read-063",
-          "check-20261210-read-064",
-          "check-20261210-watch-limited_nato_and_baltic_test"
+          "check-20261211-read-038",
+          "check-20261211-read-040",
+          "check-20261211-read-047",
+          "check-20261211-read-048",
+          "check-20261211-read-050",
+          "check-20261211-read-055",
+          "check-20261211-read-062",
+          "check-20261211-read-063",
+          "check-20261211-read-064",
+          "check-20261211-read-069",
+          "check-20261211-read-073",
+          "check-20261211-read-074",
+          "check-20261211-read-076",
+          "check-20261211-read-088",
+          "check-20261211-read-078",
+          "check-20261211-read-079",
+          "check-20261211-read-083",
+          "check-20261211-watch-limited_nato_and_baltic_test"
         ]
       },
       "candidate_audit": [
@@ -1770,7 +1854,7 @@
         {
           "candidate_id": "case-obs-20261101-latvia-airspace-intrusion",
           "decision": "non_qualifying",
-          "rationale": "NBS 3. listopadu hodnotí objekt 1. listopadu jako pravděpodobný Geran. Náplň neznají; zaznamenaný výbuch patřil vlastnímu záchytnému dronu. Doložený rozsah tohoto jednotlivého nálezu, kyberincidentu či preventivní reakce nepředstavuje velký otevřený útok ani trvalejší otevřené boje Ruska s členem NATO. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "NBS 3. listopadu hodnotí objekt 1. listopadu jako pravděpodobný Geran. Náplň neznají; zaznamenaný výbuch patřil vlastnímu záchytnému dronu. Doložený rozsah tohoto jednotlivého nálezu, kyberincidentu či preventivní reakce nepředstavuje velký otevřený útok ani trvalejší otevřené boje Ruska s členem NATO. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "evidence_ids": [
             "obs-20261101-latvia-airspace-intrusion",
             "followup-20261103-nbs-differentiates-two-incidents"
@@ -1792,7 +1876,7 @@
         {
           "candidate_id": "case-obs-20261103-latvia-unidentified-object-fall",
           "decision": "non_qualifying",
-          "rationale": "NBS popisují vizuální podobnost s ukrajinským dronem, ne potvrzený ruský původ; nález a typ nejsou uzavřeny. Doložený rozsah tohoto jednotlivého nálezu, kyberincidentu či preventivní reakce nepředstavuje velký otevřený útok ani trvalejší otevřené boje Ruska s členem NATO. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "NBS popisují vizuální podobnost s ukrajinským dronem, ne potvrzený ruský původ; nález a typ nejsou uzavřeny. Doložený rozsah tohoto jednotlivého nálezu, kyberincidentu či preventivní reakce nepředstavuje velký otevřený útok ani trvalejší otevřené boje Ruska s členem NATO. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "evidence_ids": [
             "obs-20261103-latvia-unidentified-object-fall",
             "followup-20261103-nbs-differentiates-two-incidents"
@@ -2150,7 +2234,7 @@
             "reported-20261130-threod-second-attempt-unattributed"
           ],
           "decision": "non_qualifying",
-          "rationale": "Zmařený pokus bez škody a zranění, nikoli větší konvenční útok nebo otevřený mezistátní boj. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "Zmařený pokus bez škody a zranění, nikoli větší konvenční útok nebo otevřený mezistátní boj. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "failed_criterion": "Chybí větší konvenční napadení či otevřená válka podle příslušné původní definice."
         },
         {
@@ -2241,8 +2325,17 @@
             "reported-20261209-poland-no-breach-planned-awacs"
           ],
           "decision": "non_qualifying",
-          "rationale": "Konkrétní nově přečtené podklady popisují ukrajinská energetická omezení, polská ochranná varování a plánovanou misi, francouzskou podporu nebo americké rozpočtové procedury. Samy neprokazují uskutečnění této původní dlouhé otázky: chybí její konkrétní ruský čin, bojový vstup, nucená vlna nebo jaderná událost. Nevylučuje to jiné dosud neověřené případy.",
+          "rationale": "Konkrétní nově přečtené podklady popisují ukrajinská energetická omezení, polská ochranná varování a plánovanou misi, francouzskou podporu nebo americké rozpočtové procedury. Samy neprokazují uskutečnění této původní dlouhé otázky: chybí její konkrétní ruský čin, bojový vstup, nucená vlna nebo jaderná událost. Nevylučuje to jiné dosud neověřené případy. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "failed_criterion": "Událost v podkladu má jiný předmět nebo chybí konkrétní realizace požadovaná původní definicí; ochranný alert není doklad úmyslného ruského testu."
+        },
+        {
+          "candidate_id": "case-czech-ukraine-drone-talks-20261210",
+          "evidence_ids": [
+            "statement-20261210-czech-ukraine-drone-talks"
+          ],
+          "decision": "non_qualifying",
+          "rationale": "Dnešní skutečné čtení odlišuje oznámené kaliningradské kroky a neveřejné ukrajinské zpravodajské tvrzení od nezávisle doložené realizace. Ostatní nové podklady popisují civilní projekt, americkou alokaci, legislativní postup, českou spolupráci, ukrajinskou energii či historický souhrn. Výroky a plány nejsou provedený ruský test NATO, ozbrojený střet či konvenční útok. Americká administrativní reorganizace není ruskou akcí; konkrétní uskutečnění původní otázky chybí.",
+          "failed_criterion": "Výroky a plány nejsou provedený ruský test NATO, ozbrojený střet či konvenční útok. Americká administrativní reorganizace není ruskou akcí; konkrétní uskutečnění původní otázky chybí."
         },
         {
           "candidate_id": "evidence:claim-20261002-hur-europe-sabotage-warning",
@@ -2412,7 +2505,7 @@
           "evidence_ids": [
             "disclosure-20261130-abw-paid-provocations"
           ],
-          "rationale": "Dokument popisuje provokace přes prostředníky a nabídky násilí. Nepopisuje přímé konvenční boje ruských sil s NATO ani větší konvenční útok. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "Dokument popisuje provokace přes prostředníky a nabídky násilí. Nepopisuje přímé konvenční boje ruských sil s NATO ani větší konvenční útok. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "failed_criterion": "Chybí přímý vojenský boj nebo větší konvenční útok vyžadovaný původní definicí."
         },
         {
@@ -2457,7 +2550,7 @@
             "assessment-20261204-edf-no-increased-border-threat"
           ],
           "decision": "non_qualifying",
-          "rationale": "Přímý rozhovor Kalmuse pro ERR výslovně nehlásí zvýšení místního vojenského ohrožení. Výrok a civilní vysvětlení prací jsou protidůkazem, nikoli novým útokem; nejsou zárukou budoucí bezpečnosti. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "Přímý rozhovor Kalmuse pro ERR výslovně nehlásí zvýšení místního vojenského ohrožení. Výrok a civilní vysvětlení prací jsou protidůkazem, nikoli novým útokem; nejsou zárukou budoucí bezpečnosti. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "failed_criterion": "Nejde o uskutečněný záměrný test, větší útok ani otevřenou válku."
         },
         {
@@ -2495,6 +2588,15 @@
           "decision": "non_qualifying",
           "rationale": "Konvenční útoky na Ukrajinu, výcvikové součty, narativní reportáže, prodlevy pomoci a americký legislativní návrh nejsou samy konkrétním NATO/českým ozbrojeným či sabotážním činem, běloruským bojovým vstupem, nucenou mobilizační vlnou ani jadernou realizací podle této původní otázky.",
           "failed_criterion": "Jiný předmět nebo druh události; chybí požadovaná konkrétní realizace a rozsah původní definice."
+        },
+        {
+          "candidate_id": "evidence:reported-20261208-lithuania-no-conventional-threat",
+          "evidence_ids": [
+            "reported-20261208-lithuania-no-conventional-threat"
+          ],
+          "decision": "non_qualifying",
+          "rationale": "Dnešní skutečné čtení odlišuje oznámené kaliningradské kroky a neveřejné ukrajinské zpravodajské tvrzení od nezávisle doložené realizace. Ostatní nové podklady popisují civilní projekt, americkou alokaci, legislativní postup, českou spolupráci, ukrajinskou energii či historický souhrn. Výroky a plány nejsou provedený ruský test NATO, ozbrojený střet či konvenční útok. Americká administrativní reorganizace není ruskou akcí; konkrétní uskutečnění původní otázky chybí.",
+          "failed_criterion": "Výroky a plány nejsou provedený ruský test NATO, ozbrojený střet či konvenční útok. Americká administrativní reorganizace není ruskou akcí; konkrétní uskutečnění původní otázky chybí."
         },
         {
           "candidate_id": "case-claimed-20261115-russian-maritime-strike",
@@ -2648,20 +2750,23 @@
       "trend": "flat",
       "prior": 0.04,
       "delta_pp": 0,
-      "change_basis": "RCB 9. prosince odvolalo oba polské alerty. Defence24 cituje nezpozorované narušení při ranním incidentu a jmenovaného mluvčího o předem plánovaném AWACS. Příčina ranního signálu neuzavřena, závěr se nepřenáší na odpoledne. Jde o protiváhu výkladu ochranné reakce jako doloženého ruského útoku. Staré lotyšské a polské případy neuzavřeny; EDF hodnocení ze 4. prosince není dnešní plošná garance. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
-      "assessment_time": "2026-12-10T07:16:51+01:00",
-      "source_cutoff": "2026-12-10T07:16:51+01:00",
+      "change_basis": "Putin oznámil opatření pro Kaliningrad; Zelenskyj uvádí neveřejné plány a narůstání sil. Samostatně ověřené jednotky, rozsah, logistika ani datum dokončení nové armády chybějí. MČS připomíná dlouhý projekt s dokončením 2031. Matulionis 8. prosince neviděl konvenční hrozbu, ale toto starší vyjádření nevylučuje provokace ani změnu po 10. prosinci. Americká změna podřízenosti je alokace kapacity, nikoli ruské rozhodnutí. Původní polské a lotyšské případy neuzavřeny. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
+      "assessment_time": "2026-12-11T07:14:25+01:00",
+      "source_cutoff": "2026-12-11T07:14:25+01:00",
       "review_status": "reassessed_partial_public_coverage",
       "forecast_window_start": "2026-10-28T07:05:38+01:00",
       "forecast_window_end": "2026-12-31T23:59:59+01:00",
       "change_type": "no_material_change",
       "review_evidence_ids": [
         "followup-20261103-nbs-differentiates-two-incidents",
-        "followup-20261123-polish-prosecutor-unresolved-mechanism",
         "assessment-20261204-edf-no-increased-border-threat",
-        "evt-20261123-estonia-pikne-exercise",
         "evt-20261209-poland-rcb-alerts",
-        "reported-20261209-poland-no-breach-planned-awacs"
+        "reported-20261209-poland-no-breach-planned-awacs",
+        "statement-20261210-putin-kaliningrad-reinforcement",
+        "reported-20261210-mchs-kaliningrad-long-term-project",
+        "document-20261207-us-army-pacific-realignment",
+        "reported-20261208-lithuania-no-conventional-threat",
+        "statement-20261210-ukrainian-intelligence-europe-warning"
       ],
       "review_source_urls": [
         "https://mil.ee/en/news/",
@@ -2672,31 +2777,47 @@
         "https://mil.ee/en/news/multinational-exercise-pikne-2026-enters-to-the-field-training-phase/",
         "https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-atakiem-z-powietrza-0912",
         "https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-0912",
-        "https://defence24.pl/sily-zbrojne/alarm-na-lubelszczyznie-samoloty-wczesnego-ostrzegania-nad-polska"
+        "https://defence24.pl/sily-zbrojne/alarm-na-lubelszczyznie-samoloty-wczesnego-ostrzegania-nad-polska",
+        "https://meduza.io/en/news/2026/12/10/putin-demands-macron-and-british-prime-minister-andy-burnham-personally-deny-fake-transcript-of-them-plotting-to-blockade-kaliningrad",
+        "https://www.interfax.ru/russia/1134655",
+        "https://www.interfax.ru/russia/1134695",
+        "https://militarnyi.com/en/news/lithuania-sees-no-threat-from-kaliningrad/",
+        "https://www.army.mil/article/297304/army_reflags_two_brigades_under_7th_infantry_division",
+        "https://abcnews.com/amp/US/wireStory/us-army-missile-unit-focused-europe-shifts-support-138822881",
+        "https://www.delfi.lt/naujienos/politika/matulionis-siandien-is-kaliningrado-srities-nematome-jokios-konvencinio-karo-gresmes-120344868",
+        "https://t.me/V_Zelenskiy_official/22160"
       ],
       "range_update_basis": "Zachováno; částečné veřejné pokrytí neodůvodňuje zúžení pásma.",
-      "last_reassessed_at": "2026-12-10T07:16:51+01:00",
+      "last_reassessed_at": "2026-12-11T07:14:25+01:00",
       "revision_decomposition": {
         "prior_p": 0.04,
-        "previous_as_of": "2026-12-09T07:16:21+01:00",
-        "as_of": "2026-12-10T07:16:51+01:00",
+        "previous_as_of": "2026-12-10T07:16:51+01:00",
+        "as_of": "2026-12-11T07:14:25+01:00",
         "time_model": "not_applied",
         "delta_time_pp": 0,
         "delta_evidence_pp": 0,
         "time_rationale": "Úplné pozorovatelné nenastání v původním okně není ověřeno; neúplný zdroj není absence. Konstantní denní riziko se nepředpokládá.",
-        "evidence_rationale": "RCB 9. prosince odvolalo oba polské alerty. Defence24 cituje nezpozorované narušení při ranním incidentu a jmenovaného mluvčího o předem plánovaném AWACS. Příčina ranního signálu neuzavřena, závěr se nepřenáší na odpoledne. Jde o protiváhu výkladu ochranné reakce jako doloženého ruského útoku. Staré lotyšské a polské případy neuzavřeny; EDF hodnocení ze 4. prosince není dnešní plošná garance. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
+        "evidence_rationale": "Putin oznámil opatření pro Kaliningrad; Zelenskyj uvádí neveřejné plány a narůstání sil. Samostatně ověřené jednotky, rozsah, logistika ani datum dokončení nové armády chybějí. MČS připomíná dlouhý projekt s dokončením 2031. Matulionis 8. prosince neviděl konvenční hrozbu, ale toto starší vyjádření nevylučuje provokace ani změnu po 10. prosinci. Americká změna podřízenosti je alokace kapacity, nikoli ruské rozhodnutí. Původní polské a lotyšské případy neuzavřeny. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
         "no_qualifying_event_confirmed": false,
         "check_ids": [
-          "check-20261210-read-038",
-          "check-20261210-read-040",
-          "check-20261210-read-047",
-          "check-20261210-read-048",
-          "check-20261210-read-050",
-          "check-20261210-read-055",
-          "check-20261210-read-062",
-          "check-20261210-read-063",
-          "check-20261210-read-064",
-          "check-20261210-watch-limited_nato_and_baltic_test"
+          "check-20261211-read-038",
+          "check-20261211-read-040",
+          "check-20261211-read-047",
+          "check-20261211-read-048",
+          "check-20261211-read-050",
+          "check-20261211-read-055",
+          "check-20261211-read-062",
+          "check-20261211-read-063",
+          "check-20261211-read-064",
+          "check-20261211-read-069",
+          "check-20261211-read-073",
+          "check-20261211-read-074",
+          "check-20261211-read-076",
+          "check-20261211-read-088",
+          "check-20261211-read-078",
+          "check-20261211-read-079",
+          "check-20261211-read-083",
+          "check-20261211-watch-limited_nato_and_baltic_test"
         ]
       },
       "candidate_audit": [
@@ -2749,7 +2870,7 @@
         {
           "candidate_id": "case-obs-20261101-latvia-airspace-intrusion",
           "decision": "non_qualifying",
-          "rationale": "NBS 3. listopadu hodnotí objekt 1. listopadu jako pravděpodobný Geran. Náplň neznají; zaznamenaný výbuch patřil vlastnímu záchytnému dronu. Doložený rozsah tohoto jednotlivého nálezu, kyberincidentu či preventivní reakce nepředstavuje velký otevřený útok ani trvalejší otevřené boje Ruska s členem NATO. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "NBS 3. listopadu hodnotí objekt 1. listopadu jako pravděpodobný Geran. Náplň neznají; zaznamenaný výbuch patřil vlastnímu záchytnému dronu. Doložený rozsah tohoto jednotlivého nálezu, kyberincidentu či preventivní reakce nepředstavuje velký otevřený útok ani trvalejší otevřené boje Ruska s členem NATO. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "evidence_ids": [
             "obs-20261101-latvia-airspace-intrusion",
             "followup-20261103-nbs-differentiates-two-incidents"
@@ -2771,7 +2892,7 @@
         {
           "candidate_id": "case-obs-20261103-latvia-unidentified-object-fall",
           "decision": "non_qualifying",
-          "rationale": "NBS popisují vizuální podobnost s ukrajinským dronem, ne potvrzený ruský původ; nález a typ nejsou uzavřeny. Doložený rozsah tohoto jednotlivého nálezu, kyberincidentu či preventivní reakce nepředstavuje velký otevřený útok ani trvalejší otevřené boje Ruska s členem NATO. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "NBS popisují vizuální podobnost s ukrajinským dronem, ne potvrzený ruský původ; nález a typ nejsou uzavřeny. Doložený rozsah tohoto jednotlivého nálezu, kyberincidentu či preventivní reakce nepředstavuje velký otevřený útok ani trvalejší otevřené boje Ruska s členem NATO. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "evidence_ids": [
             "obs-20261103-latvia-unidentified-object-fall",
             "followup-20261103-nbs-differentiates-two-incidents"
@@ -3129,7 +3250,7 @@
             "reported-20261130-threod-second-attempt-unattributed"
           ],
           "decision": "non_qualifying",
-          "rationale": "Zmařený pokus bez škody a zranění, nikoli větší konvenční útok nebo otevřený mezistátní boj. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "Zmařený pokus bez škody a zranění, nikoli větší konvenční útok nebo otevřený mezistátní boj. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "failed_criterion": "Chybí větší konvenční napadení či otevřená válka podle příslušné původní definice."
         },
         {
@@ -3220,8 +3341,17 @@
             "reported-20261209-poland-no-breach-planned-awacs"
           ],
           "decision": "non_qualifying",
-          "rationale": "Konkrétní nově přečtené podklady popisují ukrajinská energetická omezení, polská ochranná varování a plánovanou misi, francouzskou podporu nebo americké rozpočtové procedury. Samy neprokazují uskutečnění této původní dlouhé otázky: chybí její konkrétní ruský čin, bojový vstup, nucená vlna nebo jaderná událost. Nevylučuje to jiné dosud neověřené případy.",
+          "rationale": "Konkrétní nově přečtené podklady popisují ukrajinská energetická omezení, polská ochranná varování a plánovanou misi, francouzskou podporu nebo americké rozpočtové procedury. Samy neprokazují uskutečnění této původní dlouhé otázky: chybí její konkrétní ruský čin, bojový vstup, nucená vlna nebo jaderná událost. Nevylučuje to jiné dosud neověřené případy. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "failed_criterion": "Událost v podkladu má jiný předmět nebo chybí konkrétní realizace požadovaná původní definicí; ochranný alert není doklad úmyslného ruského testu."
+        },
+        {
+          "candidate_id": "case-czech-ukraine-drone-talks-20261210",
+          "evidence_ids": [
+            "statement-20261210-czech-ukraine-drone-talks"
+          ],
+          "decision": "non_qualifying",
+          "rationale": "Dnešní skutečné čtení odlišuje oznámené kaliningradské kroky a neveřejné ukrajinské zpravodajské tvrzení od nezávisle doložené realizace. Ostatní nové podklady popisují civilní projekt, americkou alokaci, legislativní postup, českou spolupráci, ukrajinskou energii či historický souhrn. Výroky a plány nejsou provedený ruský test NATO, ozbrojený střet či konvenční útok. Americká administrativní reorganizace není ruskou akcí; konkrétní uskutečnění původní otázky chybí.",
+          "failed_criterion": "Výroky a plány nejsou provedený ruský test NATO, ozbrojený střet či konvenční útok. Americká administrativní reorganizace není ruskou akcí; konkrétní uskutečnění původní otázky chybí."
         },
         {
           "candidate_id": "evidence:claim-20261002-hur-europe-sabotage-warning",
@@ -3391,7 +3521,7 @@
           "evidence_ids": [
             "disclosure-20261130-abw-paid-provocations"
           ],
-          "rationale": "Dokument popisuje provokace přes prostředníky a nabídky násilí. Nepopisuje přímé konvenční boje ruských sil s NATO ani větší konvenční útok. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "Dokument popisuje provokace přes prostředníky a nabídky násilí. Nepopisuje přímé konvenční boje ruských sil s NATO ani větší konvenční útok. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "failed_criterion": "Chybí přímý vojenský boj nebo větší konvenční útok vyžadovaný původní definicí."
         },
         {
@@ -3436,7 +3566,7 @@
             "assessment-20261204-edf-no-increased-border-threat"
           ],
           "decision": "non_qualifying",
-          "rationale": "Přímý rozhovor Kalmuse pro ERR výslovně nehlásí zvýšení místního vojenského ohrožení. Výrok a civilní vysvětlení prací jsou protidůkazem, nikoli novým útokem; nejsou zárukou budoucí bezpečnosti. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "Přímý rozhovor Kalmuse pro ERR výslovně nehlásí zvýšení místního vojenského ohrožení. Výrok a civilní vysvětlení prací jsou protidůkazem, nikoli novým útokem; nejsou zárukou budoucí bezpečnosti. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "failed_criterion": "Nejde o uskutečněný záměrný test, větší útok ani otevřenou válku."
         },
         {
@@ -3474,6 +3604,15 @@
           "decision": "non_qualifying",
           "rationale": "Konvenční útoky na Ukrajinu, výcvikové součty, narativní reportáže, prodlevy pomoci a americký legislativní návrh nejsou samy konkrétním NATO/českým ozbrojeným či sabotážním činem, běloruským bojovým vstupem, nucenou mobilizační vlnou ani jadernou realizací podle této původní otázky.",
           "failed_criterion": "Jiný předmět nebo druh události; chybí požadovaná konkrétní realizace a rozsah původní definice."
+        },
+        {
+          "candidate_id": "evidence:reported-20261208-lithuania-no-conventional-threat",
+          "evidence_ids": [
+            "reported-20261208-lithuania-no-conventional-threat"
+          ],
+          "decision": "non_qualifying",
+          "rationale": "Dnešní skutečné čtení odlišuje oznámené kaliningradské kroky a neveřejné ukrajinské zpravodajské tvrzení od nezávisle doložené realizace. Ostatní nové podklady popisují civilní projekt, americkou alokaci, legislativní postup, českou spolupráci, ukrajinskou energii či historický souhrn. Výroky a plány nejsou provedený ruský test NATO, ozbrojený střet či konvenční útok. Americká administrativní reorganizace není ruskou akcí; konkrétní uskutečnění původní otázky chybí.",
+          "failed_criterion": "Výroky a plány nejsou provedený ruský test NATO, ozbrojený střet či konvenční útok. Americká administrativní reorganizace není ruskou akcí; konkrétní uskutečnění původní otázky chybí."
         },
         {
           "candidate_id": "case-claimed-20261115-russian-maritime-strike",
@@ -3628,9 +3767,9 @@
       "trend": "flat",
       "prior": 0.2,
       "delta_pp": 0,
-      "change_basis": "Dnešní výběr ruských vojenských a právních zdrojů nedoložil nový kvalifikující příkaz; primární právní pokrytí je nedostupné, proto nejde o negativní audit. NGO 4722 nemá čitelný text. Starší výcvikové součty a anonymní scénář NATO nejsou rozhodnutím ani pozorovanou nucenou vlnou. 20 % do konce roku zachováno. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
-      "assessment_time": "2026-12-10T07:16:51+01:00",
-      "source_cutoff": "2026-12-10T07:16:51+01:00",
+      "change_basis": "Potenciální personální potřeba podle ukrajinské rozvědky je schopnostní tlak, nikoli ověřená nová nucená vlna. NGO popisuje jednotlivé právní případy, kontraktní reklama není povolávací příkaz. Právní portály nedostupné; žádný úplný negativní audit. Dlouhý prior 20 % do konce roku zachován. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
+      "assessment_time": "2026-12-11T07:14:25+01:00",
+      "source_cutoff": "2026-12-11T07:14:25+01:00",
       "review_status": "reassessed_partial_public_coverage",
       "forecast_window_start": "2026-10-28T07:05:38+01:00",
       "definition_version": 2,
@@ -3694,7 +3833,8 @@
         }
       ],
       "review_evidence_ids": [
-        "reported-20261207-nato-mobilisation-undecided"
+        "reported-20261207-nato-mobilisation-undecided",
+        "statement-20261210-ukrainian-intelligence-europe-warning"
       ],
       "review_source_urls": [
         "https://publication.pravo.gov.ru/",
@@ -3702,28 +3842,30 @@
         "https://t.me/s/netprizyvu",
         "https://kremlin.ru/events/president/news",
         "https://english.nv.ua/russian-war/kremlin-undecided-on-new-major-mobilization-50666008.html",
-        "https://regulation.gov.ru/projects/171657/"
+        "https://regulation.gov.ru/projects/171657/",
+        "https://t.me/V_Zelenskiy_official/22160"
       ],
       "range_update_basis": "Zachováno; částečné veřejné pokrytí neodůvodňuje zúžení pásma.",
-      "last_reassessed_at": "2026-12-10T07:16:51+01:00",
+      "last_reassessed_at": "2026-12-11T07:14:25+01:00",
       "revision_decomposition": {
         "prior_p": 0.2,
-        "previous_as_of": "2026-12-09T07:16:21+01:00",
-        "as_of": "2026-12-10T07:16:51+01:00",
+        "previous_as_of": "2026-12-10T07:16:51+01:00",
+        "as_of": "2026-12-11T07:14:25+01:00",
         "time_model": "not_applied",
         "delta_time_pp": 0,
         "delta_evidence_pp": 0,
         "time_rationale": "Úplné pozorovatelné nenastání v původním okně není ověřeno; neúplný zdroj není absence. Konstantní denní riziko se nepředpokládá.",
-        "evidence_rationale": "Dnešní výběr ruských vojenských a právních zdrojů nedoložil nový kvalifikující příkaz; primární právní pokrytí je nedostupné, proto nejde o negativní audit. NGO 4722 nemá čitelný text. Starší výcvikové součty a anonymní scénář NATO nejsou rozhodnutím ani pozorovanou nucenou vlnou. 20 % do konce roku zachováno. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
+        "evidence_rationale": "Potenciální personální potřeba podle ukrajinské rozvědky je schopnostní tlak, nikoli ověřená nová nucená vlna. NGO popisuje jednotlivé právní případy, kontraktní reklama není povolávací příkaz. Právní portály nedostupné; žádný úplný negativní audit. Dlouhý prior 20 % do konce roku zachován. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
         "no_qualifying_event_confirmed": false,
         "check_ids": [
-          "check-20261210-read-028",
-          "check-20261210-read-031",
-          "check-20261210-read-037",
-          "check-20261210-read-043",
-          "check-20261210-read-053",
-          "check-20261210-read-056",
-          "check-20261210-watch-russian_mobilization"
+          "check-20261211-read-028",
+          "check-20261211-read-031",
+          "check-20261211-read-037",
+          "check-20261211-read-043",
+          "check-20261211-read-053",
+          "check-20261211-read-056",
+          "check-20261211-read-083",
+          "check-20261211-watch-russian_mobilization"
         ]
       },
       "candidate_audit": [
@@ -4079,7 +4221,7 @@
             "reported-20261207-nato-mobilisation-undecided"
           ],
           "decision": "non_qualifying",
-          "rationale": "Ruské kumulativní statistiky výcviku a anonymní hodnocení nerozhodnutého záměru nejsou nově uskutečněnou významnou nucenou mobilizační vlnou. Možnost budoucí vlny zůstává v p. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "Ruské kumulativní statistiky výcviku a anonymní hodnocení nerozhodnutého záměru nejsou nově uskutečněnou významnou nucenou mobilizační vlnou. Možnost budoucí vlny zůstává v p. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "failed_criterion": "Chybí pozorovaná nová koordinovaná nucená vlna požadovaného rozsahu; schopnost a scénář nejsou její uskutečnění."
         }
       ]
@@ -4097,45 +4239,48 @@
       "trend": "flat",
       "prior": 0.05,
       "delta_pp": 0,
-      "change_basis": "Běloruské příspěvky 9. prosince obsahují rétoriku obviňující EU i výzvu k dialogu, obecné priority rezerv a historickou konferenci. Nejde o doklad pozemního bojového vstupu. Starší DPSU a ISIN mají omezený časový a věcný dosah; CTBTO/IAEA přímo nedostupné, žádný úplný negativní audit. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
-      "assessment_time": "2026-12-10T07:16:51+01:00",
-      "source_cutoff": "2026-12-10T07:16:51+01:00",
+      "change_basis": "Běloruský nový text zve na den otevřených dveří vojenské školy. Ukrajinská hlášení bombardérů sama neprokazují jadernou pohotovost. Obsah ISIN zůstává ze 4. prosince, změněná patička Last modified není nové měření. Starší DPSU má omezený časový dosah; technický a státní panel neúplný. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
+      "assessment_time": "2026-12-11T07:14:25+01:00",
+      "source_cutoff": "2026-12-11T07:14:25+01:00",
       "review_status": "reassessed_partial_public_coverage",
       "forecast_window_start": "2026-10-28T07:05:38+01:00",
       "forecast_window_end": "2026-12-31T23:59:59+01:00",
       "change_type": "no_material_change",
       "review_evidence_ids": [
-        "obs-20261204-isin-no-radiological-anomaly",
         "assessment-20261202-dpsu-belarus-no-strike-group"
       ],
       "review_source_urls": [
         "https://www.mil.by/",
+        "https://t.me/s/mod_russia",
         "https://www.iaea.org/newscenter/pressreleases",
         "https://www.ctbto.org/",
         "https://t.me/s/modmilby",
+        "https://t.me/s/kpszsu",
         "https://www.isinucleare.it/en/node/6290",
         "https://www.ukrinform.ua/amp/rubric-presshall/4189958-operativna-situacia-na-kordonah-ta-na-linii-frontu-de-vouut-prikordonniki.html"
       ],
       "range_update_basis": "Zachováno; částečné veřejné pokrytí neodůvodňuje zúžení pásma.",
-      "last_reassessed_at": "2026-12-10T07:16:51+01:00",
+      "last_reassessed_at": "2026-12-11T07:14:25+01:00",
       "revision_decomposition": {
         "prior_p": 0.05,
-        "previous_as_of": "2026-12-09T07:16:21+01:00",
-        "as_of": "2026-12-10T07:16:51+01:00",
+        "previous_as_of": "2026-12-10T07:16:51+01:00",
+        "as_of": "2026-12-11T07:14:25+01:00",
         "time_model": "not_applied",
         "delta_time_pp": 0,
         "delta_evidence_pp": 0,
         "time_rationale": "Úplné pozorovatelné nenastání v původním okně není ověřeno; neúplný zdroj není absence. Konstantní denní riziko se nepředpokládá.",
-        "evidence_rationale": "Běloruské příspěvky 9. prosince obsahují rétoriku obviňující EU i výzvu k dialogu, obecné priority rezerv a historickou konferenci. Nejde o doklad pozemního bojového vstupu. Starší DPSU a ISIN mají omezený časový a věcný dosah; CTBTO/IAEA přímo nedostupné, žádný úplný negativní audit. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
+        "evidence_rationale": "Běloruský nový text zve na den otevřených dveří vojenské školy. Ukrajinská hlášení bombardérů sama neprokazují jadernou pohotovost. Obsah ISIN zůstává ze 4. prosince, změněná patička Last modified není nové měření. Starší DPSU má omezený časový dosah; technický a státní panel neúplný. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
         "no_qualifying_event_confirmed": false,
         "check_ids": [
-          "check-20261210-read-029",
-          "check-20261210-read-032",
-          "check-20261210-read-033",
-          "check-20261210-read-035",
-          "check-20261210-read-051",
-          "check-20261210-read-052",
-          "check-20261210-watch-belarus_and_nuclear"
+          "check-20261211-read-029",
+          "check-20261211-read-031",
+          "check-20261211-read-032",
+          "check-20261211-read-033",
+          "check-20261211-read-035",
+          "check-20261211-read-036",
+          "check-20261211-read-051",
+          "check-20261211-read-052",
+          "check-20261211-watch-belarus_and_nuclear"
         ]
       },
       "candidate_audit": [
@@ -4271,7 +4416,7 @@
             "assessment-20261202-dpsu-belarus-no-strike-group"
           ],
           "decision": "non_qualifying",
-          "rationale": "Přímý briefing z 2. prosince uvádí absenci pozorované koncentrace u ukrajinské hranice. Jde o časově a místně omezený protidůkaz, nikoli novou bojovou událost nebo celoplošnou záruku bezpečí. Kontrola 10. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
+          "rationale": "Přímý briefing z 2. prosince uvádí absenci pozorované koncentrace u ukrajinské hranice. Jde o časově a místně omezený protidůkaz, nikoli novou bojovou událost nebo celoplošnou záruku bezpečí. Kontrola 11. prosince zachovává závěr pouze v rozsahu konkrétních znovu přečtených dokumentů, nikoli celého původního okna.",
           "failed_criterion": "Veřejné hodnocení nenaplňuje konkrétní operační realizaci původní otázky."
         }
       ]
@@ -4289,45 +4434,48 @@
       "trend": "flat",
       "prior": 0.2,
       "delta_pp": 0,
-      "change_basis": "Běloruské příspěvky 9. prosince obsahují rétoriku obviňující EU i výzvu k dialogu, obecné priority rezerv a historickou konferenci. Nejde o doklad pozemního bojového vstupu. Starší DPSU a ISIN mají omezený časový a věcný dosah; CTBTO/IAEA přímo nedostupné, žádný úplný negativní audit. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
-      "assessment_time": "2026-12-10T07:16:51+01:00",
-      "source_cutoff": "2026-12-10T07:16:51+01:00",
+      "change_basis": "Běloruský nový text zve na den otevřených dveří vojenské školy. Ukrajinská hlášení bombardérů sama neprokazují jadernou pohotovost. Obsah ISIN zůstává ze 4. prosince, změněná patička Last modified není nové měření. Starší DPSU má omezený časový dosah; technický a státní panel neúplný. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
+      "assessment_time": "2026-12-11T07:14:25+01:00",
+      "source_cutoff": "2026-12-11T07:14:25+01:00",
       "review_status": "reassessed_partial_public_coverage",
       "forecast_window_start": "2026-10-28T07:05:38+01:00",
       "forecast_window_end": "2026-12-31T23:59:59+01:00",
       "change_type": "no_material_change",
       "review_evidence_ids": [
-        "obs-20261204-isin-no-radiological-anomaly",
         "assessment-20261202-dpsu-belarus-no-strike-group"
       ],
       "review_source_urls": [
         "https://www.mil.by/",
+        "https://t.me/s/mod_russia",
         "https://www.iaea.org/newscenter/pressreleases",
         "https://www.ctbto.org/",
         "https://t.me/s/modmilby",
+        "https://t.me/s/kpszsu",
         "https://www.isinucleare.it/en/node/6290",
         "https://www.ukrinform.ua/amp/rubric-presshall/4189958-operativna-situacia-na-kordonah-ta-na-linii-frontu-de-vouut-prikordonniki.html"
       ],
       "range_update_basis": "Zachováno; částečné veřejné pokrytí neodůvodňuje zúžení pásma.",
-      "last_reassessed_at": "2026-12-10T07:16:51+01:00",
+      "last_reassessed_at": "2026-12-11T07:14:25+01:00",
       "revision_decomposition": {
         "prior_p": 0.2,
-        "previous_as_of": "2026-12-09T07:16:21+01:00",
-        "as_of": "2026-12-10T07:16:51+01:00",
+        "previous_as_of": "2026-12-10T07:16:51+01:00",
+        "as_of": "2026-12-11T07:14:25+01:00",
         "time_model": "not_applied",
         "delta_time_pp": 0,
         "delta_evidence_pp": 0,
         "time_rationale": "Úplné pozorovatelné nenastání v původním okně není ověřeno; neúplný zdroj není absence. Konstantní denní riziko se nepředpokládá.",
-        "evidence_rationale": "Běloruské příspěvky 9. prosince obsahují rétoriku obviňující EU i výzvu k dialogu, obecné priority rezerv a historickou konferenci. Nejde o doklad pozemního bojového vstupu. Starší DPSU a ISIN mají omezený časový a věcný dosah; CTBTO/IAEA přímo nedostupné, žádný úplný negativní audit. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
+        "evidence_rationale": "Běloruský nový text zve na den otevřených dveří vojenské školy. Ukrajinská hlášení bombardérů sama neprokazují jadernou pohotovost. Obsah ISIN zůstává ze 4. prosince, změněná patička Last modified není nové měření. Starší DPSU má omezený časový dosah; technický a státní panel neúplný. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
         "no_qualifying_event_confirmed": false,
         "check_ids": [
-          "check-20261210-read-029",
-          "check-20261210-read-032",
-          "check-20261210-read-033",
-          "check-20261210-read-035",
-          "check-20261210-read-051",
-          "check-20261210-read-052",
-          "check-20261210-watch-belarus_and_nuclear"
+          "check-20261211-read-029",
+          "check-20261211-read-031",
+          "check-20261211-read-032",
+          "check-20261211-read-033",
+          "check-20261211-read-035",
+          "check-20261211-read-036",
+          "check-20261211-read-051",
+          "check-20261211-read-052",
+          "check-20261211-watch-belarus_and_nuclear"
         ]
       },
       "candidate_audit": [
@@ -4438,45 +4586,48 @@
       "trend": "flat",
       "prior": 0.04,
       "delta_pp": 0,
-      "change_basis": "Běloruské příspěvky 9. prosince obsahují rétoriku obviňující EU i výzvu k dialogu, obecné priority rezerv a historickou konferenci. Nejde o doklad pozemního bojového vstupu. Starší DPSU a ISIN mají omezený časový a věcný dosah; CTBTO/IAEA přímo nedostupné, žádný úplný negativní audit. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
-      "assessment_time": "2026-12-10T07:16:51+01:00",
-      "source_cutoff": "2026-12-10T07:16:51+01:00",
+      "change_basis": "Běloruský nový text zve na den otevřených dveří vojenské školy. Ukrajinská hlášení bombardérů sama neprokazují jadernou pohotovost. Obsah ISIN zůstává ze 4. prosince, změněná patička Last modified není nové měření. Starší DPSU má omezený časový dosah; technický a státní panel neúplný. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
+      "assessment_time": "2026-12-11T07:14:25+01:00",
+      "source_cutoff": "2026-12-11T07:14:25+01:00",
       "review_status": "reassessed_partial_public_coverage",
       "forecast_window_start": "2026-10-28T07:05:38+01:00",
       "forecast_window_end": "2026-12-31T23:59:59+01:00",
       "change_type": "no_material_change",
       "review_evidence_ids": [
-        "obs-20261204-isin-no-radiological-anomaly",
         "assessment-20261202-dpsu-belarus-no-strike-group"
       ],
       "review_source_urls": [
         "https://www.mil.by/",
+        "https://t.me/s/mod_russia",
         "https://www.iaea.org/newscenter/pressreleases",
         "https://www.ctbto.org/",
         "https://t.me/s/modmilby",
+        "https://t.me/s/kpszsu",
         "https://www.isinucleare.it/en/node/6290",
         "https://www.ukrinform.ua/amp/rubric-presshall/4189958-operativna-situacia-na-kordonah-ta-na-linii-frontu-de-vouut-prikordonniki.html"
       ],
       "range_update_basis": "Zachováno; částečné veřejné pokrytí neodůvodňuje zúžení pásma.",
-      "last_reassessed_at": "2026-12-10T07:16:51+01:00",
+      "last_reassessed_at": "2026-12-11T07:14:25+01:00",
       "revision_decomposition": {
         "prior_p": 0.04,
-        "previous_as_of": "2026-12-09T07:16:21+01:00",
-        "as_of": "2026-12-10T07:16:51+01:00",
+        "previous_as_of": "2026-12-10T07:16:51+01:00",
+        "as_of": "2026-12-11T07:14:25+01:00",
         "time_model": "not_applied",
         "delta_time_pp": 0,
         "delta_evidence_pp": 0,
         "time_rationale": "Úplné pozorovatelné nenastání v původním okně není ověřeno; neúplný zdroj není absence. Konstantní denní riziko se nepředpokládá.",
-        "evidence_rationale": "Běloruské příspěvky 9. prosince obsahují rétoriku obviňující EU i výzvu k dialogu, obecné priority rezerv a historickou konferenci. Nejde o doklad pozemního bojového vstupu. Starší DPSU a ISIN mají omezený časový a věcný dosah; CTBTO/IAEA přímo nedostupné, žádný úplný negativní audit. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
+        "evidence_rationale": "Běloruský nový text zve na den otevřených dveří vojenské školy. Ukrajinská hlášení bombardérů sama neprokazují jadernou pohotovost. Obsah ISIN zůstává ze 4. prosince, změněná patička Last modified není nové měření. Starší DPSU má omezený časový dosah; technický a státní panel neúplný. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
         "no_qualifying_event_confirmed": false,
         "check_ids": [
-          "check-20261210-read-029",
-          "check-20261210-read-032",
-          "check-20261210-read-033",
-          "check-20261210-read-035",
-          "check-20261210-read-051",
-          "check-20261210-read-052",
-          "check-20261210-watch-belarus_and_nuclear"
+          "check-20261211-read-029",
+          "check-20261211-read-031",
+          "check-20261211-read-032",
+          "check-20261211-read-033",
+          "check-20261211-read-035",
+          "check-20261211-read-036",
+          "check-20261211-read-051",
+          "check-20261211-read-052",
+          "check-20261211-watch-belarus_and_nuclear"
         ]
       },
       "candidate_audit": [
@@ -4587,45 +4738,48 @@
       "trend": "flat",
       "prior": 0.01,
       "delta_pp": 0,
-      "change_basis": "Běloruské příspěvky 9. prosince obsahují rétoriku obviňující EU i výzvu k dialogu, obecné priority rezerv a historickou konferenci. Nejde o doklad pozemního bojového vstupu. Starší DPSU a ISIN mají omezený časový a věcný dosah; CTBTO/IAEA přímo nedostupné, žádný úplný negativní audit. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
-      "assessment_time": "2026-12-10T07:16:51+01:00",
-      "source_cutoff": "2026-12-10T07:16:51+01:00",
+      "change_basis": "Běloruský nový text zve na den otevřených dveří vojenské školy. Ukrajinská hlášení bombardérů sama neprokazují jadernou pohotovost. Obsah ISIN zůstává ze 4. prosince, změněná patička Last modified není nové měření. Starší DPSU má omezený časový dosah; technický a státní panel neúplný. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
+      "assessment_time": "2026-12-11T07:14:25+01:00",
+      "source_cutoff": "2026-12-11T07:14:25+01:00",
       "review_status": "reassessed_partial_public_coverage",
       "forecast_window_start": "2026-10-28T07:05:38+01:00",
       "forecast_window_end": "2026-12-31T23:59:59+01:00",
       "change_type": "no_material_change",
       "review_evidence_ids": [
-        "obs-20261204-isin-no-radiological-anomaly",
         "assessment-20261202-dpsu-belarus-no-strike-group"
       ],
       "review_source_urls": [
         "https://www.mil.by/",
+        "https://t.me/s/mod_russia",
         "https://www.iaea.org/newscenter/pressreleases",
         "https://www.ctbto.org/",
         "https://t.me/s/modmilby",
+        "https://t.me/s/kpszsu",
         "https://www.isinucleare.it/en/node/6290",
         "https://www.ukrinform.ua/amp/rubric-presshall/4189958-operativna-situacia-na-kordonah-ta-na-linii-frontu-de-vouut-prikordonniki.html"
       ],
       "range_update_basis": "Zachováno; částečné veřejné pokrytí neodůvodňuje zúžení pásma.",
-      "last_reassessed_at": "2026-12-10T07:16:51+01:00",
+      "last_reassessed_at": "2026-12-11T07:14:25+01:00",
       "revision_decomposition": {
         "prior_p": 0.01,
-        "previous_as_of": "2026-12-09T07:16:21+01:00",
-        "as_of": "2026-12-10T07:16:51+01:00",
+        "previous_as_of": "2026-12-10T07:16:51+01:00",
+        "as_of": "2026-12-11T07:14:25+01:00",
         "time_model": "not_applied",
         "delta_time_pp": 0,
         "delta_evidence_pp": 0,
         "time_rationale": "Úplné pozorovatelné nenastání v původním okně není ověřeno; neúplný zdroj není absence. Konstantní denní riziko se nepředpokládá.",
-        "evidence_rationale": "Běloruské příspěvky 9. prosince obsahují rétoriku obviňující EU i výzvu k dialogu, obecné priority rezerv a historickou konferenci. Nejde o doklad pozemního bojového vstupu. Starší DPSU a ISIN mají omezený časový a věcný dosah; CTBTO/IAEA přímo nedostupné, žádný úplný negativní audit. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
+        "evidence_rationale": "Běloruský nový text zve na den otevřených dveří vojenské školy. Ukrajinská hlášení bombardérů sama neprokazují jadernou pohotovost. Obsah ISIN zůstává ze 4. prosince, změněná patička Last modified není nové měření. Starší DPSU má omezený časový dosah; technický a státní panel neúplný. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
         "no_qualifying_event_confirmed": false,
         "check_ids": [
-          "check-20261210-read-029",
-          "check-20261210-read-032",
-          "check-20261210-read-033",
-          "check-20261210-read-035",
-          "check-20261210-read-051",
-          "check-20261210-read-052",
-          "check-20261210-watch-belarus_and_nuclear"
+          "check-20261211-read-029",
+          "check-20261211-read-031",
+          "check-20261211-read-032",
+          "check-20261211-read-033",
+          "check-20261211-read-035",
+          "check-20261211-read-036",
+          "check-20261211-read-051",
+          "check-20261211-read-052",
+          "check-20261211-watch-belarus_and_nuclear"
         ]
       },
       "candidate_audit": [
@@ -4773,14 +4927,16 @@
       "trend": "flat",
       "prior": 0.26,
       "delta_pp": 0,
-      "change_basis": "BIS v dostupném indexu vrací rok 2025, NÚKIB organizační konzultaci a MO organizační novinky. HZS uvádí nehody při sněžení a požáry bez doložené ruské atribuce. Úplný incidentní a sociologický panel chybí; chybějící údaje nejsou nulové náklady. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
-      "assessment_time": "2026-12-10T07:16:51+01:00",
-      "source_cutoff": "2026-12-10T07:16:51+01:00",
+      "change_basis": "Zelenskyj potvrzuje jednání s předsedou českého Senátu o budoucí dohodě, nikoli její podpis nebo dodávku. BIS vrací starší index, HZS nyní 503, NÚKIB a MO nejsou úplný incidentní audit. Sociologické a provozní mezery nejsou nulové náklady ani důkaz ruské operace. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
+      "assessment_time": "2026-12-11T07:14:25+01:00",
+      "source_cutoff": "2026-12-11T07:14:25+01:00",
       "review_status": "reassessed_partial_public_coverage",
       "forecast_window_start": "2026-10-28T07:05:38+01:00",
       "forecast_window_end": "2026-12-31T23:59:59+01:00",
       "change_type": "no_material_change",
-      "review_evidence_ids": [],
+      "review_evidence_ids": [
+        "statement-20261210-czech-ukraine-drone-talks"
+      ],
       "review_source_urls": [
         "https://www.bis.cz/aktuality/",
         "https://nukib.gov.cz/cs/infoservis/aktuality/",
@@ -4788,29 +4944,31 @@
         "https://cvvm.soc.cas.cz/",
         "https://hzscr.gov.cz/",
         "https://mocr.mo.gov.cz/",
-        "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/"
+        "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/",
+        "https://t.me/V_Zelenskiy_official/22161"
       ],
       "range_update_basis": "Zachováno; částečné veřejné pokrytí neodůvodňuje zúžení pásma.",
-      "last_reassessed_at": "2026-12-10T07:16:51+01:00",
+      "last_reassessed_at": "2026-12-11T07:14:25+01:00",
       "revision_decomposition": {
         "prior_p": 0.26,
-        "previous_as_of": "2026-12-09T07:16:21+01:00",
-        "as_of": "2026-12-10T07:16:51+01:00",
+        "previous_as_of": "2026-12-10T07:16:51+01:00",
+        "as_of": "2026-12-11T07:14:25+01:00",
         "time_model": "not_applied",
         "delta_time_pp": 0,
         "delta_evidence_pp": 0,
         "time_rationale": "Úplné pozorovatelné nenastání v původním okně není ověřeno; neúplný zdroj není absence. Konstantní denní riziko se nepředpokládá.",
-        "evidence_rationale": "BIS v dostupném indexu vrací rok 2025, NÚKIB organizační konzultaci a MO organizační novinky. HZS uvádí nehody při sněžení a požáry bez doložené ruské atribuce. Úplný incidentní a sociologický panel chybí; chybějící údaje nejsou nulové náklady. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry.",
+        "evidence_rationale": "Zelenskyj potvrzuje jednání s předsedou českého Senátu o budoucí dohodě, nikoli její podpis nebo dodávku. BIS vrací starší index, HZS nyní 503, NÚKIB a MO nejsou úplný incidentní audit. Sociologické a provozní mezery nejsou nulové náklady ani důkaz ruské operace. Nové podklady neodůvodňují změnu dlouhé pravděpodobnosti, pásma ani důvěry; závažné výroky zvyšují prioritu ověření, bez nezávislé realizace a časování netvoří další operační vrstvu.",
         "no_qualifying_event_confirmed": false,
         "check_ids": [
-          "check-20261210-read-002",
-          "check-20261210-read-020",
-          "check-20261210-read-021",
-          "check-20261210-read-022",
-          "check-20261210-read-024",
-          "check-20261210-read-025",
-          "check-20261210-read-058",
-          "check-20261210-watch-czechia"
+          "check-20261211-read-002",
+          "check-20261211-read-020",
+          "check-20261211-read-021",
+          "check-20261211-read-022",
+          "check-20261211-read-024",
+          "check-20261211-read-025",
+          "check-20261211-read-058",
+          "check-20261211-read-084",
+          "check-20261211-watch-czechia"
         ]
       },
       "candidate_audit": [
@@ -4841,6 +4999,15 @@
           ],
           "rationale": "Operátorské vyjádření popisuje technickou poruchu; nezávislá redakční zkušenost potvrzuje delší výpadek konkrétních zařízení. Rozpor zachováváme. Ani linie nedokládá ruskou odpovědnost, úmyslnou sabotáž ani strategický dopad. Kontrola 6. prosince: historický závěr zachován; nové úplné ověření se tvrdí pouze v rozsahu konkrétních uložených dnešních kontrol.",
           "missing_evidence": "Důvěryhodná ruská atribuce a rozsah materiálního bezpečnostního či strategického účinku požadovaný původní českou hybridní otázkou."
+        },
+        {
+          "candidate_id": "case-czech-ukraine-drone-talks-20261210",
+          "evidence_ids": [
+            "statement-20261210-czech-ukraine-drone-talks"
+          ],
+          "decision": "non_qualifying",
+          "rationale": "Dnešní skutečné čtení odlišuje oznámené kaliningradské kroky a neveřejné ukrajinské zpravodajské tvrzení od nezávisle doložené realizace. Ostatní nové podklady popisují civilní projekt, americkou alokaci, legislativní postup, českou spolupráci, ukrajinskou energii či historický souhrn. Jednání o budoucí spolupráci není významná ruská hybridní operace v Česku; konkrétní operace, její ruská atribuce a účinek nejsou doloženy.",
+          "failed_criterion": "Jednání o budoucí spolupráci není významná ruská hybridní operace v Česku; konkrétní operace, její ruská atribuce a účinek nejsou doloženy."
         },
         {
           "candidate_id": "evidence:assessment-20261118-nukib-october-incidents",
@@ -5157,24 +5324,24 @@
     "component_update_basis": {
       "decision": "carry_forward_historical_v1_no_new_v2_total",
       "observation_ids": [
-        "metric-20261210-france",
-        "metric-20261210-house",
-        "metric-20261210-senate"
+        "metric-20261211-czech",
+        "metric-20261211-senate",
+        "metric-20261211-army"
       ],
-      "rationale": "Sněmovna schválila návrh financování, senátní postup zůstává otevřený: nejde o účinný zákon ani skutečný shutdown. Ukrajinský příjemce uvádí dodání dalších Mirage a munice; Aster je rozhodnutí urychlit. Tato podpora vyvrací zobecnění, že veškerá pomoc stojí, ale nevyřeší konkrétní prodlevy Patriotů. Plné složky WDPI nezměřeny; americký domácí spor není doloženě ruským účinkem.",
-      "alternative": "Nedostatek zásob, schvalovací proces a americký domácí rozpočtový spor mají odlišné příčiny od sebeodstrašení. Přenesení námitky na jednání není přijetí její pravdivosti."
+      "rationale": "US Army 7. prosince oznámila organizační přeřazení pro Pacifik, nově dohledáno dnes. AP popisuje rozporná hodnocení důsledků, nikoli uskutečněný fyzický odchod tohoto praporu z Evropy. Senát plánuje další rozpočtové hlasování; zákon ani shutdown zatím nedoloženy. Francouzská již oznámená pomoc a česko-ukrajinské jednání jsou protiváhou plošné paralýzy; jednání není dodávka. Ruská kauzalita ani plné složky WDPI nezměřeny.",
+      "alternative": "Americká soutěž o kapacity v Pacifiku a domácí legislativní postup nejsou prokázaným důsledkem ruského nátlaku. Česká spolupráce je plán, nikoli přijatá dodávka."
     },
     "method_version": "judgmental-v1",
-    "reviewed_at": "2026-12-10T07:16:51+01:00",
+    "reviewed_at": "2026-12-11T07:14:25+01:00",
     "method_note": "Anchored-v2 nebylo aplikováno: chybí úplná doložená komponentová evidence. 68/52/30 a 51 jsou převzatý úsudkový v1, nikoli nové ukotvené měření."
   },
   "rpe": {
     "scored": false,
     "trend": "flat",
     "confidence": "medium-low",
-    "assessment": "Vojenský tlak na ukrajinskou energii pokračuje. Polsko provedlo ochranná opatření a oba alerty odvolalo; francouzská podpora a americký rozpočtový spor nemají doloženou ruskou kauzalitu. Souhrnný efekt na rozhodování není změřen.",
+    "assessment": "Vojenský tlak na ukrajinskou energii pokračuje a kaliningradská rétorika je konkrétnější. Objem, realizace posílení a efekt na západní rozhodování nejsou změřeny. Americká reorganizace nemá doloženou ruskou kauzalitu.",
     "unscored_reason": "Ve stavu není definována reprodukovatelná komponentová metoda RPE; bez ní se celkové číslo nevytváří.",
-    "assessment_time": "2026-12-10T07:16:51+01:00",
+    "assessment_time": "2026-12-11T07:14:25+01:00",
     "review_status": "reassessed_partial_public_coverage"
   },
   "nuclear": {
@@ -5187,45 +5354,46 @@
     "nuclear_posture_change_hypothesis": "nuclear_posture_change_by_2026_12_31",
     "nuclear_demonstration_hypothesis": "nuclear_demonstration_by_2026_12_31",
     "nuclear_use_hypothesis": "nuclear_use_by_2026_12_31",
-    "assessment": "Pohotovost 20 %, demonstrace 4 %, použití 1 % do konce roku beze změny. Starší ISIN má omezený rozsah; technický panel neúplný, nikoli potvrzené nenastání.",
-    "assessment_time": "2026-12-10T07:16:51+01:00",
+    "assessment": "Pohotovost 20 %, demonstrace 4 %, použití 1 % do konce roku beze změny. ISIN má nezměněný obsah ze 4. prosince i při pozdější patičce; technický panel neúplný, nikoli potvrzené nenastání.",
+    "assessment_time": "2026-12-11T07:14:25+01:00",
     "review_status": "reassessed_partial_public_coverage"
   },
   "context_manipulation": {
-    "assessment_time": "2026-12-10T07:16:51+01:00",
-    "case": "Polský ochranný alert a předem plánovaný AWACS",
+    "assessment_time": "2026-12-11T07:14:25+01:00",
+    "case": "Kaliningrad: oznámené plány versus ověřené posílení",
     "factual_truth": "partial",
     "contextual_integrity": "distorted",
     "causal_link": "unsupported",
     "observed_effect": "unknown",
-    "note": "Samotné varování je potvrzené. Ranní nezpozorované narušení a předem plánovaná mise mají vlastní omezený zdrojový rozsah. Jejich juxtapozice neprokazuje ruský útok ani mimořádnou alianční přípravu. Jde o kontrolu možného zkreslení, ne měření dosahu konkrétní kampaně.",
+    "note": "Veřejná prohlášení existují; neveřejné ukrajinské zpravodajské podklady a rozsah realizace nejsou nezávisle ověřeny. Dlouhý projekt MČS s dokončením 2031 není důkaz bezprostředního útoku. Test možného zkreslení, nikoli měření dosahu kampaně.",
     "evidence_ids": [
-      "evt-20261209-poland-rcb-alerts",
-      "reported-20261209-poland-no-breach-planned-awacs"
+      "statement-20261210-putin-kaliningrad-reinforcement",
+      "reported-20261210-mchs-kaliningrad-long-term-project",
+      "statement-20261210-ukrainian-intelligence-europe-warning"
     ]
   },
   "key_unknowns": [
-    "Dokončení amerického financování a skutečná realizace dodávek; přesné počty a dny francouzských dodávek a stav Asterů.",
-    "Příčina ranního polského signálu a případná další oficiální zjištění; ranní výsledek nelze přenést na odpoledne.",
-    "Úplné zdrojové panely 22 unknown a neprovedené úlohy původní fronty.",
-    "Celostátní rozsah nuceného náboru, skutečná rozhodnutí a koordinace; právní pokrytí neúplné.",
-    "Atribuce druhého Threodu, starší polské a lotyšské případy, úplné srovnatelné složky WDPI."
+    "Skutečné kaliningradské počty, jednotky, logistika a harmonogram; veřejně nepřístupné podklady ukrajinské rozvědky.",
+    "Realizace americké reorganizace, dopad na budoucí evropské posily a skutečná rozhodnutí o dodávkách.",
+    "Dokončení amerického financování a podpis; česká a francouzská jednání versus skutečné dodávky.",
+    "Úplné zdrojové panely 22 unknown a neprovedené úlohy původní fronty; dva závěrečné termíny v2 již 12. prosince v 08:00 CET.",
+    "Celostátní rozsah nuceného náboru, atribuce druhého Threodu, starší polské a lotyšské případy a úplné srovnatelné složky WDPI."
   ],
   "watch_24_72h": [
-    "Senát, podpis prezidenta a provedení amerického financování; skutečné zásilky a příčina prodlev Patriotů.",
-    "Další doložené francouzské dodávky odděleně od rozhodnutí urychlit Astery.",
-    "22 unknown znovu prověřit do 2026-12-11T08:00:00+01:00, bez posunu pevných závěrečných termínů v2.",
+    "Nezávislé potvrzení kaliningradských kroků včetně přesného data, rozsahu a alternativy obranného ujišťování.",
+    "Skutečný dopad americké reorganizace na evropské kapacity; schválení, podpis a realizace financování.",
+    "22 unknown znovu prověřit do 2026-12-12T08:00:00+01:00; u dvou končících v2 po skutečné závěrečné kontrole ano/ne nebo odůvodněné void, bez posunu termínu.",
     "Nouzová omezení versus plán a obnova ukrajinské sítě; další den nepřidává nový výsledek již vyřešeného kontraktu.",
     "Další týdenní vydávání se otevře 2026-12-11T08:00:00+01:00 pro začátek 2026-12-12T08:00:00+01:00."
   ],
-  "last_report": "reports/2026-12-10-0716.md",
+  "last_report": "reports/2026-12-11-0714.md",
   "new_evidence_ids": [
-    "evt-20261209-ukrenergo-four-region-emergency",
-    "evt-20261209-poland-rcb-alerts",
-    "reported-20261209-poland-no-breach-planned-awacs",
-    "document-20261209-house-funding-vote",
-    "document-20261209-senate-funding-procedure",
-    "statement-20261209-ukraine-french-deliveries"
+    "statement-20261210-putin-kaliningrad-reinforcement",
+    "reported-20261210-mchs-kaliningrad-long-term-project",
+    "document-20261210-senate-plans-funding-vote",
+    "statement-20261210-czech-ukraine-drone-talks",
+    "document-20261207-us-army-pacific-realignment",
+    "reported-20261208-lithuania-no-conventional-threat"
   ],
   "retrospective_corrections": [
     {
@@ -5412,53 +5580,56 @@
   ],
   "usable_as_prior": true,
   "forecast_window_end": "2026-12-31T23:59:59+01:00",
-  "probability_update_method": "Původní dlouhá okna zachována; důkazová i časová složka 0 p. b., time_model not_applied. Vydaná krátká p zmrazená. Unknown není no; ochranný alert není útok a sněmovní schválení není účinný zákon.",
+  "probability_update_method": "Původní dlouhá okna zachována; důkazová i časová složka 0 p. b., time_model not_applied. Vydaná krátká p zmrazená. Unknown není no; personální plán není uskutečněná mobilizace a administrativní podřízenost není fyzický odsun.",
   "material_probability_deltas": [],
   "baltic_warning_layers": {
-    "assessment_time": "2026-12-10T07:16:51+01:00",
+    "assessment_time": "2026-12-11T07:14:25+01:00",
     "review_status": "reassessed_partial_public_coverage",
     "narrative": {
-      "assessment": "Běloruská rétorika obviňuje Evropu a současně vybízí k dialogu. Objem, zásah a účinek nebyly změřeny."
+      "assessment": "Konkrétnější kaliningradská hrozbová rétorika; pravost sporného zápisu ani měření objemu a synchronizace doloženy nejsou."
     },
     "political_diplomatic": {
-      "assessment": "Americké rozpočtové procedury zůstávají otevřené; francouzská podpora není důkaz všeobecné západní paralýzy."
+      "assessment": "Putin oznámil pokyny civilním a vojenským orgánům; ukrajinský prezident zveřejnil tvrzení rozvědky. Odlišné veřejné výroky samy nekoroborují konkrétní počty vojáků."
     },
     "military_readiness": {
-      "assessment": "Polská ochranná opatření byla ukončena, polední AWACS podle jmenovaného mluvčího plánovaný. Starší Pikne není novým mimořádným opatřením."
+      "assessment": "Nezávislé ověření jednotek, počtů, přesunů, logistiky a termínu chybí. Projekt MČS je víceletý; americká podřízenost neprokazuje ruskou operační přípravu."
     },
     "local_official_assessment": {
-      "assessment": "Kalmus 4. prosince nehlásil zvýšení místní hrozby. Původní datum se dnešním čtením neposouvá."
+      "assessment": "Matulionis 8. prosince podle ELTA/Delfi neviděl konvenční hrozbu z Kaliningradu; starší datum předchází novým výrokům a nevylučuje provokace ani změnu. Kalmusovo hodnocení zůstává datováno 4. prosincem."
     }
   },
-  "retrospective_discoveries": [],
+  "retrospective_discoveries": [
+    "document-20261207-us-army-pacific-realignment",
+    "reported-20261208-lithuania-no-conventional-threat"
+  ],
   "research_scope": {
     "scope": "full_recalibration",
-    "window_start": "2026-12-09T07:16:21+01:00",
-    "window_end": "2026-12-10T07:16:51+01:00",
+    "window_start": "2026-12-10T07:16:51+01:00",
+    "window_end": "2026-12-11T07:14:25+01:00",
     "first_verified_clock": {
-      "utc": "2026-12-10T06:00:33.190585+00:00",
-      "local": "2026-12-10T07:00:33.190585+01:00",
+      "utc": "2026-12-11T05:59:43.485857+00:00",
+      "local": "2026-12-11T06:59:43.485857+01:00",
       "timezone": "Europe/Prague"
     },
-    "monitoring_run_id": "run-20261210-main",
+    "monitoring_run_id": "run-20261211-main",
     "coverage_status": "partial",
-    "expected_tasks": 746,
-    "original_expected_tasks": 731,
-    "attempted_research_tasks": 76,
+    "expected_tasks": 769,
+    "original_expected_tasks": 745,
+    "attempted_research_tasks": 92,
     "coverage_counts": {
-      "unavailable": 27,
-      "partial": 29,
-      "relevant_found": 16,
+      "unavailable": 29,
+      "partial": 39,
+      "relevant_found": 20,
       "no_new_relevant": 4
     },
     "additional_monitoring_run_ids": [
-      "run-20261210-watch",
-      "run-20261210-fixed-review"
+      "run-20261211-watch",
+      "run-20261211-fixed-review"
     ],
-    "total_actual_checks": 108,
+    "total_actual_checks": 124,
     "country_audits_completed": 0,
     "fixed_forecast_review": {
-      "reviewed_at": "2026-12-10T06:16:50.082159+00:00",
+      "reviewed_at": "2026-12-11T06:14:24.644330+00:00",
       "missed_issue_ids": [],
       "pending_outcome_ids": [
         "fixed-baltic-armed-attack-v1-30d-20261031T070000Z",
@@ -5487,30 +5658,30 @@
       "awaiting_issue_ids": []
     },
     "long_forecast_review": {
-      "as_of": "2026-12-10T07:16:51+01:00",
+      "as_of": "2026-12-11T07:14:25+01:00",
       "active_questions": 10,
       "adjudicated_questions": 0,
-      "unique_candidates": 164,
-      "question_candidate_reviews": 424,
+      "unique_candidates": 166,
+      "question_candidate_reviews": 432,
       "original_definitions": true,
       "time_model": "not_applied"
     },
     "fixed_focus_run_ids": [
-      "run-20261210-fixed-review"
+      "run-20261211-fixed-review"
     ],
-    "method": "Prior a fronty načteny před rešerší; žádné otevřené vydávání. 108 uložených kontrol včetně neúspěšných a dílčích cest. 22 partial/unknown, 20 konkrétních kandidátních revizí. Šest nových evidenčních záznamů ve čtyřech případech; nejde o šest nezávislých potvrzení. Supo helper ve čtyřech požadovaných obdobích a oba originály přečteny.",
+    "method": "Prior a fronty načteny před rešerší; v čase uzávěrky žádné otevřené vydávání. 124 uložených kontrol včetně neúspěšných a dílčích cest. 22 partial/unknown, 21 konkrétních kandidátních revizí. Šest nových evidenčních záznamů a tři již uložené včerejší podklady opět posouzeny bez duplikace. Supo helper ve čtyřech požadovaných obdobích a oba originály přečteny. Čtvrtletní vydání zůstává zmrazené.",
     "limitations": [
-      "Původní fronta 731 úloh nebyla celá dokončena. Žádný úplný zemský audit.",
+      "Původní fronta 745 úloh nebyla celá dokončena. Žádný úplný zemský audit.",
       "Právní a část spojeneckých či technických webů nedostupná nebo neúplná; nejde o negativní důkaz.",
       "Jednotlivé dokumenty a indexy nenahrazují celý původní panel pro no; dospělost kohorty neznamená uzavření případů.",
       "Starší kandidáti mimo dnešní konkrétní kontroly mají zachovaná původní omezení.",
-      "Ranní polské nezpozorované narušení je vymezená zpráva, nikoli globální důkaz nepřítomnosti hrozby.",
-      "Přesné zásilky a příčiny prodlev nejsou sladěny. Sněmovní schválení a senátní procedury nejsou účinné financování."
+      "Kaliningradské neveřejné podklady a počty nebyly nezávisle ověřeny. AP/ERR/ABC je jedna redakční linie, ELTA/Delfi/Militarnyi také.",
+      "Primární oznámení americké reorganizace dokládá rozhodnutí a plán, nikoli přesný den dokončení nebo fyzický odsun; senátní program není účinný zákon."
     ],
     "git_preflight": {
       "branch": "master",
-      "head": "27d7344d12e18d000fcc0ac10ab7b50fa93a892f",
-      "origin_master": "27d7344d12e18d000fcc0ac10ab7b50fa93a892f",
+      "head": "7f4b94b2f42695bbc670ea7b62c9c56dfd7f76e1",
+      "origin_master": "7f4b94b2f42695bbc670ea7b62c9c56dfd7f76e1",
       "ahead": 0,
       "behind": 0,
       "forecast_tree_clean_at_start": true,
@@ -5535,33 +5706,33 @@
     "issued_fixed_forecasts": [],
     "adjudicated_hypotheses": [],
     "fixed_outcome_ids": [
-      "fixed-outcome-a90643a9c7c544bb9fdb880838896a76",
-      "fixed-outcome-00acb088d8054b32852b7c31deb33f2a",
-      "fixed-outcome-f149847f9e4d4a82a51402bde9b3e86c",
-      "fixed-outcome-1fed28028f974d2caf601308ae8cf73e",
-      "fixed-outcome-76a8047a05494173b03c0eb1e2673212",
-      "fixed-outcome-6578b05a62e946c1a9a7e83ee2e40955",
-      "fixed-outcome-dd49d021a4cb40b1a43d76b40d18ee03",
-      "fixed-outcome-47f3c404859c4e909d071c4e1b47748b",
-      "fixed-outcome-03f34bfac629431f9e077d3241bf245e",
-      "fixed-outcome-c407bacf4f074a71af63bab0ac621520",
-      "fixed-outcome-963e23f78fab4ef38ce84185e71083cf",
-      "fixed-outcome-9b691d41bbf44fdaa2882ccdde878835",
-      "fixed-outcome-19362af693774cfcaaf2aa3dee059e02",
-      "fixed-outcome-83d0586d202043a7ad59809b0307ade9",
-      "fixed-outcome-cc3412ac68e746c394a7d73f31a3cdbb",
-      "fixed-outcome-a80b53f2548842be9debb92dafa8b250",
-      "fixed-outcome-55c841ac8f314a968392175988730a3d",
-      "fixed-outcome-59319137d46045fea3b22fd9bf4826c0",
-      "fixed-outcome-70d250f1c1ec415dbaf0753697797eb9",
-      "fixed-outcome-bc86aa88aeff4a0da03b8d79f8706035",
-      "fixed-outcome-09bcbbdab9054d7a98b767941377ba62",
-      "fixed-outcome-d83e5c9bc7c84fabb38e4e0a0cb521c9"
+      "fixed-outcome-dd2c1aba235f4165b529cfedde5e81bd",
+      "fixed-outcome-baa409197d6d4654aa43ba0d8c0c0c78",
+      "fixed-outcome-99bf40845ab14dd3ac1b52ff8fd6c2ff",
+      "fixed-outcome-d477c582099f4b3b94416d7fa7452e17",
+      "fixed-outcome-8193c6fc199d41bfb46c71c7e882a15b",
+      "fixed-outcome-d89a32419abb4f898e0b94ecad33d06b",
+      "fixed-outcome-6a59d7244c7d48108ca808f6d26e5548",
+      "fixed-outcome-919641ddb52d40fa847939e7faae88b7",
+      "fixed-outcome-55063225cedd4ce98d50f9de37b98a0b",
+      "fixed-outcome-f81f3ad8b22b473c8423330d8ccd3558",
+      "fixed-outcome-f91d5ee9134c4512ae9e56f9480c9064",
+      "fixed-outcome-5530613ff4f14173bcd2a43dc8f2f520",
+      "fixed-outcome-27433d155a1846278f2cd51f7289f5e8",
+      "fixed-outcome-80838dd45e7b4a54a79715663cf6c195",
+      "fixed-outcome-f9f4f8ac2a7843cab1b676f3c189ee9c",
+      "fixed-outcome-b3d226088eae4ce8b859da3c1218f1db",
+      "fixed-outcome-2c9c64eb1b484f48b7938242e13965c5",
+      "fixed-outcome-24a9493380534fe1b9648f1032f1b009",
+      "fixed-outcome-8925da5121a14757acd222669ca2ac47",
+      "fixed-outcome-924601abc0894febb1a89cf0e1dc7371",
+      "fixed-outcome-377f58ffea154c93956aa5b87f1dee7d",
+      "fixed-outcome-cea44cfd53274406ad974f6e899deafa"
     ],
-    "previous_full_assessment_time": "2026-12-09T07:16:21+01:00",
-    "note": "Žádné otevřené vydávání. Obnoveno 22 unknown po skutečných dílčích kontrolách; žádné nové ano/ne/void. 20 konkrétních kandidátních revizí. 424 vazeb na 164 kandidátů není nezávislý vzorek."
+    "previous_full_assessment_time": "2026-12-10T07:16:51+01:00",
+    "note": "V čase uzávěrky žádné otevřené vydávání. Obnoveno 22 unknown po skutečných dílčích kontrolách; žádné nové ano/ne/void. 21 konkrétních kandidátních revizí. 432 vazeb na 166 kandidátů není nezávislý vzorek."
   },
-  "overall_level_assessment_time": "2026-12-10T07:16:51+01:00",
+  "overall_level_assessment_time": "2026-12-11T07:14:25+01:00",
   "external_forecast_benchmarks": [
     {
       "platform": "Metaculus",
@@ -5592,12 +5763,12 @@
   "index_deltas": [],
   "context_manipulation_additional": [
     {
-      "case": "Sněmovna schválila návrh → financování je účinné",
+      "case": "Změna americké podřízenosti → okamžitý odchod z Evropy",
       "factual_truth": "partial",
       "contextual_integrity": "distorted",
       "causal_link": "unsupported",
       "observed_effect": "unknown",
-      "note": "Senátní procedury nepředstavují přijetí oběma komorami a podpis prezidenta. Rozpočtová hrozba není již uskutečněné zastavení všech dodávek."
+      "note": "Primární oznámení potvrzuje organizační změnu. AP rozlišuje administrativní výklad a obavy o budoucí posily; současný fyzický odsun tím není doložen."
     }
   ],
   "publication_languages": [

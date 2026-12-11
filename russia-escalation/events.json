@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-10T22:31:47+01:00",
+  "reviewed_at": "2026-12-11T07:08:13+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -7426,7 +7426,7 @@
       "areas": [
         "USA"
       ],
-      "summary": "Sněmovna schválila poměrem 344–74 návrh financování většiny federálních institucí do 19. března 2027 a celoroční financování dvou rozpočtových oblastí. Vlastní výbor zároveň požaduje další postup Senátu a předložení prezidentovi. Jde o schválení jednou komorou, nikoli doložené nabytí účinnosti. Senátní protokol zaznamenává v 18:48 EST neúspěšné procedurální hlasování 45–50 o postupu H.R.2913 a v 19:46 EST podání návrhu na ukončení rozpravy k souhlasu se sněmovním pozměněním H.R.1520. Přijetí financování oběma komorami ani podpis prezidenta tento záznam nedokládá.",
+      "summary": "Sněmovna schválila poměrem 344–74 návrh financování většiny federálních institucí do 19. března 2027 a celoroční financování dvou rozpočtových oblastí. Vlastní výbor zároveň požaduje další postup Senátu a předložení prezidentovi. Jde o schválení jednou komorou, nikoli doložené nabytí účinnosti. Senátní protokol zaznamenává v 18:48 EST neúspěšné procedurální hlasování 45–50 o postupu H.R.2913 a v 19:46 EST podání návrhu na ukončení rozpravy k souhlasu se sněmovním pozměněním H.R.1520. Přijetí financování oběma komorami ani podpis prezidenta tento záznam nedokládá. Večerní zápis Senátu plánuje na 11. prosince v 11:45 EST procedurální hlasování k H.R.1520 o pokračujícím financování. Zápis potvrzuje plán dalšího jednání, nikoli schválený zákon, prezidentský podpis či uskutečněné zastavení pomoci.",
       "russian_involvement": "independent",
       "attribution_basis": "Domácí rozpočtový proces vytváří možnost odvrátit přerušení financování, ale sám nezaručuje přijetí ani dodání zadržovaných interceptorů. Není prokázána ruská příčina rozpočtového sporu.",
       "links": [
@@ -7443,9 +7443,16 @@
           "line_id": "case-us-funding-extension-20261209-senate",
           "claim": "Senátní protokol zaznamenává v 18:48 EST neúspěšné procedurální hlasování 45–50 o postupu H.R.2913 a v 19:46 EST podání návrhu na ukončení rozpravy k souhlasu se sněmovním pozměněním H.R.1520. Přijetí financování oběma komorami ani podpis prezidenta tento záznam nedokládá.",
           "independence_basis": "Vlastní zápis Senátu o jeho procedurách, samostatný od sněmovního výboru; dvě komory jsou části stejného rozpočtového případu, nikoli dvě nezávislé události přerušení pomoci."
+        },
+        {
+          "evidence_id": "document-20261210-senate-plans-funding-vote",
+          "role": "followup",
+          "line_id": "case-us-funding-extension-20261209-senate",
+          "claim": "Večerní zápis Senátu plánuje na 11. prosince v 11:45 EST procedurální hlasování k H.R.1520 o pokračujícím financování. Zápis potvrzuje plán dalšího jednání, nikoli schválený zákon, prezidentský podpis či uskutečněné zastavení pomoci.",
+          "independence_basis": "Jedna zdrojová linie pro přesně vymezený výrok; přetisky nejsou další nezávislé potvrzení."
         }
       ],
-      "reviewed_at": "2026-12-10T07:11:24+01:00",
+      "reviewed_at": "2026-12-11T07:06:57+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-11T07:11:24+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -7547,7 +7554,130 @@
       "case_status": "closed",
       "next_check_by": null,
       "next_action": null
+    },
+    {
+      "id": "case-kaliningrad-putin-measures-20261210",
+      "title": "Putin oznámil opatření pro Kaliningrad; realizace neověřena",
+      "kind": "assessment",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "Putin podle Interfaxu uvedl, že již zadal civilním úřadům a ministerstvu obrany opatření pro zásobování, energetické rezervy a obranu Kaliningradu. Meduza ze stejného vystoupení uvádí příslib posílení vojenské složky. Oznámení neobsahuje ověřitelný harmonogram ani doklad příchodu konkrétních sil.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Obranné zajištění izolované oblasti a politický nátlak jsou alternativou k přípravě útoku. Rétorické odůvodnění zpochybněným přepisem rozhovoru není důkaz jeho pravosti. Výrok neověřuje ukrajinské tvrzení o nové armádě.",
+      "links": [
+        {
+          "evidence_id": "statement-20261210-putin-kaliningrad-reinforcement",
+          "role": "first_report",
+          "line_id": "case-kaliningrad-putin-measures-20261210-putin",
+          "claim": "Putin podle Interfaxu uvedl, že již zadal civilním úřadům a ministerstvu obrany opatření pro zásobování, energetické rezervy a obranu Kaliningradu. Meduza ze stejného vystoupení uvádí příslib posílení vojenské složky. Oznámení neobsahuje ověřitelný harmonogram ani doklad příchodu konkrétních sil.",
+          "independence_basis": "Jedna zdrojová linie pro přesně vymezený výrok; přetisky nejsou další nezávislé potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-11T07:06:57+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-12T07:06:57+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-kaliningrad-civil-defence-project",
+      "title": "MČS připomíná záchranný projekt s dokončením plánovaným na 2031",
+      "kind": "assessment",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "MČS podle Interfaxu připomíná dlouhodobý záchranný projekt v Kaliningradské oblasti, připravovaný již v červenci a s dokončením plánovaným na rok 2031. Oznámení z 10. prosince samo nedokládá čerstvé dokončení nebo útočné nasazení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Civilní ochrana a dlouhý investiční horizont vysvětlují tento dílčí indikátor bez bezprostředního útoku. Nelze jím vyvrátit jinou nezveřejněnou vojenskou přípravu.",
+      "links": [
+        {
+          "evidence_id": "reported-20261210-mchs-kaliningrad-long-term-project",
+          "role": "first_report",
+          "line_id": "case-kaliningrad-civil-defence-project-civil",
+          "claim": "MČS podle Interfaxu připomíná dlouhodobý záchranný projekt v Kaliningradské oblasti, připravovaný již v červenci a s dokončením plánovaným na rok 2031. Oznámení z 10. prosince samo nedokládá čerstvé dokončení nebo útočné nasazení.",
+          "independence_basis": "Jedna zdrojová linie pro přesně vymezený výrok; přetisky nejsou další nezávislé potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-11T07:06:57+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-12T07:06:57+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-czech-ukraine-drone-talks-20261210",
+      "title": "Ukrajina a český Senát jednaly o obranné spolupráci",
+      "kind": "policy",
+      "areas": [
+        "CZE",
+        "UKR"
+      ],
+      "summary": "Zelenskyj po setkání s předsedou českého Senátu Milošem Vystrčilem uvedl pokračující práci na dohodě Drone Deal a snahu dospět brzy k podpisu. Jde o potvrzené veřejné sdělení o jednání; smlouva ani nové dodávky tím nejsou doloženy.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Diplomatická podpora může pokračovat souběžně s nedostatkem materiálu nebo průtahy v jiném programu. Jednání samo neměří rozsah skutečné pomoci.",
+      "links": [
+        {
+          "evidence_id": "statement-20261210-czech-ukraine-drone-talks",
+          "role": "first_report",
+          "line_id": "case-czech-ukraine-drone-talks-20261210-czech",
+          "claim": "Zelenskyj po setkání s předsedou českého Senátu Milošem Vystrčilem uvedl pokračující práci na dohodě Drone Deal a snahu dospět brzy k podpisu. Jde o potvrzené veřejné sdělení o jednání; smlouva ani nové dodávky tím nejsou doloženy.",
+          "independence_basis": "Jedna zdrojová linie pro přesně vymezený výrok; přetisky nejsou další nezávislé potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-11T07:06:57+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-12T07:06:57+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-us-army-pacific-realignment-20261207",
+      "title": "US Army oznámila změnu podřízenosti ve prospěch Pacifiku",
+      "kind": "policy",
+      "areas": [
+        "USA",
+        "EUROPE"
+      ],
+      "summary": "US Army 7. prosince oznámila organizační přeřazení včetně 3. praporu 12. dělostřeleckého pluku pod velení zaměřené na Pacifik. Veřejný dokument zachycuje rozhodnutí o podřízenosti, nikoli doložené fyzické stažení jednotky z Evropy.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Oficiálně uvedeným důvodem je dlouhodobé zaměření na Pacifik. Změna může omezit automatickou dostupnost evropského posílení; to je úsudek, nikoli důkaz ruského donucovacího úspěchu.",
+      "links": [
+        {
+          "evidence_id": "document-20261207-us-army-pacific-realignment",
+          "role": "first_report",
+          "line_id": "case-us-army-pacific-realignment-20261207-army",
+          "claim": "US Army 7. prosince oznámila organizační přeřazení včetně 3. praporu 12. dělostřeleckého pluku pod velení zaměřené na Pacifik. Veřejný dokument zachycuje rozhodnutí o podřízenosti, nikoli doložené fyzické stažení jednotky z Evropy.",
+          "independence_basis": "US Army jako primární autor rozhodnutí. AP přináší rozdílné interpretace jednoho armádního a dvou dalších amerických vojenských činitelů i jednoho činitele NATO, všichni anonymní. ABC a ERR přebírají AP, nejsou další nezávislé redakční linie."
+        }
+      ],
+      "reviewed_at": "2026-12-11T07:06:57+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-12T07:06:57+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-lithuania-kaliningrad-assessment-20261208",
+      "title": "Litevský poradce 8. prosince neviděl konvenční hrozbu z Kaliningradu",
+      "kind": "assessment",
+      "areas": [
+        "LTU",
+        "RUS"
+      ],
+      "summary": "Dostupný úvod reportáže ELTA/Delfi z 8. prosince uvádí, že poradce litevského prezidenta tehdy neviděl konvenční vojenskou hrozbu z Kaliningradu. Navazující Militarnyi stejný rozhovor přebírá a zmiňuje současnou obavu z provokací.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Výrok je omezen konvenční hrozbou a datem 8. prosince, před novými výroky z 10. prosince. Nevylučuje provokace, tajnou přípravu ani pozdější změnu.",
+      "links": [
+        {
+          "evidence_id": "reported-20261208-lithuania-no-conventional-threat",
+          "role": "first_report",
+          "line_id": "case-lithuania-kaliningrad-assessment-20261208-lithuania",
+          "claim": "Dostupný úvod reportáže ELTA/Delfi z 8. prosince uvádí, že poradce litevského prezidenta tehdy neviděl konvenční vojenskou hrozbu z Kaliningradu. Navazující Militarnyi stejný rozhovor přebírá a zmiňuje současnou obavu z provokací.",
+          "independence_basis": "Žinių radijas → ELTA/Delfi → Militarnyi, jedna interview linie. Původní rozhlasový záznam neověřen; Delfi poskytl pouze úvod."
+        }
+      ],
+      "reviewed_at": "2026-12-11T07:06:57+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-12T07:06:57+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 10. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 11. prosince. Staré anotace a historie evidence zachovány."
 }
