@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-11T07:08:13+01:00",
+  "reviewed_at": "2026-12-12T09:05:29+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -7426,7 +7426,7 @@
       "areas": [
         "USA"
       ],
-      "summary": "Sněmovna schválila poměrem 344–74 návrh financování většiny federálních institucí do 19. března 2027 a celoroční financování dvou rozpočtových oblastí. Vlastní výbor zároveň požaduje další postup Senátu a předložení prezidentovi. Jde o schválení jednou komorou, nikoli doložené nabytí účinnosti. Senátní protokol zaznamenává v 18:48 EST neúspěšné procedurální hlasování 45–50 o postupu H.R.2913 a v 19:46 EST podání návrhu na ukončení rozpravy k souhlasu se sněmovním pozměněním H.R.1520. Přijetí financování oběma komorami ani podpis prezidenta tento záznam nedokládá. Večerní zápis Senátu plánuje na 11. prosince v 11:45 EST procedurální hlasování k H.R.1520 o pokračujícím financování. Zápis potvrzuje plán dalšího jednání, nikoli schválený zákon, prezidentský podpis či uskutečněné zastavení pomoci.",
+      "summary": "Sněmovna schválila poměrem 344–74 návrh financování většiny federálních institucí do 19. března 2027 a celoroční financování dvou rozpočtových oblastí. Vlastní výbor zároveň požaduje další postup Senátu a předložení prezidentovi. Jde o schválení jednou komorou, nikoli doložené nabytí účinnosti. Senátní protokol zaznamenává v 18:48 EST neúspěšné procedurální hlasování 45–50 o postupu H.R.2913 a v 19:46 EST podání návrhu na ukončení rozpravy k souhlasu se sněmovním pozměněním H.R.1520. Přijetí financování oběma komorami ani podpis prezidenta tento záznam nedokládá. Večerní zápis Senátu plánuje na 11. prosince v 11:45 EST procedurální hlasování k H.R.1520 o pokračujícím financování. Zápis potvrzuje plán dalšího jednání, nikoli schválený zákon, prezidentský podpis či uskutečněné zastavení pomoci. Zápis Senátu 11. prosince v 20:55 EST potvrzuje schválení souhlasu se sněmovní verzí H.R.1520 poměrem 82–14. Tím se legislativní postup posunul od plánovaného hlasování ke skutečnému přijetí Senátem. Prezidentský podpis ani uskutečněné dodávky Ukrajině tento zápis nepotvrzuje.",
       "russian_involvement": "independent",
       "attribution_basis": "Domácí rozpočtový proces vytváří možnost odvrátit přerušení financování, ale sám nezaručuje přijetí ani dodání zadržovaných interceptorů. Není prokázána ruská příčina rozpočtového sporu.",
       "links": [
@@ -7450,9 +7450,16 @@
           "line_id": "case-us-funding-extension-20261209-senate",
           "claim": "Večerní zápis Senátu plánuje na 11. prosince v 11:45 EST procedurální hlasování k H.R.1520 o pokračujícím financování. Zápis potvrzuje plán dalšího jednání, nikoli schválený zákon, prezidentský podpis či uskutečněné zastavení pomoci.",
           "independence_basis": "Jedna zdrojová linie pro přesně vymezený výrok; přetisky nejsou další nezávislé potvrzení."
+        },
+        {
+          "evidence_id": "document-20261211-senate-passes-funding-bill",
+          "role": "followup",
+          "line_id": "case-us-funding-extension-20261209-senate",
+          "claim": "Zápis Senátu 11. prosince v 20:55 EST potvrzuje schválení souhlasu se sněmovní verzí H.R.1520 poměrem 82–14. Tím se legislativní postup posunul od plánovaného hlasování ke skutečnému přijetí Senátem. Prezidentský podpis ani uskutečněné dodávky Ukrajině tento zápis nepotvrzuje.",
+          "independence_basis": "Jedna zdrojová linie pro přesně vymezený výrok; přetisky nejsou další nezávislé potvrzení."
         }
       ],
-      "reviewed_at": "2026-12-11T07:06:57+01:00",
+      "reviewed_at": "2026-12-12T09:04:36+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-11T07:11:24+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -7677,7 +7684,196 @@
       "case_status": "open",
       "next_check_by": "2026-12-12T07:06:57+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukrenergo-emergency-20261211",
+      "title": "Ukrenergo potvrdilo nouzová omezení 11. prosince",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo 11. prosince potvrzuje skutečná nouzová omezení v Charkovské a Dněpropetrovské oblasti kvůli poškození energetického zařízení po nočních raketových a dronových útocích. Další uvedené oblasti mají výpadky; ty nelze automaticky ztotožnit s nouzovým režimem.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Jde o pokračování energetické kampaně, nikoli samo o sobě o nový kvalitativní stupeň války. Plánované hodinové odstávky 12. prosince nejsou dnešním potvrzením nouzového režimu.",
+      "links": [
+        {
+          "evidence_id": "evt-20261211-ukrenergo-confirmed-emergency-day",
+          "role": "first_report",
+          "line_id": "case-ukrenergo-emergency-20261211-energy",
+          "claim": "Ukrenergo 11. prosince potvrzuje skutečná nouzová omezení v Charkovské a Dněpropetrovské oblasti kvůli poškození energetického zařízení po nočních raketových a dronových útocích. Další uvedené oblasti mají výpadky; ty nelze automaticky ztotožnit s nouzovým režimem.",
+          "independence_basis": "Jedna zdrojová linie pro přesně vymezený výrok; přetisky nejsou další nezávislé potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-12T09:04:36+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-13T09:04:36+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-holiday-truce-proposal-20261211",
+      "title": "Rusko navrhlo sváteční příměří; realizace teprve před ním",
+      "kind": "policy",
+      "areas": [
+        "UKR",
+        "RUS",
+        "USA"
+      ],
+      "summary": "Oficiální ruský přepis potvrzuje návrh příměří na 31. prosince až 2. ledna a 6. až 8. ledna, vždy od 00:01 do 00:01, a výměny zajatců přibližně 15.–16. prosince. Zároveň připisuje Putinovi hrozbu nejtvrdších opatření při skutečném ohrožení Kaliningradu ukrajinskými drony. Trump veřejně uvádí Putinův souhlas se svátečním příměřím 31. prosince až 2. ledna a 6. až 8. ledna; termín 24.–26. prosince podle něj obě strany zvažují. Oznamuje dohodu o výměně 3 404 zajatců, po 1 702 z každé strany. Výměna zatím není uskutečněná. Zelenskyj po hovoru s Trumpem výslovně podpořil vánoční a novoroční příměří. Uvedl diskutované termíny 24.–26. prosince, 31. prosince až 2. ledna a 6.–8. ledna; detaily mají dopracovat týmy. Výměnu zajatců očekává v nejbližší době.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Humanitární vyjednávání může pokračovat souběžně s vojenským nátlakem. Návrh není provedené příměří, výměna ani doložená operační příprava proti NATO.",
+      "links": [
+        {
+          "evidence_id": "statement-20261211-ushakov-holiday-truce",
+          "role": "first_report",
+          "line_id": "case-holiday-truce-proposal-20261211-russia_truce",
+          "claim": "Oficiální ruský přepis potvrzuje návrh příměří na 31. prosince až 2. ledna a 6. až 8. ledna, vždy od 00:01 do 00:01, a výměny zajatců přibližně 15.–16. prosince. Zároveň připisuje Putinovi hrozbu nejtvrdších opatření při skutečném ohrožení Kaliningradu ukrajinskými drony.",
+          "independence_basis": "Jedna zdrojová linie pro přesně vymezený výrok; přetisky nejsou další nezávislé potvrzení."
+        },
+        {
+          "evidence_id": "statement-20261211-trump-holiday-truce",
+          "role": "followup",
+          "line_id": "case-holiday-truce-proposal-20261211-trump",
+          "claim": "Trump veřejně uvádí Putinův souhlas se svátečním příměřím 31. prosince až 2. ledna a 6. až 8. ledna; termín 24.–26. prosince podle něj obě strany zvažují. Oznamuje dohodu o výměně 3 404 zajatců, po 1 702 z každé strany. Výměna zatím není uskutečněná.",
+          "independence_basis": "Přímé veřejné sdělení amerického účastníka stejného diplomatického případu; nikoli další nezávislý případ či důkaz plnění."
+        },
+        {
+          "evidence_id": "statement-20261211-zelensky-supports-holiday-truce",
+          "role": "followup",
+          "line_id": "case-holiday-truce-proposal-20261211-ukraine_truce",
+          "claim": "Zelenskyj po hovoru s Trumpem výslovně podpořil vánoční a novoroční příměří. Uvedl diskutované termíny 24.–26. prosince, 31. prosince až 2. ledna a 6.–8. ledna; detaily mají dopracovat týmy. Výměnu zajatců očekává v nejbližší době.",
+          "independence_basis": "Přímé sdělení ukrajinského účastníka navazujícího hovoru. Stejný diplomatický případ; nepozorované provedení se nepočítá jako nezávisle potvrzené."
+        }
+      ],
+      "reviewed_at": "2026-12-12T09:04:36+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-13T09:04:36+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-norway-counter-sabotage-unit-20261211",
+      "title": "PST posílila prevenci a varovala před ruským verbováním",
+      "kind": "assessment",
+      "areas": [
+        "NOR"
+      ],
+      "summary": "PST oznámila vytvoření jednotky proti sabotážím a uvedla, že Rusko zkoušelo verbovat norské občany k sabotážním úkolům. Text neuvádí novou uskutečněnou ruskou sabotáž v Norsku ani konkrétní datovaný pokročilý plán; vychází také z širšího evropského vývoje.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Posílení prevence může reagovat na kumulovanou hrozbu a nemusí znamenat novou bezprostřední operaci. Norsko je NATO, nikoli EU; veřejné oznámení konkrétní významné fyzické operace v EU nelze z textu odvodit.",
+      "links": [
+        {
+          "evidence_id": "assessment-20261211-pst-counter-sabotage-unit",
+          "role": "first_report",
+          "line_id": "case-norway-counter-sabotage-unit-20261211-pst",
+          "claim": "PST oznámila vytvoření jednotky proti sabotážím a uvedla, že Rusko zkoušelo verbovat norské občany k sabotážním úkolům. Text neuvádí novou uskutečněnou ruskou sabotáž v Norsku ani konkrétní datovaný pokročilý plán; vychází také z širšího evropského vývoje.",
+          "independence_basis": "Jedna zdrojová linie pro přesně vymezený výrok; přetisky nejsou další nezávislé potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-12T09:04:36+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-13T09:04:36+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-belarus-readiness-statement-20261211",
+      "title": "Bělorusko uvádí posílenou službu i sezonní pokles cvičení NATO",
+      "kind": "assessment",
+      "areas": [
+        "BLR",
+        "NATO"
+      ],
+      "summary": "Chrenin uvádí posílené bojové služby u hranic a důležitých ekonomických objektů. Současně hodnotí pokles sousedních cvičení NATO jako sezonní a tvrdí, že hlavní cvičení skončila a jednotky se vrátily do posádek. Popisuje nový výcvikový rok od 1. prosince a reorganizaci speciálních sil na výsadkové útočné vojsko.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Obranná pohotovost, sezonní výcvik a organizační změna jsou alternativou k přípravě přímého vstupu proti Ukrajině. Počty, místa a začátek zvýšené služby nejsou doloženy; hodnocení NATO je tvrzením běloruského představitele.",
+      "links": [
+        {
+          "evidence_id": "statement-20261211-khrenin-readiness-seasonal-nato",
+          "role": "first_report",
+          "line_id": "case-belarus-readiness-statement-20261211-belarus",
+          "claim": "Chrenin uvádí posílené bojové služby u hranic a důležitých ekonomických objektů. Současně hodnotí pokles sousedních cvičení NATO jako sezonní a tvrdí, že hlavní cvičení skončila a jednotky se vrátily do posádek. Popisuje nový výcvikový rok od 1. prosince a reorganizaci speciálních sil na výsadkové útočné vojsko.",
+          "independence_basis": "Jedna zdrojová linie pro přesně vymezený výrok; přetisky nejsou další nezávislé potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-12T09:04:36+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-13T09:04:36+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-belarus-russia-logistics-talks-20261211",
+      "title": "Bělorusko povolilo jednání o týlovém a zdravotnickém zabezpečení",
+      "kind": "policy",
+      "areas": [
+        "BLR",
+        "RUS"
+      ],
+      "summary": "Běloruské MO oznámilo, že Lukašenko schválil návrh dohody s Ruskem o týlovém a zdravotnickém zabezpečení vojenských kontingentů jako základ pro jednání a pověřil MO jednáním a podpisem.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Zmocnění jednat není již uzavřená dohoda, přítomnost nových kontingentů ani jejich bojové nasazení. Může jít o institucionální přípravu spolupráce.",
+      "links": [
+        {
+          "evidence_id": "statement-20261211-belarus-logistics-negotiation",
+          "role": "first_report",
+          "line_id": "case-belarus-russia-logistics-talks-20261211-belarus_logistics",
+          "claim": "Běloruské MO oznámilo, že Lukašenko schválil návrh dohody s Ruskem o týlovém a zdravotnickém zabezpečení vojenských kontingentů jako základ pro jednání a pověřil MO jednáním a podpisem.",
+          "independence_basis": "Jedna zdrojová linie pro přesně vymezený výrok; přetisky nejsou další nezávislé potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-12T09:04:36+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-13T09:04:36+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-kyiv-car-bomb-20261211",
+      "title": "Kyjevský atentát: čtyři mrtví, atribuce ve vyšetřování",
+      "kind": "incident",
+      "areas": [
+        "UKR",
+        "POL",
+        "BLR"
+      ],
+      "summary": "Zelenskyj potvrdil čtyři mrtvé při kyjevském atentátu a sdělil předběžné podezření vůči vojenskému penzistovi s vazbami na Rusko. Podle ukrajinských operativních informací podezřelý před činem překročil hranici s Polskem a byl vyvezen přes Bělorusko. Úplný okruh pachatelů se má teprve zjistit.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Potvrzení veřejného vyšetřovacího tvrzení neověřuje samostatně ruské řízení ani trasu útěku. Útok se stal v Ukrajině; zmínka o polském tranzitu z něj nedělá sabotáž v EU.",
+      "links": [
+        {
+          "evidence_id": "statement-20261211-kyiv-bomb-investigation",
+          "role": "first_report",
+          "line_id": "case-kyiv-car-bomb-20261211-kyiv",
+          "claim": "Zelenskyj potvrdil čtyři mrtvé při kyjevském atentátu a sdělil předběžné podezření vůči vojenskému penzistovi s vazbami na Rusko. Podle ukrajinských operativních informací podezřelý před činem překročil hranici s Polskem a byl vyvezen přes Bělorusko. Úplný okruh pachatelů se má teprve zjistit.",
+          "independence_basis": "Jedna zdrojová linie pro přesně vymezený výrok; přetisky nejsou další nezávislé potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-12T09:04:36+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-13T09:04:36+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-medvedev-nuclear-rhetoric-20261211",
+      "title": "Medveděv znovu připomněl jadernou doktrínu",
+      "kind": "assessment",
+      "areas": [
+        "RUS",
+        "EUROPE"
+      ],
+      "summary": "Medveděv podle Interfaxu připomněl možnost jaderné odpovědi na masové nejaderné napadení a současně tvrdil, že Rusko nechce konflikt s Evropou. Zpráva neoznamuje přesun zbraní, změnu pohotovosti ani rozhodnutí použít jadernou zbraň.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Doktrinální výhrůžka může sloužit odstrašování a nátlaku bez nové operační změny; opakovaná rétorika není samostatná důkazní vrstva připravenosti.",
+      "links": [
+        {
+          "evidence_id": "reported-20261211-medvedev-nuclear-doctrine",
+          "role": "first_report",
+          "line_id": "case-medvedev-nuclear-rhetoric-20261211-medvedev",
+          "claim": "Medveděv podle Interfaxu připomněl možnost jaderné odpovědi na masové nejaderné napadení a současně tvrdil, že Rusko nechce konflikt s Evropou. Zpráva neoznamuje přesun zbraní, změnu pohotovosti ani rozhodnutí použít jadernou zbraň.",
+          "independence_basis": "Jedna zdrojová linie pro přesně vymezený výrok; přetisky nejsou další nezávislé potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-12T09:04:36+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-13T09:04:36+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 11. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 12. prosince. Staré anotace a historie evidence zachovány."
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-11T07:08:13+01:00",
+  "reviewed_at": "2026-12-12T09:05:29+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4863,6 +4863,87 @@
         "RUS"
       ],
       "title": "Litevský poradce 8. prosince neviděl konvenční hrozbu z Kaliningradu",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "evt-20261211-ukrenergo-confirmed-emergency-day": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo potvrdilo nouzová omezení 11. prosince",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "statement-20261211-ushakov-holiday-truce": {
+      "areas": [
+        "UKR",
+        "RUS",
+        "USA"
+      ],
+      "title": "Rusko navrhlo sváteční příměří; realizace teprve před ním",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "statement-20261211-trump-holiday-truce": {
+      "areas": [
+        "USA",
+        "UKR",
+        "RUS"
+      ],
+      "title": "Trump oznámil dohodu o příměří a budoucí výměně",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "statement-20261211-zelensky-supports-holiday-truce": {
+      "areas": [
+        "UKR",
+        "USA",
+        "RUS"
+      ],
+      "title": "Ukrajina podpořila sváteční příměří; detaily zůstávají otevřené",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "document-20261211-senate-passes-funding-bill": {
+      "areas": [
+        "USA"
+      ],
+      "title": "Senát přijal financování 82–14; podpis zvlášť neověřen",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "assessment-20261211-pst-counter-sabotage-unit": {
+      "areas": [
+        "NOR"
+      ],
+      "title": "PST posílila prevenci a varovala před ruským verbováním",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "statement-20261211-khrenin-readiness-seasonal-nato": {
+      "areas": [
+        "BLR",
+        "NATO"
+      ],
+      "title": "Bělorusko uvádí posílenou službu i sezonní pokles cvičení NATO",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "statement-20261211-belarus-logistics-negotiation": {
+      "areas": [
+        "BLR",
+        "RUS"
+      ],
+      "title": "Bělorusko povolilo jednání o týlovém a zdravotnickém zabezpečení",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "statement-20261211-kyiv-bomb-investigation": {
+      "areas": [
+        "UKR",
+        "POL",
+        "BLR"
+      ],
+      "title": "Kyjevský atentát: čtyři mrtví, atribuce ve vyšetřování",
+      "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "reported-20261211-medvedev-nuclear-doctrine": {
+      "areas": [
+        "RUS",
+        "EUROPE"
+      ],
+      "title": "Medveděv znovu připomněl jadernou doktrínu",
       "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
     }
   },

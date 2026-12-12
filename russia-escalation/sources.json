@@ -9430,6 +9430,566 @@
       "priority": 2,
       "cadence_days": 7,
       "tier": 2
+    },
+    {
+      "id": "doc-8d7e0af0e8a4",
+      "name": "Veřejný dokument: www.mil.lv",
+      "url": "https://www.mil.lv/lv/zinas/kuldigas-novada-notiks-zemessardzes-45-kaujas-nodrosinajuma-bataljona-macibas-5",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-0e0b17510eb1",
+      "name": "Veřejný dokument: www.mtc.government.bg",
+      "url": "https://www.mtc.government.bg/bg/category/1/incident-s-tovaren-korab-v-blgarskata-ikonomicheska-zona-na-cherno-more",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-4eb0684b545b",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/s/mod_russia/69073",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-47f8bf6bd4d8",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/s/mod_russia/69108",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-ec7a731bc141",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/s/mod_russia/69144",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-44b46b426982",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/s/mod_russia/69180",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-8b08cc72643a",
+      "name": "Veřejný dokument: www.valitsus.ee",
+      "url": "https://www.valitsus.ee/en/news/prime-minister-michal-preparedness-and-cooperation-stopped-another-sabotage-attempt-russian",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-02b79751d335",
+      "name": "Veřejný dokument: www.vm.ee",
+      "url": "https://www.vm.ee/uudised/valisminister-tsahkna-sulgeme-eesti-venemaa-maanteepiiripunktid",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-ea3c49be71d3",
+      "name": "Veřejný dokument: new.streetinsider.com",
+      "url": "https://new.streetinsider.com/Reuters/France%2Bis%2Bnot%2Bco-belligerent%2Bin%2BUkraine%2C%2BFrench%2Bminister%2Bsays/27363123.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-842f631501a3",
+      "name": "Veřejný dokument: www.mtc.government.bg",
+      "url": "https://www.mtc.government.bg/bg/category/1/ia-morska-administraciya-koordinira-operaciya-po-trsene-i-spasyavane-na-ekipazha-na-koraba-gas-husky",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-a662fc7a8d34",
+      "name": "Veřejný dokument: yle.fi",
+      "url": "https://yle.fi/a/74-20256796",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-f2f65ee3291e",
+      "name": "Veřejný dokument: yle.fi",
+      "url": "https://yle.fi/a/74-20256829",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-59f8809246ce",
+      "name": "Veřejný dokument: www.mapn.ro",
+      "url": "https://www.mapn.ro/cpresa/19480_Informa%C8%9Bie-de-pres%C4%83",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-7c371c866833",
+      "name": "Veřejný dokument: www.gov.uk",
+      "url": "https://www.gov.uk/government/news/1000-long-range-strike-drones-announced-for-ukraine-as-prime-minister-co-chairs-coalition-of-the-willing-in-berlin",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-1d611a3b3433",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/s/DIUkraine/9630",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-12d57fc5b5cd",
+      "name": "Veřejný dokument: www.pst.no",
+      "url": "https://www.pst.no/pst-oppretter-ny-kontrasabotasjeenhet/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-64d19423f2ae",
+      "name": "Veřejný dokument: max.ru",
+      "url": "https://max.ru/MID_Russia/AaJmV2D8Pbc",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-b927a12e2628",
+      "name": "Veřejný dokument: kremlin.ru",
+      "url": "https://kremlin.ru/events/president/news/81523",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-4ef038b5699a",
+      "name": "Veřejný dokument: truthsocial.com",
+      "url": "https://truthsocial.com/@realDonaldTrump/posts/117768762071386597",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-cb3781f44a03",
+      "name": "Veřejný dokument: www.eurointegration.com.ua",
+      "url": "https://www.eurointegration.com.ua/rus/news/2026/12/11/7251968/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-f650dc37e760",
+      "name": "Veřejný dokument: apnews.com",
+      "url": "https://apnews.com/article/a9045cb613a418bbf6c25db995bc9abc",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-011dbb944dc9",
+      "name": "Veřejný dokument: apnews.com",
+      "url": "https://apnews.com/article/78b77d819e3b19773f01337bd4335d73",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-768548bd0270",
+      "name": "Veřejný dokument: www.whitehouse.gov",
+      "url": "https://www.whitehouse.gov/news/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-c28d6808a498",
+      "name": "Veřejný dokument: www.congress.gov",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1520/all-actions",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-9cf47ebf6a5b",
+      "name": "Veřejný dokument: www.mod.gov.lv",
+      "url": "https://www.mod.gov.lv/lv/zinas",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-c6dae3ac01ef",
+      "name": "Veřejný dokument: kapo.ee",
+      "url": "https://kapo.ee/et/uudised.html",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-48fd3af2edec",
+      "name": "Veřejný dokument: www.vsd.lt",
+      "url": "https://www.vsd.lt/naujienos/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-f3506e8615a0",
+      "name": "Veřejný dokument: www.whitehouse.gov",
+      "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-f793b969639b",
+      "name": "Veřejný dokument: www.interfax.ru",
+      "url": "https://www.interfax.ru/russia/1135123",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-734e590ff170",
+      "name": "Veřejný dokument: cert.gov.lv",
+      "url": "https://cert.gov.lv/lv/2026/12/kiberlaikapstakli-2026-novembris",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-4995dab3779b",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/Ukrenergo/5732",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-a6a0b4c89b33",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/modmilby/60661",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-b0995916a68e",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/modmilby/60662",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-9358e7328529",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/V_Zelenskiy_official/22196",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
+    },
+    {
+      "id": "doc-49ec5e61cd52",
+      "name": "Veřejný dokument: t.me",
+      "url": "https://t.me/V_Zelenskiy_official/22198",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness"
+      ],
+      "priority": 2,
+      "cadence_days": 7,
+      "tier": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",
