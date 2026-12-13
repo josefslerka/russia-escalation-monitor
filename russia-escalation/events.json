@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-12T09:05:29+01:00",
+  "reviewed_at": "2026-12-13T08:31:44+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -2058,7 +2058,7 @@
         "DEU",
         "POL"
       ],
-      "summary": "Zářijový útok v Polsku; další zatčení údajného organizátora 3. listopadu je procesní následný vývoj. Není novým útokem ani prvním zveřejněním ruské atribuce.",
+      "summary": "Zářijový útok v Polsku; další zatčení údajného organizátora 3. listopadu je procesní následný vývoj. Není novým útokem ani prvním zveřejněním ruské atribuce. Polská prokuratura 8. prosince zveřejnila, že 7. a 8. prosince obvinila dvě osoby v souvislosti se žhářstvím z 23. září v telekomunikačním sektoru. Podezření na ruské zadání bylo veřejné již 12. října.",
       "russian_involvement": "unknown",
       "attribution_basis": "Nové procesní opatření není nový útok ani první zveřejnění ruské atribuce. Německé a polské úřady spolupracují; starší ABW výslovně připisuje původ důkazů polské straně. Přímý nový německý tiskový text se nepodařilo získat.",
       "links": [
@@ -2082,9 +2082,16 @@
           "line_id": "line-polish-national-prosecution-arson-and-russian-tasking-investigation",
           "claim": "Dřívější hlášení téhož útoku z 23. září a atribuce před začátkem aktuálních oken.",
           "independence_basis": "Starý případ nově kanonicky propojen; ledger a původní tvrzení se nemění."
+        },
+        {
+          "evidence_id": "followup-20261208-polish-charges-september-arson",
+          "role": "followup",
+          "line_id": "line-polish-national-prosecution-arson-and-russian-tasking-investigation",
+          "claim": "Polská prokuratura 8. prosince zveřejnila, že 7. a 8. prosince obvinila dvě osoby v souvislosti se žhářstvím z 23. září v telekomunikačním sektoru. Podezření na ruské zadání bylo veřejné již 12. října.",
+          "independence_basis": "Polské úřady vycházejí ze stejného případu. Nová je fáze trestního řízení. Nezapočítávat další nezávislou atribuci."
         }
       ],
-      "reviewed_at": "2026-11-05T07:28:57+01:00",
+      "reviewed_at": "2026-12-13T08:31:44+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-06T07:28:57+01:00",
       "next_action": "Ověřit čas, rozsah, nezávislé podklady, realizaci a atribuci podle povahy tvrzení."
@@ -5210,7 +5217,7 @@
       "areas": [
         "EST"
       ],
-      "summary": "Estonské obranné síly oznámily začátek cvičení Pikne 23. listopadu a plán trvání do 11. prosince. Přibližně 1 000 domácích a spojeneckých účastníků má cvičit součinnost; instituce předem upozorňuje na zvýšený vojenský provoz. Oznámený výcvik vysvětluje část pozorované aktivity, nikoli ruské přípravy útoku.",
+      "summary": "Estonské obranné síly oznámily začátek cvičení Pikne 23. listopadu a plán trvání do 11. prosince. Přibližně 1 000 domácích a spojeneckých účastníků má cvičit součinnost; instituce předem upozorňuje na zvýšený vojenský provoz. Oznámený výcvik vysvětluje část pozorované aktivity, nikoli ruské přípravy útoku. Estonské obranné síly oznámily, že mnohonárodní cvičení Pikne skončilo 11. prosince v původně ohlášeném termínu.",
       "russian_involvement": "unknown",
       "attribution_basis": "Pravidelný obranný výcvik a práce s již přítomnými spojenci jsou přímou alternativou výkladu každého přesunu jako mimořádné krizové reakce. Budoucí fáze nejsou prohlášeny za dokončené.",
       "links": [
@@ -5220,9 +5227,16 @@
           "line_id": "edf-pikne-20261123",
           "claim": "Estonské obranné síly oznámily začátek cvičení Pikne 23. listopadu a plán trvání do 11. prosince. Přibližně 1 000 domácích a spojeneckých účastníků má cvičit součinnost; instituce předem upozorňuje na zvýšený vojenský provoz. Oznámený výcvik vysvětluje část pozorované aktivity, nikoli ruské přípravy útoku.",
           "independence_basis": "Jedna zdrojová linie pro vymezené tvrzení; další publikace a počet oblastí nezvyšují nezávislost."
+        },
+        {
+          "evidence_id": "followup-20261211-pikne-conclusion",
+          "role": "followup",
+          "line_id": "edf-pikne-20261123",
+          "claim": "Estonské obranné síly oznámily, že mnohonárodní cvičení Pikne skončilo 11. prosince v původně ohlášeném termínu.",
+          "independence_basis": "Stejná instituce jako při zahájení. Oznámila skutečný konec, který lze porovnat s plánem z 23. listopadu."
         }
       ],
-      "reviewed_at": "2026-11-25T07:17:02+01:00",
+      "reviewed_at": "2026-12-13T07:24:09+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-26T07:17:02+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -7426,7 +7440,7 @@
       "areas": [
         "USA"
       ],
-      "summary": "Sněmovna schválila poměrem 344–74 návrh financování většiny federálních institucí do 19. března 2027 a celoroční financování dvou rozpočtových oblastí. Vlastní výbor zároveň požaduje další postup Senátu a předložení prezidentovi. Jde o schválení jednou komorou, nikoli doložené nabytí účinnosti. Senátní protokol zaznamenává v 18:48 EST neúspěšné procedurální hlasování 45–50 o postupu H.R.2913 a v 19:46 EST podání návrhu na ukončení rozpravy k souhlasu se sněmovním pozměněním H.R.1520. Přijetí financování oběma komorami ani podpis prezidenta tento záznam nedokládá. Večerní zápis Senátu plánuje na 11. prosince v 11:45 EST procedurální hlasování k H.R.1520 o pokračujícím financování. Zápis potvrzuje plán dalšího jednání, nikoli schválený zákon, prezidentský podpis či uskutečněné zastavení pomoci. Zápis Senátu 11. prosince v 20:55 EST potvrzuje schválení souhlasu se sněmovní verzí H.R.1520 poměrem 82–14. Tím se legislativní postup posunul od plánovaného hlasování ke skutečnému přijetí Senátem. Prezidentský podpis ani uskutečněné dodávky Ukrajině tento zápis nepotvrzuje.",
+      "summary": "Sněmovna schválila poměrem 344–74 návrh financování většiny federálních institucí do 19. března 2027 a celoroční financování dvou rozpočtových oblastí. Vlastní výbor zároveň požaduje další postup Senátu a předložení prezidentovi. Jde o schválení jednou komorou, nikoli doložené nabytí účinnosti. Senátní protokol zaznamenává v 18:48 EST neúspěšné procedurální hlasování 45–50 o postupu H.R.2913 a v 19:46 EST podání návrhu na ukončení rozpravy k souhlasu se sněmovním pozměněním H.R.1520. Přijetí financování oběma komorami ani podpis prezidenta tento záznam nedokládá. Večerní zápis Senátu plánuje na 11. prosince v 11:45 EST procedurální hlasování k H.R.1520 o pokračujícím financování. Zápis potvrzuje plán dalšího jednání, nikoli schválený zákon, prezidentský podpis či uskutečněné zastavení pomoci. Zápis Senátu 11. prosince v 20:55 EST potvrzuje schválení souhlasu se sněmovní verzí H.R.1520 poměrem 82–14. Tím se legislativní postup posunul od plánovaného hlasování ke skutečnému přijetí Senátem. Prezidentský podpis ani uskutečněné dodávky Ukrajině tento zápis nepotvrzuje. Prezident USA podepsal 12. prosince H.R. 1520. Zákon financuje zákonodárnou moc, vojenské stavby a péči o veterány na celý fiskální rok 2027. Ostatním federálním úřadům prodlužuje financování do 19. března 2027.",
       "russian_involvement": "independent",
       "attribution_basis": "Domácí rozpočtový proces vytváří možnost odvrátit přerušení financování, ale sám nezaručuje přijetí ani dodání zadržovaných interceptorů. Není prokázána ruská příčina rozpočtového sporu.",
       "links": [
@@ -7457,9 +7471,16 @@
           "line_id": "case-us-funding-extension-20261209-senate",
           "claim": "Zápis Senátu 11. prosince v 20:55 EST potvrzuje schválení souhlasu se sněmovní verzí H.R.1520 poměrem 82–14. Tím se legislativní postup posunul od plánovaného hlasování ke skutečnému přijetí Senátem. Prezidentský podpis ani uskutečněné dodávky Ukrajině tento zápis nepotvrzuje.",
           "independence_basis": "Jedna zdrojová linie pro přesně vymezený výrok; přetisky nejsou další nezávislé potvrzení."
+        },
+        {
+          "evidence_id": "document-20261212-hr1520-signed",
+          "role": "followup",
+          "line_id": "case-us-funding-extension-20261209-us",
+          "claim": "Prezident USA podepsal 12. prosince H.R. 1520. Zákon financuje zákonodárnou moc, vojenské stavby a péči o veterány na celý fiskální rok 2027. Ostatním federálním úřadům prodlužuje financování do 19. března 2027.",
+          "independence_basis": "Prezidentský podpis je další úkon po hlasování Senátu o stejném návrhu. Nejde o dvě dodávky."
         }
       ],
-      "reviewed_at": "2026-12-12T09:04:36+01:00",
+      "reviewed_at": "2026-12-13T07:24:09+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-11T07:11:24+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -7718,7 +7739,7 @@
         "RUS",
         "USA"
       ],
-      "summary": "Oficiální ruský přepis potvrzuje návrh příměří na 31. prosince až 2. ledna a 6. až 8. ledna, vždy od 00:01 do 00:01, a výměny zajatců přibližně 15.–16. prosince. Zároveň připisuje Putinovi hrozbu nejtvrdších opatření při skutečném ohrožení Kaliningradu ukrajinskými drony. Trump veřejně uvádí Putinův souhlas se svátečním příměřím 31. prosince až 2. ledna a 6. až 8. ledna; termín 24.–26. prosince podle něj obě strany zvažují. Oznamuje dohodu o výměně 3 404 zajatců, po 1 702 z každé strany. Výměna zatím není uskutečněná. Zelenskyj po hovoru s Trumpem výslovně podpořil vánoční a novoroční příměří. Uvedl diskutované termíny 24.–26. prosince, 31. prosince až 2. ledna a 6.–8. ledna; detaily mají dopracovat týmy. Výměnu zajatců očekává v nejbližší době.",
+      "summary": "Oficiální ruský přepis potvrzuje návrh příměří na 31. prosince až 2. ledna a 6. až 8. ledna, vždy od 00:01 do 00:01, a výměny zajatců přibližně 15.–16. prosince. Zároveň připisuje Putinovi hrozbu nejtvrdších opatření při skutečném ohrožení Kaliningradu ukrajinskými drony. Trump veřejně uvádí Putinův souhlas se svátečním příměřím 31. prosince až 2. ledna a 6. až 8. ledna; termín 24.–26. prosince podle něj obě strany zvažují. Oznamuje dohodu o výměně 3 404 zajatců, po 1 702 z každé strany. Výměna zatím není uskutečněná. Zelenskyj po hovoru s Trumpem výslovně podpořil vánoční a novoroční příměří. Uvedl diskutované termíny 24.–26. prosince, 31. prosince až 2. ledna a 6.–8. ledna; detaily mají dopracovat týmy. Výměnu zajatců očekává v nejbližší době. Zelenskyj uvedl, že s předsedou Evropské rady Antóniem Costou hovořil o americkém návrhu svátečního příměří. Přivítal rovněž postup u 22. balíku sankcí EU.",
       "russian_involvement": "unknown",
       "attribution_basis": "Humanitární vyjednávání může pokračovat souběžně s vojenským nátlakem. Návrh není provedené příměří, výměna ani doložená operační příprava proti NATO.",
       "links": [
@@ -7742,9 +7763,16 @@
           "line_id": "case-holiday-truce-proposal-20261211-ukraine_truce",
           "claim": "Zelenskyj po hovoru s Trumpem výslovně podpořil vánoční a novoroční příměří. Uvedl diskutované termíny 24.–26. prosince, 31. prosince až 2. ledna a 6.–8. ledna; detaily mají dopracovat týmy. Výměnu zajatců očekává v nejbližší době.",
           "independence_basis": "Přímé sdělení ukrajinského účastníka navazujícího hovoru. Stejný diplomatický případ; nepozorované provedení se nepočítá jako nezávisle potvrzené."
+        },
+        {
+          "evidence_id": "statement-20261212-ukraine-costa-truce",
+          "role": "followup",
+          "line_id": "case-holiday-truce-proposal-20261211-ukraine_truce",
+          "claim": "Zelenskyj uvedl, že s předsedou Evropské rady Antóniem Costou hovořil o americkém návrhu svátečního příměří. Přivítal rovněž postup u 22. balíku sankcí EU.",
+          "independence_basis": "Navazující sdělení stejné ukrajinské prezidentské linie jako 11. prosince. Samostatnou skutečností je další jednání."
         }
       ],
-      "reviewed_at": "2026-12-12T09:04:36+01:00",
+      "reviewed_at": "2026-12-13T07:24:09+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-13T09:04:36+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -7873,7 +7901,200 @@
       "case_status": "open",
       "next_check_by": "2026-12-13T09:04:36+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukrenergo-plan-20261213",
+      "title": "Ukrenergo zveřejnilo plán omezení na 13. prosince",
+      "kind": "policy",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo večer 12. prosince ohlásilo na 13. prosinec plánované přerušování dodávek elektřiny ve většině oblastí kvůli následkům útoků.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Rozpis může sloužit k řízení dlouhodobého nedostatku. Sám nedokládá skutečné nouzové omezení ani škodu po pozdějším nočním útoku.",
+      "links": [
+        {
+          "evidence_id": "plan-20261212-ukrenergo-dec13",
+          "role": "first_report",
+          "line_id": "case-ukrenergo-plan-20261213-power",
+          "claim": "Ukrenergo večer 12. prosince ohlásilo na 13. prosinec plánované přerušování dodávek elektřiny ve většině oblastí kvůli následkům útoků.",
+          "independence_basis": "Sdělení provozovatele pro jediný provozní den. Plán je oddělený od dříve potvrzených nouzových dnů."
+        }
+      ],
+      "reviewed_at": "2026-12-13T07:24:09+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-14T07:24:09+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-night-20261213",
+      "title": "Noční útok na Ukrajinu a neověřené tvrzení o třech lodích",
+      "kind": "incident",
+      "areas": [
+        "UKR",
+        "BLACK_SEA"
+      ],
+      "summary": "Ukrajinské vzdušné síly předběžně uvádějí 105 dronů včetně návnad v noci z 12. na 13. prosince a dopady na 18 místech. Útok podle nich v době hlášení pokračoval. Ruské ministerstvo obrany tvrdí, že během noci vedle ukrajinské energetiky zasáhlo tři nákladní lodě u Oděsy a v Černém moři. Tvrzený vojenský náklad, zásahy a identitu lodí se nepodařilo nezávisle ověřit. Správa Oděsy v noci z 12. na 13. prosince hlásila při útoku škodu na soukromé nemovitosti. V okamžiku sdělení neměla informace o zraněných.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Ukrajinské síly hlásí útok a Rusko samo popisuje údery. Účinek na lodě a jejich identita potvrzeny nezávisle nejsou.",
+      "links": [
+        {
+          "evidence_id": "reported-20261213-ukraine-overnight-preliminary",
+          "role": "first_report",
+          "line_id": "case-ukraine-night-20261213-air",
+          "claim": "Ukrajinské vzdušné síly předběžně uvádějí 105 dronů včetně návnad v noci z 12. na 13. prosince a dopady na 18 místech. Útok podle nich v době hlášení pokračoval.",
+          "independence_basis": "Vlastní souhrn ukrajinských vzdušných sil o průběhu útoku. Počet míst není počet nezávislých zdrojů."
+        },
+        {
+          "evidence_id": "claim-20261213-russian-mod-three-freighters",
+          "role": "overlapping_claim",
+          "line_id": "case-ukraine-night-20261213-sea",
+          "claim": "Ruské ministerstvo obrany tvrdí, že během noci vedle ukrajinské energetiky zasáhlo tři nákladní lodě u Oděsy a v Černém moři. Tvrzený vojenský náklad, zásahy a identitu lodí se nepodařilo nezávisle ověřit.",
+          "independence_basis": "Jedno tvrzení ruského ministerstva o téže noci. Ukrajinský celostátní přehled nepotvrzuje jeho konkrétní námořní tvrzení."
+        },
+        {
+          "evidence_id": "statement-20261213-odesa-civil-property",
+          "role": "followup",
+          "line_id": "case-ukraine-night-20261213-odesa",
+          "claim": "Správa Oděsy v noci z 12. na 13. prosince hlásila při útoku škodu na soukromé nemovitosti. V okamžiku sdělení neměla informace o zraněných.",
+          "independence_basis": "Místní zpráva upřesňuje civilní důsledek této noci. Nelze ji použít k potvrzení námořního tvrzení ruského ministerstva."
+        }
+      ],
+      "reviewed_at": "2026-12-13T07:24:09+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-14T07:24:09+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-zaporizhzhia-transit-20261211",
+      "title": "Záporoží 11. prosince. Prezident upřesnil bilanci dvou zásahů veřejné dopravy.",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrajinský prezident 12. prosince uvedl šest mrtvých po prvním a 21 po druhém zásahu veřejné dopravy v Záporoží 11. prosince. Nižší předběžné počty policie se vztahovaly ke stejným událostem.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Změna bilance odpovídá pozdějšímu upřesnění. Nelze z ní samotné určit záměr ani vyvozovat trvalou změnu celé kampaně.",
+      "links": [
+        {
+          "evidence_id": "followup-20261212-zaporizhzhia-public-transport",
+          "role": "first_report",
+          "line_id": "case-zaporizhzhia-transit-20261211-bus",
+          "claim": "Ukrajinský prezident 12. prosince uvedl šest mrtvých po prvním a 21 po druhém zásahu veřejné dopravy v Záporoží 11. prosince. Nižší předběžné počty policie se vztahovaly ke stejným událostem.",
+          "independence_basis": "Dva odlišné zásahy, jedno prezidentské upřesnění. Předběžná policejní a pozdější vládní čísla se nesčítají."
+        }
+      ],
+      "reviewed_at": "2026-12-13T07:24:09+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-14T07:24:09+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-eu-sanctions-22-20261211",
+      "title": "Podle předsednictví se velvyslanci EU dohodli na sankcích. Rozhodnutí Rady se očekává.",
+      "kind": "policy",
+      "areas": [
+        "EU",
+        "RUS"
+      ],
+      "summary": "Podle mluvčího irského předsednictví dospěli velvyslanci zemí EU 11. prosince ke shodě na 22. souboru sankcí vůči Rusku. Lotyšské ministerstvo zahraničí očekává schválení na Radě 14. prosince.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Vyjednaný kompromis může projít dalším rozhodováním se zpožděním. Dosud není doložena účinnost ani dopad na rozhodování Moskvy.",
+      "links": [
+        {
+          "evidence_id": "reported-20261211-coreper-sanctions-22",
+          "role": "first_report",
+          "line_id": "case-eu-sanctions-22-20261211-coreper",
+          "claim": "Podle mluvčího irského předsednictví dospěli velvyslanci zemí EU 11. prosince ke shodě na 22. souboru sankcí vůči Rusku. Lotyšské ministerstvo zahraničí očekává schválení na Radě 14. prosince.",
+          "independence_basis": "Zprávy přebírající irské předsednictví tvoří jednu linii. Lotyšské ministerstvo dokládá jen očekávaný další krok."
+        }
+      ],
+      "reviewed_at": "2026-12-13T07:24:09+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-14T07:24:09+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-fire-service-bill-55231-9",
+      "title": "Ruský návrh počítá s novými úkoly požární služby",
+      "kind": "policy",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "Návrh 55231-9 registrovaný 10. prosince by umožnil vybrané obranné úkoly vojenských útvarů ruské požární služby za zvláštních podmínek. Podle listu Kommersant důvodová zpráva nevyžaduje změnu jejich početního stavu.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Může jít o úpravu pravomocí existujících útvarů. Návrh neukládá povolání záloh a jeho přijetí nebylo ověřeno.",
+      "links": [
+        {
+          "evidence_id": "reported-20261210-fire-service-defence-bill",
+          "role": "first_report",
+          "line_id": "case-fire-service-bill-55231-9-fire",
+          "claim": "Návrh 55231-9 registrovaný 10. prosince by umožnil vybrané obranné úkoly vojenských útvarů ruské požární služby za zvláštních podmínek. Podle listu Kommersant důvodová zpráva nevyžaduje změnu jejich početního stavu.",
+          "independence_basis": "Kommersant cituje návrh. Sekundární rejstřík dokládá čas registrace, Meduza přebírá Kommersant. Přímý přístup ke kartě Dumy selhal."
+        }
+      ],
+      "reviewed_at": "2026-12-13T07:24:09+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-14T07:24:09+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-north-korea-plan-20261208",
+      "title": "Zelenskyj popsal údajný plán zapojit další Severokorejce. Realizace neověřena.",
+      "kind": "assessment",
+      "areas": [
+        "RUS",
+        "PRK"
+      ],
+      "summary": "Zelenskyj 8. prosince připsal Rusku plán zapojit dalších 50 000 severokorejských vojáků. Ve výroku zpochybnil, že by byli určeni proti Ukrajině. Počet, účel ani uskutečnění nebyly nezávisle ověřeny.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Veřejné varování před možným budoucím plánem může být součástí argumentace pro pokračující podporu. Nedokládá přesun ani novou ruskou mobilizační kvótu.",
+      "links": [
+        {
+          "evidence_id": "statement-20261208-north-korean-plan",
+          "role": "first_report",
+          "line_id": "case-north-korea-plan-20261208-korea",
+          "claim": "Zelenskyj 8. prosince připsal Rusku plán zapojit dalších 50 000 severokorejských vojáků. Ve výroku zpochybnil, že by byli určeni proti Ukrajině. Počet, účel ani uskutečnění nebyly nezávisle ověřeny.",
+          "independence_basis": "Ukrajinský prezident je jediným zdrojem tohoto čísla také pro agenturu Anadolu. Jde o výrok, nikoli datum údajného přesunu."
+        }
+      ],
+      "reviewed_at": "2026-12-13T07:24:09+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-14T07:24:09+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-seoul-mission-20261020",
+      "title": "Soul 8. prosince potvrdil trvání rozhodnutí o omezení diplomatické přítomnosti",
+      "kind": "policy",
+      "areas": [
+        "KOR",
+        "UKR"
+      ],
+      "summary": "Jihokorejský mluvčí 8. prosince uvedl, že velvyslanec na Ukrajině pobývá v Koreji a říjnové rozhodnutí o částečném stažení pracovníků trvá. Podle ministerstva pokračuje nezbytná činnost zastoupení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Říjnové rozhodnutí souviselo i s dvoustranným sporem. Prosincová odpověď neprokazuje další odchod ani nové omezení podpory Ukrajině ze strachu z Ruska.",
+      "links": [
+        {
+          "role": "first_report",
+          "line_id": "line-korean-mofa-drawdown-briefing",
+          "claim": "Mluvčí oznamuje rozhodnutí stáhnout část diplomatického personálu kvůli bilaterálnímu sporu o zveřejnění přesunu zajatců i bezpečnosti při ruských útocích. Konzulární personál má zůstat; dokončený odjezd zpráva nedokládá.",
+          "evidence_id": "reported-20261020-south-korea-embassy-drawdown-decision",
+          "independence_basis": "Říjnová zpráva Yonhap vychází z téhož briefingu, který byl nyní ověřen v původním přepisu ministerstva."
+        },
+        {
+          "evidence_id": "followup-20261208-seoul-ukraine-mission",
+          "role": "followup",
+          "line_id": "line-korean-mofa-drawdown-briefing",
+          "claim": "Jihokorejský mluvčí 8. prosince uvedl, že velvyslanec na Ukrajině pobývá v Koreji a říjnové rozhodnutí o částečném stažení pracovníků trvá. Podle ministerstva pokračuje nezbytná činnost zastoupení.",
+          "independence_basis": "Přímá odpověď stejného ministerstva jako u říjnového sdělení převzatého agenturou Yonhap. Jde o kontrolu trvání opatření."
+        }
+      ],
+      "reviewed_at": "2026-12-13T07:24:09+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-14T07:24:09+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 12. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 13. prosince. Staré anotace a historie evidence zachovány."
 }

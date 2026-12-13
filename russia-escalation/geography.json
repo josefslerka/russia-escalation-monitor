@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-12T09:05:29+01:00",
+  "reviewed_at": "2026-12-13T08:31:44+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -4945,6 +4945,102 @@
       ],
       "title": "Medveděv znovu připomněl jadernou doktrínu",
       "note": "Geografický předmět; bez souřadnic. Nejistota a původní data zachovány."
+    },
+    "document-20261212-hr1520-signed": {
+      "areas": [
+        "USA"
+      ],
+      "title": "Bílý dům potvrdil podpis zákona o financování vlády",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "plan-20261212-ukrenergo-dec13": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo zveřejnilo plán omezení na 13. prosince",
+      "note": "Plán pro většinu oblastí Ukrajiny. Skutečné provedení se ověřuje samostatně."
+    },
+    "reported-20261213-ukraine-overnight-preliminary": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské vzdušné síly hlásí pokračující noční útok",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261213-russian-mod-three-freighters": {
+      "areas": [
+        "UKR",
+        "BLACK_SEA"
+      ],
+      "title": "Ruské ministerstvo tvrdí, že zasáhlo tři lodě. Chybí nezávislé potvrzení.",
+      "note": "Zdroj uvádí Oděsu a širší Černé moře. Vlajky, jurisdikce a přesné místo na moři zůstávají neurčené."
+    },
+    "statement-20261213-odesa-civil-property": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Správa Oděsy hlásí škodu na soukromé nemovitosti",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "followup-20261212-zaporizhzhia-public-transport": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Záporoží 11. prosince. Prezident upřesnil bilanci dvou zásahů veřejné dopravy.",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261212-ukraine-costa-truce": {
+      "areas": [
+        "UKR",
+        "EU"
+      ],
+      "title": "Zelenskyj informoval o rozhovoru s Costou o návrhu příměří",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "followup-20261211-pikne-conclusion": {
+      "areas": [
+        "EST"
+      ],
+      "title": "Estonské obranné síly potvrdily ukončení cvičení Pikne podle plánu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "reported-20261211-coreper-sanctions-22": {
+      "areas": [
+        "EU",
+        "RUS"
+      ],
+      "title": "Podle předsednictví se velvyslanci EU dohodli na sankcích. Rozhodnutí Rady se očekává.",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "reported-20261210-fire-service-defence-bill": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Ruský návrh počítá s novými úkoly požární služby",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261208-north-korean-plan": {
+      "areas": [
+        "RUS",
+        "PRK"
+      ],
+      "title": "Zelenskyj popsal údajný plán zapojit další Severokorejce. Realizace neověřena.",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "followup-20261208-seoul-ukraine-mission": {
+      "areas": [
+        "KOR",
+        "UKR"
+      ],
+      "title": "Soul 8. prosince potvrdil trvání rozhodnutí o omezení diplomatické přítomnosti",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "followup-20261208-polish-charges-september-arson": {
+      "areas": [
+        "POL"
+      ],
+      "title": "Polská prokuratura oznámila obvinění v zářijové kauze",
+      "note": "Polsko je místo zářijové události. Prosincová publikace je navazující právní krok."
     }
   },
   "review_scope": [
