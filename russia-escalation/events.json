@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-13T08:31:44+01:00",
+  "reviewed_at": "2026-12-14T07:20:42+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -84,7 +84,7 @@
       "areas": [
         "NLD"
       ],
-      "summary": "ProRail potvrdil úmyslné narušení železničního provozu 15. září a odstranění 35 poruch. Původce byl podle zveřejněného vyjádření neznámý a věc vyšetřovala policie.",
+      "summary": "ProRail potvrdil úmyslné narušení železničního provozu 15. září a odstranění 35 poruch. Původce byl podle zveřejněného vyjádření neznámý a věc vyšetřovala policie. V řízení k železničním incidentům z 15. září byl 1. prosince zadržen a téhož dne propuštěn další podezřelý. Podle policie nadále zůstal podezřelým.",
       "russian_involvement": "unknown",
       "attribution_basis": "Potvrzen úmyslný zásah a provozní dopad; ruská vazba, motiv a pachatel neurčeni.",
       "links": [
@@ -94,12 +94,19 @@
           "line_id": "nld-official-line",
           "claim": "ProRail potvrdil úmyslné narušení železničního provozu 15. září a odstranění 35 poruch. Původce byl podle zveřejněného vyjádření neznámý a věc vyšetřovala policie.",
           "independence_basis": "První zařazení tohoto podkladu; jeden primární dokument, nikoli počet jeho přetisků."
+        },
+        {
+          "evidence_id": "followup-20261202-dutch-prinsjesdag-investigation",
+          "role": "followup",
+          "line_id": "case-20260915-nld-rail-disruption-dutch",
+          "claim": "V řízení k železničním incidentům z 15. září byl 1. prosince zadržen a téhož dne propuštěn další podezřelý. Podle policie nadále zůstal podezřelým.",
+          "independence_basis": "Stejná policejní zpráva byla přístupná na dvou adresách. Jde o vývoj vyšetřování, žádné nové připsání ani prosincový útok."
         }
       ],
       "case_status": "open",
       "next_check_by": "2026-10-29T10:00:00+01:00",
       "next_action": "Vyhledat nový policejní závěr o příčině, původci a motivu; oddělit provozní obnovu od atribuce.",
-      "reviewed_at": "2026-10-28T11:04:01+01:00"
+      "reviewed_at": "2026-12-14T07:20:42+01:00"
     },
     {
       "id": "case-20261010-nld-rail-arson",
@@ -5348,7 +5355,7 @@
         "UKR",
         "NATO"
       ],
-      "summary": "Tomczyk oznámil přípravu omezené zóny uvnitř východního Polska pro přelom prosince a ledna. Sikorski navrhuje sestřely nad Ukrajinou. Návrhy mají rozdílnou geografii a žádný zde přečtený podklad nedokládá schválení aliančního mandátu pro sestřely nad Ukrajinou.",
+      "summary": "Tomczyk oznámil přípravu omezené zóny uvnitř východního Polska pro přelom prosince a ledna. Sikorski navrhuje sestřely nad Ukrajinou. Návrhy mají rozdílnou geografii a žádný zde přečtený podklad nedokládá schválení aliančního mandátu pro sestřely nad Ukrajinou. Polskie Radio informuje o opakované výzvě Radosława Sikorského k větší spojenecké účasti na obraně ukrajinského nebe.",
       "russian_involvement": "unknown",
       "attribution_basis": "Ochrana domácího civilního vzdušného prostoru a politická debata o přeshraničním zachycení nejsou uskutečněnou novou operací. Rozdílné postoje spojenců samy nedokládají příčinu zdrženlivosti.",
       "links": [
@@ -5358,9 +5365,16 @@
           "line_id": "polish-official-policy-remarks-20261125",
           "claim": "Tomczyk oznámil přípravu omezené zóny uvnitř východního Polska pro přelom prosince a ledna. Sikorski navrhuje sestřely nad Ukrajinou. Návrhy mají rozdílnou geografii a žádný zde přečtený podklad nedokládá schválení aliančního mandátu pro sestřely nad Ukrajinou.",
           "independence_basis": "PAP přenáší briefing Tomczyka; Polskie Radio vlastní rozhovor se Sikorským; RMF přidává ministrovo vyjádření a přebírá Bloomberg. Každá linie dokládá jen příslušný výrok, nikoli společný alianční souhlas."
+        },
+        {
+          "evidence_id": "reported-20261213-sikorski-renewed-proposal",
+          "role": "followup",
+          "line_id": "case-polish-air-defence-policy-20261125-poland",
+          "claim": "Polskie Radio informuje o opakované výzvě Radosława Sikorského k větší spojenecké účasti na obraně ukrajinského nebe.",
+          "independence_basis": "Jedno vystoupení citované Polským rozhlasem a poté Ukrajinskou tiskovou agenturou. Obsahově navazuje na listopad, není samostatným rozhodnutím."
         }
       ],
-      "reviewed_at": "2026-11-26T07:16:02+01:00",
+      "reviewed_at": "2026-12-14T07:20:42+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-27T07:16:02+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -7737,9 +7751,11 @@
       "areas": [
         "UKR",
         "RUS",
-        "USA"
+        "USA",
+        "FIN",
+        "NOR"
       ],
-      "summary": "Oficiální ruský přepis potvrzuje návrh příměří na 31. prosince až 2. ledna a 6. až 8. ledna, vždy od 00:01 do 00:01, a výměny zajatců přibližně 15.–16. prosince. Zároveň připisuje Putinovi hrozbu nejtvrdších opatření při skutečném ohrožení Kaliningradu ukrajinskými drony. Trump veřejně uvádí Putinův souhlas se svátečním příměřím 31. prosince až 2. ledna a 6. až 8. ledna; termín 24.–26. prosince podle něj obě strany zvažují. Oznamuje dohodu o výměně 3 404 zajatců, po 1 702 z každé strany. Výměna zatím není uskutečněná. Zelenskyj po hovoru s Trumpem výslovně podpořil vánoční a novoroční příměří. Uvedl diskutované termíny 24.–26. prosince, 31. prosince až 2. ledna a 6.–8. ledna; detaily mají dopracovat týmy. Výměnu zajatců očekává v nejbližší době. Zelenskyj uvedl, že s předsedou Evropské rady Antóniem Costou hovořil o americkém návrhu svátečního příměří. Přivítal rovněž postup u 22. balíku sankcí EU.",
+      "summary": "Oficiální ruský přepis potvrzuje návrh příměří na 31. prosince až 2. ledna a 6. až 8. ledna, vždy od 00:01 do 00:01, a výměny zajatců přibližně 15.–16. prosince. Zároveň připisuje Putinovi hrozbu nejtvrdších opatření při skutečném ohrožení Kaliningradu ukrajinskými drony. Trump veřejně uvádí Putinův souhlas se svátečním příměřím 31. prosince až 2. ledna a 6. až 8. ledna; termín 24.–26. prosince podle něj obě strany zvažují. Oznamuje dohodu o výměně 3 404 zajatců, po 1 702 z každé strany. Výměna zatím není uskutečněná. Zelenskyj po hovoru s Trumpem výslovně podpořil vánoční a novoroční příměří. Uvedl diskutované termíny 24.–26. prosince, 31. prosince až 2. ledna a 6.–8. ledna; detaily mají dopracovat týmy. Výměnu zajatců očekává v nejbližší době. Zelenskyj uvedl, že s předsedou Evropské rady Antóniem Costou hovořil o americkém návrhu svátečního příměří. Přivítal rovněž postup u 22. balíku sankcí EU. Kyjev uvádí, že s představiteli Finska a Norska projednal americký návrh příměří na svátky a koordinoval postoje před G20.",
       "russian_involvement": "unknown",
       "attribution_basis": "Humanitární vyjednávání může pokračovat souběžně s vojenským nátlakem. Návrh není provedené příměří, výměna ani doložená operační příprava proti NATO.",
       "links": [
@@ -7770,9 +7786,16 @@
           "line_id": "case-holiday-truce-proposal-20261211-ukraine_truce",
           "claim": "Zelenskyj uvedl, že s předsedou Evropské rady Antóniem Costou hovořil o americkém návrhu svátečního příměří. Přivítal rovněž postup u 22. balíku sankcí EU.",
           "independence_basis": "Navazující sdělení stejné ukrajinské prezidentské linie jako 11. prosince. Samostatnou skutečností je další jednání."
+        },
+        {
+          "evidence_id": "statement-20261213-nordic-holiday-talks",
+          "role": "followup",
+          "line_id": "ukr-presidency-holiday-talks-20261213",
+          "claim": "Kyjev uvádí, že s představiteli Finska a Norska projednal americký návrh příměří na svátky a koordinoval postoje před G20.",
+          "independence_basis": "Jediná ukrajinská prezidentská linie pro obě konzultace. Příspěvky stejného úřadu se nepočítají zvlášť."
         }
       ],
-      "reviewed_at": "2026-12-13T07:24:09+01:00",
+      "reviewed_at": "2026-12-14T07:20:42+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-13T09:04:36+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -7934,7 +7957,7 @@
         "UKR",
         "BLACK_SEA"
       ],
-      "summary": "Ukrajinské vzdušné síly předběžně uvádějí 105 dronů včetně návnad v noci z 12. na 13. prosince a dopady na 18 místech. Útok podle nich v době hlášení pokračoval. Ruské ministerstvo obrany tvrdí, že během noci vedle ukrajinské energetiky zasáhlo tři nákladní lodě u Oděsy a v Černém moři. Tvrzený vojenský náklad, zásahy a identitu lodí se nepodařilo nezávisle ověřit. Správa Oděsy v noci z 12. na 13. prosince hlásila při útoku škodu na soukromé nemovitosti. V okamžiku sdělení neměla informace o zraněných.",
+      "summary": "Ukrajinské vzdušné síly předběžně uvádějí 105 dronů včetně návnad v noci z 12. na 13. prosince a dopady na 18 místech. Útok podle nich v době hlášení pokračoval. Ruské ministerstvo obrany tvrdí, že během noci vedle ukrajinské energetiky zasáhlo tři nákladní lodě u Oděsy a v Černém moři. Tvrzený vojenský náklad, zásahy a identitu lodí se nepodařilo nezávisle ověřit. Správa Oděsy v noci z 12. na 13. prosince hlásila při útoku škodu na soukromé nemovitosti. V okamžiku sdělení neměla informace o zraněných. Ministerstvo hlásí po útocích výpadky u části odběratelů v devíti oblastech a obtížnější opravy. Zvlášť uvádí téměř 50 obcí bez proudu kvůli počasí ve dvou oblastech. Zelenskyj uvedl škody na kritické infrastruktuře v šesti územích během noci na 13. prosince. Oddělil noční dopad od souhrnu za týden.",
       "russian_involvement": "russian_caused",
       "attribution_basis": "Ukrajinské síly hlásí útok a Rusko samo popisuje údery. Účinek na lodě a jejich identita potvrzeny nezávisle nejsou.",
       "links": [
@@ -7958,9 +7981,23 @@
           "line_id": "case-ukraine-night-20261213-odesa",
           "claim": "Správa Oděsy v noci z 12. na 13. prosince hlásila při útoku škodu na soukromé nemovitosti. V okamžiku sdělení neměla informace o zraněných.",
           "independence_basis": "Místní zpráva upřesňuje civilní důsledek této noci. Nelze ji použít k potvrzení námořního tvrzení ruského ministerstva."
+        },
+        {
+          "evidence_id": "statement-20261213-energy-ministry-nine-regions",
+          "role": "overlapping_claim",
+          "line_id": "case-ukraine-night-20261213-grid",
+          "claim": "Ministerstvo hlásí po útocích výpadky u části odběratelů v devíti oblastech a obtížnější opravy. Zvlášť uvádí téměř 50 obcí bez proudu kvůli počasí ve dvou oblastech.",
+          "independence_basis": "První kontrolované souhrnné hlášení ministerstva po minulé uzávěrce. Údaje různých ukrajinských orgánů se mohou opírat o tatáž místní hlášení."
+        },
+        {
+          "evidence_id": "statement-20261213-ukraine-critical-damage",
+          "role": "overlapping_claim",
+          "line_id": "case-ukraine-night-20261213-infra",
+          "claim": "Zelenskyj uvedl škody na kritické infrastruktuře v šesti územích během noci na 13. prosince. Oddělil noční dopad od souhrnu za týden.",
+          "independence_basis": "Vlastní výrok prezidenta, přebíraný agenturami. Možný překryv s místními a resortními údaji. Nepotvrzuje ruské tvrzení o lodích."
         }
       ],
-      "reviewed_at": "2026-12-13T07:24:09+01:00",
+      "reviewed_at": "2026-12-14T07:20:42+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-14T07:24:09+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -8094,7 +8131,272 @@
       "case_status": "open",
       "next_check_by": "2026-12-14T07:24:09+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-emergency-20261213",
+      "title": "DTEK hlásí pokračující místní nouzové omezení",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "DTEK oznámil, že u části domácností v Dněpropetrovské oblasti trvají nouzové výpadky na pokyn Ukrenerga a běžné rozpisy tam neplatí.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Místní omezení mohou být důsledkem starších škod. Zpráva neurčuje počátek, délku ani celostátní rozsah.",
+      "links": [
+        {
+          "evidence_id": "statement-20261213-dtek-emergency-continuing",
+          "role": "first_report",
+          "line_id": "case-ukraine-emergency-20261213-emergency",
+          "claim": "DTEK oznámil, že u části domácností v Dněpropetrovské oblasti trvají nouzové výpadky na pokyn Ukrenerga a běžné rozpisy tam neplatí.",
+          "independence_basis": "Provozní sdělení distributora. Pokyn připisuje Ukrenergu, jehož vlastní potvrzení nenahrazuje. Přepis LB není další svědectví."
+        }
+      ],
+      "reviewed_at": "2026-12-14T07:20:42+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ukrenergo-plan-20261214",
+      "title": "Ukrenergo oznámilo rozpis na 14. prosince",
+      "kind": "policy",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo na 14. prosince ohlásilo ve většině oblastí plánovaná omezení v průběhu celého dne v souvislosti s předchozími útoky.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Časový rozsah rozpisu neurčuje délku výpadku jednotlivých odběratelů. Skutečné nouzové zásahy vyžadují zvláštní potvrzení.",
+      "links": [
+        {
+          "evidence_id": "plan-20261213-ukrenergo-dec14",
+          "role": "first_report",
+          "line_id": "case-ukrenergo-plan-20261214-schedule",
+          "claim": "Ukrenergo na 14. prosince ohlásilo ve většině oblastí plánovaná omezení v průběhu celého dne v souvislosti s předchozími útoky.",
+          "independence_basis": "Vlastní výhled provozovatele pro nový den, jiná veličina než včerejší lokální nouzový stav."
+        }
+      ],
+      "reviewed_at": "2026-12-14T07:20:42+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-15T07:20:42+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-zaporizhzhia-health-20261213",
+      "title": "Místní úřad hlásí škodu na zdravotnickém zařízení a tři zraněné",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Regionální správa hlásí tři zraněné a poškození zdravotnického zařízení po ruském útoku 13. prosince.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Zpráva popisuje dopad. Záměr z něj nelze samostatně určit. Pozdější zpráva o obytném domě je jiný případ.",
+      "links": [
+        {
+          "evidence_id": "statement-20261213-zaporizhzhia-medical-damage",
+          "role": "first_report",
+          "line_id": "case-zaporizhzhia-health-20261213-clinic",
+          "claim": "Regionální správa hlásí tři zraněné a poškození zdravotnického zařízení po ruském útoku 13. prosince.",
+          "independence_basis": "Původní místní vyjádření, na které odkazuje tisk. Odlišeno od staršího případu veřejné dopravy."
+        }
+      ],
+      "reviewed_at": "2026-12-14T07:20:42+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-odesa-city-20261214",
+      "title": "Oděsa za noc na 14. prosince nehlásí následky ve městě",
+      "kind": "assessment",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Městská správa Oděsy nehlásí dopady na město během noci na 14. prosince, kdy platil letecký poplach.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Závěr je omezený na jednu noc a město. Nezahrnuje okolní moře ani noc na 13. prosince.",
+      "links": [
+        {
+          "evidence_id": "statement-20261214-odesa-no-city-impact",
+          "role": "first_report",
+          "line_id": "case-odesa-city-20261214-odesa",
+          "claim": "Městská správa Oděsy nehlásí dopady na město během noci na 14. prosince, kdy platil letecký poplach.",
+          "independence_basis": "Vlastní zpráva města k nové noci. Úzký protidůkaz vůči představě, že každý poplach znamená škody."
+        }
+      ],
+      "reviewed_at": "2026-12-14T07:20:42+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-eu-china-ukraine-20261213",
+      "title": "Představitelé EU při jednání s Čínou zopakovali postoj k Ukrajině",
+      "kind": "policy",
+      "areas": [
+        "EU",
+        "UKR"
+      ],
+      "summary": "Podle společného sdělení Costa a von der Leyenová při jednání s čínským prezidentem zopakovali evropskou podporu míru založenému na Chartě OSN včetně svrchovanosti a územní celistvosti Ukrajiny.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Formulace může vyjadřovat kontinuitu diplomacie. Čínský závazek ani konkrétní dodávky tím nejsou doloženy.",
+      "links": [
+        {
+          "evidence_id": "statement-20261213-eu-china-ukraine-position",
+          "role": "first_report",
+          "line_id": "case-eu-china-ukraine-20261213-eu",
+          "claim": "Podle společného sdělení Costa a von der Leyenová při jednání s čínským prezidentem zopakovali evropskou podporu míru založenému na Chartě OSN včetně svrchovanosti a územní celistvosti Ukrajiny.",
+          "independence_basis": "Společné komuniké je jeden zdroj i při více řečnících a jazykových verzích."
+        }
+      ],
+      "reviewed_at": "2026-12-14T07:20:42+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-serbia-explosion-20261212",
+      "title": "Srbsko hlásí 14 mrtvých po výbuchu, příčina neuzavřena",
+      "kind": "incident",
+      "areas": [
+        "EUROPE"
+      ],
+      "summary": "Srbské ministerstvo vnitra večer 13. prosince zvýšilo potvrzený počet obětí výbuchu z předchozího dne na 14. Původ exploze tím nevysvětlilo.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Srbské ministerstvo vnitra potvrdilo následky. Příčina ani zapojení cizího státu z tohoto sdělení neplynou.",
+      "links": [
+        {
+          "evidence_id": "statement-20261213-serbia-explosion-toll",
+          "role": "first_report",
+          "line_id": "case-serbia-explosion-20261212-serbia",
+          "claim": "Srbské ministerstvo vnitra večer 13. prosince zvýšilo potvrzený počet obětí výbuchu z předchozího dne na 14. Původ exploze tím nevysvětlilo.",
+          "independence_basis": "Oficiální aktualizace následků. AP převzala počet obětí, oznámení o opatřeních není druhá linie k příčině."
+        }
+      ],
+      "reviewed_at": "2026-12-14T07:20:42+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-15T07:20:42+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-image-zaporizhzhia-20261213",
+      "title": "Ukrajinské centrum zpochybnilo fotografii ze Záporoží",
+      "kind": "assessment",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrajinské centrum označilo snímek vydávaný za doklad přítomnosti ruské skupiny u Záporoží za syntetický. Zaznamenává se stanovisko centra, nikoli datum údajného průniku.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Bez nezávislého rozboru originálu nejde o vlastní potvrzení způsobu vzniku. Reálné škody ve městě tvrzení ze snímku nedokládají.",
+      "links": [
+        {
+          "evidence_id": "statement-20261213-ccd-zaporizhzhia-image",
+          "role": "first_report",
+          "line_id": "case-image-zaporizhzhia-20261213-photo",
+          "claim": "Ukrajinské centrum označilo snímek vydávaný za doklad přítomnosti ruské skupiny u Záporoží za syntetický. Zaznamenává se stanovisko centra, nikoli datum údajného průniku.",
+          "independence_basis": "Oficiální vyjádření a jeho mediální převzetí tvoří jednu linii. Zásah publika i původ distribuce jsou neznámé."
+        }
+      ],
+      "reviewed_at": "2026-12-14T07:20:42+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-znpp-supply-20261209",
+      "title": "Energoatom oznámil obnovení napájení po výpadku 9. prosince",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Energoatom oznámil přerušení vnějšího napájení Záporožské jaderné elektrárny od 15:07 do 17:20 místního času 9. prosince a jeho následné obnovení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Provozovatel uvádí přetížení. Chybí zde nezávislé ověření IAEA. Provozní událost nevypovídá o jaderné pohotovosti Ruska.",
+      "links": [
+        {
+          "evidence_id": "backfill-20261209-energoatom-restored-supply",
+          "role": "first_report",
+          "line_id": "case-znpp-supply-20261209-station",
+          "claim": "Energoatom oznámil přerušení vnějšího napájení Záporožské jaderné elektrárny od 15:07 do 17:20 místního času 9. prosince a jeho následné obnovení.",
+          "independence_basis": "Vlastní vyjádření ukrajinského provozovatele. Starší incidenty ani další jazyková vydání nejsou potvrzením této konkrétní příčiny."
+        }
+      ],
+      "reviewed_at": "2026-12-14T07:20:42+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ukraine-energy-fund-202612",
+      "title": "Ministerstvo hlásí příspěvek z Nizozemska ve výši 69 milionů eur",
+      "kind": "series",
+      "areas": [
+        "UKR",
+        "NLD",
+        "ISL",
+        "PRT"
+      ],
+      "summary": "Ukrajinské ministerstvo uvádí přijatý příspěvek z Nizozemska ve výši 69 milionů eur do fondu energetické podpory. Samostatný den připsání neuvedlo. Ukrajinské ministerstvo uvádí přijatý příspěvek z Islandu ve výši 1,3 milionu eur do fondu energetické podpory. Samostatný den připsání neuvedlo. Ukrajinské ministerstvo uvádí přijatý příspěvek z Portugalska ve výši 800 tisíc eur do fondu energetické podpory. Samostatný den připsání neuvedlo. Ministerstvo uvedlo 8. prosince, že šest oblastí obdrželo v předchozím týdnu prostřednictvím fondu vybavení za více než 5,1 milionu eur.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Příspěvek mohl být sjednán dříve. Převod do fondu nedokládá datum nákupu ani převzetí vybavení.",
+      "links": [
+        {
+          "evidence_id": "backfill-20261211-energy-fund-nl",
+          "role": "first_report",
+          "line_id": "ukraine-energy-ministry-fund-december-2026",
+          "claim": "Ukrajinské ministerstvo uvádí přijatý příspěvek z Nizozemska ve výši 69 milionů eur do fondu energetické podpory. Samostatný den připsání neuvedlo.",
+          "independence_basis": "Jiná platba, stejná instituce. Týdenní přehled její oznámení pouze přebírá."
+        },
+        {
+          "evidence_id": "backfill-20261211-energy-fund-is",
+          "role": "followup",
+          "line_id": "ukraine-energy-ministry-fund-december-2026",
+          "claim": "Ukrajinské ministerstvo uvádí přijatý příspěvek z Islandu ve výši 1,3 milionu eur do fondu energetické podpory. Samostatný den připsání neuvedlo.",
+          "independence_basis": "Jiná platba, stejná instituce. Týdenní přehled její oznámení pouze přebírá."
+        },
+        {
+          "evidence_id": "backfill-20261210-energy-fund-pt",
+          "role": "followup",
+          "line_id": "ukraine-energy-ministry-fund-december-2026",
+          "claim": "Ukrajinské ministerstvo uvádí přijatý příspěvek z Portugalska ve výši 800 tisíc eur do fondu energetické podpory. Samostatný den připsání neuvedlo.",
+          "independence_basis": "Jiná platba, stejná instituce. Týdenní přehled její oznámení pouze přebírá."
+        },
+        {
+          "evidence_id": "backfill-20261208-energy-fund-six-regions",
+          "role": "followup",
+          "line_id": "ukraine-energy-ministry-fund-december-2026",
+          "claim": "Ministerstvo uvedlo 8. prosince, že šest oblastí obdrželo v předchozím týdnu prostřednictvím fondu vybavení za více než 5,1 milionu eur.",
+          "independence_basis": "Týž resort jako u příspěvků, jiná fáze pomoci. Původní oznámení používá předchozí týden, den převzetí jednotlivých dodávek neuvádí."
+        }
+      ],
+      "reviewed_at": "2026-12-14T07:20:42+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-black-sea-shipping-20261214",
+      "title": "Rusko tvrdí, že zasáhlo čtyři nákladní lodě a remorkér. Účinek neověřen",
+      "kind": "incident",
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "summary": "Ruské ministerstvo obrany tvrdí, že během noci na 14. prosince v Černém moři zasáhlo čtyři nákladní lodě a remorkér. Totožnost, náklad, poškození ani vazbu na spojence se nezávisle ověřit nepodařilo.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Možné je pokračování tlaku na Ukrajinu i nadsazený popis výsledků. Zásah neznamená zničení. Hlášení ze dvou nocí mohou popisovat překrývající se plavidla.",
+      "links": [
+        {
+          "evidence_id": "claim-20261214-russian-mod-shipping",
+          "role": "first_report",
+          "line_id": "russian-mod-odesa-shipping-december",
+          "claim": "Ruské ministerstvo obrany tvrdí, že během noci na 14. prosince v Černém moři zasáhlo čtyři nákladní lodě a remorkér. Totožnost, náklad, poškození ani vazbu na spojence se nezávisle ověřit nepodařilo.",
+          "independence_basis": "Nové tvrzení stejného ministerstva k následující noci. Titulek NEWS.ru posílil tvrzení ze zásahu na zničení, vlastní doklad nepřidal. Nejde o potvrzení zprávy z 13. prosince."
+        }
+      ],
+      "reviewed_at": "2026-12-14T07:20:42+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-15T07:20:42+01:00",
+      "next_action": "Ověřit u nezávislých námořních orgánů, provozovatelů a států vlajky skutečný následek, čas a případný překryv s hlášením k 13. prosinci."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 13. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 14. prosince. Staré anotace a historie evidence zachovány."
 }

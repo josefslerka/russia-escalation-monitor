@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-13T08:31:44+01:00",
+  "reviewed_at": "2026-12-14T07:20:42+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -5041,6 +5041,140 @@
       ],
       "title": "Polská prokuratura oznámila obvinění v zářijové kauze",
       "note": "Polsko je místo zářijové události. Prosincová publikace je navazující právní krok."
+    },
+    "statement-20261213-energy-ministry-nine-regions": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské ministerstvo rozlišuje následky útoků a počasí",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261213-dtek-emergency-continuing": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "DTEK hlásí pokračující místní nouzové omezení",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "plan-20261213-ukrenergo-dec14": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo oznámilo rozpis na 14. prosince",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261213-ukraine-critical-damage": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Zelenskyj hlásí noční škody na kritické infrastruktuře",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261213-zaporizhzhia-medical-damage": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Místní úřad hlásí škodu na zdravotnickém zařízení a tři zraněné",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261214-odesa-no-city-impact": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Oděsa za noc na 14. prosince nehlásí následky ve městě",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261213-nordic-holiday-talks": {
+      "areas": [
+        "UKR",
+        "FIN",
+        "NOR"
+      ],
+      "title": "Kyjev potvrzuje rozhovory o návrhu svátečního příměří",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261213-eu-china-ukraine-position": {
+      "areas": [
+        "EU",
+        "UKR"
+      ],
+      "title": "Představitelé EU při jednání s Čínou zopakovali postoj k Ukrajině",
+      "note": "Předmětem je evropská politika k Ukrajině. Místo konání summitu není místem incidentu."
+    },
+    "reported-20261213-sikorski-renewed-proposal": {
+      "areas": [
+        "POL",
+        "UKR",
+        "NATO"
+      ],
+      "title": "Podle Polského rozhlasu Sikorski zopakoval návrh spojencům",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261213-serbia-explosion-toll": {
+      "areas": [
+        "EUROPE"
+      ],
+      "title": "Srbsko hlásí 14 mrtvých po výbuchu, příčina neuzavřena",
+      "note": "Událost v Srbsku, které nemá vlastní kód v mapě. Použita širší Evropa, bez přiřazení EU či NATO."
+    },
+    "statement-20261213-ccd-zaporizhzhia-image": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské centrum zpochybnilo fotografii ze Záporoží",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "followup-20261202-dutch-prinsjesdag-investigation": {
+      "areas": [
+        "NLD"
+      ],
+      "title": "Nizozemská policie oznámila další zadržení v zářijové věci",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "backfill-20261209-energoatom-restored-supply": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Energoatom oznámil obnovení napájení po výpadku 9. prosince",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "backfill-20261211-energy-fund-nl": {
+      "areas": [
+        "UKR",
+        "NLD"
+      ],
+      "title": "Ministerstvo hlásí příspěvek z Nizozemska ve výši 69 milionů eur",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "backfill-20261211-energy-fund-is": {
+      "areas": [
+        "UKR",
+        "ISL"
+      ],
+      "title": "Ministerstvo hlásí příspěvek z Islandu ve výši 1,3 milionu eur",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "backfill-20261210-energy-fund-pt": {
+      "areas": [
+        "UKR",
+        "PRT"
+      ],
+      "title": "Ministerstvo hlásí příspěvek z Portugalska ve výši 800 tisíc eur",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "backfill-20261208-energy-fund-six-regions": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ministerstvo uvádí převzetí vybavení v šesti oblastech",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261214-russian-mod-shipping": {
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "title": "Rusko tvrdí, že zasáhlo čtyři nákladní lodě a remorkér. Účinek neověřen",
+      "note": "Pouze Černé moře podle tvrzení zdroje. Přesná poloha, jurisdikce a vlajka nedoloženy."
     }
   },
   "review_scope": [

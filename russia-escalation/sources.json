@@ -10967,6 +10967,515 @@
       "tier": 2,
       "priority": 2,
       "cadence_days": 30
+    },
+    {
+      "id": "outlet-369c569a57b0",
+      "name": "Veřejný zdroj polskieradio.pl",
+      "url": "https://www.polskieradio.pl/",
+      "areas": [
+        "POL",
+        "UKR",
+        "NATO"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-d28b5bb4ffa8",
+      "name": "Veřejný zdroj megatv.com",
+      "url": "https://www.megatv.com/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "doc-f3a7c4c264b3",
+      "name": "Správa Vinnycké oblasti (Telegram)",
+      "url": "https://t.me/s/NataliaZabolotna_VinODA",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "doc-19d8dbe18d95",
+      "name": "Správa Záporožské oblasti (Telegram)",
+      "url": "https://t.me/s/zoda_gov_ua",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "doc-198580200f1d",
+      "name": "Ukrajinské centrum pro boj s dezinformacemi (Telegram)",
+      "url": "https://t.me/s/CenterCounteringDisinformation",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-b2ff5648169b",
+      "name": "Veřejný zdroj hcg.gr",
+      "url": "https://www.hcg.gr/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-28a2f3f453f5",
+      "name": "Veřejný zdroj mod.mil.gr",
+      "url": "https://www.mod.mil.gr/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-39fb7bcc3bc5",
+      "name": "Veřejný zdroj english.mapn.ro",
+      "url": "https://english.mapn.ro/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-02aae2789c1c",
+      "name": "Veřejný zdroj energoatom.com.ua",
+      "url": "https://energoatom.com.ua/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-b1ba20de3138",
+      "name": "Veřejný zdroj srbija.gov.rs",
+      "url": "https://www.srbija.gov.rs/",
+      "areas": [
+        "EUROPE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-8d5981a347b9",
+      "name": "Veřejný zdroj mod.gov.rs",
+      "url": "https://www.mod.gov.rs/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-e10099b1d747",
+      "name": "Veřejný zdroj lb.ua",
+      "url": "https://lb.ua/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-35c155d9627b",
+      "name": "Veřejný zdroj financialports.com",
+      "url": "https://financialports.com/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-ee6333d6339c",
+      "name": "Veřejný zdroj theatlantic.com",
+      "url": "https://www.theatlantic.com/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-bb0db58b3b68",
+      "name": "Veřejný zdroj presidentti.fi",
+      "url": "https://www.presidentti.fi/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-6f0124a88eea",
+      "name": "Veřejný zdroj mapn.ro",
+      "url": "https://www.mapn.ro/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "doc-e190f816932a",
+      "name": "Kreml, veřejná sdělení (Telegram)",
+      "url": "https://t.me/s/news_kremlin",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "doc-808824a2b4ec",
+      "name": "Ministerstvo energetiky Ukrajiny (Telegram)",
+      "url": "https://t.me/s/energyofukraine",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-4a3a6b999a1a",
+      "name": "Veřejný zdroj mev.gov.ua",
+      "url": "https://mev.gov.ua/",
+      "areas": [
+        "UKR",
+        "NLD"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-fc22bad7be18",
+      "name": "Veřejný zdroj ukrinform.net",
+      "url": "https://www.ukrinform.net/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-3a570d4e0ea0",
+      "name": "Veřejný zdroj uspa.gov.ua",
+      "url": "https://www.uspa.gov.ua/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-2f4cc3aed6d8",
+      "name": "Veřejný zdroj mindev.gov.ua",
+      "url": "https://mindev.gov.ua/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-96ca97cd894e",
+      "name": "Veřejný zdroj marad.gov.ua",
+      "url": "https://marad.gov.ua/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-f3e5032cc2da",
+      "name": "Veřejný zdroj imo.org",
+      "url": "https://www.imo.org/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-6fc8f1a6c7b0",
+      "name": "Veřejný zdroj naval.ro",
+      "url": "https://www.naval.ro/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-50be668b70e8",
+      "name": "Veřejný zdroj news.ru",
+      "url": "https://news.ru/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "nld-om",
+      "name": "Nizozemské státní zastupitelství",
+      "url": "https://www.om.nl/",
+      "areas": [
+        "NLD"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "nld-opentk",
+      "name": "OpenTK, kopie parlamentních písemností",
+      "url": "https://berthub.eu/tkconv/",
+      "areas": [
+        "NLD"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 3
+    },
+    {
+      "id": "nld-tk",
+      "name": "Tweede Kamer",
+      "url": "https://www.tweedekamer.nl/",
+      "areas": [
+        "NLD"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "cze-government-news",
+      "name": "Vláda České republiky",
+      "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",
