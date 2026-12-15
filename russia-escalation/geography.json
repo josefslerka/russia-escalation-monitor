@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-15T07:49:55+01:00",
+  "reviewed_at": "2026-12-15T08:35:58+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -5308,15 +5308,15 @@
       "areas": [
         "BLACK_SEA"
       ],
-      "title": "Moskva tvrdí, že během dne 14. prosince zasáhlo dvě nákladní lodě",
-      "note": "Bez ověření jurisdikce, vlajky nebo konkrétní polohy."
+      "title": "Ruské ministerstvo obrany tvrdí, že během dne 14. prosince zasáhlo dvě nákladní lodě",
+      "note": "Bez ověření jurisdikce, vlajky nebo konkrétní polohy. Titulek upřesňuje původce tvrzení kvůli shodě podmětu s přísudkem. Místo a míra ověření zůstávají stejné."
     },
     "claim-20261215-night-russian-shipping": {
       "areas": [
         "BLACK_SEA"
       ],
-      "title": "Moskva tvrdí, že v noci na 15. prosince zasáhlo jednu nákladní loď",
-      "note": "Bez ověření jurisdikce, vlajky nebo konkrétní polohy."
+      "title": "Ruské ministerstvo obrany tvrdí, že v noci na 15. prosince zasáhlo jednu nákladní loď",
+      "note": "Bez ověření jurisdikce, vlajky nebo konkrétní polohy. Titulek upřesňuje původce tvrzení kvůli shodě podmětu s přísudkem. Místo a míra ověření zůstávají stejné."
     },
     "statement-20261215-odesa-infrastructure": {
       "areas": [
