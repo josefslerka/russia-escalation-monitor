@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-14T07:20:42+01:00",
+  "reviewed_at": "2026-12-15T07:49:55+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -5175,6 +5175,163 @@
       ],
       "title": "Rusko tvrdí, že zasáhlo čtyři nákladní lodě a remorkér. Účinek neověřen",
       "note": "Pouze Černé moře podle tvrzení zdroje. Přesná poloha, jurisdikce a vlajka nedoloženy."
+    },
+    "backfill-20261212-interior-services-resumption": {
+      "areas": [
+        "CZE"
+      ],
+      "title": "ČTK popsala obnovení části služeb po incidentu na vnitru",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261214-nukib-interior-incident": {
+      "areas": [
+        "CZE"
+      ],
+      "title": "NÚKIB potvrdil řešení incidentu na Ministerstvu vnitra",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "reported-20261214-interior-emergency-service": {
+      "areas": [
+        "CZE"
+      ],
+      "title": "Ministr hlásí obnovu veřejných služeb, cizinecká agenda zatím v krizovém režimu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261214-russia-three-pauses": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Moskva oznámila pokyn ke třem svátečním přestávkám",
+      "note": "Předmětem je oznámení 14. prosince o budoucích přestávkách na Ukrajině."
+    },
+    "statement-20261214-ukraine-political-parameters": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Kyjev potvrzuje politickou shodu s USA, vojenské podmínky zbývá dohodnout",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "reported-20261214-lithuania-kaliningrad-assessment": {
+      "areas": [
+        "LTU",
+        "RUS"
+      ],
+      "title": "Litevský poradce nepotvrzuje rozsah ani rychlost posílení u Kaliningradu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "assessment-20261214-uk-jic-2027-outlook": {
+      "areas": [
+        "NATO",
+        "UKR"
+      ],
+      "title": "Britské hodnocení pro rok 2027 rozlišuje tlak na spojence a otevřenou válku",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261214-eu-hybrid-assessment": {
+      "areas": [
+        "EU"
+      ],
+      "title": "EU oznámila politickou shodu na 22. balíku a hodnotí dřívější případy",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "decision-20261214-eu-2774-designations": {
+      "areas": [
+        "EU"
+      ],
+      "title": "Rozhodnutí EU 2026/2774 vstoupilo v platnost",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "attribution-20261214-uk-june-cyber-incident": {
+      "areas": [
+        "GBR"
+      ],
+      "title": "Londýn připisuje červnový incident s téměř úplnou jistotou FSB",
+      "note": "Britský incident je datován pouze měsícem. Prosincová atribuce jeho datum nemění. Země není členem EU."
+    },
+    "reported-20261214-kremlin-rejects-uk-attribution": {
+      "areas": [
+        "GBR"
+      ],
+      "title": "Podle AP Kreml odmítl britské připsání útoku",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "reported-20261214-belarus-scheduled-training": {
+      "areas": [
+        "BLR"
+      ],
+      "title": "Podle iSANS popsal Minsk výcvik 8. až 11. prosince jako plánovaný",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "backfill-20261213-putin-strategic-service-claim": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Putin podle Ukrinformu mluví o dřívější změně u strategických sil",
+      "note": "Tvrzené provedení před několika měsíci nemá ověřitelné datum. Čas záznamu rozhovoru ani vydání není čas změny."
+    },
+    "statement-20261214-ukrenergo-seven-regions": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo uvádí výpadky části odběratelů v sedmi oblastech",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261214-dtek-regional-outage": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "DTEK potvrzuje část regionálního výpadku",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "plan-20261214-ukrenergo-dec15": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo zveřejnilo plán omezení na 15. prosince",
+      "note": "Plán pro většinu oblastí. Datum plánu není potvrzením jeho provedení."
+    },
+    "statement-20261214-ukraine-fund-australia": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajina potvrdila australský příspěvek 6,06 milionu eur",
+      "note": "Předmětem je podpora ukrajinské energetiky. Datum platby chybí."
+    },
+    "statement-20261214-ukraine-fund-deliveries": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajina hlásí převzetí vybavení za téměř 2,5 milionu eur",
+      "note": "Ministerstvo uvedlo předchozí týden bez konkrétních dnů dodání."
+    },
+    "claim-20261214-day-russian-shipping": {
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "title": "Moskva tvrdí, že během dne 14. prosince zasáhlo dvě nákladní lodě",
+      "note": "Bez ověření jurisdikce, vlajky nebo konkrétní polohy."
+    },
+    "claim-20261215-night-russian-shipping": {
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "title": "Moskva tvrdí, že v noci na 15. prosince zasáhlo jednu nákladní loď",
+      "note": "Bez ověření jurisdikce, vlajky nebo konkrétní polohy."
+    },
+    "statement-20261215-odesa-infrastructure": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Oděsa hlásí útoky na infrastrukturu bez zranění ve městě",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "backfill-20261208-finland-package-36": {
+      "areas": [
+        "FIN",
+        "UKR"
+      ],
+      "title": "Finsko oznámilo přípravu 36. balíku pomoci Ukrajině",
+      "note": "Obě země jsou stranami oznámené pomoci. Dnem události je oznámení, datum převzetí doloženo není."
     }
   },
   "review_scope": [

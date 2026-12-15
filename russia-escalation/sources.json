@@ -11476,6 +11476,720 @@
       "priority": 2,
       "cadence_days": 30,
       "tier": 1
+    },
+    {
+      "id": "outlet-a3df06f60e85",
+      "name": "ČTK / České noviny",
+      "url": "https://www.ceskenoviny.cz/",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-0b47ae4b72a8",
+      "name": "Veřejný zdroj berthub.eu",
+      "url": "https://berthub.eu/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-c6329ef1c0b0",
+      "name": "Veřejný zdroj streetinsider.com",
+      "url": "https://www.streetinsider.com/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-3facb60a86cb",
+      "name": "Yle",
+      "url": "https://yle.fi/",
+      "areas": [
+        "FIN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-d76738ad6412",
+      "name": "Veřejný zdroj err.ee",
+      "url": "https://www.err.ee/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-ad987011d0f7",
+      "name": "LRT",
+      "url": "https://www.lrt.lt/",
+      "areas": [
+        "LTU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-1dbc4e5372e0",
+      "name": "Mediazona",
+      "url": "https://zona.media/",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-c32c5179ce07",
+      "name": "Veřejný kanál ampu_uspa",
+      "url": "https://t.me/s/ampu_uspa",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-dbc9469b91e9",
+      "name": "Veřejný kanál kremlin_russian",
+      "url": "https://t.me/s/kremlin_russian",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-4bcd5d9f0791",
+      "name": "BelTA",
+      "url": "https://eng.belta.by/",
+      "areas": [
+        "BLR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-20093eb71215",
+      "name": "Pohraniční služba Ukrajiny",
+      "url": "https://www.dpsu.gov.ua/",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-44664e6c9d96",
+      "name": "ICRP",
+      "url": "https://www.icrp.org/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 3
+    },
+    {
+      "id": "outlet-976d31fadb33",
+      "name": "Veřejný zdroj un.org",
+      "url": "https://www.un.org/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-8c405fa5d3bb",
+      "name": "Veřejný zdroj state.gov",
+      "url": "https://www.state.gov/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-ada41e63adbf",
+      "name": "Vláda České republiky",
+      "url": "https://www.vlada.cz/",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-f52cba412fb2",
+      "name": "Finský úřad pro radiační bezpečnost",
+      "url": "https://www.stuk.fi/",
+      "areas": [
+        "FIN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-14e12a224c64",
+      "name": "Veřejný zdroj almannavarnir.is",
+      "url": "https://www.almannavarnir.is/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-3faeab2f8a7a",
+      "name": "Veřejný zdroj government.is",
+      "url": "https://www.government.is/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-196c5bff1980",
+      "name": "Veřejný zdroj nsm.no",
+      "url": "https://www.nsm.no/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-791a5b9bdfd1",
+      "name": "Veřejný zdroj defmin.fi",
+      "url": "https://www.defmin.fi/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-73f11835f279",
+      "name": "Veřejný zdroj bundesregierung.de",
+      "url": "https://www.bundesregierung.de/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-cda5ba8dfb5b",
+      "name": "Veřejný zdroj npsa.gov.uk",
+      "url": "https://www.npsa.gov.uk/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-c3d35a47151b",
+      "name": "Veřejný kanál Koord_shtab",
+      "url": "https://t.me/s/Koord_shtab",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-ecef6f1de8ab",
+      "name": "Veřejný zdroj valitsus.ee",
+      "url": "https://www.valitsus.ee/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-3dccda255232",
+      "name": "Istituto Affari Internazionali",
+      "url": "https://www.iai.it/",
+      "areas": [
+        "ITA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 3
+    },
+    {
+      "id": "outlet-d3062639b109",
+      "name": "IStories",
+      "url": "https://istories.media/",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-9a54c0e37dde",
+      "name": "Verstka",
+      "url": "https://verstka.media/",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-a36804898751",
+      "name": "Eurojust",
+      "url": "https://www.eurojust.europa.eu/",
+      "areas": [
+        "EU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-db8a2deff041",
+      "name": "Europol",
+      "url": "https://www.europol.europa.eu/",
+      "areas": [
+        "EU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-2fd46176b881",
+      "name": "Ekonomična pravda",
+      "url": "https://www.epravda.com.ua/",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-755d875ac999",
+      "name": "Portál veřejné správy",
+      "url": "https://gov.cz/",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-b368bddb76a8",
+      "name": "Verchovna rada",
+      "url": "https://www.rada.gov.ua/",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-496ca50db1dd",
+      "name": "Švédské krizové informace",
+      "url": "https://www.krisinformation.se/",
+      "areas": [
+        "SWE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-f43bcc5fe43c",
+      "name": "Finské ministerstvo zahraničí",
+      "url": "https://um.fi/",
+      "areas": [
+        "FIN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-8e8d19a6c58e",
+      "name": "Ministerstvo vnitra ČR",
+      "url": "https://www.mvcr.cz/",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-177e0f39b935",
+      "name": "Digitální a informační agentura",
+      "url": "https://www.dia.gov.cz/",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-df14735432a5",
+      "name": "Ministerstvo vnitra",
+      "url": "https://mv.gov.cz/",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-18c5962ba323",
+      "name": "Veřejný zdroj vlada.gov.cz",
+      "url": "https://vlada.gov.cz/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-5b670497a99c",
+      "name": "UN News",
+      "url": "https://news.un.org/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-b769d6d601ec",
+      "name": "Úřední věstník EU",
+      "url": "https://eur-lex.europa.eu/",
+      "areas": [
+        "EU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-04890cf7b3b9",
+      "name": "iSANS",
+      "url": "https://isans.org/",
+      "areas": [
+        "BLR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 3
+    },
+    {
+      "id": "outlet-06b433db1222",
+      "name": "Veřejný zdroj vm.ee",
+      "url": "https://www.vm.ee/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",
