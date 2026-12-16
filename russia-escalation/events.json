@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-15T07:49:55+01:00",
+  "reviewed_at": "2026-12-16T09:51:01+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -5961,9 +5961,9 @@
       "areas": [
         "RUS"
       ],
-      "summary": "Idite lesom hlásí více oznámení o omezeních rezervistům kvůli elektronickým předvoláním. Zároveň uvádí případy chybějících rozhodnutí v rejstříku a nepotvrzené faktické vynucení. Národní rozsah, regionální synchronizace ani počet skutečně nuceně povolaných nebyly ověřeny. NGO popisuje 33letého rezervistu z Tulské oblasti, který po notifikaci omezení z 30. listopadu získal a splatil krátký bankovní úvěr. V této klientské výpovědi se zákaz úvěru neprojevil. Nejde o nezávislé bankovní ověření ani důkaz funkčnosti všech omezení.",
+      "summary": "Idite lesom hlásí více oznámení o omezeních rezervistům kvůli elektronickým předvoláním. Zároveň uvádí případy chybějících rozhodnutí v rejstříku a nepotvrzené faktické vynucení. Národní rozsah, regionální synchronizace ani počet skutečně nuceně povolaných nebyly ověřeny. NGO popisuje 33letého rezervistu z Tulské oblasti, který po notifikaci omezení z 30. listopadu získal a splatil krátký bankovní úvěr. V této klientské výpovědi se zákaz úvěru neprojevil. Nejde o nezávislé bankovní ověření ani důkaz funkčnosti všech omezení. Poradna uvádí různé zkušenosti s omezeními rezervistů. V jednom popsaném případě následoval zápis do majetkového registru 3. prosince po rozhodnutí z 29. června. Jinde lidé úkon provedli i po upozornění.",
       "russian_involvement": "unknown",
-      "attribution_basis": "Automatizované nebo chybné administrativní notifikace a běžné registrační úkony mohou část hlášení vysvětlit. Vybraná klientská svědectví neprokazují federální závazný příkaz pro 100 000 osob ani uskutečněnou významnou mobilizační vlnu.",
+      "attribution_basis": "Jedna poradna přebírá zkušenosti klientů z různých měsíců. Plošné provádění není doloženo.",
       "links": [
         {
           "evidence_id": "claim-20261130-reservist-restriction-notifications",
@@ -5978,9 +5978,16 @@
           "line_id": "line-case-reservist-notifications-20261130",
           "claim": "NGO popisuje 33letého rezervistu z Tulské oblasti, který po notifikaci omezení z 30. listopadu získal a splatil krátký bankovní úvěr. V této klientské výpovědi se zákaz úvěru neprojevil. Nejde o nezávislé bankovní ověření ani důkaz funkčnosti všech omezení.",
           "independence_basis": "Pokračování stejné NGO linie o notifikacích rezervistům; nezvyšuje počet nezávislých zdrojových rodin. Kanonické sjednocení názvu linie s původním záznamem: stejná NGO, nikoli nové nezávislé potvrzení. Původní ledger se nemění."
+        },
+        {
+          "evidence_id": "followup-20261215-reservist-uneven-enforcement",
+          "role": "followup",
+          "line_id": "line-case-reservist-notifications-20261130",
+          "claim": "Poradna uvádí různé zkušenosti s omezeními rezervistů. V jednom popsaném případě následoval zápis do majetkového registru 3. prosince po rozhodnutí z 29. června. Jinde lidé úkon provedli i po upozornění.",
+          "independence_basis": "Stejná poradna jako 30. listopadu a 1. prosince. Výzva ze 14. prosince a následné reakce tvoří jedinou linii. Individuální podklady se nezdařilo nezávisle ověřit."
         }
       ],
-      "reviewed_at": "2026-12-02T07:16:29+01:00",
+      "reviewed_at": "2026-12-16T07:12:04+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-02T07:13:57+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -8413,9 +8420,10 @@
       "title": "Neověřená ruská hlášení o nákladních lodích v Černém moři",
       "kind": "incident",
       "areas": [
-        "BLACK_SEA"
+        "BLACK_SEA",
+        "UKR"
       ],
-      "summary": "Ruské ministerstvo obrany tvrdí, že během noci na 14. prosince v Černém moři zasáhlo čtyři nákladní lodě a remorkér. Totožnost, náklad, poškození ani vazbu na spojence se nezávisle ověřit nepodařilo. Ruské ministerstvo obrany tvrdí, že v Černém moři během dne 14. prosince zasáhlo dvě nákladní lodě. Nezávislé potvrzení škod a vztahu ke spojencům chybí. Ruské ministerstvo obrany tvrdí, že v Černém moři v noci na 15. prosince zasáhlo jednu nákladní loď. Nezávislé potvrzení škod a vztahu ke spojencům chybí.",
+      "summary": "Ruské ministerstvo obrany tvrdí, že během noci na 14. prosince v Černém moři zasáhlo čtyři nákladní lodě a remorkér. Totožnost, náklad, poškození ani vazbu na spojence se nezávisle ověřit nepodařilo. Ruské ministerstvo obrany tvrdí, že v Černém moři během dne 14. prosince zasáhlo dvě nákladní lodě. Nezávislé potvrzení škod a vztahu ke spojencům chybí. Ruské ministerstvo obrany tvrdí, že v Černém moři v noci na 15. prosince zasáhlo jednu nákladní loď. Nezávislé potvrzení škod a vztahu ke spojencům chybí. Moskva tvrdí, že 15. prosince během dne zasáhla další nákladní loď v Oděse. Ve sdělení ji neidentifikovala.",
       "russian_involvement": "unknown",
       "attribution_basis": "Možné je pokračování tlaku na Ukrajinu i nadsazený popis výsledků. Zásah neznamená zničení. Hlášení ze dvou nocí mohou popisovat překrývající se plavidla.",
       "links": [
@@ -8439,9 +8447,16 @@
           "line_id": "russian-mod-odesa-shipping-december",
           "claim": "Ruské ministerstvo obrany tvrdí, že v Černém moři v noci na 15. prosince zasáhlo jednu nákladní loď. Nezávislé potvrzení škod a vztahu ke spojencům chybí.",
           "independence_basis": "Další časově odlišné tvrzení téhož ministerstva, bez možnosti ověřit počet různých plavidel. Zprávy se nesčítají."
+        },
+        {
+          "evidence_id": "claim-20261215-day-russian-shipping",
+          "role": "overlapping_claim",
+          "line_id": "russian-mod-odesa-shipping-december",
+          "claim": "Moskva tvrdí, že 15. prosince během dne zasáhla další nákladní loď v Oděse. Ve sdělení ji neidentifikovala.",
+          "independence_basis": "Týž zdroj jako předchozí hlášení. Bez dalšího potvrzení nezvyšuji počet odlišných plavidel."
         }
       ],
-      "reviewed_at": "2026-12-15T07:26:15+01:00",
+      "reviewed_at": "2026-12-16T07:12:04+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-15T07:20:42+01:00",
       "next_action": "Ověřit u nezávislých námořních orgánů, provozovatelů a států vlajky skutečný následek, čas a případný překryv s hlášením k 13. prosinci."
@@ -8453,9 +8468,9 @@
       "areas": [
         "CZE"
       ],
-      "summary": "Ministerstvo po incidentu 10. prosince odpojilo systémy a 12. prosince oznámilo obnovení většiny klíčových agend. ČTK tehdy neuváděla ověřeného původce. Ředitel NÚKIB potvrdil řešení kybernetického incidentu na Ministerstvu vnitra a reagoval na veřejnou kritiku. Ve stanovisku neurčil původce ani celkové škody. Podle ministra jsou důležité veřejné služby opět dostupné. Cizinecká agenda funguje v krizovém režimu, pracoviště v Praze první den odbavilo asi 400 lidí. Obnova interních systémů může trvat týdny.",
+      "summary": "Ministerstvo po incidentu 10. prosince odpojilo systémy a 12. prosince oznámilo obnovení většiny klíčových agend. ČTK tehdy neuváděla ověřeného původce. Ředitel NÚKIB potvrdil řešení kybernetického incidentu na Ministerstvu vnitra a reagoval na veřejnou kritiku. Ve stanovisku neurčil původce ani celkové škody. Podle ministra jsou důležité veřejné služby opět dostupné. Cizinecká agenda funguje v krizovém režimu, pracoviště v Praze první den odbavilo asi 400 lidí. Obnova interních systémů může trvat týdny. Vláda potvrdila dopad dřívějšího incidentu na Portál občana a poškození vnitřní sítě ministerstva. Rozsáhlejší ochromení státu popsala jako odvrácené riziko. Ve zprávě neurčila pachatele.",
       "russian_involvement": "unknown",
-      "attribution_basis": "NÚKIB dokládá reakci, ministerstvo provozní následky. Původce z posouzených zpráv nelze určit.",
+      "attribution_basis": "Česká vláda potvrdila narušení služeb a poškození sítě. Ve sdělení po jednání rady neurčila původce.",
       "links": [
         {
           "evidence_id": "backfill-20261212-interior-services-resumption",
@@ -8477,9 +8492,16 @@
           "line_id": "cz-mv-services-dec2026",
           "claim": "Podle ministra jsou důležité veřejné služby opět dostupné. Cizinecká agenda funguje v krizovém režimu, pracoviště v Praze první den odbavilo asi 400 lidí. Obnova interních systémů může trvat týdny.",
           "independence_basis": "Aktualizace ČTK ze 14. prosince přináší nové údaje ministerstva o rozsahu služeb. Stejná institucionální linie jako 12. prosince."
+        },
+        {
+          "evidence_id": "statement-20261215-czech-security-council-services",
+          "role": "followup",
+          "line_id": "czech-government-interior-response",
+          "claim": "Vláda potvrdila dopad dřívějšího incidentu na Portál občana a poškození vnitřní sítě ministerstva. Rozsáhlejší ochromení státu popsala jako odvrácené riziko. Ve zprávě neurčila pachatele.",
+          "independence_basis": "Vyjádření k témuž případu po jednání rady. ČTK přebírá výroky téhož premiéra. Datum označuje jednání, nikoli nový incident."
         }
       ],
-      "reviewed_at": "2026-12-15T07:26:15+01:00",
+      "reviewed_at": "2026-12-16T07:12:04+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-16T07:26:15+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -8722,7 +8744,231 @@
       "case_status": "open",
       "next_check_by": "2026-12-16T07:49:55+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-nukib-november-2026",
+      "title": "NÚKIB za listopad uvádí 36 incidentů bez společné atribuce",
+      "kind": "series",
+      "areas": [
+        "CZE"
+      ],
+      "summary": "NÚKIB za listopad eviduje 36 incidentů, z toho pět významných. Jde o nejvyšší měsíční počet za dva roky. Zpráva tento soubor nepřipisuje Rusku.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Počet ve statistice závisí také na rozsahu ohlašování. Souhrn za listopad nezahrnuje prosincový případ vnitra.",
+      "links": [
+        {
+          "evidence_id": "stat-20261215-nukib-november-incidents",
+          "role": "first_report",
+          "line_id": "case-nukib-november-2026-nov",
+          "claim": "NÚKIB za listopad eviduje 36 incidentů, z toho pět významných. Jde o nejvyšší měsíční počet za dva roky. Zpráva tento soubor nepřipisuje Rusku.",
+          "independence_basis": "Jeden úřední měsíční soubor. Jednotlivé položky nejsou samostatná potvrzení ruské činnosti."
+        }
+      ],
+      "reviewed_at": "2026-12-16T07:12:04+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ukraine-russia-exchange-20261215",
+      "title": "První část výměny zajatců mezi Ukrajinou a Ruskem",
+      "kind": "incident",
+      "areas": [
+        "UKR",
+        "RUS",
+        "BLR"
+      ],
+      "summary": "Ruské ministerstvo hlásí návrat 500 svých vojáků a předání 500 ukrajinských zajatců při výměně. Ruská strana popisuje přijetí v Bělorusku. Ukrajinský koordinační štáb potvrzuje návrat 500 osob v první části výměny. Odkazuje na dřívější jednání v Abú Zabí.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Obě přijímající strany potvrdily návrat po 500 osobách. Provedení výměny neprokazuje plnění příměří.",
+      "links": [
+        {
+          "evidence_id": "statement-20261215-moscow-swap",
+          "role": "first_report",
+          "line_id": "ru-mod-exchange-dec15",
+          "claim": "Ruské ministerstvo hlásí návrat 500 svých vojáků a předání 500 ukrajinských zajatců při výměně. Ruská strana popisuje přijetí v Bělorusku.",
+          "independence_basis": "Přímé vyjádření jedné strany ke skutečnému předání. Jde o tutéž výměnu jako v údajích Kyjeva."
+        },
+        {
+          "evidence_id": "statement-20261215-ukraine-swap",
+          "role": "independent_corroboration",
+          "line_id": "ua-exchange-dec15",
+          "claim": "Ukrajinský koordinační štáb potvrzuje návrat 500 osob v první části výměny. Odkazuje na dřívější jednání v Abú Zabí.",
+          "independence_basis": "Ukrajinská přijímající strana potvrzuje svůj počet. Prezidentské a regionální souhrny opakují ukrajinskou linii. Přítomnost navrátilců dokládají také záběry AP, nikoli samostatný součet agentury."
+        }
+      ],
+      "reviewed_at": "2026-12-16T07:12:04+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-17T07:12:04+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-grid-20261215",
+      "title": "Ukrenergo uvádí výpadky u části odběratelů v osmi oblastech",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo k ránu 15. prosince hlásí část odběratelů bez proudu v osmi oblastech po útocích. Zvlášť uvádí hodinové rozpisy. DTEK uvádí v Dněpropetrovské oblasti škody na zařízení i dopravních prostředcích. Uvádí také zásah vozidla použitého k opravám. Ukrenergo ohlásilo na 16. prosince ve většině oblastí celodenní uplatňování rozpisů včetně hodinových odstávek v důsledku předchozích útoků.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Ukrenergo uvádí výpadky po útocích. DTEK potvrzuje místní škody. Rozpis na další den je plán.",
+      "links": [
+        {
+          "evidence_id": "statement-20261215-ukrenergo-eight-regions",
+          "role": "first_report",
+          "line_id": "ukrenergo-public-20261215",
+          "claim": "Ukrenergo k ránu 15. prosince hlásí část odběratelů bez proudu v osmi oblastech po útocích. Zvlášť uvádí hodinové rozpisy.",
+          "independence_basis": "Denní popis provozovatele. Navazuje na předchozí den a nelze sčítat zasažené oblasti z obou přehledů."
+        },
+        {
+          "evidence_id": "statement-20261215-regional-grid-damage",
+          "role": "independent_corroboration",
+          "line_id": "dtek-dnipro-dec15",
+          "claim": "DTEK uvádí v Dněpropetrovské oblasti škody na zařízení i dopravních prostředcích. Uvádí také zásah vozidla použitého k opravám.",
+          "independence_basis": "Místní provozovatel potvrzuje vlastní škodu v jedné z oblastí z přehledu Ukrenerga. Nejde o devátou oblast."
+        },
+        {
+          "evidence_id": "plan-20261215-ukrenergo-dec16",
+          "role": "followup",
+          "line_id": "ukrenergo-public-20261215",
+          "claim": "Ukrenergo ohlásilo na 16. prosince ve většině oblastí celodenní uplatňování rozpisů včetně hodinových odstávek v důsledku předchozích útoků.",
+          "independence_basis": "Stejná provozní linie jako ranní stav. Jde o odlišný údaj pro následující den."
+        }
+      ],
+      "reviewed_at": "2026-12-16T07:12:04+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-17T07:12:04+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-night-20261216",
+      "title": "Útoky na Ukrajinu večer 15. prosince a v noci na 16. prosince",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Starosta večer 15. prosince zvýšil tehdejší počet hlášených obětí v Kyjevě na sedm mrtvých. Jde o průběžnou bilanci. Ruské ministerstvo se přihlásilo k nočnímu útoku na Ukrajinu včetně energetiky. Uváděné výsledky a účel nebyly samostatně ověřeny.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Rusko potvrdilo vlastní noční útok. Místní následky jsou doloženy samostatně, přesnou souvislost mezi oběma hlášeními nelze určit.",
+      "links": [
+        {
+          "evidence_id": "statement-20261215-kyiv-evening-impact",
+          "role": "first_report",
+          "line_id": "kyiv-city-dec15",
+          "claim": "Starosta večer 15. prosince zvýšil tehdejší počet hlášených obětí v Kyjevě na sedm mrtvých. Jde o průběžnou bilanci.",
+          "independence_basis": "Městská bilance je novější než údaj prezidenta o pěti mrtvých. Počty nesčítám. Ranní údaje jiné správy nemají bezpečně shodné časové vymezení."
+        },
+        {
+          "evidence_id": "statement-20261216-russia-night-attack",
+          "role": "overlapping_claim",
+          "line_id": "ru-mod-ukraine-dec16",
+          "claim": "Ruské ministerstvo se přihlásilo k nočnímu útoku na Ukrajinu včetně energetiky. Uváděné výsledky a účel nebyly samostatně ověřeny.",
+          "independence_basis": "Přímé vyjádření k vlastní činnosti. Městská bilance dokládá místní následky, nikoli každý tvrzený účinek této vlny."
+        }
+      ],
+      "reviewed_at": "2026-12-16T07:12:04+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-17T07:12:04+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-norway-iaea-20261215",
+      "title": "Norsko oznámilo příspěvek 200 milionů NOK pro MAAE na Ukrajině",
+      "kind": "policy",
+      "areas": [
+        "NOR",
+        "UKR"
+      ],
+      "summary": "Norsko zveřejnilo novou dohodu o příspěvku 200 milionů NOK pro MAAE na bezpečnost civilních jaderných zařízení na Ukrajině.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Dohoda navazuje na starší spolupráci. Datum oznámení neprokazuje připsání peněz, fyzické dodání ani čistý nárůst veškeré pomoci.",
+      "links": [
+        {
+          "evidence_id": "commitment-20261215-norway-iaea",
+          "role": "first_report",
+          "line_id": "case-norway-iaea-20261215-no",
+          "claim": "Norsko zveřejnilo novou dohodu o příspěvku 200 milionů NOK pro MAAE na bezpečnost civilních jaderných zařízení na Ukrajině.",
+          "independence_basis": "Vládní zpráva dárce. Ukrajinské ministerstvo informuje o stejném příspěvku. Jeho přepočet na dolary není další příspěvek."
+        }
+      ],
+      "reviewed_at": "2026-12-16T07:12:04+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-17T07:12:04+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-nato-eu-consultation-20261215",
+      "title": "NATO a EU projednaly ruské aktivity",
+      "kind": "policy",
+      "areas": [
+        "NATO",
+        "EU"
+      ],
+      "summary": "NATO a EU společně jednaly o ruských aktivitách. Zástupkyně generálního tajemníka NATO odmítla, že by měly odradit spojence od podpory Ukrajiny.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Konzultace ani prohlášení o jednotě neměří skutečnou pomoc. Mohou být reakcí na dříve popsané případy.",
+      "links": [
+        {
+          "evidence_id": "statement-20261215-nato-eu-consultation",
+          "role": "first_report",
+          "line_id": "case-nato-eu-consultation-20261215-nato",
+          "claim": "NATO a EU společně jednaly o ruských aktivitách. Zástupkyně generálního tajemníka NATO odmítla, že by měly odradit spojence od podpory Ukrajiny.",
+          "independence_basis": "Potvrzeno jednání, nikoli nový incident nebo nová atribuce přebíraná z prohlášení EU."
+        }
+      ],
+      "reviewed_at": "2026-12-16T07:12:04+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-strategic-communication-20261216",
+      "title": "Moskva informuje o hlídkové činnosti strategických sil",
+      "kind": "assessment",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "Ministerstvo zveřejnilo sdělení o hlídkové činnosti strategických sil. Samostatnou změnu stupně pohotovosti tím nedoložilo.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Běžný cyklus a jeho zveřejnění vysvětlují sdělení i bez mimořádného rozhodnutí. Čas zahájení není doložen.",
+      "links": [
+        {
+          "evidence_id": "statement-20261216-strategic-patrol",
+          "role": "first_report",
+          "line_id": "case-strategic-communication-20261216-signal",
+          "claim": "Ministerstvo zveřejnilo sdělení o hlídkové činnosti strategických sil. Samostatnou změnu stupně pohotovosti tím nedoložilo.",
+          "independence_basis": "Prvotní zdroj potvrzuje veřejné sdělení. Jde o jiný výrok než dřívější tvrzení prezidenta. Neověřuje nezávisle skutečný režim pohotovosti."
+        }
+      ],
+      "reviewed_at": "2026-12-16T07:12:04+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ukraine-grid-20261216",
+      "title": "Ukrenergo hlásí místní výpadky v sedmi oblastech",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo hlásí k ránu 16. prosince po útocích výpadky u části odběratelů v sedmi oblastech. Vedle místních výpadků popisuje hodinové rozpisy.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Ukrenergo i ministerstvo uvádějí jako příčinu útoky. Rozsah poškození jednotlivými útoky nelze určit.",
+      "links": [
+        {
+          "evidence_id": "statement-20261216-ukrenergo-seven-regions",
+          "role": "first_report",
+          "line_id": "ukrenergo-public-20261216",
+          "claim": "Ukrenergo hlásí k ránu 16. prosince po útocích výpadky u části odběratelů v sedmi oblastech. Vedle místních výpadků popisuje hodinové rozpisy.",
+          "independence_basis": "Ranní stav sítě. Ministerstvo uvádí stejný seznam v dřívějším briefingu. Obě sdělení zde tvoří jednu linii. Zprávu nelze sčítat s předchozím dnem."
+        }
+      ],
+      "reviewed_at": "2026-12-16T09:51:01+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-17T09:51:01+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 15. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 16. prosince. Staré anotace a historie evidence zachovány."
 }

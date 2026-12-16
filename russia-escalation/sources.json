@@ -12190,6 +12190,278 @@
       "priority": 2,
       "cadence_days": 30,
       "tier": 1
+    },
+    {
+      "id": "outlet-e5b7d891c4c3",
+      "name": "Starosta Kyjeva, veřejná sdělení",
+      "url": "https://t.me/s/vitaliy_klitschko",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-7ad1033fafbb",
+      "name": "Veřejný zdroj bundesheer.at",
+      "url": "https://www.bundesheer.at/",
+      "areas": [
+        "AUT"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-2079bac7cdd8",
+      "name": "BBC News Україна, přehled RSS",
+      "url": "https://bbc.github.io/world-service-rss/ukrainian.html",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-0c74cafc3cb3",
+      "name": "Veřejný zdroj uab.gov.tr",
+      "url": "https://www.uab.gov.tr/",
+      "areas": [
+        "TUR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-c7339a2929b3",
+      "name": "Veřejný zdroj irozhlas.cz",
+      "url": "https://www.irozhlas.cz/",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-1b6488700281",
+      "name": "Veřejný zdroj mosr.sk",
+      "url": "https://www.mosr.sk/",
+      "areas": [
+        "SVK"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-dcf619ebe77a",
+      "name": "Veřejný zdroj honvedelem.hu",
+      "url": "https://honvedelem.hu/",
+      "areas": [
+        "HUN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-9fcfd345fb0a",
+      "name": "Veřejný zdroj gov.ie",
+      "url": "https://www.gov.ie/",
+      "areas": [
+        "IRL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-fae5b5825e69",
+      "name": "Veřejný kanál Ukraine_MFA",
+      "url": "https://t.me/s/Ukraine_MFA",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-49717ff788b0",
+      "name": "Veřejný zdroj gov.si",
+      "url": "https://www.gov.si/",
+      "areas": [
+        "SVN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-d3cc50f88d14",
+      "name": "Veřejný kanál dnipropetrovskaODA",
+      "url": "https://t.me/s/dnipropetrovskaODA",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-aad57c274282",
+      "name": "Veřejný kanál dsns_telegram",
+      "url": "https://t.me/s/dsns_telegram",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-b2c8d48491ad",
+      "name": "Veřejný kanál KyivCityOfficial",
+      "url": "https://t.me/s/KyivCityOfficial",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-5b0a7de49681",
+      "name": "Veřejný kanál VA_Kyiv",
+      "url": "https://t.me/s/VA_Kyiv",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-db1ff7535347",
+      "name": "Veřejný zdroj energy-community.org",
+      "url": "https://www.energy-community.org/",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-852c2c44671b",
+      "name": "Veřejný zdroj tvrain.tv",
+      "url": "https://tvrain.tv/",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

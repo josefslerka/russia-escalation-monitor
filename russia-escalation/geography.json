@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-15T08:35:58+01:00",
+  "reviewed_at": "2026-12-16T09:51:01+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -5332,6 +5332,116 @@
       ],
       "title": "Finsko oznámilo přípravu 36. balíku pomoci Ukrajině",
       "note": "Obě země jsou stranami oznámené pomoci. Dnem události je oznámení, datum převzetí doloženo není."
+    },
+    "statement-20261215-czech-security-council-services": {
+      "areas": [
+        "CZE"
+      ],
+      "title": "Vláda potvrdila narušení služeb vnitra, původce neuvedla",
+      "note": "Závěry jednání z 15. prosince k již evidovanému incidentu z 10. prosince."
+    },
+    "stat-20261215-nukib-november-incidents": {
+      "areas": [
+        "CZE"
+      ],
+      "title": "NÚKIB za listopad uvádí 36 incidentů bez společné atribuce",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "followup-20261215-reservist-uneven-enforcement": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Poradna hlásí rozdílné provádění dřívějších omezení rezervistů",
+      "note": "Příklady z různých měsíců. Datum zprávy neoznačuje společný začátek omezení."
+    },
+    "statement-20261215-moscow-swap": {
+      "areas": [
+        "UKR",
+        "RUS",
+        "BLR"
+      ],
+      "title": "Moskva hlásí výměnu 500 za 500",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261215-ukraine-swap": {
+      "areas": [
+        "UKR",
+        "RUS"
+      ],
+      "title": "Kyjev potvrzuje návrat 500 lidí v první části výměny",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261215-ukrenergo-eight-regions": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo uvádí výpadky u části odběratelů v osmi oblastech",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261215-regional-grid-damage": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "DTEK hlásí regionální škody včetně vozidla opravářů",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "plan-20261215-ukrenergo-dec16": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo plánuje na 16. prosince hodinové odstávky",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261215-kyiv-evening-impact": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Starosta Kyjeva hlásil 15. prosince večer sedm mrtvých",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261216-russia-night-attack": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Moskva se přihlásila k nočnímu útoku na Ukrajinu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261215-day-russian-shipping": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Moskva tvrdí, že zasáhla nákladní loď v Oděse",
+      "note": "Tvrzení o přístavu na území Ukrajiny. Nepřenášeno na širší mořský region ani na jiné země."
+    },
+    "commitment-20261215-norway-iaea": {
+      "areas": [
+        "NOR",
+        "UKR"
+      ],
+      "title": "Norsko oznámilo příspěvek 200 milionů NOK pro MAAE na Ukrajině",
+      "note": "Dárce a země příjemce programu. Přesné datum převodu není doloženo."
+    },
+    "statement-20261215-nato-eu-consultation": {
+      "areas": [
+        "NATO",
+        "EU"
+      ],
+      "title": "NATO a EU projednaly ruské aktivity",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261216-strategic-patrol": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Moskva informuje o hlídkové činnosti strategických sil",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261216-ukrenergo-seven-regions": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo hlásí místní výpadky v sedmi oblastech",
+      "note": "Záznam zachycuje ranní stav v části Ukrajiny. Počty oblastí z různých dnů nelze sčítat."
     }
   },
   "review_scope": [
