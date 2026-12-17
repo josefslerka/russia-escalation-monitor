@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-16T09:51:01+01:00",
+  "reviewed_at": "2026-12-17T08:12:11+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -5442,6 +5442,126 @@
       ],
       "title": "Ukrenergo hlásí místní výpadky v sedmi oblastech",
       "note": "Záznam zachycuje ranní stav v části Ukrajiny. Počty oblastí z různých dnů nelze sčítat."
+    },
+    "statement-20261216-ukraine-swap-phase-two": {
+      "areas": [
+        "UKR",
+        "RUS"
+      ],
+      "title": "Ukrajina potvrdila návrat dalších 502 zajatců",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261216-moscow-swap-phase-two": {
+      "areas": [
+        "UKR",
+        "RUS"
+      ],
+      "title": "Rusko potvrdilo návrat 502 svých vojáků",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261216-ukrenergo-kharkiv-emergency": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo potvrdilo nouzové vypínání v Charkově",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "plan-20261216-ukrenergo-dec17": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo plánuje na 17. prosince hodinové vypínání",
+      "note": "Plán vydaný předem. Datum v plánu nepotvrzuje jeho realizaci."
+    },
+    "statement-20261216-odesa-prosecutor-injuries": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Oděská prokuratura hlásí tři zraněné po útoku",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261217-dnipro-region-overnight": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Regionální správa hlásí útoky bez zranění",
+      "note": "Souhrn k ránu 17. prosince, přesné časy nejsou v bilanci."
+    },
+    "claim-20261217-night-russian-shipping": {
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "title": "Rusko hlásí zásah neidentifikované nákladní lodi",
+      "note": "Širší mořská oblast. Právní režim vod a vlajka nezjištěny."
+    },
+    "report-20261216-sema-m-grounding": {
+      "areas": [
+        "TUR",
+        "BLACK_SEA"
+      ],
+      "title": "Turecká média informují o uváznutí SEMA M. Příčina je nejasná",
+      "note": "Uváznutí u tureckého pobřeží 16. prosince. Starší údajný zásah na otevřeném moři se tím nelokalizuje do tureckých vod."
+    },
+    "statement-20261216-olekas-threat-assessment": {
+      "areas": [
+        "LTU",
+        "RUS"
+      ],
+      "title": "Olekas mluví o návratu části jednotek. Ohrožení Litvy podle něj nevzrostlo",
+      "note": "Datum vyjádření k Litvě a Kaliningradské oblasti. Datum pohybu jednotek neznámé."
+    },
+    "conclusions-20261216-european-council-shipping": {
+      "areas": [
+        "EU",
+        "BLACK_SEA",
+        "UKR"
+      ],
+      "title": "Evropská rada žádá bezpečnou plavbu a příměří v energetice",
+      "note": "Blízkost rumunských a bulharských vod nedokládá vstup do teritoriálního moře ani umístění do výlučné ekonomické zóny."
+    },
+    "report-20261216-czech-army-assistance": {
+      "areas": [
+        "CZE"
+      ],
+      "title": "Podle Hlaváče armáda pomáhá. Nasazení až 70 vojáků je návrh",
+      "note": "Datum zveřejnění návrhu ke staršímu incidentu. Rozsah budoucí pomoci dosud není schválen."
+    },
+    "law-20261216-service-age-women": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Rusko zveřejnilo změnu věkových hranic služby žen od roku 2027",
+      "note": "Datum vyhlášení zákona. Účinnost nastane až v roce 2027."
+    },
+    "statement-20261216-russian-council-transport": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Kreml oznámil jednání o dopravě pro bezpečnostní složky",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261217-strategic-forces-day": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Ruský ministr připomněl odstrašení při výročí strategických sil",
+      "note": "Výročí 17. prosince v moskevském čase. Datum zveřejnění v UTC spadá na předchozí den."
+    },
+    "report-20261216-italy-arms-debate": {
+      "areas": [
+        "ITA",
+        "UKR"
+      ],
+      "title": "ANSA popisuje spor o pokračování italské vojenské pomoci",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261216-paris-ukraine-meeting": {
+      "areas": [
+        "FRA",
+        "UKR"
+      ],
+      "title": "Paříž potvrdila jednání o protivzdušné obraně Ukrajiny",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
     }
   },
   "review_scope": [

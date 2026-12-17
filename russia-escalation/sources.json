@@ -12462,6 +12462,313 @@
       "priority": 2,
       "cadence_days": 30,
       "tier": 2
+    },
+    {
+      "id": "outlet-00dabfdc810a",
+      "name": "Charkivoblenerho, veřejná oznámení",
+      "url": "https://t.me/s/kharkivenergy",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-b7aba3537c16",
+      "name": "Local 10",
+      "url": "https://www.local10.com/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-df2ce3f47c96",
+      "name": "Veřejný kanál belta_telegram",
+      "url": "https://t.me/s/belta_telegram",
+      "areas": [
+        "BLR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-b783337c7c5d",
+      "name": "Veřejný kanál MinenergoUA",
+      "url": "https://t.me/s/MinenergoUA",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-f5d461628193",
+      "name": "Veřejný kanál mindev_ua",
+      "url": "https://t.me/s/mindev_ua",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-13b7176af45f",
+      "name": "Veřejný kanál USPA_official",
+      "url": "https://t.me/s/USPA_official",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-66c5ea70842b",
+      "name": "EFIS",
+      "url": "https://www.efis.ee/",
+      "areas": [
+        "EST"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-d26d39f642ff",
+      "name": "Veřejný kanál MinDevUA",
+      "url": "https://t.me/s/MinDevUA",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-94df933022e9",
+      "name": "Italská vláda",
+      "url": "https://www.governo.it/",
+      "areas": [
+        "ITA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-e787bbc147cd",
+      "name": "Tvoj zakon, přepis předpisu",
+      "url": "https://tvoi-zakon.ru/",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-b056aef38c66",
+      "name": "Lotyšské ministerstvo obrany",
+      "url": "https://www.mod.gov.lv/",
+      "areas": [
+        "LVA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-2d723dca1941",
+      "name": "Lrytas",
+      "url": "https://www.lrytas.lt/",
+      "areas": [
+        "LTU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-0b44bd325aa8",
+      "name": "The Moscow Times",
+      "url": "https://ru.themoscowtimes.com/",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-cc9738f59f43",
+      "name": "NK News",
+      "url": "https://www.nknews.org/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-bc9bfd5f2f1b",
+      "name": "Senátor Pavel Fischer",
+      "url": "https://www.pavelfischer.cz/",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-34837bafd56c",
+      "name": "Türkiye Today",
+      "url": "https://www.turkiyetoday.com/",
+      "areas": [
+        "TUR",
+        "BLACK_SEA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-c3e75e5c344c",
+      "name": "Veřejný kanál minenergo_ua",
+      "url": "https://t.me/s/minenergo_ua",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-1d83217bcf8b",
+      "name": "TRT Haber",
+      "url": "https://www.trthaber.com/",
+      "areas": [
+        "TUR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

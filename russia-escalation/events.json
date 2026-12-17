@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-16T09:51:01+01:00",
+  "reviewed_at": "2026-12-17T08:12:11+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -7710,7 +7710,7 @@
         "LTU",
         "RUS"
       ],
-      "summary": "Dostupný úvod reportáže ELTA/Delfi z 8. prosince uvádí, že poradce litevského prezidenta tehdy neviděl konvenční vojenskou hrozbu z Kaliningradu. Navazující Militarnyi stejný rozhovor přebírá a zmiňuje současnou obavu z provokací. Deividas Matulionis připustil určitý růst počtů v Kaliningradské oblasti. Litva podle něj nemá zpravodajské potvrzení brzkého posílení o více než 40 000 lidí. Ukazatele hrozby z oblasti nerostou, riziko přímé invaze hodnotí nízko a riziko hybridních operací jako zvýšené.",
+      "summary": "Dostupný úvod reportáže ELTA/Delfi z 8. prosince uvádí, že poradce litevského prezidenta tehdy neviděl konvenční vojenskou hrozbu z Kaliningradu. Navazující Militarnyi stejný rozhovor přebírá a zmiňuje současnou obavu z provokací. Deividas Matulionis připustil určitý růst počtů v Kaliningradské oblasti. Litva podle něj nemá zpravodajské potvrzení brzkého posílení o více než 40 000 lidí. Ukazatele hrozby z oblasti nerostou, riziko přímé invaze hodnotí nízko a riziko hybridních operací jako zvýšené. Olekas uvedl, že podle informací, které obdržel, se část ruských jednotek vrátila do Kaliningradské oblasti. Stupeň ohrožení Litvy podle něj nevzrostl.",
       "russian_involvement": "unknown",
       "attribution_basis": "Výrok je omezen konvenční hrozbou a datem 8. prosince, před novými výroky z 10. prosince. Nevylučuje provokace, tajnou přípravu ani pozdější změnu.",
       "links": [
@@ -7727,9 +7727,16 @@
           "line_id": "case-lithuania-kaliningrad-assessment-20261208-lt",
           "claim": "Deividas Matulionis připustil určitý růst počtů v Kaliningradské oblasti. Litva podle něj nemá zpravodajské potvrzení brzkého posílení o více než 40 000 lidí. Ukazatele hrozby z oblasti nerostou, riziko přímé invaze hodnotí nízko a riziko hybridních operací jako zvýšené.",
           "independence_basis": "Nové vyjádření 14. prosince. Polský rozhlas cituje stejné vystoupení, nepřidává druhé zpravodajské hodnocení."
+        },
+        {
+          "evidence_id": "statement-20261216-olekas-threat-assessment",
+          "role": "followup",
+          "line_id": "case-lithuania-kaliningrad-assessment-20261208-lt",
+          "claim": "Olekas uvedl, že podle informací, které obdržel, se část ruských jednotek vrátila do Kaliningradské oblasti. Stupeň ohrožení Litvy podle něj nevzrostl.",
+          "independence_basis": "LRT zveřejnila jeden rozhovor BNS. Předseda parlamentu zprostředkoval informace z brífinku."
         }
       ],
-      "reviewed_at": "2026-12-15T07:26:15+01:00",
+      "reviewed_at": "2026-12-17T08:12:11+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-12T07:06:57+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -8423,7 +8430,7 @@
         "BLACK_SEA",
         "UKR"
       ],
-      "summary": "Ruské ministerstvo obrany tvrdí, že během noci na 14. prosince v Černém moři zasáhlo čtyři nákladní lodě a remorkér. Totožnost, náklad, poškození ani vazbu na spojence se nezávisle ověřit nepodařilo. Ruské ministerstvo obrany tvrdí, že v Černém moři během dne 14. prosince zasáhlo dvě nákladní lodě. Nezávislé potvrzení škod a vztahu ke spojencům chybí. Ruské ministerstvo obrany tvrdí, že v Černém moři v noci na 15. prosince zasáhlo jednu nákladní loď. Nezávislé potvrzení škod a vztahu ke spojencům chybí. Moskva tvrdí, že 15. prosince během dne zasáhla další nákladní loď v Oděse. Ve sdělení ji neidentifikovala.",
+      "summary": "Ruské ministerstvo obrany tvrdí, že během noci na 14. prosince v Černém moři zasáhlo čtyři nákladní lodě a remorkér. Totožnost, náklad, poškození ani vazbu na spojence se nezávisle ověřit nepodařilo. Ruské ministerstvo obrany tvrdí, že v Černém moři během dne 14. prosince zasáhlo dvě nákladní lodě. Nezávislé potvrzení škod a vztahu ke spojencům chybí. Ruské ministerstvo obrany tvrdí, že v Černém moři v noci na 15. prosince zasáhlo jednu nákladní loď. Nezávislé potvrzení škod a vztahu ke spojencům chybí. Moskva tvrdí, že 15. prosince během dne zasáhla další nákladní loď v Oděse. Ve sdělení ji neidentifikovala. Rusko tvrdí, že v noci zasáhlo v Černém moři nákladní loď. Neuvádí její jméno.",
       "russian_involvement": "unknown",
       "attribution_basis": "Možné je pokračování tlaku na Ukrajinu i nadsazený popis výsledků. Zásah neznamená zničení. Hlášení ze dvou nocí mohou popisovat překrývající se plavidla.",
       "links": [
@@ -8454,9 +8461,16 @@
           "line_id": "russian-mod-odesa-shipping-december",
           "claim": "Moskva tvrdí, že 15. prosince během dne zasáhla další nákladní loď v Oděse. Ve sdělení ji neidentifikovala.",
           "independence_basis": "Týž zdroj jako předchozí hlášení. Bez dalšího potvrzení nezvyšuji počet odlišných plavidel."
+        },
+        {
+          "evidence_id": "claim-20261217-night-russian-shipping",
+          "role": "overlapping_claim",
+          "line_id": "russian-mod-odesa-shipping-december",
+          "claim": "Rusko tvrdí, že v noci zasáhlo v Černém moři nákladní loď. Neuvádí její jméno.",
+          "independence_basis": "Stejná ruská linie jako dřívější prohlášení. Počet unikátních plavidel nelze odvodit."
         }
       ],
-      "reviewed_at": "2026-12-16T07:12:04+01:00",
+      "reviewed_at": "2026-12-17T08:12:11+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-15T07:20:42+01:00",
       "next_action": "Ověřit u nezávislých námořních orgánů, provozovatelů a států vlajky skutečný následek, čas a případný překryv s hlášením k 13. prosinci."
@@ -8468,9 +8482,9 @@
       "areas": [
         "CZE"
       ],
-      "summary": "Ministerstvo po incidentu 10. prosince odpojilo systémy a 12. prosince oznámilo obnovení většiny klíčových agend. ČTK tehdy neuváděla ověřeného původce. Ředitel NÚKIB potvrdil řešení kybernetického incidentu na Ministerstvu vnitra a reagoval na veřejnou kritiku. Ve stanovisku neurčil původce ani celkové škody. Podle ministra jsou důležité veřejné služby opět dostupné. Cizinecká agenda funguje v krizovém režimu, pracoviště v Praze první den odbavilo asi 400 lidí. Obnova interních systémů může trvat týdny. Vláda potvrdila dopad dřívějšího incidentu na Portál občana a poškození vnitřní sítě ministerstva. Rozsáhlejší ochromení státu popsala jako odvrácené riziko. Ve zprávě neurčila pachatele.",
+      "summary": "Ministerstvo po incidentu 10. prosince odpojilo systémy a 12. prosince oznámilo obnovení většiny klíčových agend. ČTK tehdy neuváděla ověřeného původce. Ředitel NÚKIB potvrdil řešení kybernetického incidentu na Ministerstvu vnitra a reagoval na veřejnou kritiku. Ve stanovisku neurčil původce ani celkové škody. Podle ministra jsou důležité veřejné služby opět dostupné. Cizinecká agenda funguje v krizovém režimu, pracoviště v Praze první den odbavilo asi 400 lidí. Obnova interních systémů může trvat týdny. Vláda potvrdila dopad dřívějšího incidentu na Portál občana a poškození vnitřní sítě ministerstva. Rozsáhlejší ochromení státu popsala jako odvrácené riziko. Ve zprávě neurčila pachatele. Podle Hlaváče armáda pomáhá s následky útoku na veřejnou správu od začátku. Obrana připravuje návrh až na 70 vojáků do konce března 2027.",
       "russian_involvement": "unknown",
-      "attribution_basis": "Česká vláda potvrdila narušení služeb a poškození sítě. Ve sdělení po jednání rady neurčila původce.",
+      "attribution_basis": "Vláda potvrdila narušení služeb a poškození sítě. Informace o pomoci armády nedokládají původce.",
       "links": [
         {
           "evidence_id": "backfill-20261212-interior-services-resumption",
@@ -8499,9 +8513,16 @@
           "line_id": "czech-government-interior-response",
           "claim": "Vláda potvrdila dopad dřívějšího incidentu na Portál občana a poškození vnitřní sítě ministerstva. Rozsáhlejší ochromení státu popsala jako odvrácené riziko. Ve zprávě neurčila pachatele.",
           "independence_basis": "Vyjádření k témuž případu po jednání rady. ČTK přebírá výroky téhož premiéra. Datum označuje jednání, nikoli nový incident."
+        },
+        {
+          "evidence_id": "report-20261216-czech-army-assistance",
+          "role": "followup",
+          "line_id": "case-czech-interior-services-20261210-army",
+          "claim": "Podle Hlaváče armáda pomáhá s následky útoku na veřejnou správu od začátku. Obrana připravuje návrh až na 70 vojáků do konce března 2027.",
+          "independence_basis": "ČTK cituje jeden výrok na síti X. Další zprávy o témže návrhu nejsou druhou atribucí."
         }
       ],
-      "reviewed_at": "2026-12-16T07:12:04+01:00",
+      "reviewed_at": "2026-12-17T08:12:11+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-16T07:26:15+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -8771,16 +8792,16 @@
     },
     {
       "id": "case-ukraine-russia-exchange-20261215",
-      "title": "První část výměny zajatců mezi Ukrajinou a Ruskem",
+      "title": "Dvě etapy výměny zajatců mezi Ukrajinou a Ruskem",
       "kind": "incident",
       "areas": [
         "UKR",
         "RUS",
         "BLR"
       ],
-      "summary": "Ruské ministerstvo hlásí návrat 500 svých vojáků a předání 500 ukrajinských zajatců při výměně. Ruská strana popisuje přijetí v Bělorusku. Ukrajinský koordinační štáb potvrzuje návrat 500 osob v první části výměny. Odkazuje na dřívější jednání v Abú Zabí.",
+      "summary": "Ruské ministerstvo hlásí návrat 500 svých vojáků a předání 500 ukrajinských zajatců při výměně. Ruská strana popisuje přijetí v Bělorusku. Ukrajinský koordinační štáb potvrzuje návrat 500 osob v první části výměny. Odkazuje na dřívější jednání v Abú Zabí. Ukrajinský štáb potvrdil návrat dalších 502 zajatců ve druhé etapě dohodnuté výměny. Rusko ohlásilo návrat 502 svých vojáků výměnou za 502 ukrajinských zajatců.",
       "russian_involvement": "unknown",
-      "attribution_basis": "Obě přijímající strany potvrdily návrat po 500 osobách. Provedení výměny neprokazuje plnění příměří.",
+      "attribution_basis": "Obě strany uvedly 500 osob dne 15. prosince a dalších 502 dne 16. prosince. Dokládají úzkou dohodu o výměně.",
       "links": [
         {
           "evidence_id": "statement-20261215-moscow-swap",
@@ -8795,9 +8816,23 @@
           "line_id": "ua-exchange-dec15",
           "claim": "Ukrajinský koordinační štáb potvrzuje návrat 500 osob v první části výměny. Odkazuje na dřívější jednání v Abú Zabí.",
           "independence_basis": "Ukrajinská přijímající strana potvrzuje svůj počet. Prezidentské a regionální souhrny opakují ukrajinskou linii. Přítomnost navrátilců dokládají také záběry AP, nikoli samostatný součet agentury."
+        },
+        {
+          "evidence_id": "statement-20261216-ukraine-swap-phase-two",
+          "role": "followup",
+          "line_id": "ua-exchange-dec15",
+          "claim": "Ukrajinský štáb potvrdil návrat dalších 502 zajatců ve druhé etapě dohodnuté výměny.",
+          "independence_basis": "Příjem na ukrajinské straně. Jde o druhou etapu jediné výměny."
+        },
+        {
+          "evidence_id": "statement-20261216-moscow-swap-phase-two",
+          "role": "independent_corroboration",
+          "line_id": "ru-mod-exchange-dec15",
+          "claim": "Rusko ohlásilo návrat 502 svých vojáků výměnou za 502 ukrajinských zajatců.",
+          "independence_basis": "Druhá přijímající strana téže výměny. Interfax přebírá ruské sdělení."
         }
       ],
-      "reviewed_at": "2026-12-16T07:12:04+01:00",
+      "reviewed_at": "2026-12-17T08:12:11+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-17T07:12:04+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -8952,9 +8987,9 @@
       "areas": [
         "UKR"
       ],
-      "summary": "Ukrenergo hlásí k ránu 16. prosince po útocích výpadky u části odběratelů v sedmi oblastech. Vedle místních výpadků popisuje hodinové rozpisy.",
+      "summary": "Ukrenergo hlásí k ránu 16. prosince po útocích výpadky u části odběratelů v sedmi oblastech. Vedle místních výpadků popisuje hodinové rozpisy. Ukrenergo oznámilo nouzové výpadky v Charkově kvůli poklesu napětí. Běžný hodinový rozpis přestal dočasně platit. Ukrenergo oznámilo na 17. prosince pro většinu oblastí hodinové rozpisy kvůli následkům útoků.",
       "russian_involvement": "russian_caused",
-      "attribution_basis": "Ukrenergo i ministerstvo uvádějí jako příčinu útoky. Rozsah poškození jednotlivými útoky nelze určit.",
+      "attribution_basis": "Ukrenergo popisuje následky útoků, nadto během dne samostatně hlásí pokles napětí v Charkově. Příčina tohoto konkrétního poklesu není doložena.",
       "links": [
         {
           "evidence_id": "statement-20261216-ukrenergo-seven-regions",
@@ -8962,13 +8997,248 @@
           "line_id": "ukrenergo-public-20261216",
           "claim": "Ukrenergo hlásí k ránu 16. prosince po útocích výpadky u části odběratelů v sedmi oblastech. Vedle místních výpadků popisuje hodinové rozpisy.",
           "independence_basis": "Ranní stav sítě. Ministerstvo uvádí stejný seznam v dřívějším briefingu. Obě sdělení zde tvoří jednu linii. Zprávu nelze sčítat s předchozím dnem."
+        },
+        {
+          "evidence_id": "statement-20261216-ukrenergo-kharkiv-emergency",
+          "role": "followup",
+          "line_id": "ukrenergo-public-20261216",
+          "claim": "Ukrenergo oznámilo nouzové výpadky v Charkově kvůli poklesu napětí. Běžný hodinový rozpis přestal dočasně platit.",
+          "independence_basis": "Provozovatel upřesňuje stav sítě. Místní oznámení se týká téže situace."
+        },
+        {
+          "evidence_id": "plan-20261216-ukrenergo-dec17",
+          "role": "followup",
+          "line_id": "ukrenergo-public-20261216",
+          "claim": "Ukrenergo oznámilo na 17. prosince pro většinu oblastí hodinové rozpisy kvůli následkům útoků.",
+          "independence_basis": "Další sdělení téhož provozovatele k jinému režimu omezení."
         }
       ],
-      "reviewed_at": "2026-12-16T09:51:01+01:00",
+      "reviewed_at": "2026-12-17T08:12:11+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-17T09:51:01+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-odesa-20261216",
+      "title": "Oděská prokuratura hlásí tři zraněné po útoku",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Prokuratura Oděské oblasti oznámila tři zraněné včetně mladistvého při útoku, který připisuje Rusku.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Pokračování již probíhající kampaně. Zpráva nepotvrzuje žádný konkrétní zásah lodi.",
+      "links": [
+        {
+          "evidence_id": "statement-20261216-odesa-prosecutor-injuries",
+          "role": "first_report",
+          "line_id": "case-ukraine-odesa-20261216-odesa",
+          "claim": "Prokuratura Oděské oblasti oznámila tři zraněné včetně mladistvého při útoku, který připisuje Rusku.",
+          "independence_basis": "Samostatné místní šetření následků na pevnině."
+        }
+      ],
+      "reviewed_at": "2026-12-17T08:12:11+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ukraine-night-20261217",
+      "title": "Regionální správa hlásí útoky bez zranění",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ranní bilance správy uvádí přes deset útoků na oblast a žádné zraněné.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Regionální bilance není měřítkem celkové četnosti útoků na Ukrajinu.",
+      "links": [
+        {
+          "evidence_id": "statement-20261217-dnipro-region-overnight",
+          "role": "first_report",
+          "line_id": "case-ukraine-night-20261217-dn",
+          "claim": "Ranní bilance správy uvádí přes deset útoků na oblast a žádné zraněné.",
+          "independence_basis": "Samostatná regionální bilance. Čas hlášení není časem jednotlivých útoků."
+        }
+      ],
+      "reviewed_at": "2026-12-17T08:12:11+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-sema-m-grounding-20261216",
+      "title": "Turecká média informují o uváznutí SEMA M. Příčina je nejasná",
+      "kind": "incident",
+      "areas": [
+        "TUR",
+        "BLACK_SEA"
+      ],
+      "summary": "Loď SEMA M pod panamskou vlajkou uvázla u tureckého pobřeží. Zpráva zmiňuje dřívější údajný zásah dronem 14. prosince a poruchu motoru.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Zpráva TRT zdůrazňuje bouři. Souvislost uváznutí s útokem ani původce nejsou doloženi.",
+      "links": [
+        {
+          "evidence_id": "report-20261216-sema-m-grounding",
+          "role": "first_report",
+          "line_id": "case-sema-m-grounding-20261216-sema",
+          "claim": "Loď SEMA M pod panamskou vlajkou uvázla u tureckého pobřeží. Zpráva zmiňuje dřívější údajný zásah dronem 14. prosince a poruchu motoru.",
+          "independence_basis": "Místní zprávy o jedné nehodě. Loď nelze bez dalšího přiřadit k nejmenovaným ruským hlášením."
+        }
+      ],
+      "reviewed_at": "2026-12-17T08:12:11+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-18T08:12:11+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-european-council-20261216",
+      "title": "Evropská rada žádá bezpečnou plavbu a příměří v energetice",
+      "kind": "policy",
+      "areas": [
+        "EU",
+        "BLACK_SEA",
+        "UKR"
+      ],
+      "summary": "Evropská rada odsoudila ruské útoky na obchodní lodě i poblíž rumunských a bulharských vod. Vyzvala k bezpečné plavbě a příměří v energetice a uvítala dřívější platby Ukrajině.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Politické hodnocení kampaně nepřiřazuje jednotlivé lodě k útokům. Opětovné uvítání plateb není nová platba.",
+      "links": [
+        {
+          "evidence_id": "conclusions-20261216-european-council-shipping",
+          "role": "first_report",
+          "line_id": "case-european-council-20261216-eu",
+          "claim": "Evropská rada odsoudila ruské útoky na obchodní lodě i poblíž rumunských a bulharských vod. Vyzvala k bezpečné plavbě a příměří v energetice a uvítala dřívější platby Ukrajině.",
+          "independence_basis": "Jeden závěrečný dokument a jeho tiskové oznámení. Nevytváří druhé potvrzení každé události na moři."
+        }
+      ],
+      "reviewed_at": "2026-12-17T08:12:11+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-18T08:12:11+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-russia-women-service-age-20261216",
+      "title": "Rusko zveřejnilo změnu věkových hranic služby žen od roku 2027",
+      "kind": "policy",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "Rusko zveřejnilo změnu věkových hranic pro ženy. Od 1. ledna 2027 se hranice služby zvýší ze 45 na 50 let. V záloze se hranice zvýší o pět let podle hodnosti.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Delší služba umožňuje udržet personál. Zákon sám nikoho hromadně nepovolává.",
+      "links": [
+        {
+          "evidence_id": "law-20261216-service-age-women",
+          "role": "first_report",
+          "line_id": "case-russia-women-service-age-20261216-law",
+          "claim": "Rusko zveřejnilo změnu věkových hranic pro ženy. Od 1. ledna 2027 se hranice služby zvýší ze 45 na 50 let. V záloze se hranice zvýší o pět let podle hodnosti.",
+          "independence_basis": "Úřední registr potvrzuje vyhlášení a číslo. Přepis právního aktu a výklad Interfaxu odkazují na jediný zákon."
+        }
+      ],
+      "reviewed_at": "2026-12-17T08:12:11+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-russia-council-transport-20261216",
+      "title": "Kreml oznámil jednání o dopravě pro bezpečnostní složky",
+      "kind": "assessment",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "Kreml uvedl, že bezpečnostní rada projednala dopravní zajištění bezpečnostních složek včetně obrany.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Běžná koordinace přeprav vysvětluje veřejnou agendu i bez mimořádného povolávání. Úkoly, objem ani termín přesunů zveřejněny nebyly.",
+      "links": [
+        {
+          "evidence_id": "statement-20261216-russian-council-transport",
+          "role": "first_report",
+          "line_id": "case-russia-council-transport-20261216-transport",
+          "claim": "Kreml uvedl, že bezpečnostní rada projednala dopravní zajištění bezpečnostních složek včetně obrany.",
+          "independence_basis": "Oficiální popis agendy. Neprokazuje provedení neobvyklých přeprav."
+        }
+      ],
+      "reviewed_at": "2026-12-17T08:12:11+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-18T08:12:11+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-strategic-anniversary-20261217",
+      "title": "Ruský ministr připomněl odstrašení při výročí strategických sil",
+      "kind": "assessment",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "Ministr obrany ve svátečním blahopřání připomněl úlohu strategických sil v jaderném odstrašení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Každoroční výročí vysvětluje načasování. Projev nedokládá mimořádný rozkaz ani detonaci.",
+      "links": [
+        {
+          "evidence_id": "statement-20261217-strategic-forces-day",
+          "role": "first_report",
+          "line_id": "case-strategic-anniversary-20261217-signal",
+          "claim": "Ministr obrany ve svátečním blahopřání připomněl úlohu strategických sil v jaderném odstrašení.",
+          "independence_basis": "Jediné slavnostní prohlášení ministerstva."
+        }
+      ],
+      "reviewed_at": "2026-12-17T08:12:11+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-italy-ukraine-aid-20261216",
+      "title": "ANSA popisuje spor o pokračování italské vojenské pomoci",
+      "kind": "policy",
+      "areas": [
+        "ITA",
+        "UKR"
+      ],
+      "summary": "Salvini oznámil, že Liga požádá o zastavení dodávek zbraní Ukrajině. Meloniová podpořila předložení návrhu na prodloužení pomoci do roku 2027.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Spor uvnitř koalice nemusí změnit rozhodnutí vlády. Vliv ruských hrozeb na rozhodování není doložen.",
+      "links": [
+        {
+          "evidence_id": "report-20261216-italy-arms-debate",
+          "role": "first_report",
+          "line_id": "case-italy-ukraine-aid-20261216-sal",
+          "claim": "Salvini oznámil, že Liga požádá o zastavení dodávek zbraní Ukrajině. Meloniová podpořila předložení návrhu na prodloužení pomoci do roku 2027.",
+          "independence_basis": "Jedna agenturní zpráva o dvou odlišných pozicích. Chybí konečný akt a prováděcí výsledek."
+        }
+      ],
+      "reviewed_at": "2026-12-17T08:12:11+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-18T08:12:11+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-paris-support-20261216",
+      "title": "Paříž potvrdila jednání o protivzdušné obraně Ukrajiny",
+      "kind": "policy",
+      "areas": [
+        "FRA",
+        "UKR"
+      ],
+      "summary": "Francouzské prezidentství potvrdilo účast ukrajinského prezidenta na pařížském jednání koalice pro ochranu před balistickými střelami.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Jednání může pokračovat i při zpoždění dodávek. Samo nedokládá převzetí materiálu.",
+      "links": [
+        {
+          "evidence_id": "statement-20261216-paris-ukraine-meeting",
+          "role": "first_report",
+          "line_id": "case-paris-support-20261216-ely",
+          "claim": "Francouzské prezidentství potvrdilo účast ukrajinského prezidenta na pařížském jednání koalice pro ochranu před balistickými střelami.",
+          "independence_basis": "Účast potvrzená pořadatelem. Účastníci komentují jednu schůzku."
+        }
+      ],
+      "reviewed_at": "2026-12-17T08:12:11+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-18T08:12:11+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 16. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 17. prosince. Staré anotace a historie evidence zachovány."
 }
