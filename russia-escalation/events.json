@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-17T08:12:11+01:00",
+  "reviewed_at": "2026-12-18T07:17:21+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -4155,7 +4155,7 @@
       "areas": [
         "RUS"
       ],
-      "summary": "Ruské MO prostřednictvím Goremykina uvádí plnění ročního plánu smluvního náboru na 89,3 % a u bezpilotních sil na 98,7 %. Absolutní roční kvóta ani ověřený počet nových unikátních rekrutů nejsou uvedeny.",
+      "summary": "Ruské MO prostřednictvím Goremykina uvádí plnění ročního plánu smluvního náboru na 89,3 % a u bezpilotních sil na 98,7 %. Absolutní roční kvóta ani ověřený počet nových unikátních rekrutů nejsou uvedeny. Ruské ministerstvo obrany uvádí letos přes 400 tisíc smluvních nástupů, které označuje za dobrovolné.",
       "russian_involvement": "unknown",
       "attribution_basis": "Výkonové sdělení může být náborovou propagací. Přestupy a dobrovolné smlouvy nejsou nová nucená mobilizační vlna; čísla sama nevylučují nátlak.",
       "links": [
@@ -4165,9 +4165,16 @@
           "line_id": "line-case-russian-contract-plan-20261117",
           "claim": "Ruské MO prostřednictvím Goremykina uvádí plnění ročního plánu smluvního náboru na 89,3 % a u bezpilotních sil na 98,7 %. Absolutní roční kvóta ani ověřený počet nových unikátních rekrutů nejsou uvedeny.",
           "independence_basis": "Jedna linie pro uvedené tvrzení. Přetisky ani více uvedených oblastí nezvyšují počet nezávislých potvrzení."
+        },
+        {
+          "evidence_id": "statement-20261217-contracts-total",
+          "role": "followup",
+          "line_id": "russian-mod-contract-annual-total-2026",
+          "claim": "Ruské ministerstvo obrany uvádí letos přes 400 tisíc smluvních nástupů, které označuje za dobrovolné.",
+          "independence_basis": "Opakované výstupy ministerstva a Interfax přenášejí stejný výrok. Jde o součet od začátku roku k výročnímu jednání."
         }
       ],
-      "reviewed_at": "2026-11-18T07:12:54+01:00",
+      "reviewed_at": "2026-12-18T07:11:41+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-19T07:12:54+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -5113,7 +5120,7 @@
       "areas": [
         "RUS"
       ],
-      "summary": "Projekt Iditě lesom popsal klientovu výpověď o vynuceném podpisu vojenské smlouvy a 11 listopadových podání zahraničních občanů o nátlaku k náboru nebo návratu do služby. Výpovědi nejsou nezávisle potvrzeny; nejde o populační statistiku ani součet nově povolaných. Organizace Iditě lesom uvádí za měsíc 15 klientských podnětů o vynuceném podpisu vojenské smlouvy v několika ruských regionech. Zveřejňuje další konkrétní svědectví; reprezentativní národní četnost ani nezávislé ověření všech případů chybí. Iditě lesom uvádí od začátku listopadu 26 klientských podnětů o nátlaku na brance, z nichž 16 se týká nedávno podepsaných smluv. Jde o výběr klientů organizace; národní četnost a rozsah nové koordinované nucené vlny tím nejsou určeny.",
+      "summary": "Projekt Iditě lesom popsal klientovu výpověď o vynuceném podpisu vojenské smlouvy a 11 listopadových podání zahraničních občanů o nátlaku k náboru nebo návratu do služby. Výpovědi nejsou nezávisle potvrzeny; nejde o populační statistiku ani součet nově povolaných. Organizace Iditě lesom uvádí za měsíc 15 klientských podnětů o vynuceném podpisu vojenské smlouvy v několika ruských regionech. Zveřejňuje další konkrétní svědectví; reprezentativní národní četnost ani nezávislé ověření všech případů chybí. Iditě lesom uvádí od začátku listopadu 26 klientských podnětů o nátlaku na brance, z nichž 16 se týká nedávno podepsaných smluv. Jde o výběr klientů organizace; národní četnost a rozsah nové koordinované nucené vlny tím nejsou určeny. Iniciativa zveřejnila další výpovědi příbuzných branců o nátlaku na podpis smluv, včetně případu před prosincovou přísahou.",
       "russian_involvement": "unknown",
       "attribution_basis": "Výběr klientů poradny je systematicky selektivní, některé případy se týkají dříve sloužících. Nelze extrapolovat na celostátní koordinovanou novou vlnu 100 000 osob.",
       "links": [
@@ -5137,9 +5144,16 @@
           "line_id": "iditelesom-client-coercion-reports",
           "claim": "Iditě lesom uvádí od začátku listopadu 26 klientských podnětů o nátlaku na brance, z nichž 16 se týká nedávno podepsaných smluv. Jde o výběr klientů organizace; národní četnost a rozsah nové koordinované nucené vlny tím nejsou určeny.",
           "independence_basis": "Stejná poradenská linie jako dřívější podklady, ne další nezávislé potvrzení. Překryv klientů neznámý."
+        },
+        {
+          "evidence_id": "claim-20261217-iditelesom-conscripts",
+          "role": "followup",
+          "line_id": "iditelesom-conscription-appeals-nov-dec",
+          "claim": "Iniciativa zveřejnila další výpovědi příbuzných branců o nátlaku na podpis smluv, včetně případu před prosincovou přísahou.",
+          "independence_basis": "Samostatná rodina podání právní iniciativě. Konkrétní tvrzení bez nezávislého ověření nenásobím počtem podání."
         }
       ],
-      "reviewed_at": "2026-11-28T07:11:10+01:00",
+      "reviewed_at": "2026-12-18T07:11:41+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-25T07:14:04+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -9238,7 +9252,272 @@
       "case_status": "open",
       "next_check_by": "2026-12-18T08:12:11+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-romanian-arson-disruption-202612",
+      "title": "Rumunské úřady hlásí zmařený pokus o sabotáž řízený z Ruska",
+      "kind": "incident",
+      "areas": [
+        "ROU"
+      ],
+      "summary": "Rumunské úřady oznámily, že v prosinci překazily další pokus o sabotáž. Uvádějí koordinaci z Ruska, zadání žhářství, pokyny k nákupu a postupné platby.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "SRI a další rumunské úřady výslovně uvádějí koordinaci z Ruska. Nepotvrzují konkrétní ruský státní orgán ani převzetí prostředků vykonavatelem.",
+      "links": [
+        {
+          "evidence_id": "statement-20261217-sri-disruption",
+          "role": "first_report",
+          "line_id": "case-romanian-arson-disruption-202612-rou",
+          "claim": "Rumunské úřady oznámily, že v prosinci překazily další pokus o sabotáž. Uvádějí koordinaci z Ruska, zadání žhářství, pokyny k nákupu a postupné platby.",
+          "independence_basis": "Společné komuniké je jediná linie, na niž se odvolává i AP. Potvrzen je obsah úřední atribuce, nikoli celý skutkový děj. Odlišit říjnový případ Carfil."
+        }
+      ],
+      "reviewed_at": "2026-12-18T07:11:41+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-19T07:11:41+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-finnish-messaging-intel-2026",
+      "title": "Supo připisuje pokusy o přístup k účtům ruským službám",
+      "kind": "assessment",
+      "areas": [
+        "FIN"
+      ],
+      "summary": "Supo popsala více pokusů ruských služeb o získání přístupu k účtům uživatelů komunikačních aplikací ve Finsku v průběhu roku.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Podle hodnocení Supo šlo o pokusy ruských služeb. Chybí podklad o fyzické sabotáži.",
+      "links": [
+        {
+          "evidence_id": "assessment-20261217-supo-messaging",
+          "role": "first_report",
+          "line_id": "case-finnish-messaging-intel-2026-fin",
+          "claim": "Supo popsala více pokusů ruských služeb o získání přístupu k účtům uživatelů komunikačních aplikací ve Finsku v průběhu roku.",
+          "independence_basis": "Původní finské hodnocení. Výpis Supo a samotná zpráva představují tutéž linii."
+        }
+      ],
+      "reviewed_at": "2026-12-18T07:11:41+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-19T07:11:41+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-grid-20261217",
+      "title": "Ukrenergo hlásilo výpadky v sedmi oblastech po ostřelování",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo hlásilo po ostřelování odběratele bez proudu v sedmi oblastech a popsalo výkonové a hodinové rozpisy.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Místní odpojení po zásahu není samo o sobě potvrzením nouzového režimu celé sítě. Počet oblastí neudává rozsah škod.",
+      "links": [
+        {
+          "evidence_id": "statement-20261217-ukrenergo-seven-regions",
+          "role": "first_report",
+          "line_id": "case-ukraine-grid-20261217-grid",
+          "claim": "Ukrenergo hlásilo po ostřelování odběratele bez proudu v sedmi oblastech a popsalo výkonové a hodinové rozpisy.",
+          "independence_basis": "Provozní hlášení k 17. prosinci je odlišné od stejného počtu v předchozí den."
+        }
+      ],
+      "reviewed_at": "2026-12-18T07:11:41+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-19T07:11:41+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-grid-20261218",
+      "title": "Ukrenergo oznámilo plánované odstávky na 18. prosince",
+      "kind": "policy",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo na 18. prosince oznámilo plánované odstávky ve většině oblastí v důsledku předchozích útoků.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Rozpis neprokazuje provedení ani vznik nouzového režimu.",
+      "links": [
+        {
+          "evidence_id": "plan-20261217-ukrenergo-dec18",
+          "role": "first_report",
+          "line_id": "case-ukraine-grid-20261218-schedule",
+          "claim": "Ukrenergo na 18. prosince oznámilo plánované odstávky ve většině oblastí v důsledku předchozích útoků.",
+          "independence_basis": "Oznámení provozovatele před začátkem dne, nikoli další nezávislé potvrzení škod."
+        }
+      ],
+      "reviewed_at": "2026-12-18T07:11:41+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-19T07:11:41+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-night-20261218",
+      "title": "Noční útok na Ukrajinu ze 17. na 18. prosince a jeho místní dopady",
+      "kind": "incident",
+      "areas": [
+        "UKR",
+        "BLACK_SEA"
+      ],
+      "summary": "Vzdušné síly v průběžné bilanci nočního útoku uvádějí 192 ruských bezpilotních prostředků včetně klamných a zásahy na 19 místech. K 07:30 kyjevského času útok pokračoval. Regionální správa v ranním hlášení uvádí pět zraněných a škody v Dnipru. Správa Oděsy uvedla, že město přes opakované noční poplachy nebylo napadeno. Ruské ministerstvo tvrdí, že při nočním útoku zasáhlo v Černém moři nákladní loď. Neidentifikuje ji jménem.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Ukrajinské letectvo připisuje útok Rusku. Místní zprávy se týkají rozdílných měst a samy neověřují národní součet. U konkrétního plavidla jde o nepotvrzené ruské tvrzení.",
+      "links": [
+        {
+          "evidence_id": "statement-20261218-airforce-night",
+          "role": "first_report",
+          "line_id": "case-ukraine-night-20261218-ua",
+          "claim": "Vzdušné síly v průběžné bilanci nočního útoku uvádějí 192 ruských bezpilotních prostředků včetně klamných a zásahy na 19 místech. K 07:30 kyjevského času útok pokračoval.",
+          "independence_basis": "Jeden předběžný vojenský součet. Regionální údaje potvrzují jen místní následky."
+        },
+        {
+          "evidence_id": "statement-20261218-dnipro-injuries",
+          "role": "overlapping_claim",
+          "line_id": "case-ukraine-night-20261218-dn",
+          "claim": "Regionální správa v ranním hlášení uvádí pět zraněných a škody v Dnipru.",
+          "independence_basis": "Regionální informace k následkům. Nelze ji přičítat k počtu zásahů uváděnému letectvem."
+        },
+        {
+          "evidence_id": "statement-20261218-odesa-alerts",
+          "role": "overlapping_claim",
+          "line_id": "case-ukraine-night-20261218-od",
+          "claim": "Správa Oděsy uvedla, že město přes opakované noční poplachy nebylo napadeno.",
+          "independence_basis": "Samostatné místní vyjádření omezuje interpretaci rozsahu útoku."
+        },
+        {
+          "evidence_id": "claim-20261218-night-russian-shipping",
+          "role": "overlapping_claim",
+          "line_id": "russian-mod-odesa-shipping-december",
+          "claim": "Ruské ministerstvo tvrdí, že při nočním útoku zasáhlo v Černém moři nákladní loď. Neidentifikuje ji jménem.",
+          "independence_basis": "Další hlášení stejnou ruskou linií. Místní zpráva o městě nevylučuje událost na moři. Počty plavidel nesčítám."
+        }
+      ],
+      "reviewed_at": "2026-12-18T07:17:21+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-19T07:11:41+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-russia-strategic-priorities-20261217",
+      "title": "Kreml označil posilování strategických sil za prioritu",
+      "kind": "policy",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "Putin mezi priority zařadil posílení strategických jaderných sil a jejich ochrany.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Investiční a modernizační plán může navazovat na dlouhodobý program. Sdělení nedokládá změnu pohotovosti, detonaci ani rozhodnutí použít zbraně.",
+      "links": [
+        {
+          "evidence_id": "statement-20261217-kremlin-strategic-priorities",
+          "role": "first_report",
+          "line_id": "case-russia-strategic-priorities-20261217-signal",
+          "claim": "Putin mezi priority zařadil posílení strategických jaderných sil a jejich ochrany.",
+          "independence_basis": "Původní veřejné shrnutí. AP popisuje stejné vystoupení, jde o jednu událost."
+        }
+      ],
+      "reviewed_at": "2026-12-18T07:11:41+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-19T07:11:41+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-belarus-conditional-response-20261217",
+      "title": "Lukašenko podmínil použití systému útokem NATO",
+      "kind": "assessment",
+      "areas": [
+        "BLR",
+        "NATO"
+      ],
+      "summary": "Lukašenko podmínil použití systému Orešnik agresí NATO proti Bělorusku nebo Rusku.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Prohlášení lze vysvětlit odstrašením. Nedokládá typ nálože, její přesun, velení, změnu pohotovosti ani skutečné nasazení.",
+      "links": [
+        {
+          "evidence_id": "statement-20261217-belarus-conditional-response",
+          "role": "first_report",
+          "line_id": "case-belarus-conditional-response-20261217-by",
+          "claim": "Lukašenko podmínil použití systému Orešnik agresí NATO proti Bělorusku nebo Rusku.",
+          "independence_basis": "Ministerstvo předává výrok z jednání, další citace jsou převzaté. Obecný odkaz na NATO se netýká konkrétního člena."
+        }
+      ],
+      "reviewed_at": "2026-12-18T07:11:41+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-19T07:11:41+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-latvia-december-exercise-20261217",
+      "title": "Lotyšsko oznámilo cvičení na 18. až 20. prosince",
+      "kind": "assessment",
+      "areas": [
+        "LVA"
+      ],
+      "summary": "Lotyšská armáda předem oznámila cvičení zemské obrany na 18. až 20. prosince.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Plán je běžným vysvětlením pozorování v daném kontextu. Nepotvrzuje provedení, nevztahuje se na všechny přesuny a není hodnocením celkové hrozby.",
+      "links": [
+        {
+          "evidence_id": "plan-20261217-latvian-training",
+          "role": "first_report",
+          "line_id": "case-latvia-december-exercise-20261217-lv",
+          "claim": "Lotyšská armáda předem oznámila cvičení zemské obrany na 18. až 20. prosince.",
+          "independence_basis": "Původní oznámení ozbrojených sil, v seznamu novinek jde o stejný zdroj."
+        }
+      ],
+      "reviewed_at": "2026-12-18T07:11:41+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-19T07:11:41+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-purl-consultation-20261217",
+      "title": "Zelenskyj a Rutte jednali o dalších příspěvcích do PURL",
+      "kind": "policy",
+      "areas": [
+        "NATO",
+        "UKR"
+      ],
+      "summary": "Zelenskyj po jednání s Ruttem uvedl, že probírali ochranu vzdušného prostoru a dodatečné příspěvky do PURL.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Jednání dokládá potřebu a koordinaci. Neurčuje novou částku, převzetí dodávky ani důvod případného prodlení.",
+      "links": [
+        {
+          "evidence_id": "statement-20261217-zelenskyy-rutte-purl",
+          "role": "first_report",
+          "line_id": "case-purl-consultation-20261217-purl",
+          "claim": "Zelenskyj po jednání s Ruttem uvedl, že probírali ochranu vzdušného prostoru a dodatečné příspěvky do PURL.",
+          "independence_basis": "Kyjev popisuje jednání. Předběžná pozvánka NATO nedokládá obsah ani předání pomoci."
+        }
+      ],
+      "reviewed_at": "2026-12-18T07:11:41+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-19T07:11:41+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-eu-future-funding-20261217",
+      "title": "Costa uvádí pokračující výplaty, další rozhodnutí očekává v lednu",
+      "kind": "policy",
+      "areas": [
+        "EU",
+        "UKR"
+      ],
+      "summary": "Costa uvedl, že EU postupně vyplácí již schválenou podporu Ukrajině pro roky 2026 a 2027. Rozhodnutí o dodatečné podpoře očekává v lednu.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Dosavadní financování může pokračovat vedle sporů o nové prostředky. Výrok neobsahuje objem poslední platby ani souhlas s další pomocí.",
+      "links": [
+        {
+          "evidence_id": "statement-20261217-costa-funding",
+          "role": "first_report",
+          "line_id": "case-eu-future-funding-20261217-costa",
+          "claim": "Costa uvedl, že EU postupně vyplácí již schválenou podporu Ukrajině pro roky 2026 a 2027. Rozhodnutí o dodatečné podpoře očekává v lednu.",
+          "independence_basis": "Primární vyjádření k provádění dřívější dohody. Navazuje na zasedání 16. prosince. Čas podle české stránky Rady."
+        }
+      ],
+      "reviewed_at": "2026-12-18T07:11:41+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-19T07:11:41+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 17. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 18. prosince. Staré anotace a historie evidence zachovány."
 }

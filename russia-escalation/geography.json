@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-17T08:12:11+01:00",
+  "reviewed_at": "2026-12-18T07:17:21+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -5562,6 +5562,114 @@
       ],
       "title": "Paříž potvrdila jednání o protivzdušné obraně Ukrajiny",
       "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261217-sri-disruption": {
+      "areas": [
+        "ROU"
+      ],
+      "title": "Rumunské úřady hlásí zmařený pokus o sabotáž řízený z Ruska",
+      "note": "Rumunsko. Přesný den prosincového zásahu a státní velení nejsou doloženy."
+    },
+    "assessment-20261217-supo-messaging": {
+      "areas": [
+        "FIN"
+      ],
+      "title": "Supo připisuje pokusy o přístup k účtům ruským službám",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261217-ukrenergo-seven-regions": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo hlásilo výpadky v sedmi oblastech po ostřelování",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "plan-20261217-ukrenergo-dec18": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo oznámilo plánované odstávky na 18. prosince",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261218-airforce-night": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské letectvo předběžně hlásí noční útok a zásahy",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261218-dnipro-injuries": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Správa oblasti hlásí pět zraněných v Dnipru",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261218-odesa-alerts": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Oděsa podle správy města v noci zažila poplachy bez útoku",
+      "note": "Pouze město, bez extrapolace na oblast či moře."
+    },
+    "statement-20261217-kremlin-strategic-priorities": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Kreml označil posilování strategických sil za prioritu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261217-belarus-conditional-response": {
+      "areas": [
+        "BLR",
+        "NATO"
+      ],
+      "title": "Lukašenko podmínil použití systému útokem NATO",
+      "note": "Geografie adresáta výroku nevyjadřuje místo útoku."
+    },
+    "statement-20261217-contracts-total": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Ruské ministerstvo uvádí přes 400 tisíc nástupů na smlouvu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261217-iditelesom-conscripts": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Příbuzní branců podle poradny hlásí nátlak na smlouvy",
+      "note": "Země událostí z textu, bez dopočítávání míst nebo přesného data."
+    },
+    "plan-20261217-latvian-training": {
+      "areas": [
+        "LVA"
+      ],
+      "title": "Lotyšsko oznámilo cvičení na 18. až 20. prosince",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261217-zelenskyy-rutte-purl": {
+      "areas": [
+        "NATO",
+        "UKR"
+      ],
+      "title": "Zelenskyj a Rutte jednali o dalších příspěvcích do PURL",
+      "note": "Předmětem je pomoc Ukrajině na úrovni NATO."
+    },
+    "statement-20261217-costa-funding": {
+      "areas": [
+        "EU",
+        "UKR"
+      ],
+      "title": "Costa uvádí pokračující výplaty, další rozhodnutí očekává v lednu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261218-night-russian-shipping": {
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "title": "Rusko uvádí zásah nejmenované nákladní lodi",
+      "note": "Černé moře, právní režim vod a vlajka nezjištěny."
     }
   },
   "review_scope": [
