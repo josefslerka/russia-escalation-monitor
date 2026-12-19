@@ -12803,6 +12803,950 @@
       "priority": 2,
       "cadence_days": 30,
       "tier": 2
+    },
+    {
+      "id": "outlet-b0959332f028",
+      "name": "iiss.org",
+      "url": "https://www.iiss.org/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 3
+    },
+    {
+      "id": "outlet-c83d1d0f9eb7",
+      "name": "Russian Strategic Nuclear Forces",
+      "url": "https://russianforces.org/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 3
+    },
+    {
+      "id": "outlet-dddddab63903",
+      "name": "interfax-russia.ru",
+      "url": "https://www.interfax-russia.ru/",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-3e15388f4fad",
+      "name": "Военное право, přepisy předpisů",
+      "url": "https://voen-pravo.ru/",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-d2c6fcc13219",
+      "name": "fontanka.ru",
+      "url": "https://www.fontanka.ru/",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-95d44d62218d",
+      "name": "marketscreener.com",
+      "url": "https://www.marketscreener.com/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-0a74db6c0426",
+      "name": "dsu.mai.gov.ro",
+      "url": "https://www.dsu.mai.gov.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-5479a867a383",
+      "name": "portal.rna.ro",
+      "url": "https://portal.rna.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-a9c6f16f66fa",
+      "name": "Polská vláda, wiadomosci",
+      "url": "https://www.gov.pl/web/obrona-narodowa/wiadomosci",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-2f6f5abd77d7",
+      "name": "morh.hr",
+      "url": "https://www.morh.hr/",
+      "areas": [
+        "HRV"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-f74829210a0a",
+      "name": "msb.gov.tr",
+      "url": "https://www.msb.gov.tr/",
+      "areas": [
+        "TUR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-5a9a1bda44f6",
+      "name": "bmvg.de",
+      "url": "https://www.bmvg.de/",
+      "areas": [
+        "DEU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-d2b37b6e1dff",
+      "name": "vlada.gov.hr",
+      "url": "https://vlada.gov.hr/",
+      "areas": [
+        "HRV"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-88294a766124",
+      "name": "AGERPRES",
+      "url": "https://agerpres.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-943d0d344620",
+      "name": "defenseromania.ro",
+      "url": "https://www.defenseromania.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-b6826c7d5968",
+      "name": "libertatea.ro",
+      "url": "https://www.libertatea.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-904fc29e79f7",
+      "name": "tv8.md",
+      "url": "https://tv8.md/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-e5574173851d",
+      "name": "constanta.info",
+      "url": "https://constanta.info/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-6e8d035e551d",
+      "name": "ct100.ro",
+      "url": "https://www.ct100.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-04f04cdae1b6",
+      "name": "kremlin.ru",
+      "url": "https://www.kremlin.ru/",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-6780e6021a90",
+      "name": "poliisi.fi",
+      "url": "https://poliisi.fi/",
+      "areas": [
+        "FIN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-07da278685ee",
+      "name": "diicot.ro",
+      "url": "https://www.diicot.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-f627188779b5",
+      "name": "generalbundesanwalt.de",
+      "url": "https://www.generalbundesanwalt.de/",
+      "areas": [
+        "DEU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-c020b2a07f33",
+      "name": "romania-actualitati.ro",
+      "url": "https://www.romania-actualitati.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-ee0a34eaa465",
+      "name": "News.ro",
+      "url": "https://www.news.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-f916c2ea4953",
+      "name": "digi24.ro",
+      "url": "https://www.digi24.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-5cdaee01db00",
+      "name": "radioconstanta.ro",
+      "url": "https://www.radioconstanta.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-706914928dce",
+      "name": "Investing.com, agenturní přetisky",
+      "url": "https://www.investing.com/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-5e72bb29a164",
+      "name": "ca.marketscreener.com",
+      "url": "https://ca.marketscreener.com/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-f0c9757c3fb5",
+      "name": "Polská vláda, rcb",
+      "url": "https://www.gov.pl/web/rcb",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-2bfaff7efc37",
+      "name": "The War Zone",
+      "url": "https://www.twz.com/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 3
+    },
+    {
+      "id": "outlet-f345aee4afc1",
+      "name": "uv.gov.cz",
+      "url": "https://uv.gov.cz/",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-5cd003defced",
+      "name": "isvs.cz",
+      "url": "https://www.isvs.cz/",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-1582e01224ce",
+      "name": "northeast-flank-monitor.vercel.app",
+      "url": "https://northeast-flank-monitor.vercel.app/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-6c53cc43c010",
+      "name": "umcs.pl",
+      "url": "https://www.umcs.pl/",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-f47ee3d3c9fb",
+      "name": "warszawawpigulce.pl",
+      "url": "https://warszawawpigulce.pl/",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-4831cca2e596",
+      "name": "understandingwar.org",
+      "url": "https://understandingwar.org/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 3
+    },
+    {
+      "id": "outlet-6b0026a9da1e",
+      "name": "stirileprotv.ro",
+      "url": "https://stirileprotv.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-dfa84da6230e",
+      "name": "rri.ro",
+      "url": "https://www.rri.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-46d45c71c8a6",
+      "name": "en.interfax.com.ua",
+      "url": "https://en.interfax.com.ua/",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-1123e39c4e2a",
+      "name": "mfa.gov.tr",
+      "url": "https://www.mfa.gov.tr/",
+      "areas": [
+        "TUR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-d0873c4a2122",
+      "name": "gur.gov.ua",
+      "url": "https://gur.gov.ua/",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-dc4914d9d22b",
+      "name": "mil.be",
+      "url": "https://www.mil.be/",
+      "areas": [
+        "BEL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-fafd66d0f4d7",
+      "name": "denizhaber.com",
+      "url": "https://www.denizhaber.com/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-7ee988275657",
+      "name": "haberler.com",
+      "url": "https://www.haberler.com/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-4452bb838402",
+      "name": "Ziua de Constanța",
+      "url": "https://www.ziuaconstanta.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-fc145abb8d60",
+      "name": "russian.people.com.cn",
+      "url": "https://russian.people.com.cn/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-4b7d684c2199",
+      "name": "Veřejný kanál DIUkraine",
+      "url": "https://t.me/s/DIUkraine",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-8ba554955852",
+      "name": "Veřejný kanál pressmvd",
+      "url": "https://t.me/s/pressmvd",
+      "areas": [
+        "BLR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-eb1e88caf472",
+      "name": "mup.gov.hr",
+      "url": "https://mup.gov.hr/",
+      "areas": [
+        "HRV"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-74bf44860f83",
+      "name": "Rajavartiolaitos",
+      "url": "https://raja.fi/",
+      "areas": [
+        "FIN"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-68adecf3c99e",
+      "name": "ePressi, bulletin Rajavartiolaitos",
+      "url": "https://www.epressi.com/",
+      "areas": [
+        "FIN"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-a731ce2095d6",
+      "url": "https://wiadomosci.gazeta.pl/",
+      "name": "Gazeta.pl",
+      "tier": 2,
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment",
+        "readiness"
+      ],
+      "cadence_days": 30,
+      "priority": 2
+    },
+    {
+      "id": "outlet-da8d9efa3b3f",
+      "url": "https://zachod.pl/",
+      "name": "Polskie Radio Zachód, přepis PAP",
+      "tier": 2,
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment",
+        "readiness"
+      ],
+      "cadence_days": 30,
+      "priority": 2
+    },
+    {
+      "id": "outlet-2e5f2fe8ed81",
+      "url": "https://www.gov.pl/web/nato",
+      "name": "Zastoupení Polska při NATO",
+      "tier": 1,
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment",
+        "readiness"
+      ],
+      "cadence_days": 30,
+      "priority": 2
+    },
+    {
+      "id": "outlet-c911b2c1206e",
+      "url": "https://hotnews.ro/",
+      "name": "HotNews România",
+      "tier": 2,
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "incidents",
+        "official_assessment",
+        "readiness"
+      ],
+      "cadence_days": 30,
+      "priority": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

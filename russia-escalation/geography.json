@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-18T07:17:21+01:00",
+  "reviewed_at": "2026-12-19T07:50:16+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -5670,6 +5670,167 @@
       ],
       "title": "Rusko uvádí zásah nejmenované nákladní lodi",
       "note": "Černé moře, právní režim vod a vlajka nezjištěny."
+    },
+    "statement-20261218-anr-tanker": {
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "title": "Rumunský námořní úřad hlásí požár tankeru u Suliny",
+      "note": "Černé moře. Údaje o poloze tankeru se rozcházejí, u dalších dvou lodí DSU uvádí rumunské teritoriální vody. Bez předpokladu o původci."
+    },
+    "report-20261218-dsu-three-ships": {
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "title": "Podle rumunského DSU drony zasáhly tři obchodní lodě",
+      "note": "Černé moře. Údaje o poloze tankeru se rozcházejí, u dalších dvou lodí DSU uvádí rumunské teritoriální vody. Bez předpokladu o původci."
+    },
+    "report-20261218-arsvom-correction": {
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "title": "ARSVOM podle tisku opravila zprávu o záchraně kapitána",
+      "note": "Černé moře. Údaje o poloze tankeru se rozcházejí, u dalších dvou lodí DSU uvádí rumunské teritoriální vody. Bez předpokladu o původci."
+    },
+    "report-20261218-oprea-airspace": {
+      "areas": [
+        "ROU",
+        "BLACK_SEA"
+      ],
+      "title": "Rumunský ministr hlásí čtyři výstrahy a vstupy do vzdušného prostoru",
+      "note": "Rumunský vzdušný prostor nad Černým mořem. Nelze z něj určit místo zásahu tankeru."
+    },
+    "statement-20261218-rou-mae-ships": {
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "title": "Rumunská diplomacie odsoudila útoky na obchodní lodě",
+      "note": "Černé moře. Údaje o poloze tankeru se rozcházejí, u dalších dvou lodí DSU uvádí rumunské teritoriální vody. Bez předpokladu o původci."
+    },
+    "claim-20261218-day-two-ships": {
+      "areas": [
+        "BLACK_SEA",
+        "UKR"
+      ],
+      "title": "Rusko tvrdí, že zasáhlo dvě nejmenované nákladní lodě",
+      "note": "Ministerstvo zmiňuje Černé moře a ukrajinský přístav. Vazba na incident u Rumunska zůstává neprokázaná."
+    },
+    "statement-20261218-rcb-all-clear": {
+      "areas": [
+        "POL"
+      ],
+      "title": "Polsko odvolalo výstrahu po útoku na Ukrajinu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261218-budrys-risk": {
+      "areas": [
+        "NATO"
+      ],
+      "title": "Budrys rozlišuje riziko střetu a úmysl přímo zaútočit na NATO",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261218-ltu-rotation": {
+      "areas": [
+        "LTU",
+        "BALTICS"
+      ],
+      "title": "Litva oznámila konec belgické rotace a pokračování italské mise",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261218-twz-kaliningrad": {
+      "areas": [
+        "RUS",
+        "NATO"
+      ],
+      "title": "The War Zone hodnotí lety do Kaliningradu, náklad zůstává nejasný",
+      "note": "Předmětem je posouzení provozu v ruské exklávě ve vztahu k NATO. Datum neurčuje zahájení přesunů."
+    },
+    "act-20261218-authorised-strength-972": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Ruský výnos č. 972 zvyšuje tabulkový počet vojáků o 2 200",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261218-reservist-appeals": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Идите лесом hlásí rozpory v odpovědích záložníkům",
+      "note": "Rusko. Různá data oznámení, odpovědí a změn v registru, společný den nelze doložit."
+    },
+    "statement-20261218-gerasimov-sarmat": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Gerasimov opakuje tvrzení o bojové službě Sarmatu",
+      "note": "Datum označuje vystoupení generálního štábu. Začátek služby není zjištěn."
+    },
+    "statement-20261219-ukraine-north": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinský štáb na severu nehlásí vznik útočných uskupení",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261219-airforce-night": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské letectvo předběžně hlásí 155 dronů a tři rakety",
+      "note": "Začátek vlny podle ukrajinského letectva, bez údaje o konci. Předběžná bilance k 19. prosinci."
+    },
+    "statement-20261219-dnipro-injuries": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Správa hlásí čtyři zraněné v Dnipru",
+      "note": "Datum ranní místní bilance. Dva další lidé ze staršího zásahu nejsou novými oběťmi ve městě."
+    },
+    "statement-20261218-ukrenergo-outages": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo hlásí po ostřelování výpadky v sedmi oblastech",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "plan-20261218-ukrenergo-dec19": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo oznámilo plánované omezení na 19. prosince",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261218-ukraine-truce-sea": {
+      "areas": [
+        "UKR",
+        "BLACK_SEA"
+      ],
+      "title": "Zelenskyj zmiňuje Černé moře, druhé datum příměří se liší",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "decision-20261218-sweden-support": {
+      "areas": [
+        "SWE",
+        "CZE",
+        "UKR"
+      ],
+      "title": "Švédsko schválilo podporu včetně příspěvku přes českou iniciativu",
+      "note": "Švédské rozhodnutí, český mechanismus nákupu a ukrajinský příjemce. Uvedené země nejsou tři dodávky."
+    },
+    "obs-20261217-iaea380-drone": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "MAAE zaznamenala nad elektrárnou dron i doplnění zásob paliva",
+      "note": "Ukrajina. Datum označuje pozorování dronu. Doplňování paliva probíhalo po více dnů a není datováno na stejný den."
+    },
+    "backfill-20261203-finland-helicopter-inquiry": {
+      "areas": [
+        "FIN"
+      ],
+      "title": "Finská stráž potvrdila pozorování ruského vrtulníku, účel zůstává nejasný",
+      "note": "Předmětem je finský vzdušný prostor. Údaj o poloze poškozené lodi neurčuje místo přeletu ani účel vrtulníku."
     }
   },
   "review_scope": [
