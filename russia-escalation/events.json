@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-19T07:50:16+01:00",
+  "reviewed_at": "2026-12-20T07:14:55+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -7953,7 +7953,7 @@
         "POL",
         "BLR"
       ],
-      "summary": "Zelenskyj potvrdil čtyři mrtvé při kyjevském atentátu a sdělil předběžné podezření vůči vojenskému penzistovi s vazbami na Rusko. Podle ukrajinských operativních informací podezřelý před činem překročil hranici s Polskem a byl vyvezen přes Bělorusko. Úplný okruh pachatelů se má teprve zjistit.",
+      "summary": "Zelenskyj potvrdil čtyři mrtvé při kyjevském atentátu a sdělil předběžné podezření vůči vojenskému penzistovi s vazbami na Rusko. Podle ukrajinských operativních informací podezřelý před činem překročil hranici s Polskem a byl vyvezen přes Bělorusko. Úplný okruh pachatelů se má teprve zjistit. SBU oznámila, že vyšetřovatelé v nepřítomnosti formálně vyrozuměli podezřelého v případu atentátu v Kyjevě 11. prosince. Objednávku přisuzuje ruským službám.",
       "russian_involvement": "unknown",
       "attribution_basis": "Potvrzení veřejného vyšetřovacího tvrzení neověřuje samostatně ruské řízení ani trasu útěku. Útok se stal v Ukrajině; zmínka o polském tranzitu z něj nedělá sabotáž v EU.",
       "links": [
@@ -7963,9 +7963,16 @@
           "line_id": "case-kyiv-car-bomb-20261211-kyiv",
           "claim": "Zelenskyj potvrdil čtyři mrtvé při kyjevském atentátu a sdělil předběžné podezření vůči vojenskému penzistovi s vazbami na Rusko. Podle ukrajinských operativních informací podezřelý před činem překročil hranici s Polskem a byl vyvezen přes Bělorusko. Úplný okruh pachatelů se má teprve zjistit.",
           "independence_basis": "Jedna zdrojová linie pro přesně vymezený výrok; přetisky nejsou další nezávislé potvrzení."
+        },
+        {
+          "evidence_id": "statement-20261219-sbu-car-bomb",
+          "role": "attribution",
+          "line_id": "case-kyiv-car-bomb-20261211-kyiv",
+          "claim": "SBU oznámila, že vyšetřovatelé v nepřítomnosti formálně vyrozuměli podezřelého v případu atentátu v Kyjevě 11. prosince. Objednávku přisuzuje ruským službám.",
+          "independence_basis": "Prokuratura i SBU vycházejí ze stejného případu. Potvrzeno sdělení orgánů, zadavatel zůstává tvrzením vyšetřovatelů."
         }
       ],
-      "reviewed_at": "2026-12-12T09:04:36+01:00",
+      "reviewed_at": "2026-12-20T07:11:12+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-13T09:04:36+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -8325,14 +8332,14 @@
     },
     {
       "id": "case-serbia-explosion-20261212",
-      "title": "Srbsko hlásí 14 mrtvých po výbuchu, příčina neuzavřena",
+      "title": "Výbuchy v srbském Bariči a vyšetřování jejich příčiny",
       "kind": "incident",
       "areas": [
         "EUROPE"
       ],
-      "summary": "Srbské ministerstvo vnitra večer 13. prosince zvýšilo potvrzený počet obětí výbuchu z předchozího dne na 14. Původ exploze tím nevysvětlilo.",
+      "summary": "Srbské ministerstvo vnitra večer 13. prosince zvýšilo potvrzený počet obětí výbuchu z předchozího dne na 14. Původ exploze tím nevysvětlilo. Podle zprostředkované zprávy NYT připisují americké zpravodajské služby exploze v srbském Bariči ruské GRU. Podklady pro tento úsudek nejsou veřejné. Srbská bezpečnostní rada rozhodla, že na žádost žalobců má být vyžádána zahraniční odborná pomoc s vyšetřováním explozí ze 12. prosince. Rozsah a termín ponechala žalobcům. Srbské ministerstvo vnitra 18. prosince potvrdilo 16 obětí, z nich 14 tehdy jmenovitě identifikovalo. Jde o zpřesnění bilance výbuchu z 12. prosince.",
       "russian_involvement": "unknown",
-      "attribution_basis": "Srbské ministerstvo vnitra potvrdilo následky. Příčina ani zapojení cizího státu z tohoto sdělení neplynou.",
+      "attribution_basis": "NYT je jediná dostupná zdrojová linie pro připsání GRU. Srbské úřady zveřejnily bilanci a žádost o pomoc, nikoli příčinu.",
       "links": [
         {
           "evidence_id": "statement-20261213-serbia-explosion-toll",
@@ -8340,9 +8347,30 @@
           "line_id": "case-serbia-explosion-20261212-serbia",
           "claim": "Srbské ministerstvo vnitra večer 13. prosince zvýšilo potvrzený počet obětí výbuchu z předchozího dne na 14. Původ exploze tím nevysvětlilo.",
           "independence_basis": "Oficiální aktualizace následků. AP převzala počet obětí, oznámení o opatřeních není druhá linie k příčině."
+        },
+        {
+          "evidence_id": "report-20261219-serbia-us-assessment",
+          "role": "attribution",
+          "line_id": "case-serbia-explosion-20261212-gru",
+          "claim": "Podle zprostředkované zprávy NYT připisují americké zpravodajské služby exploze v srbském Bariči ruské GRU. Podklady pro tento úsudek nejsou veřejné.",
+          "independence_basis": "NYT je renomovaný list. N1 uvádí blíže nevyčíslené americké činitele a jednoho spojeneckého zpravodajce. Přímý text NYT byl nedostupný. N1 a Vreme přebírají tutéž zprávu. Srbská žádost o pomoc nepotvrzuje viníka."
+        },
+        {
+          "evidence_id": "decision-20261219-serbia-inquiry",
+          "role": "followup",
+          "line_id": "case-serbia-explosion-20261212-help",
+          "claim": "Srbská bezpečnostní rada rozhodla, že na žádost žalobců má být vyžádána zahraniční odborná pomoc s vyšetřováním explozí ze 12. prosince. Rozsah a termín ponechala žalobcům.",
+          "independence_basis": "Vládní sdělení dokumentuje procesní krok. Nejmenuje odpovědnou zemi."
+        },
+        {
+          "evidence_id": "backfill-20261218-serbia-toll",
+          "role": "followup",
+          "line_id": "case-serbia-explosion-20261212-toll",
+          "claim": "Srbské ministerstvo vnitra 18. prosince potvrdilo 16 obětí, z nich 14 tehdy jmenovitě identifikovalo. Jde o zpřesnění bilance výbuchu z 12. prosince.",
+          "independence_basis": "Stejná řada srbského ministerstva jako u dřívější bilance. Rozlišen počet zemřelých a počet identifikovaných."
         }
       ],
-      "reviewed_at": "2026-12-14T07:20:42+01:00",
+      "reviewed_at": "2026-12-20T07:11:12+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-15T07:20:42+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -9562,15 +9590,15 @@
     },
     {
       "id": "case-sulina-ships-20261218",
-      "title": "Útoky u Suliny, zásah záchranářů a výstrahy nad Černým mořem",
+      "title": "Rumunsko připsalo zásahy lodí u Suliny Rusku",
       "kind": "incident",
       "areas": [
         "BLACK_SEA",
         "ROU"
       ],
-      "summary": "ANR oznámil hašení požáru na tankeru ORIS SOFI u Suliny a pohřešování kapitána. Uvedl polohu přibližně šest námořních mil jižně od vstupu do kanálu. Arafat podle Reuters uvedl tři lodě zasažené drony. GMA Sultan a Queen B II umístil do rumunských vod, zásah ORIS SOFI do vzdálenosti 13 námořních mil, podle něj mimo ně. Čas a místo zásahu se nemusejí shodovat s polohou při záchraně. Záchranná agentura podle místního tisku upřesnila, že převezla jiného zraněného člena posádky. Kapitán tankeru byl podle této opravy nadále pohřešován. Podle ministra sledovaly radary sedm cílů. Některé narušily národní vzdušný prostor nad mořem. Padly čtyři výstrahy a letecká ochrana probíhala pod velením NATO. Ministerstvo odsoudilo útoky, uvedlo je v souvislosti s ruskou agresí vůči Ukrajině a popsalo koordinaci se spojenci. Nezveřejnilo identifikaci dronů po jednotlivých incidentech.",
-      "russian_involvement": "unknown",
-      "attribution_basis": "Rumunské ministerstvo zahraničí dává incident do souvislosti s ruskou agresí. Veřejné údaje nedokládají původ jednotlivých prostředků ani úmyslný zásah vůči spojenci.",
+      "summary": "ANR oznámil hašení požáru na tankeru ORIS SOFI u Suliny a pohřešování kapitána. Uvedl polohu přibližně šest námořních mil jižně od vstupu do kanálu. Arafat podle Reuters uvedl tři lodě zasažené drony. GMA Sultan a Queen B II umístil do rumunských vod, zásah ORIS SOFI do vzdálenosti 13 námořních mil, podle něj mimo ně. Čas a místo zásahu se nemusejí shodovat s polohou při záchraně. Záchranná agentura podle místního tisku upřesnila, že převezla jiného zraněného člena posádky. Kapitán tankeru byl podle této opravy nadále pohřešován. Podle ministra sledovaly radary sedm cílů. Některé narušily národní vzdušný prostor nad mořem. Padly čtyři výstrahy a letecká ochrana probíhala pod velením NATO. Ministerstvo odsoudilo útoky, uvedlo je v souvislosti s ruskou agresí vůči Ukrajině a popsalo koordinaci se spojenci. Nezveřejnilo identifikaci dronů po jednotlivých incidentech. Nicușor Dan připsal zásahy tří obchodních lodí u Suliny z 18. prosince ruským dronům z Krymu. Odvolal se na jejich dráhy letu. O zkoumání trosek mluvil u dřívějších incidentů. Rumunské ministerstvo vnitra po bezpečnostní poradě k lodím uvedlo, že spojenci v NATO a partneři v EU dostali informace o přijatých opatřeních.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Prezident vychází z letových drah ruských dronů z Krymu. Vysoká důvěra v původ, samostatně neověřené dráhy. Cíl vůči NATO nedoložen.",
       "links": [
         {
           "evidence_id": "statement-20261218-anr-tanker",
@@ -9606,9 +9634,23 @@
           "line_id": "case-sulina-ships-20261218-mae",
           "claim": "Ministerstvo odsoudilo útoky, uvedlo je v souvislosti s ruskou agresí vůči Ukrajině a popsalo koordinaci se spojenci. Nezveřejnilo identifikaci dronů po jednotlivých incidentech.",
           "independence_basis": "Potvrzeno znění reakce. Nejde o nové technické ověření ani důkaz společného řízení s případem sabotáže ze 17. prosince."
+        },
+        {
+          "evidence_id": "statement-20261219-sulina-attribution",
+          "role": "attribution",
+          "line_id": "case-sulina-ships-20261218-dan",
+          "claim": "Nicușor Dan připsal zásahy tří obchodních lodí u Suliny z 18. prosince ruským dronům z Krymu. Odvolal se na jejich dráhy letu. O zkoumání trosek mluvil u dřívějších incidentů.",
+          "independence_basis": "Jedno vystoupení prezidenta z 19. prosince. Radio Constanța, TVR a Reuters citují stejné vyjádření. Veřejná atribuce není druhým nezávislým rozborem stop."
+        },
+        {
+          "evidence_id": "statement-20261219-rou-notifications",
+          "role": "followup",
+          "line_id": "case-sulina-ships-20261218-brief",
+          "claim": "Rumunské ministerstvo vnitra po bezpečnostní poradě k lodím uvedlo, že spojenci v NATO a partneři v EU dostali informace o přijatých opatřeních.",
+          "independence_basis": "Samostatné sdělení o reakci země na stejnou událost. Nepotvrzuje nezávisle původ dronů."
         }
       ],
-      "reviewed_at": "2026-12-19T07:27:29+01:00",
+      "reviewed_at": "2026-12-20T07:11:12+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-20T07:27:29+01:00",
       "next_action": "Ověřit identifikaci dronů, polohu v době zásahu jednotlivých lodí, osud kapitána a případný záměr vůči spojenci."
@@ -9694,7 +9736,7 @@
         "RUS",
         "NATO"
       ],
-      "summary": "The War Zone popsala silnější provoz ruských dopravních letadel do Kaliningradu. Jeden vysoký představitel NATO redakci 17. prosince řekl, že nevidí známky bezprostředního útoku.",
+      "summary": "The War Zone popsala silnější provoz ruských dopravních letadel do Kaliningradu. Jeden vysoký představitel NATO redakci 17. prosince řekl, že nevidí známky bezprostředního útoku. Estonské vojenské zpravodajství 18. prosince hodnotilo přesuny do Kaliningradu jako celkově srovnatelné s minulými roky. Zmínilo brance i návraty některých jednotek. Výraznou změnu spatřovalo v informačním působení.",
       "russian_involvement": "unknown",
       "attribution_basis": "Běžné zásobování nebo obměna stavu mohou zvýšit počet letů. Náklad a změna bojové připravenosti nejsou z letových záznamů jasné.",
       "links": [
@@ -9704,9 +9746,16 @@
           "line_id": "case-kaliningrad-flights-20261218-cargo",
           "claim": "The War Zone popsala silnější provoz ruských dopravních letadel do Kaliningradu. Jeden vysoký představitel NATO redakci 17. prosince řekl, že nevidí známky bezprostředního útoku.",
           "independence_basis": "Datum se týká zveřejněného hodnocení, přesné období změny provozu není stanoveno. Specializované médium, jedna anonymní alianční linie bez nezávislého potvrzení obsahu nákladu."
+        },
+        {
+          "evidence_id": "backfill-20261218-estonian-briefing",
+          "role": "followup",
+          "line_id": "case-kaliningrad-flights-20261218-edf",
+          "claim": "Estonské vojenské zpravodajství 18. prosince hodnotilo přesuny do Kaliningradu jako celkově srovnatelné s minulými roky. Zmínilo brance i návraty některých jednotek. Výraznou změnu spatřovalo v informačním působení.",
+          "independence_basis": "Primární souhrn estonského vojenského zpravodajství. Citace v ERR jsou stejná linie. Jde o nezávislé hodnocení významu, ne o druhé sčítání všech letů."
         }
       ],
-      "reviewed_at": "2026-12-19T07:27:29+01:00",
+      "reviewed_at": "2026-12-20T07:14:55+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-20T07:27:29+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -9863,7 +9912,159 @@
       "case_status": "open",
       "next_check_by": "2026-12-20T07:27:29+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-poland-air-alert-20261219",
+      "title": "Polské RCB ukončilo tři výstrahy z noci na 19. prosince",
+      "kind": "incident",
+      "areas": [
+        "POL"
+      ],
+      "summary": "RCB v noci na 19. prosince třikrát varovalo kvůli ruskému útoku na Ukrajinu. Po každé výstraze sdělilo, že Polsku nebezpečí nehrozí, naposledy v 06:11 místního času.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Jde o krátké reakce na dění za hranicí. Nezjišťují chování Ruska v jiných částech NATO.",
+      "links": [
+        {
+          "evidence_id": "backfill-20261219-rcb-series",
+          "role": "first_report",
+          "line_id": "case-poland-air-alert-20261219-pl",
+          "claim": "RCB v noci na 19. prosince třikrát varovalo kvůli ruskému útoku na Ukrajinu. Po každé výstraze sdělilo, že Polsku nebezpečí nehrozí, naposledy v 06:11 místního času.",
+          "independence_basis": "Jedna polská řada šesti zpráv, nikoli tři průniky. Poslední odvolání před předchozím hodnocením. Čas aktualizace stránky neurčen."
+        }
+      ],
+      "reviewed_at": "2026-12-20T07:11:12+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ship-claims-20261219-20",
+      "title": "Ruská armáda tvrdí, že zasáhla nákladní loď mířící do Oděsy",
+      "kind": "series",
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "summary": "Ruské ministerstvo obrany ráno 20. prosince hlásí noční zásah nejmenované nákladní lodi směřující podle něj do Oděsy. Podobné tvrzení zveřejnilo již 19. prosince.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Může jít o překrývající se hlášení. Bez identifikace nelze určit počet lodí ani vojenskou povahu nákladu.",
+      "links": [
+        {
+          "evidence_id": "claim-20261219-20-ru-ship-reports",
+          "role": "first_report",
+          "line_id": "case-ship-claims-20261219-20-shipping",
+          "claim": "Ruské ministerstvo obrany ráno 20. prosince hlásí noční zásah nejmenované nákladní lodi směřující podle něj do Oděsy. Podobné tvrzení zveřejnilo již 19. prosince.",
+          "independence_basis": "Příspěvky 70103 a 70114 jsou jedna série ruského ministerstva. Nevytvářejí další identifikaci plavidel u Suliny."
+        }
+      ],
+      "reviewed_at": "2026-12-20T07:11:12+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-21T07:11:12+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-japan-budget-20261219",
+      "title": "Kyjev potvrzuje japonský příslib rozpočtové podpory",
+      "kind": "policy",
+      "areas": [
+        "JPN",
+        "UKR"
+      ],
+      "summary": "Zelenskyj potvrdil příslib podpory rozpočtových programů přes Světovou banku v objemu 3,5 miliardy USD. Jiji Press předtím popsala japonský plán posílit zajištění úvěrů na příští rok.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Rozpočtová opora neznamená, že už došlo k čerpání, ani že se zlepšila dostupnost munice.",
+      "links": [
+        {
+          "evidence_id": "statement-20261219-japan-budget",
+          "role": "first_report",
+          "line_id": "case-japan-budget-20261219-aid",
+          "claim": "Zelenskyj potvrdil příslib podpory rozpočtových programů přes Světovou banku v objemu 3,5 miliardy USD. Jiji Press předtím popsala japonský plán posílit zajištění úvěrů na příští rok.",
+          "independence_basis": "Vyjádření příjemce k plánu oznámenému japonskou ministryní financí. Jediný příslib, žádná druhá částka."
+        }
+      ],
+      "reviewed_at": "2026-12-20T07:11:12+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-21T07:11:12+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-northern-assessment-20261220",
+      "title": "Ukrajinský štáb na severu nehlásí vznik útočných uskupení",
+      "kind": "assessment",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Generální štáb v ranním přehledu pro Volyň a Polesí uvádí, že nezjistil známky vytváření útočných uskupení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Jde o veřejnou bilanci dvou směrů. Nevylučuje malé jednotky ani přesuny jinde.",
+      "links": [
+        {
+          "evidence_id": "statement-20261220-ukraine-north",
+          "role": "first_report",
+          "line_id": "case-ukraine-northern-assessment-20261220-north",
+          "claim": "Generální štáb v ranním přehledu pro Volyň a Polesí uvádí, že nezjistil známky vytváření útočných uskupení.",
+          "independence_basis": "Časově omezené hodnocení jedné válčící strany, nikoli nezávislé sčítání v Bělorusku."
+        }
+      ],
+      "reviewed_at": "2026-12-20T07:11:12+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ukraine-night-20261220",
+      "title": "Noční útok na Ukrajinu z 19. na 20. prosince a jeho místní dopady",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrajinské letectvo předběžně hlásí od večera 311 ruských dronů včetně klamných cílů, z toho 125 proudových. V 07:30 kyjevského času uvádělo 230 zneškodněných dronů a zásahy na 12 místech. Útok pokračoval. Oblastní správa hlásí útok na dopravní infrastrukturu a poškození vozidla a domů ve dvou okresech. Zmiňuje více druhů zbraní.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Ukrajinské letectvo a oblastní správa popisují odlišné dopady téže noci. Počet zasažených míst je předběžný.",
+      "links": [
+        {
+          "evidence_id": "statement-20261220-airforce-night",
+          "role": "first_report",
+          "line_id": "case-ukraine-night-20261220-night",
+          "claim": "Ukrajinské letectvo předběžně hlásí od večera 311 ruských dronů včetně klamných cílů, z toho 125 proudových. V 07:30 kyjevského času uvádělo 230 zneškodněných dronů a zásahy na 12 místech. Útok pokračoval.",
+          "independence_basis": "Hlášení za noc 19. až 20. prosince. Místní následky nepřičítám k počtu prostředků."
+        },
+        {
+          "evidence_id": "statement-20261220-dnipro-damage",
+          "role": "overlapping_claim",
+          "line_id": "case-ukraine-night-20261220-dn",
+          "claim": "Oblastní správa hlásí útok na dopravní infrastrukturu a poškození vozidla a domů ve dvou okresech. Zmiňuje více druhů zbraní.",
+          "independence_basis": "Samostatné pozorování místních škod, nepotvrzuje součet dronů ani vojenské využití dopravy."
+        }
+      ],
+      "reviewed_at": "2026-12-20T07:11:12+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-21T07:11:12+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-grid-20261220",
+      "title": "Ukrenergo oznámilo plánované omezení na 20. prosince",
+      "kind": "policy",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Provozovatel vyhlásil na 20. prosince plánované rozpisy omezení ve většině oblastí.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Jde o plán po dřívějších škodách. Sám nedokládá provedení ani aktivaci nouzových omezení.",
+      "links": [
+        {
+          "evidence_id": "plan-20261219-ukrenergo-dec20",
+          "role": "first_report",
+          "line_id": "case-ukraine-grid-20261220-schedule",
+          "claim": "Provozovatel vyhlásil na 20. prosince plánované rozpisy omezení ve většině oblastí.",
+          "independence_basis": "Sdělení provozovatele před začátkem dne. Skutečné provedení vyžaduje samostatnou kontrolu."
+        }
+      ],
+      "reviewed_at": "2026-12-20T07:11:12+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-21T07:11:12+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 19. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 20. prosince. Staré anotace a historie evidence zachovány."
 }

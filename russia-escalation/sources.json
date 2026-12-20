@@ -13747,6 +13747,361 @@
       ],
       "cadence_days": 30,
       "priority": 2
+    },
+    {
+      "id": "outlet-2d110357f4fe",
+      "name": "portugal.gov.pt",
+      "url": "https://portugal.gov.pt/",
+      "areas": [
+        "PRT"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-16da78b41f3e",
+      "name": "mfa.gr",
+      "url": "https://www.mfa.gr/",
+      "areas": [
+        "GRC"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-addd77519e9d",
+      "name": "mfsva.gouvernement.lu",
+      "url": "https://mfsva.gouvernement.lu/",
+      "areas": [
+        "LUX"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-22535aab5ba4",
+      "name": "gov.cy",
+      "url": "https://www.gov.cy/",
+      "areas": [
+        "CYP"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-6cdcc425d0ad",
+      "name": "Nippon.com",
+      "url": "https://www.nippon.com/",
+      "areas": [
+        "JPN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-6cac4d94d57e",
+      "name": "mof.go.jp",
+      "url": "https://www.mof.go.jp/",
+      "areas": [
+        "JPN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-3267715ec9d0",
+      "name": "al-monitor.com",
+      "url": "https://www.al-monitor.com/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-5aed1c033883",
+      "name": "tvrinfo.ro",
+      "url": "https://tvrinfo.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-b92ce9c422a2",
+      "name": "radioromania.ro",
+      "url": "https://www.radioromania.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-55e8b26294cc",
+      "name": "moldpres.md",
+      "url": "https://www.moldpres.md/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-7b40b51954f6",
+      "name": "N1 Srbija",
+      "url": "https://n1info.rs/",
+      "areas": [
+        "EUROPE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-f9b5dd5e7174",
+      "name": "vreme.com",
+      "url": "https://vreme.com/",
+      "areas": [
+        "EUROPE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-1594266dba16",
+      "name": "slobodnaevropa.org",
+      "url": "https://www.slobodnaevropa.org/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-10b6b18f32d3",
+      "name": "nytimes.com",
+      "url": "https://www.nytimes.com/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-e5fb4baa4ef2",
+      "name": "astynomia.gr",
+      "url": "https://www.astynomia.gr/",
+      "areas": [
+        "GRC"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-fe14853babfa",
+      "name": "police.public.lu",
+      "url": "https://police.public.lu/",
+      "areas": [
+        "LUX"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-8e4883166059",
+      "name": "portugal.gov.pt",
+      "url": "https://www.portugal.gov.pt/",
+      "areas": [
+        "PRT"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-beba15b356e4",
+      "name": "policiajudiciaria.pt",
+      "url": "https://www.policiajudiciaria.pt/",
+      "areas": [
+        "PRT"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-d03c6bd607d5",
+      "name": "Veřejný kanál pgo_gov_ua",
+      "url": "https://t.me/s/pgo_gov_ua",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-8ca172287d1c",
+      "name": "Ministerstvo zahraničí RF, veřejné zprávy",
+      "url": "https://t.me/s/MID_Russia",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-e278193cab6f",
+      "name": "Sputnik Litva, veřejný kanál",
+      "url": "https://t.me/s/sputniknews_lt",
+      "areas": [
+        "BALTICS"
+      ],
+      "domains": [
+        "official_assessment",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

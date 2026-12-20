@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-19T07:50:16+01:00",
+  "reviewed_at": "2026-12-20T07:14:55+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -5831,6 +5831,108 @@
       ],
       "title": "Finská stráž potvrdila pozorování ruského vrtulníku, účel zůstává nejasný",
       "note": "Předmětem je finský vzdušný prostor. Údaj o poloze poškozené lodi neurčuje místo přeletu ani účel vrtulníku."
+    },
+    "statement-20261219-sulina-attribution": {
+      "areas": [
+        "BLACK_SEA",
+        "ROU"
+      ],
+      "title": "Rumunský prezident připisuje zásahy lodí ruským dronům",
+      "note": "Dvě lodě podle rumunských úřadů v teritoriálních vodách. Poloha třetí při zásahu zůstává sporná. Bez závěru o výlučné ekonomické zóně."
+    },
+    "statement-20261219-rou-notifications": {
+      "areas": [
+        "ROU",
+        "BLACK_SEA"
+      ],
+      "title": "Rumunské vnitro uvádí informování spojenců o opatřeních",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261219-serbia-us-assessment": {
+      "areas": [
+        "EUROPE"
+      ],
+      "title": "Podle NYT americké služby podezírají GRU z výbuchů v Srbsku",
+      "note": "Barič v Srbsku. Mapa nemá samostatný srbský kód. Evropa zde neznamená území EU ani NATO."
+    },
+    "decision-20261219-serbia-inquiry": {
+      "areas": [
+        "EUROPE"
+      ],
+      "title": "Srbsko rozhodlo o žádosti o zahraniční pomoc s vyšetřováním",
+      "note": "Barič v Srbsku. Mapa nemá samostatný srbský kód. Evropa zde neznamená území EU ani NATO."
+    },
+    "backfill-20261218-serbia-toll": {
+      "areas": [
+        "EUROPE"
+      ],
+      "title": "Srbské vnitro potvrdilo 16 mrtvých v Bariči",
+      "note": "Barič v Srbsku. Mapa nemá samostatný srbský kód. Evropa zde neznamená území EU ani NATO."
+    },
+    "statement-20261219-sbu-car-bomb": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "SBU hlásí procesní krok v případu atentátu v Kyjevě",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "backfill-20261219-rcb-series": {
+      "areas": [
+        "POL"
+      ],
+      "title": "Polské RCB ukončilo tři výstrahy z noci na 19. prosince",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261219-20-ru-ship-reports": {
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "title": "Ruská armáda tvrdí, že zasáhla nákladní loď mířící do Oděsy",
+      "note": "Širší mořská oblast podle popisu trasy, bez určení místa zásahu či právního režimu vod."
+    },
+    "statement-20261219-japan-budget": {
+      "areas": [
+        "JPN",
+        "UKR"
+      ],
+      "title": "Kyjev potvrzuje japonský příslib rozpočtové podpory",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261220-ukraine-north": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinský štáb na severu nehlásí vznik útočných uskupení",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261220-airforce-night": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské letectvo předběžně hlásí 311 dronů",
+      "note": "Začátek vlny podle ukrajinského letectva, bez údaje o konci. Předběžná bilance k 19. prosinci."
+    },
+    "plan-20261219-ukrenergo-dec20": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo oznámilo plánované omezení na 20. prosince",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261220-dnipro-damage": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Regionální správa uvádí škody na dopravě a domech",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "backfill-20261218-estonian-briefing": {
+      "areas": [
+        "RUS",
+        "BALTICS"
+      ],
+      "title": "Estonské zpravodajství hodnotí přesuny do Kaliningradu jako očekávatelné",
+      "note": "Kaliningradská oblast v Rusku a regionální působení na Pobaltí. Bez určení jednotlivých ohrožených států."
     }
   },
   "review_scope": [
