@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-20T07:14:55+01:00",
+  "reviewed_at": "2026-12-21T08:17:32+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -5933,13 +5933,142 @@
       ],
       "title": "Estonské zpravodajství hodnotí přesuny do Kaliningradu jako očekávatelné",
       "note": "Kaliningradská oblast v Rusku a regionální působení na Pobaltí. Bez určení jednotlivých ohrožených států."
+    },
+    "statement-20261220-ukraine-kerch-rail": {
+      "areas": [
+        "UKR",
+        "RUS",
+        "BLACK_SEA"
+      ],
+      "title": "Ukrajina oznámila zásah železniční části Kerčského mostu",
+      "note": "Kerčský průliv mezi Ruskem a okupovaným ukrajinským Krymem. Širší černomořský region, bez závěru o jurisdikci v průlivu."
+    },
+    "statement-20261220-russia-kerch-rail": {
+      "areas": [
+        "UKR",
+        "RUS",
+        "BLACK_SEA"
+      ],
+      "title": "Ruské ministerstvo potvrdilo dočasné zastavení vlaků",
+      "note": "Kerčský průliv mezi Ruskem a okupovaným ukrajinským Krymem. Širší černomořský region, bez závěru o jurisdikci v průlivu."
+    },
+    "notice-20261220-tavria-service": {
+      "areas": [
+        "RUS",
+        "UKR"
+      ],
+      "title": "Dopravce oznámil zkrácení čtyř osobních spojů",
+      "note": "Přeshraniční osobní doprava na okupovaný Krym. Bez určení přesného místa poškození."
+    },
+    "statement-20261220-zaporizhzhia-blackout": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Podle Kyjeva bylo v Záporoží bez proudu přes 40 tisíc domácností",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261220-odesa-restoration": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "DTEK popsal obnovu po poruše v Oděse",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "plan-20261220-ukrenergo-dec21": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo zveřejnilo plán omezení na 21. prosince",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261221-ukraine-airforce": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinští letci předběžně uvádějí 126 dronů",
+      "note": "Zaznamenán počátek hlášeného intervalu večer 20. prosince. Bilance byla předběžná."
+    },
+    "statement-20261221-ukraine-north": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinský štáb na dvou severních směrech nehlásí útočná uskupení",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261221-russian-shipping": {
+      "areas": [
+        "BLACK_SEA",
+        "UKR"
+      ],
+      "title": "Moskva hlásí další zásah bez jména lodi",
+      "note": "Ukrajina pro výslovně jmenovanou infrastrukturu. U plavidla je znám pouze širší námořní kontext."
+    },
+    "report-20261220-serbia-list": {
+      "areas": [
+        "EUROPE"
+      ],
+      "title": "Podle Bloombergu byl podnik v Bariči na seznamu možných ruských cílů",
+      "note": "Barič leží v Srbsku mimo EU i NATO. Pro Srbsko mapa nabízí jen širší region Evropy."
+    },
+    "statement-20261220-eu-tranches": {
+      "areas": [
+        "EU",
+        "UKR"
+      ],
+      "title": "Kyjev očekává evropské platby za 9,85 miliardy eur",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261220-canada-support": {
+      "areas": [
+        "CAN",
+        "UKR"
+      ],
+      "title": "Kyjev očekává možnost získat díky Kanadě asi 3,15 miliardy USD",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261220-nordic-negotiations": {
+      "areas": [
+        "FIN",
+        "SWE",
+        "NATO"
+      ],
+      "title": "Zerkalo podle WSJ píše o údajném požadavku na odchod Finska a Švédska z NATO",
+      "note": "Údajný obsah jednání se konkrétně týká Finska a Švédska. Není datem vojenské události ani doloženým rozhodnutím."
+    },
+    "backfill-20261219-polish-sulina-response": {
+      "areas": [
+        "POL",
+        "ROU",
+        "BLACK_SEA"
+      ],
+      "title": "Polsko odsoudilo útok u Rumunska a odkázalo na rumunská zjištění",
+      "note": "Polsko pro vlastní politickou reakci. Rumunsko a Černé moře pro její předmět. Právní režim vod třetí lodi tím není vyřešen."
+    },
+    "backfill-20261217-swedish-finnish-mandate": {
+      "areas": [
+        "SWE",
+        "FIN"
+      ],
+      "title": "Švédsko prodloužilo mandát pro podporu Finska na rok 2027",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
     }
   },
   "review_scope": [
-    "obs-20261113-ukrenergo-twelve-oblast-outages",
-    "reported-20261113-ukraine-repair-reporting-gaps",
-    "claim-20261114-russian-mod-infrastructure-maritime-strikes",
-    "announced-20261113-latvia-scheduled-training"
+    "statement-20261220-ukraine-kerch-rail",
+    "statement-20261220-russia-kerch-rail",
+    "notice-20261220-tavria-service",
+    "statement-20261220-zaporizhzhia-blackout",
+    "statement-20261220-odesa-restoration",
+    "plan-20261220-ukrenergo-dec21",
+    "statement-20261221-ukraine-airforce",
+    "statement-20261221-ukraine-north",
+    "claim-20261221-russian-shipping",
+    "report-20261220-serbia-list",
+    "statement-20261220-eu-tranches",
+    "statement-20261220-canada-support",
+    "report-20261220-nordic-negotiations",
+    "backfill-20261219-polish-sulina-response",
+    "backfill-20261217-swedish-finnish-mandate"
   ],
-  "review_note": "Doplněny nové anotace 14. listopadu; starší metadata beze změny."
+  "review_note": "Zkontrolováno všech 15 nových anotací. U lodí ponechána nejistota polohy, u výluky dopravy rozlišen předmět od místa zveřejnění. Původní záznamy nezměněny."
 }

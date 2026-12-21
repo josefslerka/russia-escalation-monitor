@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-20T07:14:55+01:00",
+  "reviewed_at": "2026-12-21T08:17:32+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -3582,9 +3582,10 @@
         "FIN",
         "BALTICS",
         "NATO",
-        "UKR"
+        "UKR",
+        "SWE"
       ],
-      "summary": "BILD podle Yle popisuje neoficiální ruský návrh zahrnující odchod Finska z NATO a omezení aliančních základen v Pobaltí. Text návrhu ani jeho závazný status nejsou veřejně ověřeny. Peskov 13. listopadu veřejně popřel, že Rusko při jednáních požadovalo odchod Finska z NATO. Finští ministři obrany a zahraničí odmítli vyjednávat o finském členství v NATO; Yle cituje jejich reakce.",
+      "summary": "BILD podle Yle popisuje neoficiální ruský návrh zahrnující odchod Finska z NATO a omezení aliančních základen v Pobaltí. Text návrhu ani jeho závazný status nejsou veřejně ověřeny. Peskov 13. listopadu veřejně popřel, že Rusko při jednáních požadovalo odchod Finska z NATO. Finští ministři obrany a zahraničí odmítli vyjednávat o finském členství v NATO; Yle cituje jejich reakce. Zerkalo podle WSJ uvádí požadavek na odchod Finska a Švédska z NATO. Dostupný úvod originálu dokládá jen zprávu o širší debatě o bezpečnosti z 5. září. Datum údajné konkrétní podmínky není jasné.",
       "russian_involvement": "unknown",
       "attribution_basis": "Může jít o nezávaznou vyjednávací pozici nebo nepřesně předaný návrh; samo o sobě nejde o ultimátum podložené vojenskou připraveností.",
       "links": [
@@ -3608,9 +3609,16 @@
           "line_id": "finnish-ministers-response-20261113",
           "claim": "Finští ministři obrany a zahraničí odmítli vyjednávat o finském členství v NATO; Yle cituje jejich reakce.",
           "independence_basis": "Samostatná linie pouze pro zde vymezené tvrzení; reakce nepotvrzuje pravdivost výchozí zprávy."
+        },
+        {
+          "evidence_id": "report-20261220-nordic-negotiations",
+          "role": "followup",
+          "line_id": "case-reported-20261113-nato-security-demands-talk",
+          "claim": "Zerkalo podle WSJ uvádí požadavek na odchod Finska a Švédska z NATO. Dostupný úvod originálu dokládá jen zprávu o širší debatě o bezpečnosti z 5. září. Datum údajné konkrétní podmínky není jasné.",
+          "independence_basis": "Převzatá informace. WSJ připisuje reakci na obecnou nabídku jednomu americkému činiteli, zdroj konkrétního požadavku z úvodu určit nelze. Nezávislost na listopadových zprávách není prokázána."
         }
       ],
-      "reviewed_at": "2026-11-14T07:21:23+01:00",
+      "reviewed_at": "2026-12-21T08:17:32+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-15T07:21:23+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -8337,9 +8345,9 @@
       "areas": [
         "EUROPE"
       ],
-      "summary": "Srbské ministerstvo vnitra večer 13. prosince zvýšilo potvrzený počet obětí výbuchu z předchozího dne na 14. Původ exploze tím nevysvětlilo. Podle zprostředkované zprávy NYT připisují americké zpravodajské služby exploze v srbském Bariči ruské GRU. Podklady pro tento úsudek nejsou veřejné. Srbská bezpečnostní rada rozhodla, že na žádost žalobců má být vyžádána zahraniční odborná pomoc s vyšetřováním explozí ze 12. prosince. Rozsah a termín ponechala žalobcům. Srbské ministerstvo vnitra 18. prosince potvrdilo 16 obětí, z nich 14 tehdy jmenovitě identifikovalo. Jde o zpřesnění bilance výbuchu z 12. prosince.",
+      "summary": "Srbské ministerstvo vnitra večer 13. prosince zvýšilo potvrzený počet obětí výbuchu z předchozího dne na 14. Původ exploze tím nevysvětlilo. Podle zprostředkované zprávy NYT připisují americké zpravodajské služby exploze v srbském Bariči ruské GRU. Podklady pro tento úsudek nejsou veřejné. Srbská bezpečnostní rada rozhodla, že na žádost žalobců má být vyžádána zahraniční odborná pomoc s vyšetřováním explozí ze 12. prosince. Rozsah a termín ponechala žalobcům. Srbské ministerstvo vnitra 18. prosince potvrdilo 16 obětí, z nich 14 tehdy jmenovitě identifikovalo. Jde o zpřesnění bilance výbuchu z 12. prosince. Bloomberg s odvoláním na blíže neurčený počet informovaných lidí píše, že srbský podnik v Bariči byl na seznamu možných cílů ruské rozvědky. Datum seznamu neuvádí.",
       "russian_involvement": "unknown",
-      "attribution_basis": "NYT je jediná dostupná zdrojová linie pro připsání GRU. Srbské úřady zveřejnily bilanci a žádost o pomoc, nikoli příčinu.",
+      "attribution_basis": "NYT popisuje americké hodnocení. Bloomberg informuje o možném předchozím vytipování podniku, nikoli o veřejném potvrzení původce. Překryv anonymních zdrojů neznámý.",
       "links": [
         {
           "evidence_id": "statement-20261213-serbia-explosion-toll",
@@ -8368,9 +8376,16 @@
           "line_id": "case-serbia-explosion-20261212-toll",
           "claim": "Srbské ministerstvo vnitra 18. prosince potvrdilo 16 obětí, z nich 14 tehdy jmenovitě identifikovalo. Jde o zpřesnění bilance výbuchu z 12. prosince.",
           "independence_basis": "Stejná řada srbského ministerstva jako u dřívější bilance. Rozlišen počet zemřelých a počet identifikovaných."
+        },
+        {
+          "evidence_id": "report-20261220-serbia-list",
+          "role": "followup",
+          "line_id": "case-serbia-explosion-20261212-list",
+          "claim": "Bloomberg s odvoláním na blíže neurčený počet informovaných lidí píše, že srbský podnik v Bariči byl na seznamu možných cílů ruské rozvědky. Datum seznamu neuvádí.",
+          "independence_basis": "Veřejná část zprávy agentury Bloomberg. Totožnost zdrojů a překryv se zdroji NYT nejsou známé. Anadolu přebírá zprávu, nikoli nový důkaz provedení. Záznam se vztahuje k seznamu, ne k datu exploze."
         }
       ],
-      "reviewed_at": "2026-12-20T07:11:12+01:00",
+      "reviewed_at": "2026-12-21T08:17:32+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-15T07:20:42+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -9594,9 +9609,10 @@
       "kind": "incident",
       "areas": [
         "BLACK_SEA",
-        "ROU"
+        "ROU",
+        "POL"
       ],
-      "summary": "ANR oznámil hašení požáru na tankeru ORIS SOFI u Suliny a pohřešování kapitána. Uvedl polohu přibližně šest námořních mil jižně od vstupu do kanálu. Arafat podle Reuters uvedl tři lodě zasažené drony. GMA Sultan a Queen B II umístil do rumunských vod, zásah ORIS SOFI do vzdálenosti 13 námořních mil, podle něj mimo ně. Čas a místo zásahu se nemusejí shodovat s polohou při záchraně. Záchranná agentura podle místního tisku upřesnila, že převezla jiného zraněného člena posádky. Kapitán tankeru byl podle této opravy nadále pohřešován. Podle ministra sledovaly radary sedm cílů. Některé narušily národní vzdušný prostor nad mořem. Padly čtyři výstrahy a letecká ochrana probíhala pod velením NATO. Ministerstvo odsoudilo útoky, uvedlo je v souvislosti s ruskou agresí vůči Ukrajině a popsalo koordinaci se spojenci. Nezveřejnilo identifikaci dronů po jednotlivých incidentech. Nicușor Dan připsal zásahy tří obchodních lodí u Suliny z 18. prosince ruským dronům z Krymu. Odvolal se na jejich dráhy letu. O zkoumání trosek mluvil u dřívějších incidentů. Rumunské ministerstvo vnitra po bezpečnostní poradě k lodím uvedlo, že spojenci v NATO a partneři v EU dostali informace o přijatých opatřeních.",
+      "summary": "ANR oznámil hašení požáru na tankeru ORIS SOFI u Suliny a pohřešování kapitána. Uvedl polohu přibližně šest námořních mil jižně od vstupu do kanálu. Arafat podle Reuters uvedl tři lodě zasažené drony. GMA Sultan a Queen B II umístil do rumunských vod, zásah ORIS SOFI do vzdálenosti 13 námořních mil, podle něj mimo ně. Čas a místo zásahu se nemusejí shodovat s polohou při záchraně. Záchranná agentura podle místního tisku upřesnila, že převezla jiného zraněného člena posádky. Kapitán tankeru byl podle této opravy nadále pohřešován. Podle ministra sledovaly radary sedm cílů. Některé narušily národní vzdušný prostor nad mořem. Padly čtyři výstrahy a letecká ochrana probíhala pod velením NATO. Ministerstvo odsoudilo útoky, uvedlo je v souvislosti s ruskou agresí vůči Ukrajině a popsalo koordinaci se spojenci. Nezveřejnilo identifikaci dronů po jednotlivých incidentech. Nicușor Dan připsal zásahy tří obchodních lodí u Suliny z 18. prosince ruským dronům z Krymu. Odvolal se na jejich dráhy letu. O zkoumání trosek mluvil u dřívějších incidentů. Rumunské ministerstvo vnitra po bezpečnostní poradě k lodím uvedlo, že spojenci v NATO a partneři v EU dostali informace o přijatých opatřeních. Polské ministerstvo 19. prosince odsoudilo útok na tři lodě, podpořilo Rumunsko a přihlásilo se k pokračování pomoci Ukrajině. Původ dronů výslovně převzalo od rumunských úřadů.",
       "russian_involvement": "russian_caused",
       "attribution_basis": "Prezident vychází z letových drah ruských dronů z Krymu. Vysoká důvěra v původ, samostatně neověřené dráhy. Cíl vůči NATO nedoložen.",
       "links": [
@@ -9648,9 +9664,16 @@
           "line_id": "case-sulina-ships-20261218-brief",
           "claim": "Rumunské ministerstvo vnitra po bezpečnostní poradě k lodím uvedlo, že spojenci v NATO a partneři v EU dostali informace o přijatých opatřeních.",
           "independence_basis": "Samostatné sdělení o reakci země na stejnou událost. Nepotvrzuje nezávisle původ dronů."
+        },
+        {
+          "evidence_id": "backfill-20261219-polish-sulina-response",
+          "role": "followup",
+          "line_id": "case-sulina-ships-20261218-pol",
+          "claim": "Polské ministerstvo 19. prosince odsoudilo útok na tři lodě, podpořilo Rumunsko a přihlásilo se k pokračování pomoci Ukrajině. Původ dronů výslovně převzalo od rumunských úřadů.",
+          "independence_basis": "Samostatná polská reakce, pro určení původu stejná rumunská linie. Datum je dnem vydání reakce, zásahy byly 18. prosince."
         }
       ],
-      "reviewed_at": "2026-12-20T07:11:12+01:00",
+      "reviewed_at": "2026-12-21T08:17:32+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-20T07:27:29+01:00",
       "next_action": "Ověřit identifikaci dronů, polohu v době zásahu jednotlivých lodí, osud kapitána a případný záměr vůči spojenci."
@@ -9942,9 +9965,10 @@
       "title": "Ruská armáda tvrdí, že zasáhla nákladní loď mířící do Oděsy",
       "kind": "series",
       "areas": [
-        "BLACK_SEA"
+        "BLACK_SEA",
+        "UKR"
       ],
-      "summary": "Ruské ministerstvo obrany ráno 20. prosince hlásí noční zásah nejmenované nákladní lodi směřující podle něj do Oděsy. Podobné tvrzení zveřejnilo již 19. prosince.",
+      "summary": "Ruské ministerstvo obrany ráno 20. prosince hlásí noční zásah nejmenované nákladní lodi směřující podle něj do Oděsy. Podobné tvrzení zveřejnilo již 19. prosince. Ruské ministerstvo znovu tvrdí, že během noci zasáhlo nejmenovanou nákladní loď mířící do Oděsy a dopravní a přístavní infrastrukturu na Ukrajině.",
       "russian_involvement": "unknown",
       "attribution_basis": "Může jít o překrývající se hlášení. Bez identifikace nelze určit počet lodí ani vojenskou povahu nákladu.",
       "links": [
@@ -9954,9 +9978,16 @@
           "line_id": "case-ship-claims-20261219-20-shipping",
           "claim": "Ruské ministerstvo obrany ráno 20. prosince hlásí noční zásah nejmenované nákladní lodi směřující podle něj do Oděsy. Podobné tvrzení zveřejnilo již 19. prosince.",
           "independence_basis": "Příspěvky 70103 a 70114 jsou jedna série ruského ministerstva. Nevytvářejí další identifikaci plavidel u Suliny."
+        },
+        {
+          "evidence_id": "claim-20261221-russian-shipping",
+          "role": "followup",
+          "line_id": "case-ship-claims-20261219-20-ship",
+          "claim": "Ruské ministerstvo znovu tvrdí, že během noci zasáhlo nejmenovanou nákladní loď mířící do Oděsy a dopravní a přístavní infrastrukturu na Ukrajině.",
+          "independence_basis": "Sdělení 70134 a 70142 jsou jedna ruská řada. Nepřičítám další identifikované plavidlo ani nepotvrzuji souvislost se Sulinou."
         }
       ],
-      "reviewed_at": "2026-12-20T07:11:12+01:00",
+      "reviewed_at": "2026-12-21T08:17:32+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-21T07:11:12+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -10017,7 +10048,7 @@
       "areas": [
         "UKR"
       ],
-      "summary": "Ukrajinské letectvo předběžně hlásí od večera 311 ruských dronů včetně klamných cílů, z toho 125 proudových. V 07:30 kyjevského času uvádělo 230 zneškodněných dronů a zásahy na 12 místech. Útok pokračoval. Oblastní správa hlásí útok na dopravní infrastrukturu a poškození vozidla a domů ve dvou okresech. Zmiňuje více druhů zbraní.",
+      "summary": "Ukrajinské letectvo předběžně hlásí od večera 311 ruských dronů včetně klamných cílů, z toho 125 proudových. V 07:30 kyjevského času uvádělo 230 zneškodněných dronů a zásahy na 12 místech. Útok pokračoval. Oblastní správa hlásí útok na dopravní infrastrukturu a poškození vozidla a domů ve dvou okresech. Zmiňuje více druhů zbraní. Zelenskyj v neděli uvedl, že po ruském útoku bylo v Záporoží bez proudu přes 40 tisíc domácností. Oblastní správa zveřejnila zprávu o místním výpadku bez tohoto počtu.",
       "russian_involvement": "russian_caused",
       "attribution_basis": "Ukrajinské letectvo a oblastní správa popisují odlišné dopady téže noci. Počet zasažených míst je předběžný.",
       "links": [
@@ -10034,9 +10065,16 @@
           "line_id": "case-ukraine-night-20261220-dn",
           "claim": "Oblastní správa hlásí útok na dopravní infrastrukturu a poškození vozidla a domů ve dvou okresech. Zmiňuje více druhů zbraní.",
           "independence_basis": "Samostatné pozorování místních škod, nepotvrzuje součet dronů ani vojenské využití dopravy."
+        },
+        {
+          "evidence_id": "statement-20261220-zaporizhzhia-blackout",
+          "role": "followup",
+          "line_id": "case-ukraine-night-20261220-zap",
+          "claim": "Zelenskyj v neděli uvedl, že po ruském útoku bylo v Záporoží bez proudu přes 40 tisíc domácností. Oblastní správa zveřejnila zprávu o místním výpadku bez tohoto počtu.",
+          "independence_basis": "Místní zpráva oblastní správy a celostátní bilance se týkají téže události. Nepřičítám domácnosti dvakrát."
         }
       ],
-      "reviewed_at": "2026-12-20T07:11:12+01:00",
+      "reviewed_at": "2026-12-21T08:17:32+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-21T07:11:12+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -10064,7 +10102,218 @@
       "case_status": "open",
       "next_check_by": "2026-12-21T07:11:12+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-kerch-rail-20261220",
+      "title": "Přerušení železničního provozu přes Kerčský průliv",
+      "kind": "incident",
+      "areas": [
+        "UKR",
+        "RUS",
+        "BLACK_SEA"
+      ],
+      "summary": "Ukrajinský štáb oznámil vlastní útok na železniční část Kerčského mostu. Uvedl více než 20 zásahů a nezpůsobilost k přepravě. Počet ani dobu vyřazení nelze nezávisle potvrdit. Ministerstvo potvrdilo dočasné zastavení železniční dopravy po ukrajinském útoku. V dalším sdělení uvedlo, že výluka potrvá do ukončení prohlídky. Dopravce oznámil zkrácení tras čtyř osobních spojů plánovaných na 20. prosince a nabídl cestujícím náhradní řešení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Ukrajinský štáb a SBU mají shodné sdělení. Ruské ministerstvo potvrzuje zastavení a dopravce popisuje změnu spojů. Vojenské následky nezjištěny.",
+      "links": [
+        {
+          "evidence_id": "statement-20261220-ukraine-kerch-rail",
+          "role": "first_report",
+          "line_id": "case-kerch-rail-20261220-bridge",
+          "claim": "Ukrajinský štáb oznámil vlastní útok na železniční část Kerčského mostu. Uvedl více než 20 zásahů a nezpůsobilost k přepravě. Počet ani dobu vyřazení nelze nezávisle potvrdit.",
+          "independence_basis": "SBU zveřejnila shodný text ve stejném okamžiku. Jde o jedinou linii, která dokládá přihlášení k akci. Rozsah škod je tvrzením účastníka."
+        },
+        {
+          "evidence_id": "statement-20261220-russia-kerch-rail",
+          "role": "independent_corroboration",
+          "line_id": "case-kerch-rail-20261220-stop",
+          "claim": "Ministerstvo potvrdilo dočasné zastavení železniční dopravy po ukrajinském útoku. V dalším sdělení uvedlo, že výluka potrvá do ukončení prohlídky.",
+          "independence_basis": "Sdělení 12591 a aktualizace 12594 mají jediného původce. Jde o potvrzení omezení nezávislé na ukrajinském počtu zásahů."
+        },
+        {
+          "evidence_id": "notice-20261220-tavria-service",
+          "role": "followup",
+          "line_id": "case-kerch-rail-20261220-rail",
+          "claim": "Dopravce oznámil zkrácení tras čtyř osobních spojů plánovaných na 20. prosince a nabídl cestujícím náhradní řešení.",
+          "independence_basis": "Dopravce rozhoduje o službách pro cestující. V otázce stavu mostu navazuje na stejnou výluku, není dalším důkazem příčiny ani rozsahu poškození."
+        }
+      ],
+      "reviewed_at": "2026-12-21T08:17:32+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-22T08:17:32+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-odesa-restoration-20261220",
+      "title": "DTEK popsal obnovu po poruše v Oděse",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "DTEK 20. prosince oznámil obnovení dodávek všem 75 tisícům postižených domácností v jednom obvodu Oděsy. Příčinu popsal jako poruchu zařízení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Oprava lokální poruchy nevylučuje plánovaná omezení v síti ani škody způsobené válkou jinde.",
+      "links": [
+        {
+          "evidence_id": "statement-20261220-odesa-restoration",
+          "role": "first_report",
+          "line_id": "case-odesa-restoration-20261220-odesa",
+          "claim": "DTEK 20. prosince oznámil obnovení dodávek všem 75 tisícům postižených domácností v jednom obvodu Oděsy. Příčinu popsal jako poruchu zařízení.",
+          "independence_basis": "Primární provozní informace distributora o jiném místě a jiné příčině než hlášení ze Záporoží. Nelze spojit do čisté bilance."
+        }
+      ],
+      "reviewed_at": "2026-12-21T08:17:32+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ukraine-grid-20261221",
+      "title": "Ukrenergo zveřejnilo plán omezení na 21. prosince",
+      "kind": "policy",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo na 21. prosince vyhlásilo plánovaná hodinová omezení ve většině oblastí a omezení odběru v průmyslu v důsledku předchozích útoků.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Rozpis na další den nedokládá zahájení mimořádného odpojování.",
+      "links": [
+        {
+          "evidence_id": "plan-20261220-ukrenergo-dec21",
+          "role": "first_report",
+          "line_id": "case-ukraine-grid-20261221-schedule",
+          "claim": "Ukrenergo na 21. prosince vyhlásilo plánovaná hodinová omezení ve většině oblastí a omezení odběru v průmyslu v důsledku předchozích útoků.",
+          "independence_basis": "Sdělení přímo od provozovatele. Regionální rozpisy odvozené od tohoto rozhodnutí nejsou samostatná mimořádná opatření."
+        }
+      ],
+      "reviewed_at": "2026-12-21T08:17:32+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-22T08:17:32+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-night-20261221",
+      "title": "Ukrajinští letci předběžně uvádějí 126 dronů",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "V ranní bilanci k 07:30 kyjevského času letectvo uvádí 126 dronů včetně klamných cílů. Z toho bylo 101 sestřeleno či potlačeno. Hlášeny zásahy na deseti místech. Útok pokračoval.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Menší počet prostředků proti minulé noci může být výkyvem. Počet míst není počtem zásahů ani měřítkem škod.",
+      "links": [
+        {
+          "evidence_id": "statement-20261221-ukraine-airforce",
+          "role": "first_report",
+          "line_id": "case-ukraine-night-20261221-night",
+          "claim": "V ranní bilanci k 07:30 kyjevského času letectvo uvádí 126 dronů včetně klamných cílů. Z toho bylo 101 sestřeleno či potlačeno. Hlášeny zásahy na deseti místech. Útok pokračoval.",
+          "independence_basis": "Prvotní celostátní bilance jedné válčící strany, údaje o zásazích se nesčítají s oblastními škodami."
+        }
+      ],
+      "reviewed_at": "2026-12-21T08:17:32+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-22T08:17:32+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-north-20261221",
+      "title": "Ukrajinský štáb na dvou severních směrech nehlásí útočná uskupení",
+      "kind": "assessment",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Štáb v ranním hlášení k 08:00 na Volyni a v Polesí nepozoroval známky formování útočných uskupení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Místně a časově omezený přehled nemusí odhalit menší jednotky nebo přesuny jinde.",
+      "links": [
+        {
+          "evidence_id": "statement-20261221-ukraine-north",
+          "role": "first_report",
+          "line_id": "case-ukraine-north-20261221-north",
+          "claim": "Štáb v ranním hlášení k 08:00 na Volyni a v Polesí nepozoroval známky formování útočných uskupení.",
+          "independence_basis": "Nové pozorování ve stejné řadě jako včera. Nevytváří druhé nezávislé hodnocení běloruského rozhodování."
+        }
+      ],
+      "reviewed_at": "2026-12-21T08:17:32+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-eu-funding-20261220",
+      "title": "Kyjev očekává evropské platby za 9,85 miliardy eur",
+      "kind": "policy",
+      "areas": [
+        "EU",
+        "UKR"
+      ],
+      "summary": "Zelenskyj uvedl, že Kyjev očekává evropské platby za 9,85 miliardy eur včetně více než osmi miliard na obranu.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Může jít o čerpání již schváleného rámce. Nejde o potvrzení výplaty nebo dodání konkrétního materiálu.",
+      "links": [
+        {
+          "evidence_id": "statement-20261220-eu-tranches",
+          "role": "first_report",
+          "line_id": "case-eu-funding-20261220-eu",
+          "claim": "Zelenskyj uvedl, že Kyjev očekává evropské platby za 9,85 miliardy eur včetně více než osmi miliard na obranu.",
+          "independence_basis": "Údaj o očekávání příjemce po jednání s diplomaty. Bez dalšího potvrzení o provedení."
+        }
+      ],
+      "reviewed_at": "2026-12-21T08:17:32+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-22T08:17:32+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-canada-finance-20261220",
+      "title": "Kyjev očekává možnost získat díky Kanadě asi 3,15 miliardy USD",
+      "kind": "policy",
+      "areas": [
+        "CAN",
+        "UKR"
+      ],
+      "summary": "Zelenskyj ocenil kanadské rozhodnutí, které má umožnit získat asi 3,15 miliardy USD pro rozpočet roku 2027.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Možnost získat financování nedokládá převod peněz ani termín čerpání.",
+      "links": [
+        {
+          "evidence_id": "statement-20261220-canada-support",
+          "role": "first_report",
+          "line_id": "case-canada-finance-20261220-can",
+          "claim": "Zelenskyj ocenil kanadské rozhodnutí, které má umožnit získat asi 3,15 miliardy USD pro rozpočet roku 2027.",
+          "independence_basis": "Vyjádření příjemce o jiné formě financování než evropské tranše. Interfax Ukrajina cituje stejný výrok."
+        }
+      ],
+      "reviewed_at": "2026-12-21T08:17:32+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-22T08:17:32+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-nordic-mandate-20261217",
+      "title": "Švédsko prodloužilo mandát pro podporu Finska na rok 2027",
+      "kind": "policy",
+      "areas": [
+        "SWE",
+        "FIN"
+      ],
+      "summary": "Švédská vláda 17. prosince prodloužila na rok 2027 oprávnění k letecké a námořní podpoře Finska. Pro služby na švédském území předložila návrh právní úpravy.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Jde o pokračování spolupráce z podzimu. Samotné rozhodnutí neukazuje na mimořádnou pohotovost ani nové nasazení.",
+      "links": [
+        {
+          "evidence_id": "backfill-20261217-swedish-finnish-mandate",
+          "role": "first_report",
+          "line_id": "case-nordic-mandate-20261217-nord",
+          "claim": "Švédská vláda 17. prosince prodloužila na rok 2027 oprávnění k letecké a námořní podpoře Finska. Pro služby na švédském území předložila návrh právní úpravy.",
+          "independence_basis": "Švédské a finské sdělení popisují stejné rozhodnutí. Obousměrný režim je zatím návrhem."
+        }
+      ],
+      "reviewed_at": "2026-12-21T08:17:32+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 20. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 21. prosince. Staré anotace a historie evidence zachovány."
 }

@@ -14102,6 +14102,703 @@
       "priority": 2,
       "cadence_days": 30,
       "tier": 4
+    },
+    {
+      "id": "outlet-b52f4c03a77f",
+      "name": "news.zerkalo.io",
+      "url": "https://news.zerkalo.io/",
+      "areas": [
+        "EUROPE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-fd902e67d719",
+      "name": "briefed.ro",
+      "url": "https://briefed.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-60c5d2fcac20",
+      "name": "wiadomosci.onet.pl",
+      "url": "https://wiadomosci.onet.pl/",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-9d257e8541ce",
+      "name": "Polská vláda, stanowisko-msz-dot-atakow-na-statki-handlowe-na-morzu-czarnym",
+      "url": "https://www.gov.pl/web/dyplomacja/stanowisko-msz-dot-atakow-na-statki-handlowe-na-morzu-czarnym",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-395db41c8c6a",
+      "name": "energy.mk.ua",
+      "url": "https://www.energy.mk.ua/",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-a049531b756e",
+      "name": "Veřejný kanál mk_energy_ua",
+      "url": "https://t.me/s/mk_energy_ua",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-3529f6681eca",
+      "name": "Veřejný kanál Mintrans_Russia",
+      "url": "https://t.me/s/Mintrans_Russia",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-a9af1327ec9d",
+      "name": "blesk.cz",
+      "url": "https://www.blesk.cz/",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-1083b2c24aa9",
+      "name": "bmi.gv.at",
+      "url": "https://www.bmi.gv.at/",
+      "areas": [
+        "AUT"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-18921cbb7f10",
+      "name": "minv.sk",
+      "url": "https://www.minv.sk/",
+      "areas": [
+        "SVK"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-cce464d05fee",
+      "name": "police.hu",
+      "url": "https://www.police.hu/",
+      "areas": [
+        "HUN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-80e095b93a6d",
+      "name": "osce.org",
+      "url": "https://www.osce.org/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-646e77ec34ee",
+      "name": "punetejashtme.gov.al",
+      "url": "https://punetejashtme.gov.al/",
+      "areas": [
+        "ALB"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-0854753865cf",
+      "name": "departmentofinformation.gov.mt",
+      "url": "https://departmentofinformation.gov.mt/",
+      "areas": [
+        "MLT"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-9507b079e3b3",
+      "name": "interfax.com.ua",
+      "url": "https://interfax.com.ua/",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-e7051ec3ea70",
+      "name": "wsj.com",
+      "url": "https://www.wsj.com/",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-f8b47c10781d",
+      "name": "canada.ca",
+      "url": "https://www.canada.ca/",
+      "areas": [
+        "CAN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-f5a44f1f3d56",
+      "name": "pm.gc.ca",
+      "url": "https://www.pm.gc.ca/",
+      "areas": [
+        "CAN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-6e867d55efe9",
+      "name": "mof.gov.ua",
+      "url": "https://mof.gov.ua/",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-debc1fbff8a4",
+      "name": "max.ru",
+      "url": "https://max.ru/",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-a2930a35633e",
+      "name": "Veřejný kanál Aksenov82",
+      "url": "https://t.me/s/Aksenov82",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-6be5db5e7076",
+      "name": "Veřejný kanál tavria_train",
+      "url": "https://t.me/s/tavria_train",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-6bb25963818c",
+      "name": "m.interfax.ru",
+      "url": "https://m.interfax.ru/",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-a1bce40ef68a",
+      "name": "Veřejný kanál ministry_of_defense_ua",
+      "url": "https://t.me/s/ministry_of_defense_ua",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-151e4dc00f46",
+      "name": "Veřejný kanál MinDefUA",
+      "url": "https://t.me/s/MinDefUA",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-1f743ca7265b",
+      "name": "Veřejný kanál Ukraine_MoD",
+      "url": "https://t.me/s/Ukraine_MoD",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-9e1ebaa7d91f",
+      "name": "ba.bloombergadria.com",
+      "url": "https://ba.bloombergadria.com/",
+      "areas": [
+        "EUROPE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-246327729165",
+      "name": "Veřejný kanál ivan_fedorov_zp",
+      "url": "https://t.me/s/ivan_fedorov_zp",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-02389c96ba4f",
+      "name": "Veřejný kanál Minenergo_ua",
+      "url": "https://t.me/s/Minenergo_ua",
+      "areas": [
+        "GLOBAL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-b7544b1fea8a",
+      "name": "asp.gov.al",
+      "url": "https://asp.gov.al/",
+      "areas": [
+        "ALB"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-69a03563fc71",
+      "name": "kryeministria.al",
+      "url": "https://www.kryeministria.al/",
+      "areas": [
+        "ALB"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-6c41b6af62da",
+      "name": "pulizija.gov.mt",
+      "url": "https://pulizija.gov.mt/",
+      "areas": [
+        "MLT"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-0d1a97d409ff",
+      "name": "afm.gov.mt",
+      "url": "https://afm.gov.mt/",
+      "areas": [
+        "MLT"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-4d277424e1ad",
+      "name": "defensie.be",
+      "url": "https://www.defensie.be/",
+      "areas": [
+        "BEL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-d4bd5633f6ad",
+      "name": "politie.be",
+      "url": "https://www.politie.be/",
+      "areas": [
+        "BEL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-db0314f061ba",
+      "name": "ocam.belgium.be",
+      "url": "https://ocam.belgium.be/",
+      "areas": [
+        "BEL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-43062c530285",
+      "name": "eucom.mil",
+      "url": "https://www.eucom.mil/",
+      "areas": [
+        "USA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-725463810224",
+      "name": "justice.gov",
+      "url": "https://www.justice.gov/",
+      "areas": [
+        "USA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-fb17112756e1",
+      "name": "eeas.europa.eu",
+      "url": "https://www.eeas.europa.eu/",
+      "areas": [
+        "EU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-92efa7d998ed",
+      "name": "mae.ro",
+      "url": "https://www.mae.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-2a82338c2bd0",
+      "name": "Veřejný kanál infomost",
+      "url": "https://t.me/s/infomost",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",
