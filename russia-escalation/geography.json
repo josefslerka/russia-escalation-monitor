@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-21T08:17:32+01:00",
+  "reviewed_at": "2026-12-22T08:02:35+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -6051,24 +6051,169 @@
       ],
       "title": "Švédsko prodloužilo mandát pro podporu Finska na rok 2027",
       "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "backfill-20260810-tavi-draugi-loss": {
+      "areas": [
+        "LVA"
+      ],
+      "title": "Tavi draugi popsala škody po červencovém požáru skladu",
+      "note": "Červencový požár na území Lotyšska. Srpnová bilance dopadu se vztahuje ke stejnému případu."
+    },
+    "attribution-20261221-abw-riga-gru": {
+      "areas": [
+        "LVA"
+      ],
+      "title": "ABW a VDD připisují červencové žhářství v Rize ruské GRU",
+      "note": "Rozhoduje území činu v Lotyšsku. Úřední závěr zveřejněn 21. prosince, nalezen 22. prosince. Polské zatýkání nepřidává další útok."
+    },
+    "statement-20261221-kerch-local-trains": {
+      "areas": [
+        "UKR",
+        "RUS",
+        "BLACK_SEA"
+      ],
+      "title": "Ministerstvo uvádí omezený návrat místních vlaků",
+      "note": "Kerčský průliv mezi Ruskem a okupovaným ukrajinským Krymem. Širší černomořský region, bez závěru o jurisdikci v průlivu."
+    },
+    "notice-20261221-tavria-ferries": {
+      "areas": [
+        "UKR",
+        "RUS",
+        "BLACK_SEA"
+      ],
+      "title": "Dopravce hlásí převoz cestujících ze dvou vlaků po moři",
+      "note": "Kerčský průliv mezi Ruskem a okupovaným ukrajinským Krymem. Širší černomořský region, bez závěru o jurisdikci v průlivu."
+    },
+    "statement-20261221-ukrenergo-sumy-ternopil": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo hlásí výpadky a přerušení hodinových rozpisů",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "plan-20261221-ukrenergo-dec22": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo oznámilo hodinová omezení na 22. prosince",
+      "note": "Národní rozsah plánovaného opatření. Rozsah skutečných omezení se může lišit."
+    },
+    "statement-20261222-ukraine-airforce": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské letectvo předběžně hlásí 154 dronů včetně imitací",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261222-russian-shipping": {
+      "areas": [
+        "UKR",
+        "BLACK_SEA"
+      ],
+      "title": "Ruské ministerstvo tvrdí, že zasáhlo dvě nákladní lodě",
+      "note": "U jedné lodě se tvrdí zásah v ukrajinském přístavu. U druhé neznáme přesnou polohu ani právní režim vod."
+    },
+    "statement-20261221-kyiv-nato-air-defence": {
+      "areas": [
+        "UKR",
+        "NATO"
+      ],
+      "title": "Kyjev po jednání s NATO zdůrazňuje potřebu protivzdušné obrany",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "decision-20261221-czech-ict-help": {
+      "areas": [
+        "CZE"
+      ],
+      "title": "Vláda schválila pomoc až 70 specialistů při obnově systémů",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261221-eurojust-arrival": {
+      "areas": [
+        "EUROPE"
+      ],
+      "title": "Agentury uvádějí příjezd delegace Eurojustu do Srbska",
+      "note": "Vyšetřovaná událost se stala v Srbsku mimo EU. Použit širší evropský region."
+    },
+    "report-20261221-romania-counter-drone": {
+      "areas": [
+        "ROU"
+      ],
+      "title": "Reuters uvádí zaslání techniky do Rumunska, zprovoznění se očekává",
+      "note": "Rumunsko je příjemcem. Datum přesunu během dvou týdnů před sdělením neznáme."
+    },
+    "backfill-20261220-herem-estonia": {
+      "areas": [
+        "EST"
+      ],
+      "title": "Herem v rozhovoru nevidí přímé vojenské ohrožení Estonska",
+      "note": "Výrok se vztahuje k estonské hranici a okamžité vojenské hrozbě. Den nahrání rozhovoru není ověřen."
+    },
+    "backfill-20261217-ukraine-facility-tenth": {
+      "areas": [
+        "UKR",
+        "EU"
+      ],
+      "title": "Kyjev potvrzuje přijetí desáté platby z nástroje pro Ukrajinu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261221-ternopil-energy": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ternopilská správa ohlásila další škody v energetice",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "backfill-20261217-eu-sanctions-adoption": {
+      "areas": [
+        "EU",
+        "RUS"
+      ],
+      "title": "Rada EU přijala 22. soubor sankcí vůči Rusku",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "backfill-20261220-senate-s4784": {
+      "areas": [
+        "USA"
+      ],
+      "title": "Senát USA neposunul návrh obranného zákona do další fáze",
+      "note": "Procesní hlasování v USA. Neurčuje žádný konkrétní dopad na Ukrajinu nebo Evropu."
+    },
+    "backfill-20261216-vciom-questionnaire": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "The Moscow Times popisuje otázky o jaderných zbraních",
+      "note": "Předmětem je ruský průzkum. Datum sběru ani původní zadavatel nejsou ověřeni."
+    },
+    "statement-20261222-ukraine-north": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinský štáb na severu země nehlásí vznik útočných uskupení",
+      "note": "Dva směry na ukrajinské straně hranice, žádný údaj o poloze jednotek v Bělorusku."
     }
   },
   "review_scope": [
-    "statement-20261220-ukraine-kerch-rail",
-    "statement-20261220-russia-kerch-rail",
-    "notice-20261220-tavria-service",
-    "statement-20261220-zaporizhzhia-blackout",
-    "statement-20261220-odesa-restoration",
-    "plan-20261220-ukrenergo-dec21",
-    "statement-20261221-ukraine-airforce",
-    "statement-20261221-ukraine-north",
-    "claim-20261221-russian-shipping",
-    "report-20261220-serbia-list",
-    "statement-20261220-eu-tranches",
-    "statement-20261220-canada-support",
-    "report-20261220-nordic-negotiations",
-    "backfill-20261219-polish-sulina-response",
-    "backfill-20261217-swedish-finnish-mandate"
+    "backfill-20260810-tavi-draugi-loss",
+    "attribution-20261221-abw-riga-gru",
+    "statement-20261221-kerch-local-trains",
+    "notice-20261221-tavria-ferries",
+    "statement-20261221-ukrenergo-sumy-ternopil",
+    "plan-20261221-ukrenergo-dec22",
+    "statement-20261222-ukraine-airforce",
+    "claim-20261222-russian-shipping",
+    "statement-20261221-kyiv-nato-air-defence",
+    "decision-20261221-czech-ict-help",
+    "report-20261221-eurojust-arrival",
+    "report-20261221-romania-counter-drone",
+    "backfill-20261220-herem-estonia",
+    "backfill-20261217-ukraine-facility-tenth",
+    "statement-20261221-ternopil-energy",
+    "backfill-20261217-eu-sanctions-adoption",
+    "backfill-20261220-senate-s4784",
+    "backfill-20261216-vciom-questionnaire",
+    "statement-20261222-ukraine-north"
   ],
-  "review_note": "Zkontrolováno všech 15 nových anotací. U lodí ponechána nejistota polohy, u výluky dopravy rozlišen předmět od místa zveřejnění. Původní záznamy nezměněny."
+  "review_note": "Kontrola všech 19 nových anotací. Rigu přiřazuji k Lotyšsku podle místa činu, u plavidel rozlišuji přístav a neurčenou polohu na moři. Původní metadata beze změny."
 }
