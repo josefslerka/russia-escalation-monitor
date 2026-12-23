@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-22T08:02:35+01:00",
+  "reviewed_at": "2026-12-23T08:01:45+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -6192,28 +6192,186 @@
       ],
       "title": "Ukrajinský štáb na severu země nehlásí vznik útočných uskupení",
       "note": "Dva směry na ukrajinské straně hranice, žádný údaj o poloze jednotek v Bělorusku."
+    },
+    "statement-20261222-stuttgart-arson-preparation": {
+      "areas": [
+        "DEU"
+      ],
+      "title": "Německé úřady oznámily zmařenou přípravu žhářství, zadavatel nezjištěn",
+      "note": "Místo přípravy v Německu. Občanství podezřelých neurčuje zadavatele ani další místo činu."
+    },
+    "statement-20261222-ukrenergo-kharkiv": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo hlásí po útocích výpadky v Charkově",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261222-russian-day-strikes": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Moskva hlásí útoky drony, vojenský náklad lodi neověřen",
+      "note": "Ruské tvrzení se týká ukrajinské infrastruktury a lodi v přístavu. Bez výkladu o volném moři."
+    },
+    "statement-20261222-dtek-emergency-kyiv": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "DTEK potvrdil nouzové výpadky v Kyjevě a okolí",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "plan-20261222-ukrenergo-dec23": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo vyhlásilo plán omezení na 23. prosince",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261223-kyiv-transport": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Kyjev nahradil část elektrické dopravy autobusy",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261223-dsns-kyiv": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Záchranáři hlásili v Kyjevě dva mrtvé a 18 zraněných",
+      "note": "Kyjev. Bilance k 07:00 místního času dne 23. prosince."
+    },
+    "statement-20261223-mod-russia-ukraine": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Moskva oznámila rozsáhlý noční útok na Ukrajinu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261223-ukraine-north": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinský štáb na severozápadě nehlásí vznik útočných uskupení",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261222-belarus-signals-training": {
+      "areas": [
+        "BLR"
+      ],
+      "title": "Běloruský resort obrany popisuje výcvik spojařů",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261222-fp7-result": {
+      "areas": [],
+      "title": "Zelenskyj tvrdí, že raketa FP-7 poprvé plně uspěla",
+      "note": "Země zásahu nebyla sdělena. Příslušnost cíle neurčuje jeho polohu."
+    },
+    "statement-20261222-kyiv-washington": {
+      "areas": [
+        "UKR",
+        "USA"
+      ],
+      "title": "Zelenskyj očekává další střely a mluví o přípravě příměří",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "notice-20261222-tavria-dec23": {
+      "areas": [
+        "UKR",
+        "RUS",
+        "BLACK_SEA"
+      ],
+      "title": "Dopravce oznámil rušení dálkových vlaků na 23. prosince",
+      "note": "Kerčský průliv mezi Ruskem a okupovaným ukrajinským Krymem. Širší černomořský region, bez závěru o jurisdikci v průlivu."
+    },
+    "statement-20261222-kerch-inspection": {
+      "areas": [
+        "UKR",
+        "RUS",
+        "BLACK_SEA"
+      ],
+      "title": "Ruský ministr dopravy prohlédl poškozenou část mostu",
+      "note": "Kerčský průliv mezi Ruskem a okupovaným ukrajinským Krymem. Širší černomořský region, bez závěru o jurisdikci v průlivu."
+    },
+    "decision-20261222-latvia-border-extension": {
+      "areas": [
+        "LVA",
+        "BLR"
+      ],
+      "title": "Lotyšsko prodloužilo ostrahu hranice, další operaci zatím neplánuje prodloužit",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261222-serbia-toll": {
+      "areas": [
+        "EUROPE"
+      ],
+      "title": "Srbský ministr uvádí po výbuchu 20 mrtvých",
+      "note": "Výbuch v Srbsku. Samostatný kód Srbska mapa nepodporuje."
+    },
+    "backfill-20261221-czech-nukib-decision": {
+      "areas": [
+        "CZE"
+      ],
+      "title": "Vláda schválila změnu ve vedení NÚKIB",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "backfill-20261221-czech-kintr-interview": {
+      "areas": [
+        "CZE"
+      ],
+      "title": "Lukáš Kintr uvedl, že ministry varoval předem",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "backfill-20261218-eu-accession-clusters": {
+      "areas": [
+        "EU",
+        "UKR",
+        "EUROPE"
+      ],
+      "title": "Rada EU oznámila otevření všech šesti okruhů jednání",
+      "note": "EU, Ukrajina a Moldavsko. Moldavsko má pouze regionální kód Evropa."
+    },
+    "statement-20261222-kremlin-kerch-truce": {
+      "areas": [
+        "UKR",
+        "RUS"
+      ],
+      "title": "Podle Interfaxu Kreml po zásahu mostu trvá na termínech příměří",
+      "note": "Předmětem výroku jsou boje mezi Ruskem a Ukrajinou. Událostí je vyjádření k příměří, bez tvrzení, že už nastalo."
+    },
+    "statement-20261222-norway-energy-disbursement": {
+      "areas": [
+        "NOR",
+        "UKR",
+        "EUROPE"
+      ],
+      "title": "Norsko v roční bilanci uvádí vyplacení 4,8 miliardy NOK na energetiku",
+      "note": "Norská podpora Ukrajině. Celkový civilní program zahrnuje i Moldavsko, zachycené pouze regionem Evropa. Událost je roční souhrn, zveřejněný 22. prosince."
     }
   },
   "review_scope": [
-    "backfill-20260810-tavi-draugi-loss",
-    "attribution-20261221-abw-riga-gru",
-    "statement-20261221-kerch-local-trains",
-    "notice-20261221-tavria-ferries",
-    "statement-20261221-ukrenergo-sumy-ternopil",
-    "plan-20261221-ukrenergo-dec22",
-    "statement-20261222-ukraine-airforce",
-    "claim-20261222-russian-shipping",
-    "statement-20261221-kyiv-nato-air-defence",
-    "decision-20261221-czech-ict-help",
-    "report-20261221-eurojust-arrival",
-    "report-20261221-romania-counter-drone",
-    "backfill-20261220-herem-estonia",
-    "backfill-20261217-ukraine-facility-tenth",
-    "statement-20261221-ternopil-energy",
-    "backfill-20261217-eu-sanctions-adoption",
-    "backfill-20261220-senate-s4784",
-    "backfill-20261216-vciom-questionnaire",
-    "statement-20261222-ukraine-north"
+    "statement-20261222-stuttgart-arson-preparation",
+    "statement-20261222-ukrenergo-kharkiv",
+    "claim-20261222-russian-day-strikes",
+    "statement-20261222-dtek-emergency-kyiv",
+    "plan-20261222-ukrenergo-dec23",
+    "statement-20261223-kyiv-transport",
+    "statement-20261223-dsns-kyiv",
+    "statement-20261223-mod-russia-ukraine",
+    "statement-20261223-ukraine-north",
+    "statement-20261222-belarus-signals-training",
+    "claim-20261222-fp7-result",
+    "statement-20261222-kyiv-washington",
+    "notice-20261222-tavria-dec23",
+    "statement-20261222-kerch-inspection",
+    "decision-20261222-latvia-border-extension",
+    "report-20261222-serbia-toll",
+    "backfill-20261221-czech-nukib-decision",
+    "backfill-20261221-czech-kintr-interview",
+    "backfill-20261218-eu-accession-clusters",
+    "statement-20261222-kremlin-kerch-truce",
+    "statement-20261222-norway-energy-disbursement"
   ],
-  "review_note": "Kontrola všech 19 nových anotací. Rigu přiřazuji k Lotyšsku podle místa činu, u plavidel rozlišuji přístav a neurčenou polohu na moři. Původní metadata beze změny."
+  "review_note": "Kontrola všech 21 nových anotací. Německý případ podle místa přípravy. U tvrzení o FP-7 nezjištěná země zásahu. Srbsko pouze v regionu Evropa. Původní metadata beze změny."
 }
