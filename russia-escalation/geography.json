@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-23T08:01:45+01:00",
+  "reviewed_at": "2026-12-24T08:01:57+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -6348,30 +6348,196 @@
       ],
       "title": "Norsko v roční bilanci uvádí vyplacení 4,8 miliardy NOK na energetiku",
       "note": "Norská podpora Ukrajině. Celkový civilní program zahrnuje i Moldavsko, zachycené pouze regionem Evropa. Událost je roční souhrn, zveřejněný 22. prosince."
+    },
+    "statement-20261223-finland-interception": {
+      "areas": [
+        "FIN"
+      ],
+      "title": "Finsko zasáhlo proti jednomu objektu, jeho původ se vyšetřuje",
+      "note": "Vzdušný prostor Finska. Žádné tvrzení o místě vypuštění nebo státní příslušnosti objektu."
+    },
+    "statement-20261223-finland-inquiry": {
+      "areas": [
+        "FIN"
+      ],
+      "title": "Finská pohraniční stráž vyšetřuje podezření na narušení území",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261224-finland-impact-site": {
+      "areas": [
+        "FIN"
+      ],
+      "title": "Finská policie našla místo dopadu, původ zůstává otevřený",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261223-finland-possible-origin": {
+      "areas": [
+        "FIN"
+      ],
+      "title": "Helsingin Sanomat uvádějí možnou ukrajinskou stopu, původ nepotvrzen",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261223-romania-black-sea-warning": {
+      "areas": [
+        "ROU",
+        "BLACK_SEA"
+      ],
+      "title": "Rumunsko ukončilo výstrahu vyvolanou kontaktem nad Černým mořem",
+      "note": "Výstraha v Rumunsku a pozorování v širším prostoru Černého moře bez určení hranic teritoriálních vod."
+    },
+    "order-20261223-ukraine-holiday-truce": {
+      "areas": [
+        "UKR",
+        "BLACK_SEA"
+      ],
+      "title": "Ukrajinský štáb zveřejnil pokyn k první sváteční přestávce",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "order-20261224-russia-holiday-truce": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ruská obrana oznámila přerušení palby s výhradou odpovědi",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261223-ukraine-strike-mix": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské letectvo upřesnilo složení úderu před příměřím",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261223-kyiv-evening-toll": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Kyjev po útoku hlásí šest mrtvých a třicet zraněných",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261224-ukraine-north": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinský štáb na severu nehlásí vznik útočného uskupení",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261223-belarus-demining-training": {
+      "areas": [
+        "BLR"
+      ],
+      "title": "Běloruská obrana popisuje výcvik v odminování",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261223-ukrenergo-damage": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo potvrzuje výpadky po útocích v Kyjevě a šesti oblastech",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261223-dtek-kyiv-emergency": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "DTEK hlásí v Kyjevě nouzové vypínání i obnovu dodávek",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "plan-20261223-ukrenergo-dec24": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo ohlásilo na 24. prosince omezení podle rozpisu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "notice-20261223-tavria-dec24": {
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "title": "Dopravce plánuje změny spojů na Krym i na 24. prosince",
+      "note": "Kerčský průliv mezi Ruskem a okupovaným ukrajinským Krymem. Širší černomořský region, bez závěru o jurisdikci v průlivu."
+    },
+    "report-20261223-russia-november-conscripts": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Poradna hlásí listopadové případy nátlaku na brance",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261223-brno-services": {
+      "areas": [
+        "CZE"
+      ],
+      "title": "Brno přičítá výpadek služeb pro parkování technické závadě",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261223-serbia-ap-attribution": {
+      "areas": [
+        "EUROPE"
+      ],
+      "title": "AP uvádí předběžné podezření na ruskou stopu v Srbsku",
+      "note": "Srbsko je mimo EU. Označeno širším regionem Evropa, bez přenosu do členských zemí."
+    },
+    "backfill-20261222-baltic-cable-warning": {
+      "areas": [
+        "BALTIC_SEA"
+      ],
+      "title": "Foreign Policy popisuje varování v Baltu, poškození se nepotvrdilo",
+      "note": "Širší mořská oblast. Z popisu nelze určit ani teritoriální vody, ani výlučnou ekonomickou zónu."
+    },
+    "backfill-20261222-eu-ukraine-payment": {
+      "areas": [
+        "EU",
+        "UKR"
+      ],
+      "title": "Evropská komise potvrdila vyplacení dvou splátek Ukrajině",
+      "note": "Plátcem je EU a příjemcem Ukrajina. Bez dělení mezi členské státy."
+    },
+    "statement-20261223-iaea-update381": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "MAAE informuje o doplnění nafty a nejisté době záložního provozu",
+      "note": "Předmětem je bezpečnost civilní elektrárny na Ukrajině, nikoli sídlo agentury nebo místo jednání."
+    },
+    "statement-20261224-ukraine-evening-before-truce": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské letectvo hlásí 52 dronů v období před příměřím",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261224-dnipro-night": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Dněpropetrovská oblast hlásí noc bez útoků",
+      "note": "Jde pouze o jednu oblast Ukrajiny, nikoli o celozemský závěr."
     }
   },
   "review_scope": [
-    "statement-20261222-stuttgart-arson-preparation",
-    "statement-20261222-ukrenergo-kharkiv",
-    "claim-20261222-russian-day-strikes",
-    "statement-20261222-dtek-emergency-kyiv",
-    "plan-20261222-ukrenergo-dec23",
-    "statement-20261223-kyiv-transport",
-    "statement-20261223-dsns-kyiv",
-    "statement-20261223-mod-russia-ukraine",
-    "statement-20261223-ukraine-north",
-    "statement-20261222-belarus-signals-training",
-    "claim-20261222-fp7-result",
-    "statement-20261222-kyiv-washington",
-    "notice-20261222-tavria-dec23",
-    "statement-20261222-kerch-inspection",
-    "decision-20261222-latvia-border-extension",
-    "report-20261222-serbia-toll",
-    "backfill-20261221-czech-nukib-decision",
-    "backfill-20261221-czech-kintr-interview",
-    "backfill-20261218-eu-accession-clusters",
-    "statement-20261222-kremlin-kerch-truce",
-    "statement-20261222-norway-energy-disbursement"
+    "statement-20261223-finland-interception",
+    "statement-20261223-finland-inquiry",
+    "statement-20261224-finland-impact-site",
+    "report-20261223-finland-possible-origin",
+    "report-20261223-romania-black-sea-warning",
+    "order-20261223-ukraine-holiday-truce",
+    "order-20261224-russia-holiday-truce",
+    "statement-20261223-ukraine-strike-mix",
+    "statement-20261223-kyiv-evening-toll",
+    "statement-20261224-ukraine-north",
+    "statement-20261223-belarus-demining-training",
+    "statement-20261223-ukrenergo-damage",
+    "statement-20261223-dtek-kyiv-emergency",
+    "plan-20261223-ukrenergo-dec24",
+    "notice-20261223-tavria-dec24",
+    "report-20261223-russia-november-conscripts",
+    "report-20261223-brno-services",
+    "report-20261223-serbia-ap-attribution",
+    "backfill-20261222-baltic-cable-warning",
+    "backfill-20261222-eu-ukraine-payment",
+    "statement-20261223-iaea-update381",
+    "statement-20261224-ukraine-evening-before-truce",
+    "statement-20261224-dnipro-night"
   ],
-  "review_note": "Kontrola všech 21 nových anotací. Německý případ podle místa přípravy. U tvrzení o FP-7 nezjištěná země zásahu. Srbsko pouze v regionu Evropa. Původní metadata beze změny."
+  "review_note": "Kontrola všech 23 nových anotací. Finský incident zůstává u Finska bez přisouzení původu. Rumunská výstraha nezakládá přelet hranice. Baltské moře bez určení jurisdikce, Srbsko pouze v regionu Evropa. Původní metadata beze změny."
 }

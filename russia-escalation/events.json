@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-23T08:01:45+01:00",
+  "reviewed_at": "2026-12-24T08:01:57+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -7021,7 +7021,7 @@
       "areas": [
         "RUS"
       ],
-      "summary": "Právní organizace uvádí 24 listopadových podnětů k donucování ke kontraktům nejméně ze 13 regionů. Jde o výběr stížností přijatých jednou organizací, bez celostátního jmenovatele a nezávislého ověření všech případů; sama uvádí i pět úspěšných odmítnutí. Společný listopadový soubor čtyř právních organizací uvádí 131 podnětů k donucování ke kontraktům, včetně dříve evidovaných 24; 46 se týká branců a 20 násilného odvezení z ulice či domova. Podle organizací se 12 lidí ubránilo nebo kontrakt odvolalo. Všechny případy nejsou nezávisle ověřeny a chybí srovnatelný celostátní jmenovatel.",
+      "summary": "Právní organizace uvádí 24 listopadových podnětů k donucování ke kontraktům nejméně ze 13 regionů. Jde o výběr stížností přijatých jednou organizací, bez celostátního jmenovatele a nezávislého ověření všech případů; sama uvádí i pět úspěšných odmítnutí. Společný listopadový soubor čtyř právních organizací uvádí 131 podnětů k donucování ke kontraktům, včetně dříve evidovaných 24; 46 se týká branců a 20 násilného odvezení z ulice či domova. Podle organizací se 12 lidí ubránilo nebo kontrakt odvolalo. Všechny případy nejsou nezávisle ověřeny a chybí srovnatelný celostátní jmenovatel. Poradna uvádí za listopad 2 201 klientů. Zmiňuje 51 žádostí od branců nucených k podpisu smlouvy a 18 podnětů k nátlaku. Celkový počet žádostí poklesl.",
       "russian_involvement": "unknown",
       "attribution_basis": "Výběrový soubor může zachycovat pokračující nátlak při průběžném náboru, nikoli novou koordinovanou významnou mobilizační vlnu. Počet regionů ani stížností není počet nezávislých zdrojových linií.",
       "links": [
@@ -7038,9 +7038,16 @@
           "line_id": "case-russian-contract-coercion-november2026-primary",
           "claim": "Společný listopadový soubor čtyř právních organizací uvádí 131 podnětů k donucování ke kontraktům, včetně dříve evidovaných 24; 46 se týká branců a 20 násilného odvezení z ulice či domova. Podle organizací se 12 lidí ubránilo nebo kontrakt odvolalo. Všechny případy nejsou nezávisle ověřeny a chybí srovnatelný celostátní jmenovatel.",
           "independence_basis": "Navazující společný soubor výslovně obsahuje 24 podnětů ze záznamu claim-20261202-ngo-november-contract-coercion. Stejná kanonická linie, nezvyšuje počet nezávislých potvrzení. Plný odkazovaný přehled vracel pouze načítací stránku; přečten původní úplný příspěvek organizace."
+        },
+        {
+          "evidence_id": "report-20261223-russia-november-conscripts",
+          "role": "followup",
+          "line_id": "case-russian-contract-coercion-november2026-mob",
+          "claim": "Poradna uvádí za listopad 2 201 klientů. Zmiňuje 51 žádostí od branců nucených k podpisu smlouvy a 18 podnětů k nátlaku. Celkový počet žádostí poklesl.",
+          "independence_basis": "Nově zveřejněná měsíční statistika jedné poradny, může zahrnovat dříve citované případy. Jednotlivé podněty nepřičteny zvlášť."
         }
       ],
-      "reviewed_at": "2026-12-08T07:16:41+01:00",
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-08T07:13:34+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -7826,9 +7833,9 @@
         "FIN",
         "NOR"
       ],
-      "summary": "Oficiální ruský přepis potvrzuje návrh příměří na 31. prosince až 2. ledna a 6. až 8. ledna, vždy od 00:01 do 00:01, a výměny zajatců přibližně 15.–16. prosince. Zároveň připisuje Putinovi hrozbu nejtvrdších opatření při skutečném ohrožení Kaliningradu ukrajinskými drony. Trump veřejně uvádí Putinův souhlas se svátečním příměřím 31. prosince až 2. ledna a 6. až 8. ledna; termín 24.–26. prosince podle něj obě strany zvažují. Oznamuje dohodu o výměně 3 404 zajatců, po 1 702 z každé strany. Výměna zatím není uskutečněná. Zelenskyj po hovoru s Trumpem výslovně podpořil vánoční a novoroční příměří. Uvedl diskutované termíny 24.–26. prosince, 31. prosince až 2. ledna a 6.–8. ledna; detaily mají dopracovat týmy. Výměnu zajatců očekává v nejbližší době. Zelenskyj uvedl, že s předsedou Evropské rady Antóniem Costou hovořil o americkém návrhu svátečního příměří. Přivítal rovněž postup u 22. balíku sankcí EU. Kyjev uvádí, že s představiteli Finska a Norska projednal americký návrh příměří na svátky a koordinoval postoje před G20. Ministerstvo oznámilo pokyn ke třem přestávkám v bojích po 48 hodinách od 00:01 moskevského času 24. a 31. prosince a 6. ledna. Vyhradilo si reakci na porušení. Zelenskyj potvrdil dohodu o politických parametrech tří přestávek s americkými zástupci. Dohodu o vojenských podmínkách teprve očekává. Zelenskyj uvedl, že vojáci probírali příměří také v Černém moři. V písemné verzi jsou termíny od 24. prosince, 31. ledna a 6. ledna. Ruské vyjádření uvádí u druhé přestávky 31. prosince. Po hovoru s Donaldem Trumpem Zelenskyj uvedl, že očekává další protiletadlové střely, připravuje se sváteční příměří a doufá v návrat dalších 700 Ukrajinců. Peskov po útoku na Kerčský most potvrdil, že stanovisko Kremlu ke třem svátečním přestávkám v bojích se nemění. První podle oznámení ministerstva začíná 24. prosince v 00:01 moskevského času.",
+      "summary": "Oficiální ruský přepis potvrzuje návrh příměří na 31. prosince až 2. ledna a 6. až 8. ledna, vždy od 00:01 do 00:01, a výměny zajatců přibližně 15.–16. prosince. Zároveň připisuje Putinovi hrozbu nejtvrdších opatření při skutečném ohrožení Kaliningradu ukrajinskými drony. Trump veřejně uvádí Putinův souhlas se svátečním příměřím 31. prosince až 2. ledna a 6. až 8. ledna; termín 24.–26. prosince podle něj obě strany zvažují. Oznamuje dohodu o výměně 3 404 zajatců, po 1 702 z každé strany. Výměna zatím není uskutečněná. Zelenskyj po hovoru s Trumpem výslovně podpořil vánoční a novoroční příměří. Uvedl diskutované termíny 24.–26. prosince, 31. prosince až 2. ledna a 6.–8. ledna; detaily mají dopracovat týmy. Výměnu zajatců očekává v nejbližší době. Zelenskyj uvedl, že s předsedou Evropské rady Antóniem Costou hovořil o americkém návrhu svátečního příměří. Přivítal rovněž postup u 22. balíku sankcí EU. Kyjev uvádí, že s představiteli Finska a Norska projednal americký návrh příměří na svátky a koordinoval postoje před G20. Ministerstvo oznámilo pokyn ke třem přestávkám v bojích po 48 hodinách od 00:01 moskevského času 24. a 31. prosince a 6. ledna. Vyhradilo si reakci na porušení. Zelenskyj potvrdil dohodu o politických parametrech tří přestávek s americkými zástupci. Dohodu o vojenských podmínkách teprve očekává. Zelenskyj uvedl, že vojáci probírali příměří také v Černém moři. V písemné verzi jsou termíny od 24. prosince, 31. ledna a 6. ledna. Ruské vyjádření uvádí u druhé přestávky 31. prosince. Po hovoru s Donaldem Trumpem Zelenskyj uvedl, že očekává další protiletadlové střely, připravuje se sváteční příměří a doufá v návrat dalších 700 Ukrajinců. Peskov po útoku na Kerčský most potvrdil, že stanovisko Kremlu ke třem svátečním přestávkám v bojích se nemění. První podle oznámení ministerstva začíná 24. prosince v 00:01 moskevského času. Štáb nařídil od 23:01 kyjevského času přerušit palbu na území Ukrajiny a v Černém moři. První ze tří oddělených přestávek má trvat 48 hodin. Moskva vydala pokyn přerušit od 00:01 moskevského času palbu podél fronty a údery dlouhého dosahu na Ukrajinu. Vyhradila si právo reagovat. Oblastní správa ráno výslovně uvedla, že noc proběhla bez nepřátelských útoků. Odděleně hlásí útok kolem 19. hodiny večer.",
       "russian_involvement": "unknown",
-      "attribution_basis": "Humanitární vyjednávání může pokračovat souběžně s vojenským nátlakem. Návrh není provedené příměří, výměna ani doložená operační příprava proti NATO.",
+      "attribution_basis": "Instrukce zveřejnily obě strany. Na dodržování po celém území z toho usuzovat nelze.",
       "links": [
         {
           "evidence_id": "statement-20261211-ushakov-holiday-truce",
@@ -7899,9 +7906,30 @@
           "line_id": "case-holiday-truce-proposal-20261211-truce",
           "claim": "Peskov po útoku na Kerčský most potvrdil, že stanovisko Kremlu ke třem svátečním přestávkám v bojích se nemění. První podle oznámení ministerstva začíná 24. prosince v 00:01 moskevského času.",
           "independence_basis": "Nová odpověď po poškození mostu, navazuje na původní oznámení z 14. prosince. Samostatnou ruskou linii nesčítám s agenturními přetisky."
+        },
+        {
+          "evidence_id": "order-20261223-ukraine-holiday-truce",
+          "role": "followup",
+          "line_id": "case-holiday-truce-proposal-20261211-ukraine_truce",
+          "claim": "Štáb nařídil od 23:01 kyjevského času přerušit palbu na území Ukrajiny a v Černém moři. První ze tří oddělených přestávek má trvat 48 hodin.",
+          "independence_basis": "Oficiální pokyn upřesňuje politické vyjádření Kyjeva o začátku ve 23 hodin. Jedna ukrajinská linie."
+        },
+        {
+          "evidence_id": "order-20261224-russia-holiday-truce",
+          "role": "followup",
+          "line_id": "case-holiday-truce-proposal-20261211-russia_truce",
+          "claim": "Moskva vydala pokyn přerušit od 00:01 moskevského času palbu podél fronty a údery dlouhého dosahu na Ukrajinu. Vyhradila si právo reagovat.",
+          "independence_basis": "Oficiální kanál ruské obrany, pokračování ruského příslibu z 14. prosince. Samostatný proti ukrajinskému příkazu, bez potvrzení jeho provedení."
+        },
+        {
+          "evidence_id": "statement-20261224-dnipro-night",
+          "role": "followup",
+          "line_id": "dnipropetrovska-oda-night-20261224",
+          "claim": "Oblastní správa ráno výslovně uvedla, že noc proběhla bez nepřátelských útoků. Odděleně hlásí útok kolem 19. hodiny večer.",
+          "independence_basis": "Regionální provozní informace. Datum označuje noc na 24. prosince, přesné začátky a konce nočního sledování nejsou uvedeny."
         }
       ],
-      "reviewed_at": "2026-12-23T08:01:45+01:00",
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-13T09:04:36+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -8380,9 +8408,9 @@
       "areas": [
         "EUROPE"
       ],
-      "summary": "Srbské ministerstvo vnitra večer 13. prosince zvýšilo potvrzený počet obětí výbuchu z předchozího dne na 14. Původ exploze tím nevysvětlilo. Podle zprostředkované zprávy NYT připisují americké zpravodajské služby exploze v srbském Bariči ruské GRU. Podklady pro tento úsudek nejsou veřejné. Srbská bezpečnostní rada rozhodla, že na žádost žalobců má být vyžádána zahraniční odborná pomoc s vyšetřováním explozí ze 12. prosince. Rozsah a termín ponechala žalobcům. Srbské ministerstvo vnitra 18. prosince potvrdilo 16 obětí, z nich 14 tehdy jmenovitě identifikovalo. Jde o zpřesnění bilance výbuchu z 12. prosince. Bloomberg s odvoláním na blíže neurčený počet informovaných lidí píše, že srbský podnik v Bariči byl na seznamu možných cílů ruské rozvědky. Datum seznamu neuvádí. Do Srbska podle agentur přijela delegace Eurojustu pomoci vyšetřování výbuchů. Rozhodovací pravomoc zůstává srbským orgánům. Srbský ministr vnitra zvýšil potvrzený počet obětí výbuchu z 16 na 20 po dalším úmrtí a forenzním potvrzení tří dalších obětí.",
+      "summary": "Srbské ministerstvo vnitra večer 13. prosince zvýšilo potvrzený počet obětí výbuchu z předchozího dne na 14. Původ exploze tím nevysvětlilo. Podle zprostředkované zprávy NYT připisují americké zpravodajské služby exploze v srbském Bariči ruské GRU. Podklady pro tento úsudek nejsou veřejné. Srbská bezpečnostní rada rozhodla, že na žádost žalobců má být vyžádána zahraniční odborná pomoc s vyšetřováním explozí ze 12. prosince. Rozsah a termín ponechala žalobcům. Srbské ministerstvo vnitra 18. prosince potvrdilo 16 obětí, z nich 14 tehdy jmenovitě identifikovalo. Jde o zpřesnění bilance výbuchu z 12. prosince. Bloomberg s odvoláním na blíže neurčený počet informovaných lidí píše, že srbský podnik v Bariči byl na seznamu možných cílů ruské rozvědky. Datum seznamu neuvádí. Do Srbska podle agentur přijela delegace Eurojustu pomoci vyšetřování výbuchů. Rozhodovací pravomoc zůstává srbským orgánům. Srbský ministr vnitra zvýšil potvrzený počet obětí výbuchu z 16 na 20 po dalším úmrtí a forenzním potvrzení tří dalších obětí. AP píše o předběžném podezření na ruskou sabotáž v Srbsku podle dvou anonymních zdrojů. Jeden zmiňuje vojenskou rozvědku a možné využití dronů. Srbská mise podle AP potvrdila, že vyšetřování pokračuje.",
       "russian_involvement": "unknown",
-      "attribution_basis": "Ministr změnil počet obětí. Forenzní podklady k určení příčiny a případného zadavatele chybějí.",
+      "attribution_basis": "AP uvádí předběžné podezření. Veřejný forenzní výsledek chybí a výroky citované v Politicu se různí.",
       "links": [
         {
           "evidence_id": "statement-20261213-serbia-explosion-toll",
@@ -8432,9 +8460,16 @@
           "line_id": "case-serbia-explosion-20261212-ser",
           "claim": "Srbský ministr vnitra zvýšil potvrzený počet obětí výbuchu z 16 na 20 po dalším úmrtí a forenzním potvrzení tří dalších obětí.",
           "independence_basis": "Výroky z jednoho rozhovoru. Agenturní převzetí nejsou nezávislým určením příčiny."
+        },
+        {
+          "evidence_id": "report-20261223-serbia-ap-attribution",
+          "role": "followup",
+          "line_id": "case-serbia-explosion-20261212-ser",
+          "claim": "AP píše o předběžném podezření na ruskou sabotáž v Srbsku podle dvou anonymních zdrojů. Jeden zmiňuje vojenskou rozvědku a možné využití dronů. Srbská mise podle AP potvrdila, že vyšetřování pokračuje.",
+          "independence_basis": "AP oslovila západního vládního činitele a další osobu obeznámenou s věcí. Podklad se může překrývat s dřívější zprávou NYT. Přetisk není nová linie."
         }
       ],
-      "reviewed_at": "2026-12-23T08:01:45+01:00",
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-15T07:20:42+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -9989,7 +10024,7 @@
       "areas": [
         "UKR"
       ],
-      "summary": "Tým MAAE viděl 17. prosince nad Záporožskou jadernou elektrárnou dron. Omezení pohybu skončila téhož dne. Zároveň tým za posledních deset dnů zaznamenal výrazný nárůst zásob nafty. Původ části dodávek nezná.",
+      "summary": "Tým MAAE viděl 17. prosince nad Záporožskou jadernou elektrárnou dron. Omezení pohybu skončila téhož dne. Zároveň tým za posledních deset dnů zaznamenal výrazný nárůst zásob nafty. Původ části dodávek nezná. MAAE po jednání z 21. prosince uvedla, že podle obdržených údajů by zásoby nafty v Záporožské jaderné elektrárně vystačily asi na 20 dní ztráty vnějšího napájení. Tým kontroloval stav zásob a viděl doplnění paliva. Vytápění může spotřebu zvýšit.",
       "russian_involvement": "unknown",
       "attribution_basis": "Přítomnost dronu neurčuje původce ani zamýšlený cíl. Větší zásoba pomáhá při ztrátě napájení, neřeší samotný důvod výpadků.",
       "links": [
@@ -9999,9 +10034,16 @@
           "line_id": "case-znpp-iaea-20261217-iaea",
           "claim": "Tým MAAE viděl 17. prosince nad Záporožskou jadernou elektrárnou dron. Omezení pohybu skončila téhož dne. Zároveň tým za posledních deset dnů zaznamenal výrazný nárůst zásob nafty. Původ části dodávek nezná.",
           "independence_basis": "Vlastní pozorování MAAE odlišuji od hlášení personálu o jiných událostech. Výpadek 9. prosince zůstává dříve evidovanou událostí."
+        },
+        {
+          "evidence_id": "statement-20261223-iaea-update381",
+          "role": "followup",
+          "line_id": "iaea-znpp-dec2026",
+          "claim": "MAAE po jednání z 21. prosince uvedla, že podle obdržených údajů by zásoby nafty v Záporožské jaderné elektrárně vystačily asi na 20 dní ztráty vnějšího napájení. Tým kontroloval stav zásob a viděl doplnění paliva. Vytápění může spotřebu zvýšit.",
+          "independence_basis": "Datum události je jednání 21. prosince. Tým kontroloval zásoby během týdne, přesný den neuveden. Vlastní kontrola a přijatý odhad mají rozdílnou důkazní váhu."
         }
       ],
-      "reviewed_at": "2026-12-19T07:27:29+01:00",
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-20T07:27:29+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -10189,7 +10231,7 @@
         "RUS",
         "BLACK_SEA"
       ],
-      "summary": "Ukrajinský štáb oznámil vlastní útok na železniční část Kerčského mostu. Uvedl více než 20 zásahů a nezpůsobilost k přepravě. Počet ani dobu vyřazení nelze nezávisle potvrdit. Ministerstvo potvrdilo dočasné zastavení železniční dopravy po ukrajinském útoku. V dalším sdělení uvedlo, že výluka potrvá do ukončení prohlídky. Dopravce oznámil zkrácení tras čtyř osobních spojů plánovaných na 20. prosince a nabídl cestujícím náhradní řešení. Ruské ministerstvo uvedlo, že železniční částí mostu procházejí příměstské vlaky podle zvláštního jízdního řádu. Plný provoz podmiňuje opravou. Dopravce uvedl, že ráno převezl cestující ze dvou dálkových vlaků na Krym po moři. Pro další spoje oznámil náhradní dopravu. Dopravce ohlásil pro 23. prosince rušení dálkových vlaků přes Kerčský most. Dálkový provoz zůstává pozastaven do odvolání. Ruské ministerstvo potvrdilo prohlídku poškozené železniční části Kerčského mostu a oznámilo přípravu stálého jízdního řádu přívozů.",
+      "summary": "Ukrajinský štáb oznámil vlastní útok na železniční část Kerčského mostu. Uvedl více než 20 zásahů a nezpůsobilost k přepravě. Počet ani dobu vyřazení nelze nezávisle potvrdit. Ministerstvo potvrdilo dočasné zastavení železniční dopravy po ukrajinském útoku. V dalším sdělení uvedlo, že výluka potrvá do ukončení prohlídky. Dopravce oznámil zkrácení tras čtyř osobních spojů plánovaných na 20. prosince a nabídl cestujícím náhradní řešení. Ruské ministerstvo uvedlo, že železniční částí mostu procházejí příměstské vlaky podle zvláštního jízdního řádu. Plný provoz podmiňuje opravou. Dopravce uvedl, že ráno převezl cestující ze dvou dálkových vlaků na Krym po moři. Pro další spoje oznámil náhradní dopravu. Dopravce ohlásil pro 23. prosince rušení dálkových vlaků přes Kerčský most. Dálkový provoz zůstává pozastaven do odvolání. Ruské ministerstvo potvrdilo prohlídku poškozené železniční části Kerčského mostu a oznámilo přípravu stálého jízdního řádu přívozů. Dopravce popsal pro 24. prosinec zkrácené trasy a náhradní návazné spoje pro cestující na Krym.",
       "russian_involvement": "unknown",
       "attribution_basis": "Resort potvrdil poškození a přívozy, dopravce ruší další dálkové spoje. Dopad na vojenské zásobování nelze odvodit z počtu osobních vlaků.",
       "links": [
@@ -10241,9 +10283,16 @@
           "line_id": "case-kerch-rail-20261220-ferry",
           "claim": "Ruské ministerstvo potvrdilo prohlídku poškozené železniční části Kerčského mostu a oznámilo přípravu stálého jízdního řádu přívozů.",
           "independence_basis": "Resort popisuje prohlídku, dopravce oznamuje jízdní řád. Oba se týkají téže poruchy."
+        },
+        {
+          "evidence_id": "notice-20261223-tavria-dec24",
+          "role": "followup",
+          "line_id": "case-kerch-rail-20261220-rail",
+          "claim": "Dopravce popsal pro 24. prosinec zkrácené trasy a náhradní návazné spoje pro cestující na Krym.",
+          "independence_basis": "Další jízdní plán stejného dopravce po dřívějším poškození. Nejde o nové poškození."
         }
       ],
-      "reviewed_at": "2026-12-23T08:01:45+01:00",
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-22T08:17:32+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -10366,9 +10415,9 @@
         "EU",
         "UKR"
       ],
-      "summary": "Zelenskyj uvedl, že Kyjev očekává evropské platby za 9,85 miliardy eur včetně více než osmi miliard na obranu.",
+      "summary": "Zelenskyj uvedl, že Kyjev očekává evropské platby za 9,85 miliardy eur včetně více než osmi miliard na obranu. Komise uvádí, že 22. prosince vyplatila Ukrajině 8,37 miliardy eur na obranu a 1,45 miliardy makrofinanční pomoci. Celkem 9,82 miliardy oproti očekávání Kyjeva ve výši 9,85 miliardy.",
       "russian_involvement": "independent",
-      "attribution_basis": "Může jít o čerpání již schváleného rámce. Nejde o potvrzení výplaty nebo dodání konkrétního materiálu.",
+      "attribution_basis": "Komise doložila platbu. Podnětem podpory jsou dopady války, rozpočtové provedení je rozhodnutím EU.",
       "links": [
         {
           "evidence_id": "statement-20261220-eu-tranches",
@@ -10376,9 +10425,16 @@
           "line_id": "case-eu-funding-20261220-eu",
           "claim": "Zelenskyj uvedl, že Kyjev očekává evropské platby za 9,85 miliardy eur včetně více než osmi miliard na obranu.",
           "independence_basis": "Údaj o očekávání příjemce po jednání s diplomaty. Bez dalšího potvrzení o provedení."
+        },
+        {
+          "evidence_id": "backfill-20261222-eu-ukraine-payment",
+          "role": "followup",
+          "line_id": "case-eu-funding-20261220-eu",
+          "claim": "Komise uvádí, že 22. prosince vyplatila Ukrajině 8,37 miliardy eur na obranu a 1,45 miliardy makrofinanční pomoci. Celkem 9,82 miliardy oproti očekávání Kyjeva ve výši 9,85 miliardy.",
+          "independence_basis": "Prvotní doklad plátce o provedení dříve avizovaných splátek. Příslib a platba se nesčítají."
         }
       ],
-      "reviewed_at": "2026-12-21T08:17:32+01:00",
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-22T08:17:32+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -10710,9 +10766,9 @@
       "areas": [
         "UKR"
       ],
-      "summary": "Ukrenergo předem vyhlásilo hodinové rozpisy omezování spotřeby pro většinu oblastí na 23. prosince. Kyjev kvůli situaci v elektrizační soustavě dočasně přerušil provoz povrchové elektrické dopravy a nasadil náhradní autobusy.",
-      "russian_involvement": "unknown",
-      "attribution_basis": "Plán není měření skutečného odpojení ani potvrzení nouzového režimu.",
+      "summary": "Ukrenergo předem vyhlásilo hodinové rozpisy omezování spotřeby pro většinu oblastí na 23. prosince. Kyjev kvůli situaci v elektrizační soustavě dočasně přerušil provoz povrchové elektrické dopravy a nasadil náhradní autobusy. Provozovatel potvrzuje ranní výpadky po ruských útocích v Kyjevě a šesti oblastech. Pro část země popisuje hodinové rozpisy. DTEK hlásí v Kyjevě nouzové vypínání a obnovu dodávek pro 360 tisíc domácností po útoku.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Ukrenergo potvrzuje důsledky ruských úderů. Nouzové vypínání uvádí zvlášť distributor DTEK.",
       "links": [
         {
           "evidence_id": "plan-20261222-ukrenergo-dec23",
@@ -10727,9 +10783,23 @@
           "line_id": "case-ukraine-grid-20261223-transit",
           "claim": "Kyjev kvůli situaci v elektrizační soustavě dočasně přerušil provoz povrchové elektrické dopravy a nasadil náhradní autobusy.",
           "independence_basis": "Město přímo dokládá dopad na dopravu. Jde o odlišný důsledek od výpadků dodávek domácnostem."
+        },
+        {
+          "evidence_id": "statement-20261223-ukrenergo-damage",
+          "role": "followup",
+          "line_id": "case-ukraine-grid-20261223-power",
+          "claim": "Provozovatel potvrzuje ranní výpadky po ruských útocích v Kyjevě a šesti oblastech. Pro část země popisuje hodinové rozpisy.",
+          "independence_basis": "Vlastní vyjádření správce sítě k důsledkům útoků, nikoli potvrzení všech režimů u distributorů."
+        },
+        {
+          "evidence_id": "statement-20261223-dtek-kyiv-emergency",
+          "role": "followup",
+          "line_id": "case-ukraine-grid-20261223-em",
+          "claim": "DTEK hlásí v Kyjevě nouzové vypínání a obnovu dodávek pro 360 tisíc domácností po útoku.",
+          "independence_basis": "Vlastní provozní informace distributora. Jeho další zpráva o Dnipru odkazuje na pokyn Ukrenerga, přímé potvrzení správce sítě tím nevzniká."
         }
       ],
-      "reviewed_at": "2026-12-23T08:01:45+01:00",
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-24T08:01:45+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -10741,9 +10811,9 @@
       "areas": [
         "UKR"
       ],
-      "summary": "Kyjevští záchranáři v 07:00 místního času hlásili po nočním ruském útoku dva mrtvé a 18 zraněných. Počet zasažených čtvrtí v průběžných hlášeních kolísal. Ruské ministerstvo přiznalo rozsáhlý noční útok na Ukrajinu včetně Kyjeva. Uvádí průmysl, energetiku, dopravu a přístavy.",
+      "summary": "Kyjevští záchranáři v 07:00 místního času hlásili po nočním ruském útoku dva mrtvé a 18 zraněných. Počet zasažených čtvrtí v průběžných hlášeních kolísal. Ruské ministerstvo přiznalo rozsáhlý noční útok na Ukrajinu včetně Kyjeva. Uvádí průmysl, energetiku, dopravu a přístavy. Mezi 18:00 dne 22. a 14:00 dne 23. prosince kyjevského času letectvo hlásí 243 dronů včetně klamných cílů, 36 střel Ch-101, čtyři Ch-69 a blíže nevyčíslenou balistickou složku. Uvádí 238 zničených nebo potlačených cílů. Kyjevský starosta zvýšil místní bilanci útoku na šest mrtvých a třicet zraněných.",
       "russian_involvement": "russian_caused",
-      "attribution_basis": "Moskva útok přiznává. Ukrajinští záchranáři dokládají civilní škody, nikoli zamýšlený cíl.",
+      "attribution_basis": "Ruský resort připustil úder, ukrajinské zdroje popisují jeho skladbu a následky. Rozdílné součty nepřičítáme.",
       "links": [
         {
           "evidence_id": "statement-20261223-dsns-kyiv",
@@ -10758,9 +10828,23 @@
           "line_id": "case-ukraine-night-20261223-attack",
           "claim": "Ruské ministerstvo přiznalo rozsáhlý noční útok na Ukrajinu včetně Kyjeva. Uvádí průmysl, energetiku, dopravu a přístavy.",
           "independence_basis": "Útočník nezávisle potvrzuje provedení útoku, nikoli rozsah ztrát uváděný záchranáři."
+        },
+        {
+          "evidence_id": "statement-20261223-ukraine-strike-mix",
+          "role": "followup",
+          "line_id": "case-ukraine-night-20261223-air",
+          "claim": "Mezi 18:00 dne 22. a 14:00 dne 23. prosince kyjevského času letectvo hlásí 243 dronů včetně klamných cílů, 36 střel Ch-101, čtyři Ch-69 a blíže nevyčíslenou balistickou složku. Uvádí 238 zničených nebo potlačených cílů.",
+          "independence_basis": "Vojenská bilance předchozího útoku. Prezidentovo vyjádření nepočítáno znovu, čas události označuje začátek intervalu."
+        },
+        {
+          "evidence_id": "statement-20261223-kyiv-evening-toll",
+          "role": "followup",
+          "line_id": "case-ukraine-night-20261223-city",
+          "claim": "Kyjevský starosta zvýšil místní bilanci útoku na šest mrtvých a třicet zraněných.",
+          "independence_basis": "Jedna městská bilance, překrývá se s hlášením záchranářů i s celostátními součty. Nesčítat."
         }
       ],
-      "reviewed_at": "2026-12-23T08:01:45+01:00",
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-24T08:01:45+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -10889,7 +10973,221 @@
       "case_status": "closed",
       "next_check_by": null,
       "next_action": null
+    },
+    {
+      "id": "case-finland-interception-20261223",
+      "title": "Finsko zasáhlo proti jednomu objektu, jeho původ se vyšetřuje",
+      "kind": "incident",
+      "areas": [
+        "FIN"
+      ],
+      "summary": "Podle armády překročil jediný objekt, bezpilotní stroj nebo střela, východní hranici Finska v 11:18 místního času. Obrana uvedla zásah v 11:53, letectvo v 11:55. Armáda nezjistila další objekty ani přímou vojenskou hrozbu. Pohraniční stráž zahájila vyšetřování podezření na narušení území. Uvedla, že je ve spojení s ruskými protějšky. Podle ranní aktualizace finská policie lokalizovala a zajistila místo dopadu. Čas nálezu a původ objektu nezveřejnila. Helsingin Sanomat uvádějí podle jediného nejmenovaného zdroje z úřadů možnost ukrajinského původu. Veřejná identifikace chybí.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Směr příletu, obranná reakce a nalezení místa dopadu potvrzují incident. Odesílatele ani cíl letu neurčují.",
+      "links": [
+        {
+          "evidence_id": "statement-20261223-finland-interception",
+          "role": "first_report",
+          "line_id": "case-finland-interception-20261223-fi",
+          "claim": "Podle armády překročil jediný objekt, bezpilotní stroj nebo střela, východní hranici Finska v 11:18 místního času. Obrana uvedla zásah v 11:53, letectvo v 11:55. Armáda nezjistila další objekty ani přímou vojenskou hrozbu.",
+          "independence_basis": "Zpráva aktualizovaná v 17:15, poprvé vydaná ve 12:53. Letectvo a obrana tvoří jedinou vojenskou linii. Čas události označuje překročení hranice."
+        },
+        {
+          "evidence_id": "statement-20261223-finland-inquiry",
+          "role": "followup",
+          "line_id": "case-finland-interception-20261223-border",
+          "claim": "Pohraniční stráž zahájila vyšetřování podezření na narušení území. Uvedla, že je ve spojení s ruskými protějšky.",
+          "independence_basis": "Vlastní vyšetřovací úkon, stejný vzdušný incident. Nezávisle nedokládá původ."
+        },
+        {
+          "evidence_id": "statement-20261224-finland-impact-site",
+          "role": "followup",
+          "line_id": "case-finland-interception-20261223-pol",
+          "claim": "Podle ranní aktualizace finská policie lokalizovala a zajistila místo dopadu. Čas nálezu a původ objektu nezveřejnila.",
+          "independence_basis": "Samostatné pozemní zjištění policie. Čas publikace patří aktualizaci zprávy z 23. prosince v 15:52 místního času."
+        },
+        {
+          "evidence_id": "report-20261223-finland-possible-origin",
+          "role": "attribution",
+          "line_id": "case-finland-interception-20261223-hs",
+          "claim": "Helsingin Sanomat uvádějí podle jediného nejmenovaného zdroje z úřadů možnost ukrajinského původu. Veřejná identifikace chybí.",
+          "independence_basis": "Zavedený deník, jeden anonymní informovaný úřední zdroj. Další média jej citují, veřejná reakce úřadů potvrzuje pouze incident. Čas aktualizace článku, přesná chvíle sdělení neznámá."
+        }
+      ],
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-25T08:01:57+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-romania-black-sea-warning-20261223",
+      "title": "Rumunsko ukončilo výstrahu vyvolanou kontaktem nad Černým mořem",
+      "kind": "incident",
+      "areas": [
+        "ROU",
+        "BLACK_SEA"
+      ],
+      "summary": "Rumunsko v 13:25 místního času varovalo obyvatele župy Tulcea po zjištění vzdušného cíle poblíž Hadího ostrova. Vzlétly turecké stíhačky. Výstraha skončila v 15:03.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Preventivní reakce na kontakt nad mořem neprokazuje vstup do rumunského prostoru ani útok na spojence.",
+      "links": [
+        {
+          "evidence_id": "report-20261223-romania-black-sea-warning",
+          "role": "first_report",
+          "line_id": "case-romania-black-sea-warning-20261223-ro",
+          "claim": "Rumunsko v 13:25 místního času varovalo obyvatele župy Tulcea po zjištění vzdušného cíle poblíž Hadího ostrova. Vzlétly turecké stíhačky. Výstraha skončila v 15:03.",
+          "independence_basis": "News.ro přímo cituje rumunskou obranu. Čas publikace je čas prvního vydání, konec výstrahy doplněn později v neznámý čas. Odlišné od případu Sulina z 18. prosince."
+        }
+      ],
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-25T08:01:57+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-north-20261224",
+      "title": "Ukrajinský štáb na severu nehlásí vznik útočného uskupení",
+      "kind": "assessment",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Štáb ráno na volyňském a poleském směru nevidí formování útočného uskupení. Uvádí také 132 bojových střetů za předchozí den bez časového rozpisu.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Hodnocení pokrývá jen část severního směru. Denní součet neodděluje posledních 59 minut po začátku příměří.",
+      "links": [
+        {
+          "evidence_id": "statement-20261224-ukraine-north",
+          "role": "first_report",
+          "line_id": "case-ukraine-north-20261224-north",
+          "claim": "Štáb ráno na volyňském a poleském směru nevidí formování útočného uskupení. Uvádí také 132 bojových střetů za předchozí den bez časového rozpisu.",
+          "independence_basis": "Nový den ve stejné ukrajinské řadě. Bez znalosti situace v celém Bělorusku."
+        }
+      ],
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-belarus-demining-training-20261223",
+      "title": "Běloruská obrana popisuje výcvik v odminování",
+      "kind": "assessment",
+      "areas": [
+        "BLR"
+      ],
+      "summary": "Běloruská obrana zveřejnila výcvik velitelů odminovacích skupin. Přesné datum cvičení neuvedla.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Odborný výcvik odpovídá běžnému udržování schopností. Chybí doklad mimořádného soustředění sil.",
+      "links": [
+        {
+          "evidence_id": "statement-20261223-belarus-demining-training",
+          "role": "first_report",
+          "line_id": "case-belarus-demining-training-20261223-by",
+          "claim": "Běloruská obrana zveřejnila výcvik velitelů odminovacích skupin. Přesné datum cvičení neuvedla.",
+          "independence_basis": "Jedno rezortní sdělení, bez nezávislého ověření rozsahu."
+        }
+      ],
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ukraine-grid-20261224",
+      "title": "Ukrenergo ohlásilo na 24. prosince omezení podle rozpisu",
+      "kind": "series",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo na 24. prosince avizovalo omezení odběru podle rozpisů v části země.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Skutečný průběh se může lišit od plánu. Chybí výrok o provedeném nouzovém odpojování.",
+      "links": [
+        {
+          "evidence_id": "plan-20261223-ukrenergo-dec24",
+          "role": "first_report",
+          "line_id": "case-ukraine-grid-20261224-power",
+          "claim": "Ukrenergo na 24. prosince avizovalo omezení odběru podle rozpisů v části země.",
+          "independence_basis": "Plán provozovatele pro další provozní den, nikoli nový útok."
+        }
+      ],
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-25T08:01:57+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-brno-service-outage-20261223",
+      "title": "Brno přičítá výpadek služeb pro parkování technické závadě",
+      "kind": "incident",
+      "areas": [
+        "CZE"
+      ],
+      "summary": "Brno přisuzuje výpadek digitálních služeb pro parkování technickým potížím. Podle mluvčí nedošlo ke ztrátě dat.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Místní technická porucha vysvětluje výpadek bez útoku. Nic ji nespojuje s dřívějším incidentem na ministerstvu vnitra.",
+      "links": [
+        {
+          "evidence_id": "report-20261223-brno-services",
+          "role": "first_report",
+          "line_id": "case-brno-service-outage-20261223-cz",
+          "claim": "Brno přisuzuje výpadek digitálních služeb pro parkování technickým potížím. Podle mluvčí nedošlo ke ztrátě dat.",
+          "independence_basis": "Jedna městská linie v rozhovoru s rozhlasem, článek aktualizován ve 13:24. Nezávislý technický posudek není dostupný."
+        }
+      ],
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-baltic-cable-warning-202612",
+      "title": "Foreign Policy popisuje varování v Baltu, poškození se nepotvrdilo",
+      "kind": "incident",
+      "areas": [
+        "BALTIC_SEA"
+      ],
+      "summary": "Podle Foreign Policy námořník v prosinci upozornil na možnost přerušení kabelu. Loď opustila Finský záliv a Baltské moře bez známek sabotáže.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Preventivní sledování či planý poplach vysvětlují výsledek i bez konkrétního pokusu. Úmysl, zadavatel ani pokročilá příprava doloženy nejsou.",
+      "links": [
+        {
+          "evidence_id": "backfill-20261222-baltic-cable-warning",
+          "role": "first_report",
+          "line_id": "case-baltic-cable-warning-202612-cable",
+          "claim": "Podle Foreign Policy námořník v prosinci upozornil na možnost přerušení kabelu. Loď opustila Finský záliv a Baltské moře bez známek sabotáže.",
+          "independence_basis": "Jediná reportáž o podnětu námořníka. Finské mediální přepisy nepředstavují potvrzení bezpečnostní službou. Přesný den události neznámý."
+        }
+      ],
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-25T08:01:57+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-evening-20261223",
+      "title": "Ukrajinské letectvo hlásí 52 dronů v období před příměřím",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "V ranní zprávě letectvo uvádí 52 dronů včetně návnad od 18:00 do 23:00 místního času 23. prosince. Uvádí 40 sestřelených nebo potlačených a zásahy na sedmi místech.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Časové vymezení končí minutu před začátkem první přestávky. O průběhu příměří toto hlášení nevypovídá.",
+      "links": [
+        {
+          "evidence_id": "statement-20261224-ukraine-evening-before-truce",
+          "role": "first_report",
+          "line_id": "case-ukraine-evening-20261223-evening",
+          "claim": "V ranní zprávě letectvo uvádí 52 dronů včetně návnad od 18:00 do 23:00 místního času 23. prosince. Uvádí 40 sestřelených nebo potlačených a zásahy na sedmi místech.",
+          "independence_basis": "Samostatný večerní interval po odpolední uzávěrce letectva. Vlastní předběžná bilance obránce, čas události je začátek hodnoceného období."
+        }
+      ],
+      "reviewed_at": "2026-12-24T08:01:57+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
     }
   ],
-  "review_note": "Kontrola nově připojených zdrojových linií dne 23. prosince. Staré anotace a historie evidence zachovány."
+  "review_note": "Kontrola nově připojených zdrojových linií dne 24. prosince. Staré anotace a historie evidence zachovány."
 }

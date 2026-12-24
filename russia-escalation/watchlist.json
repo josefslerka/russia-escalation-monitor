@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "assessment_time": "2026-12-23T08:05:58+01:00",
+  "assessment_time": "2026-12-24T08:07:17+01:00",
   "ukraine_additional_conventional_escalation": {
     "would_strengthen": [
       "Další nezávislá časová řada potvrzuje již vyhodnocenou soustavnost energetické kampaně; nezakládá novou budoucí pravděpodobnost."
@@ -8,9 +8,9 @@
     "would_weaken": [
       "Zjištěná chyba data, duplicita nebo jiné vysvětlení podstatné části řady zpochybní splnění; případnou opravu uvést v nové zprávě, ne přepisovat archiv."
     ],
-    "next_check_by": "2026-12-24T08:02:08+01:00",
-    "current_note": "Záchranáři a ruský resort dokládají rozsáhlý útok a civilní následky. DTEK oznámil nouzové výpadky, město omezilo dopravu. Výrok o FP-7 nemá nezávislé vyhodnocení škod. V posledním přehledu Ukrenerga po 08:00 SEČ byl dostupný jen plán na 23. prosince, chybí přímé potvrzení nouzového režimu po útoku. Hlášení města o dalších explozích nepoužívám jako nový souhrn úderů. Záporožskou večerní bilanci ani opakování ruského oznámení do kyjevské bilance nezapočítávám.",
-    "assessment_time": "2026-12-23T08:02:08+01:00",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
+    "current_note": "Ukrajinské letectvo vymezilo hlavní úder dobou před příměřím. I souhrn 52 dronů končí před začátkem přestávky. Dněpropetrovská správa odděluje večerní zásah od noci bez útoků. Rozpis sítě a nouzové výpadky distributora vyžadují oddělené hodnocení.",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
     "met_indicators": [
       {
         "date": "2026-10-07",
@@ -88,17 +88,17 @@
       }
     ],
     "evidence_ids": [
-      "statement-20261222-ukrenergo-kharkiv",
-      "plan-20261222-ukrenergo-dec23",
-      "statement-20261222-dtek-emergency-kyiv",
-      "statement-20261223-kyiv-transport",
-      "statement-20261223-dsns-kyiv",
-      "statement-20261223-mod-russia-ukraine",
-      "claim-20261222-russian-day-strikes",
-      "claim-20261222-fp7-result",
-      "notice-20261222-tavria-dec23",
-      "statement-20261222-kerch-inspection",
-      "statement-20261222-kyiv-washington"
+      "statement-20261223-ukraine-strike-mix",
+      "statement-20261224-ukraine-evening-before-truce",
+      "statement-20261224-dnipro-night",
+      "statement-20261223-kyiv-evening-toll",
+      "statement-20261223-ukrenergo-damage",
+      "plan-20261223-ukrenergo-dec24",
+      "statement-20261223-dtek-kyiv-emergency",
+      "order-20261223-ukraine-holiday-truce",
+      "statement-20261224-ukraine-north",
+      "order-20261224-russia-holiday-truce",
+      "notice-20261223-tavria-dec24"
     ],
     "adjudication_review_by": "2026-10-16T08:05:57+02:00",
     "adjudication_review_rule": "Sestavit datovanou řadu skutečných nových zásahů a porovnat s definicí po 19. září. Explicitně zaznamenat splněno / nesplněno / zatím nedoložitelné, nikoli jen znovu posunout checkpoint. Série starých výpadků není náhrada.",
@@ -1399,12 +1399,80 @@
           "https://t.me/dsns_telegram/83735",
           "https://t.me/mod_russia/70213"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "Ukrajinské letectvo vymezilo hlavní úder dobou před příměřím. I souhrn 52 dronů končí před začátkem přestávky. Dněpropetrovská správa odděluje večerní zásah od noci bez útoků. Rozpis sítě a nouzové výpadky distributora vyžadují oddělené hodnocení.",
+        "check_ids": [
+          "check-20261224-read-107400",
+          "check-20261224-read-107439",
+          "check-20261224-read-34250",
+          "check-20261224-read-74128",
+          "check-20261224-read-8524",
+          "check-20261224-read-22348",
+          "check-20261224-read-5776",
+          "check-20261224-read-5777",
+          "check-20261224-read-4989",
+          "check-20261224-read-4990",
+          "check-20261224-read-43265",
+          "check-20261224-read-43266",
+          "check-20261224-read-43268",
+          "check-20261224-read-70241",
+          "check-20261224-read-1849",
+          "check-20261224-read-apnews",
+          "check-20261224-read-reuw",
+          "check-20261224-read-ukr-airforce",
+          "check-20261224-read-late-kherson",
+          "check-20261224-read-late-dnip",
+          "check-20261224-read-late-af",
+          "check-20261224-read-late-ukr-airforce",
+          "check-20261224-read-late-ukr-energy",
+          "check-20261224-read-late-dtek",
+          "check-20261224-read-late-gen",
+          "check-20261224-read-late-power",
+          "check-20261224-read-late-rus-mod-public",
+          "check-20261224-watch-ukraine_additional_conventional_escalation"
+        ],
+        "source_urls": [
+          "https://t.me/kpszsu/107400",
+          "https://t.me/s/kpszsu?before=107419",
+          "https://t.me/kpszsu/107439",
+          "https://t.me/s/kpszsu?after=107438",
+          "https://t.me/dnipropetrovskaODA/34250",
+          "https://t.me/s/dnipropetrovskaODA",
+          "https://t.me/khersonskaODA/74128",
+          "https://t.me/s/khersonskaODA",
+          "https://t.me/vitaliy_klitschko/8524",
+          "https://t.me/s/vitaliy_klitschko",
+          "https://t.me/V_Zelenskiy_official/22348",
+          "https://t.me/s/V_Zelenskiy_official",
+          "https://t.me/Ukrenergo/5776",
+          "https://t.me/s/Ukrenergo",
+          "https://t.me/Ukrenergo/5777",
+          "https://t.me/dtek_ua/4989",
+          "https://t.me/s/dtek_ua",
+          "https://t.me/dtek_ua/4990",
+          "https://t.me/GeneralStaffZSU/43265",
+          "https://t.me/s/GeneralStaffZSU",
+          "https://t.me/GeneralStaffZSU/43266",
+          "https://t.me/GeneralStaffZSU/43268",
+          "https://t.me/mod_russia/70241",
+          "https://t.me/s/mod_russia",
+          "https://t.me/tavria_train/1849",
+          "https://t.me/s/tavria_train",
+          "https://abcnews.com/amp/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296",
+          "https://www.investing.com/news/world-news/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire-5102051",
+          "https://t.me/s/kpszsu",
+          "https://t.me/s/Ukrenergo?after=5777"
+        ]
       }
     ],
     "review_status": "partial",
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Ověřit hlášení přenosové soustavy pro každý den, poslední bilanci a opakování velkých vln během svátků."
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Hledat první časově určitelné údery po začátku přestávky, změnu skladby útoků a přímé potvrzení nouzového režimu."
   },
   "hybrid_and_sabotage_eu": {
     "would_strengthen": [
@@ -1428,13 +1496,12 @@
       "Litevská atribuce bude věrohodně opravena nebo ochrana opakovaně zabrání účinku bez omezení podpory Ukrajině; úspěšná ochrana nesmaže existenci samotného pokusu.",
       "Vyšetřování doloží starší nebo nesabotážní původ nálezů, ochrana prokazatelně zmaří nové pokusy a aktuální oficiální posouzení hrozby klesne."
     ],
-    "next_check_by": "2026-12-24T08:02:08+01:00",
-    "current_note": "V Německu byly podle úřadů přípravy žhářství pokročilé. Vyšetřování nepojmenovalo zadavatele. Bilance obětí v Srbsku se změnila bez nové atribuce.",
-    "assessment_time": "2026-12-23T08:02:08+01:00",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
+    "current_note": "Upozornění na možný zásah proti kabelu nedokládá přípravu. Zpráva AP o Srbsku je předběžná a týká se země mimo EU. Německý případ stále potřebuje doložit zadavatele.",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
     "evidence_ids": [
-      "statement-20261222-stuttgart-arson-preparation",
-      "report-20261222-serbia-toll",
-      "backfill-20260810-tavi-draugi-loss"
+      "backfill-20261222-baltic-cable-warning",
+      "report-20261223-serbia-ap-attribution"
     ],
     "bulgaria_proceedings": {
       "event_date_reported_by_court": "2026-10-09",
@@ -3061,6 +3128,57 @@
           "https://www.gov.pl/web/po-lublin/komunikat-o-wszczeciu-sledztwa-po-upadku-niezidentyfikowanego-obiektu-w-powiecie-bilgorajskim",
           "https://www.verfassungsschutz.de/"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "Upozornění na možný zásah proti kabelu nedokládá přípravu. Zpráva AP o Srbsku je předběžná a týká se země mimo EU. Německý případ stále potřebuje doložit zadavatele.",
+        "check_ids": [
+          "check-20261224-read-german",
+          "check-20261224-read-germap",
+          "check-20261224-read-abwarc00",
+          "check-20261224-read-vdd22",
+          "check-20261224-read-sri",
+          "check-20261224-source-fin-official",
+          "check-20261224-read-finpol",
+          "check-20261224-read-fiendpol",
+          "check-20261224-read-fpsea",
+          "check-20261224-read-ficable",
+          "check-20261224-read-apser2",
+          "check-20261224-read-serb5",
+          "check-20261224-read-bevsse",
+          "check-20261224-read-nlcon",
+          "check-20261224-read-norpst",
+          "check-20261224-read-swepol",
+          "check-20261224-read-web-nld-police",
+          "check-20261224-read-web-est-official",
+          "check-20261224-read-retry-bel-ccb",
+          "check-20261224-read-pol-prosecutor",
+          "check-20261224-watch-hybrid_and_sabotage_eu"
+        ],
+        "source_urls": [
+          "https://www.presseportal.de/blaulicht/pm/110980/6415195",
+          "https://apnews.com/article/e81cdca79a157752ec4224092a7be670",
+          "https://www.abw.gov.pl/pl/aktualnosci/2861,Czterech-Polakow-zatrzymanych-za-dzialania-na-rzecz-Rosji.html",
+          "https://vdd.gov.lv/aktualitates/jaunumi/vdd-sadarbiba-ar-polijas-partnerdienestu-aizturejis-biedribas-tavi-draugi-ekas-dedzinatajus",
+          "https://www.sri.ro/articole/comunicat-de-presa-17-12-2026.html",
+          "https://supo.fi/uutiset",
+          "https://poliisi.fi/en/news",
+          "https://poliisi.fi/uutiset",
+          "https://foreignpolicy.com/2026/12/22/baltic-sea-sabotage-russia-finland-shadow-fleet/",
+          "https://yle.fi/a/74-20263950",
+          "https://www.the-independent.com/news/world/americas/europe-ukraine-moscow-gru-maria-zakharova-b3107885.html",
+          "https://www.politika.rs/sr/clanak/813545/politiko-zapadni-obavestajci-nemaju-dokaze-o-ruskoj-sabotazi-u-baricu",
+          "https://vsse.be/fr/actualites",
+          "https://www.aivd.nl/actueel/nieuws",
+          "https://www.pst.no/sabotasjetrusselen-i-norge-er-skjerpet/?trk=public_post_comment-text",
+          "https://polisen.se/aktuellt/nyheter/",
+          "https://www.politie.nl/nieuws",
+          "https://kapo.ee/en/",
+          "https://ccb.belgium.be/",
+          "https://www.gov.pl/web/po-lublin/komunikat-o-wszczeciu-sledztwa-po-upadku-niezidentyfikowanego-obiektu-w-powiecie-bilgorajskim"
+        ]
       }
     ],
     "carfil_inquiry": {
@@ -3074,9 +3192,9 @@
       "check": "Veřejné procesní potvrzení, datum dalších příprav, rozsah aktivní části sítě; ne seznam cílů."
     },
     "review_status": "partial",
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Hledat veřejné připsání zadání a důkaz o vztahu k chráněnému odvětví. Nespojovat německou věc s Rigou pouze kvůli občanství."
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Prověřit forenzní závěr, pokročilost přípravy a případný příkaz státu. Neslučovat odlišné jurisdikce."
   },
   "limited_nato_and_baltic_test": {
     "would_strengthen": [
@@ -3096,12 +3214,16 @@
       "Vyšetřování doloží ukrajinský směr mise či navigační odchylku; konkrétní přesuny půjde přiřadit plánovanému výcviku a nebudou navazovat útočné přípravy.",
       "Forenzní šetření potvrdí ukrajinský stroj s nezáměrným odklonem a bez ruského záměru zasáhnout NATO."
     ],
-    "next_check_by": "2026-12-24T08:02:08+01:00",
-    "current_note": "Riga odděluje prodloužení ostrahy od klesajícího migračního tlaku. Cestovní varování VDD neznamená poplach armády. V dostupných zprávách není doložena kombinace ultimáta, změny pohotovosti a operačního přesunu.",
-    "assessment_time": "2026-12-23T08:02:08+01:00",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
+    "current_note": "Finsko zasáhlo proti jednomu objektu a pohraniční stráž případ vyšetřuje. Armáda nehlásí přímou vojenskou hrozbu. Rumunská výstraha je jiný případ. Chybí důkaz záměru a společné přípravy.",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
     "evidence_ids": [
-      "decision-20261222-latvia-border-extension",
-      "backfill-20261220-herem-estonia"
+      "statement-20261223-finland-interception",
+      "statement-20261223-finland-inquiry",
+      "statement-20261224-finland-impact-site",
+      "report-20261223-finland-possible-origin",
+      "report-20261223-romania-black-sea-warning",
+      "backfill-20261222-baltic-cable-warning"
     ],
     "scheduled_observation": {
       "date": "2026-10-14",
@@ -4928,17 +5050,78 @@
           "https://english.mapn.ro/cpresa/",
           "https://www.mapn.ro/cpresa/"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "Finsko zasáhlo proti jednomu objektu a pohraniční stráž případ vyšetřuje. Armáda nehlásí přímou vojenskou hrozbu. Rumunská výstraha je jiný případ. Chybí důkaz záměru a společné přípravy.",
+        "check_ids": [
+          "check-20261224-read-fiarmy1",
+          "check-20261224-read-fiair1",
+          "check-20261224-read-fibor",
+          "check-20261224-read-fioul",
+          "check-20261224-read-fincause",
+          "check-20261224-read-fiend",
+          "check-20261224-read-fiendarmy",
+          "check-20261224-read-fiendair",
+          "check-20261224-read-late-fipol",
+          "check-20261224-read-late-fireg",
+          "check-20261224-read-ron0",
+          "check-20261224-read-mapn",
+          "check-20261224-read-lva-mod",
+          "check-20261224-read-lva-vdd",
+          "check-20261224-read-nato",
+          "check-20261224-read-nato24",
+          "check-20261224-read-web-est-official",
+          "check-20261224-read-web-ltu-defence",
+          "check-20261224-read-web-ltu-official",
+          "check-20261224-read-estarmy",
+          "check-20261224-read-estprev",
+          "check-20261224-read-estmod",
+          "check-20261224-read-pol-mod",
+          "check-20261224-read-rou-official",
+          "check-20261224-read-fpsea",
+          "check-20261224-read-ficable",
+          "check-20261224-watch-limited_nato_and_baltic_test"
+        ],
+        "source_urls": [
+          "https://puolustusvoimat.fi/-/lennokkitorjuntaan-liittyva-tehtava-pohjanmaan-alueella",
+          "https://ilmavoimat.fi/en/-/air-force-engaged-a-target-in-finnish-airspace",
+          "https://raja.fi/-/rajavartiolaitos-on-kaynnistanyt-esitutkinnan-epaillysta-alueloukkauksesta",
+          "https://poliisi.fi/-/poliisi-etsii-puolustusvoimien-alas-ampumaa-kohdetta-pyhajarvella",
+          "https://www.hs.fi/suomi/art-2000012500406.html",
+          "https://raja.fi/uutiset",
+          "https://puolustusvoimat.fi/uutiset",
+          "https://ilmavoimat.fi/uutiset",
+          "https://www.news.ro/social/update-mapn-tinta-aeriana-detectata-in-apropiere-de-insula-serpilor-doua-aeronave-f-16-au-decolat-de-la-baza-aeriana-fetesti-mesaj-ro-alert-pentru-judetul-tulcea-alerta-aeriana-a-incetat-1922400723002026121423081977",
+          "https://www.mapn.ro/index.php",
+          "https://www.mod.gov.lv/en",
+          "https://vdd.gov.lv/en/",
+          "https://www.nato.int/",
+          "https://www.nato.int/en/news-and-events/articles/news",
+          "https://kapo.ee/en/",
+          "https://kam.lt/en/",
+          "https://www.vsd.lt/en/",
+          "https://mil.ee/en/news/",
+          "https://mil.ee/uudised/kaitsevae-luurekeskuse-ulevaade-olukorrast-ukrainas-295/",
+          "https://kaitseministeerium.ee/en/news",
+          "https://www.gov.pl/web/obrona-narodowa/sojusznicy-wzmacniaja-przygotowania-do-pokoju-w-ukrainie-duzymi-cwiczeniami-w-polsce2",
+          "https://www.sri.ro/",
+          "https://foreignpolicy.com/2026/12/22/baltic-sea-sabotage-russia-finland-shadow-fleet/",
+          "https://yle.fi/a/74-20263950"
+        ]
       }
     ],
     "review_status": "partial",
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Ověřit místní hodnocení, vyšetření lodí a případnou neplánovanou reakci spojenců."
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Ověřit původ objektu, cíl, další vlnu, případné požadavky Moskvy a neplánovanou alianční pohotovost."
   },
   "russian_mobilization": {
     "definition_version": 2,
     "forecast_hypothesis": "significant_russian_mobilization_by_2026_12_31",
-    "assessment_time": "2026-12-23T08:02:08+01:00",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
     "would_strengthen": [
       "Nový ověřený závazný mobilizační příkaz alespoň pro 100 000 lidí, i podle starého dekretu; nebo důvěryhodně doložená faktická nucená vlna stejného rozsahu.",
       "Nezávislé regionální linie ukážou současně nové nucené rozkazy a příjem/výcvik nad normál; samotné dvě regionální anekdoty nedokazují celostátní počet.",
@@ -4953,10 +5136,10 @@
       "Zdroje upřesní, že hlášené statisíce označují součet průběžného náboru či scénář, ne nové povinné povolání.",
       "Doložené návraty konkrétních záložníků po avizovaném měsíčním výcviku bez nucené změny statusu; nekonstruovat plošný závěr z jednoho regionu."
     ],
-    "next_check_by": "2026-12-24T08:02:08+01:00",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
     "checkpoint_72h": "2026-10-03T21:35:31+02:00",
     "next_review_rule": "Další kontrola navazuje na skutečně provedený 72h audit. Původní checkpoint 3. října 21:35:31 nepřepisovat. Rutinní odesílání branců od 10. října oddělit od nové nucené vlny; opakované nenalezení v neúplném vzorku není další nezávislý záporný důkaz.",
-    "current_note": "V názvech 300 položek prezidentského registru mezi 18. zářím a 22. prosincem se neobjevil nový mobilizační příkaz. Zprávy o nátlaku na jednotlivce neudávají srovnatelný celkový rozsah.",
+    "current_note": "Deset stran prezidentského registru bez nového příkazu v názvech k 22. prosinci. Listopadové kontakty jedné poradny měří hlášení nátlaku, bez populačního jmenovatele.",
     "checkpoint_review": {
       "scheduled_for": "2026-10-03T21:35:31+02:00",
       "reviewed_at": "2026-10-04T09:15:45+02:00",
@@ -4984,7 +5167,9 @@
       ],
       "outcome": "V2 rozsah a novost neověřeny; závěr OSN a vzorek NGO nesčítat. Právní portál timeout."
     },
-    "evidence_ids": [],
+    "evidence_ids": [
+      "report-20261223-russia-november-conscripts"
+    ],
     "provenance_corrections": [
       "corr-20261023-iditelesom-repeated-monthly-sample"
     ],
@@ -6383,12 +6568,60 @@
           "https://t.me/s/mod_russia",
           "https://publication.pravo.gov.ru/"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "Deset stran prezidentského registru bez nového příkazu v názvech k 22. prosinci. Listopadové kontakty jedné poradny měří hlášení nátlaku, bez populačního jmenovatele.",
+        "check_ids": [
+          "check-20261224-read-8486",
+          "check-20261224-read-index0",
+          "check-20261224-read-index1",
+          "check-20261224-read-index2",
+          "check-20261224-read-index3",
+          "check-20261224-read-index4",
+          "check-20261224-read-index5",
+          "check-20261224-read-index6",
+          "check-20261224-read-index7",
+          "check-20261224-read-index8",
+          "check-20261224-read-index9",
+          "check-20261224-read-index2retry",
+          "check-20261224-read-index3retry",
+          "check-20261224-read-late-index4",
+          "check-20261224-read-rus-iditelesom",
+          "check-20261224-read-net",
+          "check-20261224-read-meduza",
+          "check-20261224-read-pro978",
+          "check-20261224-read-rus-kremlin",
+          "check-20261224-read-rus-law",
+          "check-20261224-watch-russian_mobilization"
+        ],
+        "source_urls": [
+          "https://t.me/iditelesom_help/8486",
+          "https://t.me/s/iditelesom_help",
+          "http://publication.pravo.gov.ru/documents/block/president",
+          "http://publication.pravo.gov.ru/documents/block/president?index=2",
+          "http://publication.pravo.gov.ru/documents/block/president?index=3",
+          "http://publication.pravo.gov.ru/documents/block/president?index=4",
+          "http://publication.pravo.gov.ru/documents/block/president?index=5",
+          "http://publication.pravo.gov.ru/documents/block/president?index=6",
+          "http://publication.pravo.gov.ru/documents/block/president?index=7",
+          "http://publication.pravo.gov.ru/documents/block/president?index=8",
+          "http://publication.pravo.gov.ru/documents/block/president?index=9",
+          "http://publication.pravo.gov.ru/documents/block/president?index=10",
+          "https://t.me/s/netprizyvu",
+          "https://meduza.io/",
+          "https://t.me/s/publicdocpresident",
+          "http://kremlin.ru/events/president/news",
+          "https://publication.pravo.gov.ru/"
+        ]
       }
     ],
     "review_status": "partial",
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Kontrolovat úplné znění nových aktů, počty a souběh povolání i příjmu záloh v několika regionech."
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Sledovat přílohy aktů a shodné povolání záloh napříč regiony spolu s přijímacími kapacitami."
   },
   "belarus_and_nuclear": {
     "would_strengthen": [
@@ -6403,9 +6636,9 @@
       "Historická dokumentace jaderné modernizace nebude doplněna důkazem nové současné aktivace nebo rozmístění.",
       "Resortní praporní kontrola prokazatelně skončí a síly se vrátí do běžného režimu, bez nové koncentrace."
     ],
-    "next_check_by": "2026-12-24T08:02:08+01:00",
-    "current_note": "Běloruské hlášení popisuje výcvik. Ukrajinský štáb na severozápadě nepozoroval vznik útočných sestav. Běžné použití nosičů ani průzkum mínění nedokládají přesun jaderných hlavic.",
-    "assessment_time": "2026-12-23T08:02:08+01:00",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
+    "current_note": "Štáb nevidí na dvou severních směrech vznik útočného uskupení. Odminovací výcvik neukazuje na vstup do pozemních bojů. Bez nové ověřené změny jaderného velení nebo pohotovosti.",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
     "source_urls": [
       "https://t.me/modmilby/59598",
       "https://t.me/modmilby/59592"
@@ -6468,9 +6701,10 @@
       ]
     },
     "evidence_ids": [
-      "statement-20261223-ukraine-north",
-      "statement-20261222-belarus-signals-training",
-      "backfill-20261216-vciom-questionnaire"
+      "statement-20261224-ukraine-north",
+      "statement-20261223-belarus-demining-training",
+      "statement-20261223-ukraine-strike-mix",
+      "statement-20261223-iaea-update381"
     ],
     "return_review_history": [
       {
@@ -7991,6 +8225,49 @@
           "https://www.isinucleare.it/en/node/6290",
           "https://t.me/s/GeneralStaffZSU"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "Štáb nevidí na dvou severních směrech vznik útočného uskupení. Odminovací výcvik neukazuje na vstup do pozemních bojů. Bez nové ověřené změny jaderného velení nebo pohotovosti.",
+        "check_ids": [
+          "check-20261224-read-43268",
+          "check-20261224-read-60895",
+          "check-20261224-read-107400",
+          "check-20261224-read-luka",
+          "check-20261224-read-byarmy",
+          "check-20261224-read-pollru",
+          "check-20261224-read-pollen",
+          "check-20261224-read-ctbto-public",
+          "check-20261224-read-web-ctbto-public",
+          "check-20261224-read-web-iaea-public",
+          "check-20261224-read-npp381",
+          "check-20261224-read-iaeatg",
+          "check-20261224-read-rus-mod-public",
+          "check-20261224-read-other-b7",
+          "check-20261224-read-other-b6",
+          "check-20261224-read-late-by",
+          "check-20261224-read-late-ctbto",
+          "check-20261224-watch-belarus_and_nuclear"
+        ],
+        "source_urls": [
+          "https://t.me/GeneralStaffZSU/43268",
+          "https://t.me/s/GeneralStaffZSU",
+          "https://t.me/modmilby/60895",
+          "https://t.me/s/modmilby",
+          "https://t.me/kpszsu/107400",
+          "https://t.me/s/kpszsu?before=107419",
+          "https://ru.themoscowtimes.com/2026/12/16/vciom-nachal-oprashivat-rossiyan-o-primenenii-yadernogo-oruzhiya-protiv-ukrainy-a814423",
+          "https://www.themoscowtimes.com/2026/12/16/exclusive-state-run-pollster-starts-asking-russians-about-using-nuclear-weapons-a812539",
+          "https://www.ctbto.org/",
+          "https://www.iaea.org/newscenter/pressreleases",
+          "https://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
+          "https://t.me/s/energoatom_ua",
+          "https://t.me/s/mod_russia",
+          "https://www.ukrinform.ua/amp/rubric-presshall/4189958-operativna-situacia-na-kordonah-ta-na-linii-frontu-de-vouut-prikordonniki.html",
+          "https://www.isinucleare.it/en/node/6290"
+        ]
       }
     ],
     "bulava_test_review": {
@@ -8003,9 +8280,9 @@
       "would_weaken": "Ověření běžného výcvikového rámce a nepřítomnosti změn tam, kde by musely být veřejně pozorovatelné."
     },
     "review_status": "partial",
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Hledat nezávislé potvrzení změny velení, skutečné účasti běloruského útvaru, radiologického měření či rozhodnutí o jaderné pohotovosti."
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Odděleně hledat přesuny, zapojení útvarů do boje, změnu kontroly zbraní a měření případné detonace."
   },
   "czechia": {
     "would_strengthen": [
@@ -8018,12 +8295,13 @@
       "Veřejné české hodnocení zůstane na obecné dlouhodobé hrozbě bez nové readiness vrstvy.",
       "Doložená jiná příčina nebo původce a audit rozsahu a trvání výpadků."
     ],
-    "next_check_by": "2026-12-24T08:02:08+01:00",
-    "current_note": "Vláda rozhodla o změně vedení NÚKIB. Odvolaný ředitel popsal dřívější varování. Jde o spor o odpovědnost s nejasnou atribucí útoku a neúplným měřením výpadků.",
-    "assessment_time": "2026-12-23T08:02:08+01:00",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
+    "current_note": "Brněnský výpadek město přisuzuje technické závadě. Starší výměna vedení NÚKIB nedokládá původ problémů na ministerstvu ani změnu veřejné podpory.",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
     "evidence_ids": [
       "backfill-20261221-czech-nukib-decision",
-      "backfill-20261221-czech-kintr-interview"
+      "backfill-20261221-czech-kintr-interview",
+      "report-20261223-brno-services"
     ],
     "review_history": [
       {
@@ -9300,12 +9578,51 @@
           "https://csu.gov.cz/",
           "https://hzscr.gov.cz/"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "Brněnský výpadek město přisuzuje technické závadě. Starší výměna vedení NÚKIB nedokládá původ problémů na ministerstvu ani změnu veřejné podpory.",
+        "check_ids": [
+          "check-20261224-read-czres",
+          "check-20261224-read-czkintr",
+          "check-20261224-read-brn",
+          "check-20261224-read-cze-government-news",
+          "check-20261224-read-cze-mo",
+          "check-20261224-read-cze-official",
+          "check-20261224-read-cze-nukib",
+          "check-20261224-read-cze-cvvm",
+          "check-20261224-read-cze-csu",
+          "check-20261224-read-cze-hzs",
+          "check-20261224-read-cze-stem",
+          "check-20261224-read-retry-cze-stem",
+          "check-20261224-read-web-cze-stem",
+          "check-20261224-read-stemctx",
+          "check-20261224-read-other-mvcr",
+          "check-20261224-watch-czechia"
+        ],
+        "source_urls": [
+          "https://vlada.gov.cz/cz/vysledky-jednani-vlady-21--prosince-2026-230784/",
+          "https://www.irozhlas.cz/zpravy-domov/na-nedostatecne-oddelene-site-vnitra-jsem-ministry-upozornoval-rika-odvolany_2612211814_jor",
+          "https://www.irozhlas.cz/zpravy-domov/o-kyberutok-nejde-brno-se-potyka-s-vypadkem-digitalnich-sluzeb-spojenych-s_2612231200_jor",
+          "https://vlada.gov.cz/cz/media-centrum/aktualne/",
+          "https://mocr.mo.gov.cz/",
+          "https://www.bis.cz/aktuality/",
+          "https://nukib.gov.cz/cs/infoservis/aktuality/",
+          "https://cvvm.soc.cas.cz/",
+          "https://csu.gov.cz/",
+          "https://hzscr.gov.cz/",
+          "https://www.stem.cz/",
+          "https://www.stem.cz/u-digitalnich-sluzeb-statu-je-pro-cechy-nejdulezitejsi-bezpecnost-kyberutok-na-vnitro-problem-nasvitil/",
+          "https://mv.gov.cz/clanek/zpravodajstvi.aspx"
+        ]
       }
     ],
     "review_status": "partial",
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Ověřit obnovu konkrétních služeb v souhrnu, výsledek vyšetřování a odděleně vývoj veřejného mínění."
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Ověřit dobu obnovy, atribuci a srovnatelná šetření důvěry, podpory pomoci a členství v NATO."
   },
   "znpp_nuclear_safety": {
     "would_strengthen": [
@@ -9318,11 +9635,15 @@
       "Obnovené vnější napájení zůstane stabilní a IAEA potvrdí zásoby paliva i funkci chlazení.",
       "IAEA potvrdí dokončení opravy záložního transformátoru, obnovení druhé linky nebo skutečnou novou dodávku nafty; plán není splnění."
     ],
-    "next_check_by": "2026-12-24T08:02:08+01:00",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
     "note": "Nová kontrola indexu, stále bulletin372 z23. října; není nová terénní observace.",
-    "assessment_time": "2026-12-23T08:02:08+01:00",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
     "last_dated_observation": "2026-10-23",
-    "evidence_ids": [],
+    "evidence_ids": [
+      "statement-20261223-iaea-update381",
+      "statement-20261223-ukrenergo-damage",
+      "plan-20261223-ukrenergo-dec24"
+    ],
     "last_independent_iaea_observation": "2026-10-23",
     "observation_date_precision": "IAEA výslovně uvádí dokončení dnes23. října; čas dne neurčen. Ostatní týdenní a převzatá pozorování mají vlastní data.",
     "latest_iaea_publication": "2026-10-29",
@@ -10006,15 +10327,45 @@
           "https://energoatom.com.ua/en/news/maize-dvi-godini-zaporizka-aes-zivilasia-vid-rezervnix-dizelgeneratoriv",
           "https://t.me/s/energyofukraine"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "MAAE kontrolovala doplnění nafty. Odhad asi 20 dní při výpadku je podmíněný a zvyšuje se spotřeba na vytápění. Chybí důkaz nové ztráty vnějšího napájení.",
+        "check_ids": [
+          "check-20261224-read-iaeatg",
+          "check-20261224-read-other-npp0",
+          "check-20261224-read-iaea-public",
+          "check-20261224-read-other-npp",
+          "check-20261224-read-uamin",
+          "check-20261224-read-retry-iaea-public",
+          "check-20261224-read-web-iaea-public",
+          "check-20261224-read-npp381",
+          "check-20261224-read-5776",
+          "check-20261224-read-5777",
+          "check-20261224-watch-znpp_nuclear_safety"
+        ],
+        "source_urls": [
+          "https://t.me/s/energoatom_ua",
+          "https://energoatom.com.ua/en/category/novini-zaes",
+          "https://www.iaea.org/newscenter/pressreleases",
+          "https://energoatom.com.ua/en/news/maize-dvi-godini-zaporizka-aes-zivilasia-vid-rezervnix-dizelgeneratoriv",
+          "https://t.me/s/energyofukraine",
+          "https://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
+          "https://t.me/Ukrenergo/5776",
+          "https://t.me/s/Ukrenergo",
+          "https://t.me/Ukrenergo/5777"
+        ]
       }
     ],
-    "current_note": "Dostupné zprávy o síti a starší podklady MAAE neumožňují souvisle ověřit dnešní stav vnějšího napájení elektrárny.",
+    "current_note": "MAAE kontrolovala doplnění nafty. Odhad asi 20 dní při výpadku je podmíněný a zvyšuje se spotřeba na vytápění. Chybí důkaz nové ztráty vnějšího napájení.",
     "review_status": "partial",
     "last_dated_report": "2026-10-29",
     "latest_report_status": "received_report_not_direct_observation",
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Porovnat poslední technické sdělení MAAE s údaji provozovatele. Oddělit jadernou bezpečnost od použití zbraně."
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Ověřit dostupnost vnějšího napájení, záložní režim a délku případného výpadku."
   },
   "western_decision_pressure": {
     "would_strengthen": [
@@ -10048,9 +10399,9 @@
       "Nezávislé provozní potvrzení21.–23. října doloží trvalé obnovení varování; nezaměnit se Starshield nebo novou dodávkou.",
       "Zklidnění francouzských nepokojů a provedené kompenzace omezí další náklady při nezměněné podpoře Ukrajině."
     ],
-    "next_check_by": "2026-12-24T08:02:08+01:00",
-    "current_note": "Už vyplacené prostředky na energetiku potvrzuje Norsko a přijetí splátky EU příjemce. Dodání dalších střel očekává Kyjev. Americké procesní hlasování neměří chování při jednotlivých dodávkách. Důkaz o změně z obav z eskalace chybí.",
-    "assessment_time": "2026-12-23T08:02:08+01:00",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
+    "current_note": "Komise dokládá dvě vyplacené složky v součtu 9,82 miliardy eur. Napětí v protivzdušné obraně trvá. Neznáme skutečné předání střel ani srovnatelné náklady pro domácnosti.",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
     "met_indicators": [
       {
         "date": "2026-10-02",
@@ -10246,12 +10597,11 @@
       "inspector_general_status": "Nový vyšetřovací závěr nezískán; veřejná tvrzení nejsou výsledek. Lhůta SpaceX2. listopadu zachována."
     },
     "evidence_ids": [
-      "statement-20261222-norway-energy-disbursement",
-      "backfill-20261217-ukraine-facility-tenth",
-      "backfill-20261220-senate-s4784",
-      "backfill-20261217-eu-sanctions-adoption",
+      "backfill-20261222-eu-ukraine-payment",
       "backfill-20261218-eu-accession-clusters",
-      "statement-20261222-kyiv-washington"
+      "statement-20261223-ukraine-strike-mix",
+      "order-20261223-ukraine-holiday-truce",
+      "statement-20261223-kyiv-evening-toll"
     ],
     "spacex_letter": {
       "issued_on": "2026-10-19",
@@ -11606,6 +11956,36 @@
           "https://www.nato.int/",
           "https://vlada.gov.cz/cz/media-centrum/aktualne/"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "Komise dokládá dvě vyplacené složky v součtu 9,82 miliardy eur. Napětí v protivzdušné obraně trvá. Neznáme skutečné předání střel ani srovnatelné náklady pro domácnosti.",
+        "check_ids": [
+          "check-20261224-read-cecf1",
+          "check-20261224-read-onweb",
+          "check-20261224-read-22348",
+          "check-20261224-read-22353",
+          "check-20261224-read-8524",
+          "check-20261224-read-ukr-presidency",
+          "check-20261224-read-nato",
+          "check-20261224-read-cze-government-news",
+          "check-20261224-read-eu-council",
+          "check-20261224-watch-western_decision_pressure"
+        ],
+        "source_urls": [
+          "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en?prefLang=da",
+          "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/",
+          "https://t.me/V_Zelenskiy_official/22348",
+          "https://t.me/s/V_Zelenskiy_official",
+          "https://t.me/V_Zelenskiy_official/22353",
+          "https://t.me/vitaliy_klitschko/8524",
+          "https://t.me/s/vitaliy_klitschko",
+          "https://www.nato.int/",
+          "https://vlada.gov.cz/cz/media-centrum/aktualne/",
+          "https://www.consilium.europa.eu/en/press/press-releases/"
+        ]
       }
     ],
     "epf_implementation_review": {
@@ -11664,9 +12044,9 @@
       "status": "planned_not_paid_verified"
     },
     "review_status": "partial",
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Ověřit skutečnou dodávku, hlasování o rozpočtu a důvod případného prodlení."
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Spárovat platby s dodávkami a případné odklady s doloženou příčinou."
   },
   "north_korean_reinforcements": {
     "would_strengthen": [
@@ -11675,9 +12055,9 @@
     "would_weaken": [
       "Výběr a výcvik se nepromění v nasazení, čísla se opraví nebo půjde o rotaci místo čistého posílení."
     ],
-    "next_check_by": "2026-12-24T08:02:08+01:00",
-    "current_note": "Dřívější odhad obtížnosti zimního přesunu neřeší, zda došlo k dalšímu nasazení. Aktuální výběr nedává ověřený počet.",
-    "assessment_time": "2026-12-23T08:02:08+01:00",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
+    "current_note": "Odhad zimních překážek nasazení nelze použít jako pozorování nových kontingentů. Chybí aktuální nezávislý údaj o přesunu.",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
     "review_status": "partial",
     "review_history": [
       {
@@ -12196,12 +12576,31 @@
           "https://www.yna.co.kr/",
           "https://mod.gov.ua/en"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "Odhad zimních překážek nasazení nelze použít jako pozorování nových kontingentů. Chybí aktuální nezávislý údaj o přesunu.",
+        "check_ids": [
+          "check-20261224-read-other-north",
+          "check-20261224-read-kor-mofa",
+          "check-20261224-read-kor-yonhap",
+          "check-20261224-read-ukr-mod-public",
+          "check-20261224-watch-north_korean_reinforcements"
+        ],
+        "source_urls": [
+          "https://www.nknews.org/2026/11/north-korean-troop-dispatch-to-russia-unlikely-in-winter-ex-ukrainian-official/",
+          "https://www.mofa.go.kr/eng/",
+          "https://www.yna.co.kr/",
+          "https://mod.gov.ua/en"
+        ]
       }
     ],
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
     "evidence_ids": [],
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Hledat datovanou změnu počtu přítomných jednotek a nezávislé potvrzení."
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Ověřit přesun odlišný od rotace, období a zapojení v místě nasazení."
   },
   "assessment_scope": {
     "reviewed_topics": [
@@ -12225,17 +12624,17 @@
     "coverage_status": "partial",
     "note": "Šestnáct věcných témat. Původní termíny i mezery zůstávají v historii. Úplné audity zemí nejsou doloženy."
   },
-  "watch_window_end": "2026-12-26T08:05:58+01:00",
+  "watch_window_end": "2026-12-27T08:07:17+01:00",
   "latvian_election_cyber_effect": {
-    "assessment_time": "2026-12-23T08:02:08+01:00",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
     "would_strengthen": [
       "CERT.LV doloží incident s materiálním dopadem na volební proces; ruskou atribuci a samotný účinek posuzovat odděleně."
     ],
     "would_weaken": [
       "Aktivní monitorování přes volební období doloží zachování funkcí bez materiálního narušení; nesčítat opakované bezincidentní aktualizace jako nezávislé důkazy."
     ],
-    "next_check_by": "2026-12-24T08:02:08+01:00",
-    "current_note": "Cestovní doporučení VDD se netýká výsledku voleb. V dostupné části registrů není nový měřitelný dopad na sčítání.",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
+    "current_note": "Dostupné varování před cestami o svátcích neobsahuje zjištění o zásahu do sčítání. Dosah na volební správu zůstává nejasný.",
     "review_status": "partial",
     "met_indicators": [
       {
@@ -12761,16 +13160,37 @@
           "https://www.lsm.lv/",
           "https://vdd.gov.lv/en/news/press-releases/vdd-strongly-recommends-against-travel-to-russia-or-belarus-during-the-holiday-season"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "Dostupné varování před cestami o svátcích neobsahuje zjištění o zásahu do sčítání. Dosah na volební správu zůstává nejasný.",
+        "check_ids": [
+          "check-20261224-read-lva-cert",
+          "check-20261224-read-lva-vdd",
+          "check-20261224-read-lva-saeima",
+          "check-20261224-read-other-reg17",
+          "check-20261224-read-lva-lsm",
+          "check-20261224-watch-latvian_election_cyber_effect"
+        ],
+        "source_urls": [
+          "https://cert.lv/lv/",
+          "https://vdd.gov.lv/en/",
+          "https://www.saeima.lv/",
+          "https://www.mfa.gov.lv/en/news",
+          "https://www.lsm.lv/"
+        ]
       }
     ],
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
     "evidence_ids": [],
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Prověřit volební správu, incidentní zprávy a případnou změnu výsledku."
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Hledat konečné zjištění komise, měřit výpadek služby a oddělit jej od změny výsledku."
   },
   "black_sea_maritime_incident": {
-    "assessment_time": "2026-12-23T08:02:08+01:00",
-    "next_check_by": "2026-12-24T08:02:08+01:00",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
     "would_strengthen": [
       "Veřejný datovaný forenzní nebo zpravodajský závěr určí konkrétního původce jednotlivých útoků; přetisky jedné anonymní atribuce nesčítat.",
       "Nezávislé údaje bezpečně určí místo každého incidentu a rozliší teritoriální moře od výlučné ekonomické zóny.",
@@ -12782,12 +13202,12 @@
       "Při ruské atribuci se doloží cíl proti ukrajinské logistice bez záměru testovat soudržnost NATO.",
       "Obranná opatření zajistí pokračování plavby bez dalšího materiálního zásahu; nepřítomnost jedné radarové stopy sama příčinu nevyvrací."
     ],
-    "current_note": "Ruské tvrzení o zásahu nákladní lodi v ukrajinském přístavu není možné podle popisu přiřadit k předchozím plavidlům v rumunských vodách. Omezení vlaků v Kerčském průlivu je samostatný případ.",
+    "current_note": "Nová výstraha pro Tulceu skončila odpoledne 23. prosince. Pozorování nad mořem bez potvrzeného účinku v Rumunsku se nerovná zásahům u Suliny z 18. prosince.",
     "evidence_ids": [
-      "claim-20261222-russian-day-strikes",
-      "statement-20261223-mod-russia-ukraine",
-      "statement-20261222-kerch-inspection",
-      "notice-20261222-tavria-dec23"
+      "order-20261223-ukraine-holiday-truce",
+      "order-20261224-russia-holiday-truce",
+      "report-20261223-romania-black-sea-warning",
+      "notice-20261223-tavria-dec24"
     ],
     "related_distinct_incident": "evt-20261017-romania-two-geran-interceptions",
     "latest_khoryv_observation": {
@@ -13729,6 +14149,37 @@
           "https://t.me/tavria_train/1847",
           "https://t.me/s/tavria_train"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "Nová výstraha pro Tulceu skončila odpoledne 23. prosince. Pozorování nad mořem bez potvrzeného účinku v Rumunsku se nerovná zásahům u Suliny z 18. prosince.",
+        "check_ids": [
+          "check-20261224-read-43265",
+          "check-20261224-read-70241",
+          "check-20261224-read-ron0",
+          "check-20261224-read-mapn",
+          "check-20261224-read-rou-official",
+          "check-20261224-read-rostaff",
+          "check-20261224-read-odes",
+          "check-20261224-read-od",
+          "check-20261224-read-1849",
+          "check-20261224-watch-black_sea_maritime_incident"
+        ],
+        "source_urls": [
+          "https://t.me/GeneralStaffZSU/43265",
+          "https://t.me/s/GeneralStaffZSU",
+          "https://t.me/mod_russia/70241",
+          "https://t.me/s/mod_russia",
+          "https://www.news.ro/social/update-mapn-tinta-aeriana-detectata-in-apropiere-de-insula-serpilor-doua-aeronave-f-16-au-decolat-de-la-baza-aeriana-fetesti-mesaj-ro-alert-pentru-judetul-tulcea-alerta-aeriana-a-incetat-1922400723002026121423081977",
+          "https://www.mapn.ro/index.php",
+          "https://www.sri.ro/",
+          "https://english.mapn.ro/cpresa/",
+          "https://t.me/s/odeskaODA",
+          "https://t.me/tavria_train/1849",
+          "https://t.me/s/tavria_train"
+        ]
       }
     ],
     "unverified_claim_history": [
@@ -13755,13 +14206,13 @@
       }
     ],
     "review_status": "partial",
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Hledat potvrzení provozovatele, polohu a identitu lodi i závěr vyšetřování úmyslu."
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Sledovat doloženou polohu a čas nových škod a plnění příkazu pro Černé moře."
   },
   "french_refrigeration_cyber_incident": {
-    "assessment_time": "2026-12-23T08:02:08+01:00",
-    "next_check_by": "2026-12-24T08:02:08+01:00",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
     "event_time": "2026-10-11/2026-10-12",
     "evidence_ids": [],
     "would_strengthen": [
@@ -13771,7 +14222,7 @@
     "would_weaken": [
       "Vyšetřování doloží jiného původce, rozsah se zúží nebo škody budou odstraněny bez širšího dopadu."
     ],
-    "current_note": "Dřívější oficiální francouzské připsání části operací Íránu stále brání plošnému připsání podobných případů Rusku. Společný původ nedoložen.",
+    "current_note": "Dřívější francouzské připsání části operací Íránu nelze automaticky vztáhnout na všechny poruchy chlazení. Rozsah incidentu a příčina zůstávají nedoložené.",
     "review_history": [
       {
         "reviewed_at": "2026-10-27T10:31:36+01:00",
@@ -14279,16 +14730,36 @@
           "https://www.sgdsn.gouv.fr/",
           "https://cert.cyber.gouv.fr/"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "Dřívější francouzské připsání části operací Íránu nelze automaticky vztáhnout na všechny poruchy chlazení. Rozsah incidentu a příčina zůstávají nedoložené.",
+        "check_ids": [
+          "check-20261224-read-other-f22",
+          "check-20261224-read-fra-efs",
+          "check-20261224-read-fra-official",
+          "check-20261224-read-fra-cert",
+          "check-20261224-read-retry-fra-efs",
+          "check-20261224-watch-french_refrigeration_cyber_incident"
+        ],
+        "source_urls": [
+          "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-attribution-a-l-iran-de-cyberattaques-visant-la-france",
+          "https://presse.efs.sante.fr/actualites/l-efs-confirme-l-incident-de-cybersecurite-impactant-un-de-ces-prestataires-d-equipement-frigorifique-2c07c-08a0a.html",
+          "https://www.sgdsn.gouv.fr/",
+          "https://cert.cyber.gouv.fr/"
+        ]
       }
     ],
     "review_status": "partial",
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Kontrolovat výroky úřadů ke konkrétnímu incidentu a doložený rozsah škody."
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Vyhledat zveřejněný závěr provozovatele nebo úřadů a doloženou délku výpadku."
   },
   "france_domestic_pressure": {
-    "assessment_time": "2026-12-23T08:02:08+01:00",
-    "next_check_by": "2026-12-24T08:02:08+01:00",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
     "event_window": "2026-10-17/2026-10-24",
     "evidence_ids": [],
     "russian_role": "independent",
@@ -14298,7 +14769,7 @@
     "would_weaken": [
       "Ověřené zklidnění a obnovení provozu při nezměněné podpořeUkrajině; odlišit pouhé oznámení kompenzací od vyplacení."
     ],
-    "current_note": "Veřejná politická debata v omezeném výběru nedává srovnatelné měření zpoždění pomoci kvůli domácím nákladům.",
+    "current_note": "Omezený průřez francouzským zpravodajstvím neumožňuje přičíst změnu konkrétního závazku obavám z eskalace.",
     "review_history": [
       {
         "reviewed_at": "2026-10-27T10:31:36+01:00",
@@ -14807,6 +15278,27 @@
           "https://www.elysee.fr/en/emmanuel-macron/2026/12/16/anti-ballistic-missile-coalition-meeting",
           "https://apnews.com/article/9de3e5c13e5d27941cb69022f808f208"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "Omezený průřez francouzským zpravodajstvím neumožňuje přičíst změnu konkrétního závazku obavám z eskalace.",
+        "check_ids": [
+          "check-20261224-read-fra-official",
+          "check-20261224-read-fra-lemonde",
+          "check-20261224-read-prev-ely",
+          "check-20261224-read-prev-paris",
+          "check-20261224-read-fra-government",
+          "check-20261224-watch-france_domestic_pressure"
+        ],
+        "source_urls": [
+          "https://www.sgdsn.gouv.fr/",
+          "https://www.lemonde.fr/",
+          "https://www.elysee.fr/en/emmanuel-macron/2026/12/16/anti-ballistic-missile-coalition-meeting",
+          "https://apnews.com/article/9de3e5c13e5d27941cb69022f808f208",
+          "https://www.info.gouv.fr/"
+        ]
       }
     ],
     "announced_future_protest_dates": [
@@ -14815,13 +15307,13 @@
     ],
     "future_dates_status": "reported_plans_not_completed_events",
     "review_status": "partial",
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Hledat rozhodnutí o výdajích a přímé zdůvodnění změny dodávek."
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Porovnat schválenou položku a provedení se zdůvodněním případného odkladu."
   },
   "south_korea_diplomatic_presence": {
-    "assessment_time": "2026-12-23T08:02:08+01:00",
-    "next_check_by": "2026-12-24T08:02:08+01:00",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
     "evidence_ids": [],
     "status": "eight_staff_withdrawn_reported_not_embassy_closure",
     "would_strengthen": [
@@ -14830,7 +15322,7 @@
     "would_weaken": [
       "Omezení či zrušení plánovaného stažení, udržení funkcí a vysvětlení dominantně bilaterálním sporem."
     ],
-    "current_note": "Dřívější stanoviska o diplomatech nejsou aktuálním soupisem přítomnosti ani potvrzením bojového úkolu.",
+    "current_note": "Říjnová a prosincová vyjádření Soulu nedávají dnešní ověřený počet pracovníků ani definitivní stav mise.",
     "review_history": [
       {
         "reviewed_at": "2026-10-27T10:31:36+01:00",
@@ -15291,19 +15783,38 @@
           "https://www.mofa.go.kr/eng/",
           "https://www.yna.co.kr/"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "Říjnová a prosincová vyjádření Soulu nedávají dnešní ověřený počet pracovníků ani definitivní stav mise.",
+        "check_ids": [
+          "check-20261224-read-other-m10",
+          "check-20261224-read-other-m11",
+          "check-20261224-read-kor-mofa",
+          "check-20261224-read-kor-yonhap",
+          "check-20261224-watch-south_korea_diplomatic_presence"
+        ],
+        "source_urls": [
+          "https://www.mofa.go.kr/www/brd/m_4078/view.do?page=1&seq=368878",
+          "https://www.mofa.go.kr/www/brd/m_4078/view.do?page=1&seq=368891",
+          "https://www.mofa.go.kr/eng/",
+          "https://www.yna.co.kr/"
+        ]
       }
     ],
     "review_status": "partial",
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Hledat datovaný vládní údaj o příjezdu, počtu a mandátu."
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Ověřit provozní změnu přímým sdělením ministerstva a přítomností na místě."
   },
   "italy_domestic_pressure": {
-    "assessment_time": "2026-12-23T08:02:08+01:00",
-    "next_check_by": "2026-12-24T08:02:08+01:00",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
     "event_window": "2026-10-17/2026-10-20",
     "evidence_ids": [],
-    "current_note": "Politický požadavek sám není závaznou změnou pomoci. Vývoj konkrétní dodávky a příčinná souvislost zůstávají otevřené.",
+    "current_note": "Dostupné přehledy neumožňují určit, zda se spor o pomoc promítl do konkrétního převodu. Přístup k části vládních zdrojů je omezený.",
     "would_strengthen": [
       "Trvalé dodatečné náklady či doložené omezení pomoci kvůli domácímu tlaku.",
       "Forenzní nebo procesní důkazy zahraničního zadání, odděleně od pouhého zesilování."
@@ -15811,23 +16322,46 @@
           "https://www.difesa.it/",
           "https://www.sicurezzanazionale.gov.it/"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "Dostupné přehledy neumožňují určit, zda se spor o pomoc promítl do konkrétního převodu. Přístup k části vládních zdrojů je omezený.",
+        "check_ids": [
+          "check-20261224-read-other-ita1",
+          "check-20261224-read-ita-ansa",
+          "check-20261224-read-ita-defence",
+          "check-20261224-read-ita-official",
+          "check-20261224-read-itgov",
+          "check-20261224-watch-italy_domestic_pressure"
+        ],
+        "source_urls": [
+          "https://www.governo.it/it",
+          "https://www.ansa.it/",
+          "https://www.difesa.it/",
+          "https://www.sicurezzanazionale.gov.it/",
+          "https://www.governo.it/it/notizie"
+        ]
       }
     ],
     "review_status": "partial",
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Ověřit rozhodnutí vlády, provedení a vztah ke skutečným nákladům."
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Hledat rozhodnutí o položce pomoci, plnění a zdůvodnění hlasování."
   },
   "oleshky_local_ceasefire": {
-    "assessment_time": "2026-12-23T08:02:08+01:00",
-    "next_check_by": "2026-12-24T08:02:08+01:00",
+    "assessment_time": "2026-12-24T08:02:51+01:00",
+    "next_check_by": "2026-12-25T08:02:51+01:00",
     "status": "local_agreement_ended_count_and_compliance_audit_open",
     "announced_start_white_house": "2026-10-29",
     "reported_start_reuters": "2026-10-27",
     "evidence_ids": [
-      "statement-20261222-kremlin-kerch-truce",
-      "statement-20261214-russia-three-pauses",
-      "statement-20261222-kyiv-washington"
+      "order-20261223-ukraine-holiday-truce",
+      "order-20261224-russia-holiday-truce",
+      "statement-20261224-ukraine-north",
+      "statement-20261224-ukraine-evening-before-truce",
+      "statement-20261224-dnipro-night"
     ],
     "would_strengthen": [
       "Nové útoky, neprovedená dohoda nebo odepřený přístup vyvrátí očekávaný lokální pokrok."
@@ -15835,7 +16369,7 @@
     "would_weaken": [
       "Nezávislé pozorování skutečně zastavených bojů a provedené humanitární pomoci, nejen oznámení."
     ],
-    "current_note": "Kyjev se připravuje na sváteční příměří a podle Interfaxu Peskov po útoku na Kerčský most trvá na dříve oznámených termínech. To nedokládá místní zastavení palby ani bezpečný průjezd evakuace.",
+    "current_note": "Obě strany vydaly pokyny k první ze tří 48hodinových přestávek. Denní bilance střetů neizoluje dobu po začátku. Celostátní příkaz nedokládá konkrétní evakuaci v Oleškách.",
     "latest_statement_review": {
       "reviewed_at": "2026-10-28T07:05:38+01:00",
       "statement_date": "2026-10-27",
@@ -16422,12 +16956,51 @@
           "https://t.me/V_Zelenskiy_official/22339",
           "https://t.me/s/V_Zelenskiy_official"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:02:51+01:00",
+        "scheduled_for": "2026-12-24T08:02:08+01:00",
+        "outcome": "partial",
+        "summary": "Obě strany vydaly pokyny k první ze tří 48hodinových přestávek. Denní bilance střetů neizoluje dobu po začátku. Celostátní příkaz nedokládá konkrétní evakuaci v Oleškách.",
+        "check_ids": [
+          "check-20261224-read-other-m9",
+          "check-20261224-read-ukr-ombudsman",
+          "check-20261224-read-interfax",
+          "check-20261224-read-43265",
+          "check-20261224-read-70241",
+          "check-20261224-read-22353",
+          "check-20261224-read-43268",
+          "check-20261224-read-107439",
+          "check-20261224-read-34250",
+          "check-20261224-read-74128",
+          "check-20261224-read-ukr-presidency",
+          "check-20261224-read-late-gen",
+          "check-20261224-watch-oleshky_local_ceasefire"
+        ],
+        "source_urls": [
+          "https://ombudsman.gov.ua/news_details/oleshki-5-dib-19-godin-59-hvilin-tishi-zaradi-poryatunku-lyudej",
+          "https://t.me/s/dmytro_lubinetzs",
+          "https://www.interfax.ru/russia/1138123",
+          "https://t.me/GeneralStaffZSU/43265",
+          "https://t.me/s/GeneralStaffZSU",
+          "https://t.me/mod_russia/70241",
+          "https://t.me/s/mod_russia",
+          "https://t.me/V_Zelenskiy_official/22353",
+          "https://t.me/s/V_Zelenskiy_official",
+          "https://t.me/GeneralStaffZSU/43268",
+          "https://t.me/kpszsu/107439",
+          "https://t.me/s/kpszsu?after=107438",
+          "https://t.me/dnipropetrovskaODA/34250",
+          "https://t.me/s/dnipropetrovskaODA",
+          "https://t.me/khersonskaODA/74128",
+          "https://t.me/s/khersonskaODA"
+        ]
       }
     ],
     "review_status": "partial",
-    "next_attempt_by": "2026-12-24T08:02:08+01:00",
-    "last_checked": "2026-12-23T08:02:08+01:00",
-    "next_action": "Ověřit časovou a územní působnost dohody, její dodržování a počet převzatých lidí."
+    "next_attempt_by": "2026-12-25T08:02:51+01:00",
+    "last_checked": "2026-12-24T08:02:51+01:00",
+    "next_action": "Ověřit jednotlivá porušení s časem, průjezd evakuace a počet převzatých osob."
   },
   "fixed_forecast_windows": {
     "would_strengthen": [
@@ -16436,7 +17009,7 @@
     "would_weaken": [
       "Naplno provedený audit zdrojového panelu po konci okna a publikačním doběhu bez kvalifikujícího případu."
     ],
-    "next_check_by": "2026-12-24T08:00:00+01:00",
+    "next_check_by": "2026-12-25T08:00:00+01:00",
     "note": "První sada už vydána 30. října; počáteční p neměnit. Starší watchlistové termíny a review_history nejsou přepsány.",
     "first_window_start": "2026-10-31T08:00:00+01:00",
     "first_7d_end": "2026-11-07T08:00:00+01:00",
@@ -20671,16 +21244,310 @@
           "https://t.me/s/dsns_telegram",
           "https://t.me/mod_russia/70207"
         ]
+      },
+      {
+        "reviewed_at": "2026-12-24T08:07:17+01:00",
+        "scheduled_for": "2026-12-24T08:00:00+01:00",
+        "outcome": "partial",
+        "summary": "Znovu prověřeno 23 průběžně neurčených výsledků a 15 běžících otázek. Nových ano 0. Zůstává 15 otevřených a 23 průběžně neurčených. Devět nevydaných odhadů z 12. prosince zůstává bez pravděpodobnosti.",
+        "check_ids": [
+          "check-20261224-forecast-resolve-fixed-baltic-armed-attack-v1-30d-20261031T070000Z",
+          "check-20261224-forecast-resolve-fixed-baltic-armed-attack-v1-7d-20261031T070000Z",
+          "check-20261224-forecast-resolve-fixed-baltic-armed-attack-v2-7d-20261128T070000Z",
+          "check-20261224-forecast-resolve-fixed-baltic-armed-attack-v2-7d-20261205T070000Z",
+          "check-20261224-forecast-resolve-fixed-belarus-combat-entry-v1-30d-20261031T070000Z",
+          "check-20261224-forecast-resolve-fixed-belarus-combat-entry-v1-7d-20261031T070000Z",
+          "check-20261224-forecast-resolve-fixed-belarus-combat-entry-v2-7d-20261128T070000Z",
+          "check-20261224-forecast-resolve-fixed-belarus-combat-entry-v2-7d-20261205T070000Z",
+          "check-20261224-forecast-resolve-fixed-cze-sabotage-disclosure-v2-7d-20261205T070000Z",
+          "check-20261224-forecast-resolve-fixed-eu-sabotage-disclosure-v1-30d-20261031T070000Z",
+          "check-20261224-supo-fixed-fixed-eu-sabotage-disclosure-v1-30d-20261031T070000Z",
+          "check-20261224-forecast-resolve-fixed-eu-sabotage-disclosure-v2-7d-20261205T070000Z",
+          "check-20261224-supo-fixed-fixed-eu-sabotage-disclosure-v2-7d-20261205T070000Z",
+          "check-20261224-forecast-resolve-fixed-nato-armed-attack-v1-30d-20261031T070000Z",
+          "check-20261224-forecast-resolve-fixed-nato-armed-attack-v1-7d-20261031T070000Z",
+          "check-20261224-forecast-resolve-fixed-nato-armed-attack-v2-7d-20261128T070000Z",
+          "check-20261224-forecast-resolve-fixed-nato-armed-attack-v2-7d-20261205T070000Z",
+          "check-20261224-forecast-resolve-fixed-nuclear-demonstration-v1-30d-20261031T070000Z",
+          "check-20261224-forecast-resolve-fixed-nuclear-demonstration-v2-7d-20261128T070000Z",
+          "check-20261224-forecast-resolve-fixed-nuclear-demonstration-v2-7d-20261205T070000Z",
+          "check-20261224-forecast-resolve-fixed-nuclear-use-v1-30d-20261031T070000Z",
+          "check-20261224-forecast-resolve-fixed-nuclear-use-v2-7d-20261128T070000Z",
+          "check-20261224-forecast-resolve-fixed-nuclear-use-v2-7d-20261205T070000Z",
+          "check-20261224-forecast-resolve-fixed-rus-mobilisation-order-v1-30d-20261031T070000Z",
+          "check-20261224-forecast-resolve-fixed-rus-mobilisation-order-v2-7d-20261205T070000Z",
+          "check-20261224-check-positive-fixed-cze-sabotage-disclosure-v2-30d-20261130T070000Z",
+          "check-20261224-check-positive-fixed-nato-armed-attack-v2-30d-20261130T070000Z",
+          "check-20261224-check-positive-fixed-baltic-armed-attack-v2-30d-20261130T070000Z",
+          "check-20261224-check-positive-fixed-rus-mobilisation-order-v2-30d-20261130T070000Z",
+          "check-20261224-check-positive-fixed-belarus-combat-entry-v2-30d-20261130T070000Z",
+          "check-20261224-check-positive-fixed-nuclear-demonstration-v2-30d-20261130T070000Z",
+          "check-20261224-check-positive-fixed-nuclear-use-v2-30d-20261130T070000Z",
+          "check-20261224-check-positive-fixed-cze-sabotage-disclosure-v2-7d-20261219T070000Z",
+          "check-20261224-check-positive-fixed-nato-armed-attack-v2-7d-20261219T070000Z",
+          "check-20261224-check-positive-fixed-baltic-armed-attack-v2-7d-20261219T070000Z",
+          "check-20261224-check-positive-fixed-rus-mobilisation-order-v2-7d-20261219T070000Z",
+          "check-20261224-check-positive-fixed-belarus-combat-entry-v2-7d-20261219T070000Z",
+          "check-20261224-check-positive-fixed-nuclear-demonstration-v2-7d-20261219T070000Z",
+          "check-20261224-check-positive-fixed-nuclear-use-v2-7d-20261219T070000Z",
+          "check-20261224-check-positive-fixed-ukraine-grid-emergency-v2-7d-20261219T070000Z"
+        ],
+        "source_urls": [
+          "https://kapo.ee/en/",
+          "https://www.mod.gov.lv/en",
+          "https://www.vsd.lt/en/",
+          "https://www.nato.int/",
+          "https://www.reuters.com/",
+          "https://apnews.com/",
+          "https://www.reuters.com/world/russia/",
+          "https://www.reuters.com/world/ukraine/",
+          "https://www.reuters.com/world/europe/",
+          "https://apnews.com/hub/russia-ukraine",
+          "https://www.iem.gov.lv/lv/VRS2212",
+          "https://vdd.gov.lv/en/news/press-releases/vdd-strongly-recommends-against-travel-to-russia-or-belarus-during-the-holiday-season",
+          "https://www.twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
+          "https://rus.err.ee/1610230189/herem-o-bolee-shirokoj-ocenke-ugroz-v-dolgosrochnoj-perspektive-nichego-ne-uluchshitsja",
+          "https://www.err.ee/k/eesti/7c7b853c-14fc-48f9-86fa-a9e22acc52b3",
+          "https://vdd.gov.lv/aktualitates/jaunumi/vdd-sadarbiba-ar-polijas-partnerdienestu-aizturejis-biedribas-tavi-draugi-ekas-dedzinatajus",
+          "https://www.abw.gov.pl/pl/aktualnosci/2861,Czterech-Polakow-zatrzymanych-za-dzialania-na-rzecz-Rosji.html",
+          "https://mil.ee/uudised/kaitsevae-luurekeskuse-ulevaade-olukorrast-ukrainas-295/",
+          "https://news.err.ee/1610228815/edf-intel-chief-russia-waging-an-information-war-in-the-baltic",
+          "https://mil.ee/uudised/liitlaste-lennumeeskonnad-harjutavad-eesti-ohuruumis-39/",
+          "https://news.err.ee/1610212750/over-30-ukrainian-drones-breached-estonia-s-airspace-in-2026",
+          "https://www.mil.lv/lv/zinas/iespejamais-apdraudejums-latvijas-gaisa-telpa-nosledzies-atcelts-dzeltenais-bridinajums-balvu",
+          "https://www.sab.gov.lv/",
+          "https://x.com/Latvijas_armija",
+          "https://kapo.ee/et/",
+          "https://www.vsd.lt/naujienos/",
+          "https://www.lrytas.lt/english/politics/2026/12/18/news/budrys-russia-s-hybrid-operations-increase-the-likelihood-of-a-military-clash-45424500",
+          "https://www.mil.lv/lv/zinas/ventspils-novada-notiks-zemessardzes-macibas-25",
+          "https://mil.ee/en/news/estonian-division-led-multinational-exercise-pikne-2026-concludes/",
+          "https://www.mil.lv/en/node/7429",
+          "https://valitsus.ee/uudised/valitsuse-julgeolekukabinet-saab-ohtul-ulevaate-droonijuhtumitest-eesti-piiride-lahistel",
+          "https://www.vm.ee/en/news/tsahkna-nb8-meeting-russia-must-agree-ceasefire-first-step",
+          "https://www.mil.lv/lv/zinas/nacionalie-brunotie-speki-informe-par-gaisa-telpas-apdraudejumu-ludzas-un-balvu-novados",
+          "https://www.lsm.lv/raksts/zinas/latvija/01.11.2026-beidzies-gaisa-telpas-apdraudejums-kraslavas-un-ludzas-novada.a670064/",
+          "https://www.mil.lv/lv/zinas/nacionalie-brunotie-speki-sniedza-papildu-informaciju-par-1-un-3-novembra-incidentiem",
+          "https://www.lsm.lv/raksts/zinas/latvija/03.11.2026-beidzies-gaisa-telpas-apdraudejums-balvu-un-ludzas-novada-objekts-nokrita-balvu-novada.a670280/",
+          "https://www.mod.gov.lv/lv/zinas/aizsardzibas-ministrs-pateicas-turcijas-gaisa-spekiem-par-ieguldijumu-latvijas-gaisa-telpas",
+          "https://www.nato.int/en/news-and-events/articles/news?year=2026",
+          "https://foreignpolicy.com/2026/12/22/baltic-sea-sabotage-russia-finland-shadow-fleet/",
+          "https://yle.fi/a/74-20263950",
+          "https://vdd.gov.lv/en/",
+          "https://puolustusvoimat.fi/-/lennokkitorjuntaan-liittyva-tehtava-pohjanmaan-alueella",
+          "https://www.mil.by/",
+          "https://mod.gov.ua/en",
+          "https://t.me/s/modmilby",
+          "https://t.me/s/GeneralStaffZSU",
+          "https://t.me/s/modmilby?before=60804",
+          "https://www.kommersant.ru/doc/9187304",
+          "https://www.ukrinform.ua/amp/rubric-presshall/4189958-operativna-situacia-na-kordonah-ta-na-linii-frontu-de-vouut-prikordonniki.html",
+          "https://resources.osce.org/secretariat/669441",
+          "https://president.gov.by/ru/events/covesanie-s-sudejskim-korpusom",
+          "https://armyinform.com.ua/2026/11/05/na-fronti-vidbulos-ponad-180-boyezitknen-za-dobu-najbilshe-na-pokrovskomu-napryamku/",
+          "https://t.me/s/modmilby?before=60552",
+          "https://t.me/s/modmilby?before=59949",
+          "https://t.me/GeneralStaffZSU/43268",
+          "https://t.me/modmilby/60895",
+          "https://www.bis.cz/aktuality/",
+          "https://nukib.gov.cz/cs/infoservis/aktuality/",
+          "https://mocr.mo.gov.cz/",
+          "https://www.stem.cz/u-digitalnich-sluzeb-statu-je-pro-cechy-nejdulezitejsi-bezpecnost-kyberutok-na-vnitro-problem-nasvitil/",
+          "https://vlada.gov.cz/cz/vysledky-jednani-vlady-21--prosince-2026-230784/",
+          "https://vlada.gov.cz//cz/media-centrum/aktualne/na-reseni-dusledku-kybernetickeho-utoku-na-systemy-statu-se-budou-podilet-i-armadni-specialiste--rozhodla-vlada-230827/",
+          "https://www.irozhlas.cz/zpravy-domov/na-nedostatecne-oddelene-site-vnitra-jsem-ministry-upozornoval-rika-odvolany_2612211814_jor",
+          "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/armada-pomaha-ministerstvu-vnitra-resit-kyberneticky-incident--nasazuje-ict-specialisty-a-technologie-267315/",
+          "https://www.ceskenoviny.cz/zpravy/vlada-schvalila-pomoc-az-70-vojaku-po-kybernetickem-utoku-na-vnitro/2916493",
+          "https://www.bis.cz/vsechny-clanky/",
+          "https://mv.gov.cz/clanek/zpravodajstvi-tiskove-zpravy.aspx",
+          "https://uv.gov.cz/cz/media-centrum/aktualne/bezpecnostni-rada-statu-se-zabyvala-kybernetickym-utokem-na-systemy-ministerstva-vnitra-230699/",
+          "https://vlada.gov.cz/vanoce/cz/media-centrum/tiskove-konference/tiskova-konference-po-zasedani-bezpecnostni-rady-statu--15--prosince-2026-230701/",
+          "https://www.blesk.cz/clanek/zpravy-politika/855239/obnova-systemu-ministerstva-vnitra-naprava-po-kyberutoku-potrva-tydny-az-mesice.html",
+          "https://policie.gov.cz/hlavni-mesto-praha/muz-rozesilal-desitky-vyhruznych-e-mailu-soud-ho-poslal-do-vazby",
+          "https://policie.gov.cz/pripravujeme-rozsahle-bezpecnostni-opatreni",
+          "https://www.ceskenoviny.cz/zpravy/2916493",
+          "https://policie.gov.cz/",
+          "https://www.bis.cz/",
+          "https://www.idnes.cz/mobil/mobilni-operatori/vodafone-vypadek-prosinec-2026.A261201_184436_mobilni-operatori_jm",
+          "https://nukib.gov.cz/cs/infoservis/aktuality/2497-stanovisko-reditele-nukib-k-aktualni-verejne-debate-o-kyberneticke-bezpecnosti",
+          "https://www.irozhlas.cz/zpravy-domov/o-kyberutok-nejde-brno-se-potyka-s-vypadkem-digitalnich-sluzeb-spojenych-s_2612231200_jor",
+          "https://www.verfassungsschutz.de/",
+          "https://www.abw.gov.pl/",
+          "https://www.sri.ro/",
+          "https://www.sgdsn.gouv.fr/",
+          "https://www.aivd.nl/actueel/nieuws",
+          "https://www.sakerhetspolisen.se/",
+          "https://supo.fi/uutiset",
+          "https://www.sri.ro/articole/comunicat-de-presa-17-12-2026.html",
+          "https://apnews.com/article/ec2f0acd870f67cf66fbd701319b942f",
+          "https://www.sri.ro/articole/comunicat-de-presa-26-10-2026.html",
+          "https://www.gov.pl/web/dyplomacja/stanowisko-msz-dot-atakow-na-statki-handlowe-na-morzu-czarnym",
+          "https://n1info.rs/vesti/dacic-broj-potvrdjenih-zrtava-u-eksploziji-porastao-na-20/",
+          "https://www.presseportal.de/blaulicht/pm/110980/6415195",
+          "https://www.abw.gov.pl/pl/aktualnosci/2860,Chcial-szpiegowac-dla-Rosji-ABW-rozpoznala-jego-zamiary-i-udaremnila-wspolprace-.html",
+          "https://www.abw.gov.pl/pl/aktualnosci/2859,ABW-udaremnila-atak-Zatrzymano-14-latka.html",
+          "https://www.gov.pl/web/prokuratura-krajowa/komunikaty",
+          "https://www.gov.pl/web/prokuratura-krajowa/zarzuty-starlink",
+          "https://www.gov.pl/web/mswia/zatrzymanie-sprawcow-podpalenia-stacji-starlink-na-mazowszu-skuteczna-akcja-mswia-policji-i-abw",
+          "https://vdd.gov.lv/en/news/press-releases/vdd-provided-support-to-kapo-in-preventing-sabotage-in-estonia",
+          "https://www.prokuratuur.ee/uudised/runnak-kaitsetoostusettevotte-threod-vastu",
+          "https://www.tv3.ee/tv3telekanal/tv3-uudised/tv3-uudised-droonitootja-threod-systems-sattus-taas-runnaku-alla/",
+          "https://www.diicot.ro/mass-media/comunicate-de-presa",
+          "https://www.verfassungsschutz.de/DE/presse/pressemitteilungen/pressemitteilungen_node.html",
+          "https://www.sgdsn.gouv.fr/actualites",
+          "https://www.sri.ro/comunicate-de-presa",
+          "https://www.aivd.nl/actueel/nieuws?pagina=1",
+          "https://www.aivd.nl/actueel/nieuws?pagina=2",
+          "https://sakerhetspolisen.se/ovriga-sidor/nyheter.html",
+          "https://www.sakerhetspolisen.se/ovriga-sidor/nyheter/nyhetsarkiv.html",
+          "https://www.abw.gov.pl/pl/aktualnosci",
+          "https://www.abw.gov.pl/pl/aktualnosci?page=2",
+          "https://www.gov.pl/web/abw/aktualnosci",
+          "https://www.sri.ro/articole",
+          "https://www.verfassungsschutz.de/DE/service/presse/pressemitteilungen/pressemitteilungen_node.html",
+          "https://supo.fi/-/tutkijat-paasevat-tutustumaan-tiitisen-listaan",
+          "https://supo.fi/-/supon-verkkosivuston-kaytettavyytta-parannettiin",
+          "https://www.mapn.ro/cpresa/19526_tentative-de-sabotaj-coordonate-de-federa%C8%9Bia-rusa-pe-teritoriul-romaniei",
+          "https://abw.gov.pl/pl/aktualnosci/2851%2CABW-zatrzymala-dwoch-podejrzanych-o-szpiegostwo-i-dywersje-na-rzecz-Rosji.html",
+          "https://www.abw.gov.pl/pl/aktualnosci/2831%2CAkt-oskarzenia-w-sprawie-dzialan-dywersyjnych-na-rzecz-obcego-wywiadu.html",
+          "https://www.abw.gov.pl/pl/aktualnosci/2851,ABW-zatrzymala-dwoch-podejrzanych-o-szpiegostwo-i-dywersje-na-rzecz-Rosji.html",
+          "https://www.presseportal.de/blaulicht/pm/12415/6387183",
+          "https://krakow.pl/aktualnosci/345151%2C29%2Ckomunikat%2Cstrzelanina_w_centrum_krakowa__sa_zabici_i_ranni.html",
+          "https://www.rp.pl/konflikty-zbrojne/art45490041-prowokacja-z-duza-liczba-ofiar-i-zrzuceniem-winy-na-ukraine-ustalilismy-co-powstrzymalo-rosje",
+          "https://live.euronext.com/en/financial-news/newsroom-bomb-threats-follow-escalating-european-flight-hoaxes",
+          "https://www.aol.co.uk/articles/france-probes-bomb-threats-against-163353000.html",
+          "https://www.err.ee/1610212870/threod-systemsit-tabas-jarjekordne-runnakukatse",
+          "https://www.srbija.gov.rs/vest/1014756/utvrdjen-identitet-14-nastradalih-u-tragediji-u-baricu.php",
+          "https://www.aa.com.tr/en/europe/destroyed-serbian-tnt-factory-was-on-russian-intelligence-target-list-report/4165334",
+          "https://www.srbija.gov.rs/vest/1014861/sanacija-terena-u-baricu-nakon-eksplozije-po-strogo-utvrdjenim-procedurama.php",
+          "https://ba.bloombergadria.com/politika/politika/119389/americki-izvori-tvrde-da-je-fabrika-u-baricu-bila-meta-rusije/news",
+          "https://wiadomosci.onet.pl/swiat/akty-sabotazu-w-polsce-minister-siemoniak-zdradza-szczegoly-operacji/mvqzq8c",
+          "https://www.radioconstanta.ro/2026/12/19/video-nicusor-dan-dronele-care-au-lovit-navele-comerciale-in-apropiere-de-sulina-sunt-rusesti-dovada-este-traiectoria-lor/",
+          "https://agerpres.ro/politic/2026/12/19/securitatea-la-marea-neagra-analizata-la-mai-au-fost-informati-aliatii-din-nato-si-partenerii-din-ue--1624087",
+          "https://t.me/s/SBUkr",
+          "https://www.politika.rs/sr/clanak/813545/politiko-zapadni-obavestajci-nemaju-dokaze-o-ruskoj-sabotazi-u-baricu",
+          "https://www.the-independent.com/news/world/americas/europe-ukraine-moscow-gru-maria-zakharova-b3107885.html",
+          "https://www.gov.pl/web/po-lublin/komunikat-o-wszczeciu-sledztwa-po-upadku-niezidentyfikowanego-obiektu-w-powiecie-bilgorajskim",
+          "https://www.tagesschau.de/inland/regional/badenwuerttemberg/baden-festnahme-anschlagsplaene-ruestungsfirma-100.html",
+          "https://abcnews.com/International/wireStory/german-authorities-thwart-potential-arson-attack-drone-component-139121163",
+          "https://stirileprotv.ro/stiri/international/surse-reuters-alia-ii-nato-desfasoara-in-romania-mijloace-anti-drona-pe-fondul-intensificarii-atacurilor-la-marea-neagra.html",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm",
+          "https://news.zerkalo.io/world/143080.html",
+          "https://www.interfax.ru/russia/1128830",
+          "https://www.regeringen.se/pressmeddelanden/2026/12/starkt-samarbete-mellan-sverige-och-finland-inom-territoriell-overvakning-och-skydd-av-territoriell-integritet/",
+          "https://www.nato.int/en/news-and-events/articles/news/2026/11/27",
+          "https://www.nato.int/en/news-and-events/articles/news/2026/11/24",
+          "https://defmin.fi/-/epailty-drooni-isku-venalaiseen-kauppa-alukseen-suomenlahdella",
+          "https://raja.fi/en/-/the-finnish-border-guard-continues-to-lead-the-rescue-operations-in-the-gulf-of-finland",
+          "https://raja.fi/-/pelastustoiminta-jatkuu-sparta-ii-aluksen-hinauksella",
+          "https://www.streetinsider.com/Reuters/Three%2Bships%2Bstruck%2Bby%2Bdrones%2Bin%2BBlack%2BSea%2Bnear%2BRomanian%2Bshipping%2Bcanal%2C%2BPM%2Bsays/27346292.html",
+          "https://defmin.fi/-/venalaisen-helikopterin-epaillaan-loukanneen-suomen-ilmatilaa",
+          "https://raja.fi/-/sparta-ii-alukseen-liittynyt-epailty-alueloukkaus-esitutkinta-paatetty",
+          "https://www.gov.pl/web/premier/rosyjskie-obiekty-naruszyly-polska-przestrzen-powietrzna-kolejna-odslona-rosyjskiej-eskalacji",
+          "https://www.gov.pl/web/po-lublin/aktualny-stan-czynnosci-procesowych-w-sprawie-ujawnienia-obiektow-latajacych-na-na-terenie-wojewodztwa-lubelskiego-i-podkarpackiego-22112026-r",
+          "https://www.lublin112.pl/trzy-pociski-ch-101-spadly-na-terenie-polski-prokuratura-ujawnila-wstepne-ustalenia/",
+          "https://t.me/s/mod_russia?before=69283",
+          "https://x.com/DowOperSZ/status/2124999855361691673",
+          "https://www.streetinsider.com/Reuters/OSCE%2Bmeets%2Bin%2BSwitzerland%2Bwith%2Bfuture%2Bclouded%2Bby%2BUkraine%2Bwar%2Bdeadlock/27430097.html",
+          "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires",
+          "https://www.gov.pl/web/po-lublin/podsumowanie-dotychczasowych-czynnosci-oraz-zamierzenia-sledztwa-w-sprawie-ujawnienia-szczatkow-pociskow-manewrujacych-ch-101",
+          "https://ilmavoimat.fi/en/-/air-force-engaged-a-target-in-finnish-airspace",
+          "https://raja.fi/-/rajavartiolaitos-on-kaynnistanyt-esitutkinnan-epaillysta-alueloukkauksesta",
+          "https://poliisi.fi/-/poliisi-etsii-puolustusvoimien-alas-ampumaa-kohdetta-pyhajarvella",
+          "https://www.hs.fi/suomi/art-2000012500406.html",
+          "https://raja.fi/uutiset",
+          "https://puolustusvoimat.fi/uutiset",
+          "https://ilmavoimat.fi/uutiset",
+          "https://www.news.ro/social/update-mapn-tinta-aeriana-detectata-in-apropiere-de-insula-serpilor-doua-aeronave-f-16-au-decolat-de-la-baza-aeriana-fetesti-mesaj-ro-alert-pentru-judetul-tulcea-alerta-aeriana-a-incetat-1922400723002026121423081977",
+          "https://www.mapn.ro/index.php",
+          "https://www.ctbto.org/",
+          "http://kremlin.ru/events/president/news",
+          "https://ru.themoscowtimes.com/2026/12/16/vciom-nachal-oprashivat-rossiyan-o-primenenii-yadernogo-oruzhiya-protiv-ukrainy-a814423",
+          "https://www.themoscowtimes.com/2026/12/16/exclusive-state-run-pollster-starts-asking-russians-about-using-nuclear-weapons-a812539",
+          "https://wciom.ru/analytical-reviews",
+          "https://www.ctbto.org/our-impact/news",
+          "https://www.ctbto.org/news-and-events/news",
+          "https://www.ctbto.org/our-mission/stopping-nuclear-tests",
+          "https://t.me/s/energoatom_ua",
+          "https://t.me/s/mod_russia?before=68597",
+          "https://www.lemonde.fr/en/international/article/2026/11/25/risk-of-russia-launching-a-nuclear-weapon-into-space-within-two-months-deemed-serious_6788608_4.html",
+          "https://t.me/s/MID_Russia?before=96993",
+          "https://www.interfax.ru/russia/1135294",
+          "https://www.interfax.ru/amp/1136306",
+          "https://russianforces.org/blog/2026/12/is_sarmat_finally_in_service.shtml",
+          "https://www.isinucleare.it/en/node/6290",
+          "https://www.iaea.org/newscenter/pressreleases/update-380-iaea-director-general-statement-on-situation-in-ukraine",
+          "https://www.ctbto.org/resources/for-the-media/press-releases/statement-robert-floyd-executive-secretary-ctbto-2026-02-06",
+          "https://t.me/s/mod_russia",
+          "https://t.me/kpszsu/107400",
+          "https://t.me/s/kpszsu?before=107419",
+          "https://www.iaea.org/newscenter/pressreleases",
+          "https://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
+          "https://publication.pravo.gov.ru/",
+          "https://yakutsk-news.ru/other/2026/12/21/171318.html",
+          "https://t.me/s/publicdocpresident",
+          "https://publication.pravo.gov.ru/document/0001202612210001",
+          "http://publication.pravo.gov.ru/documents/block/president?index=4",
+          "http://publication.pravo.gov.ru/document/0001202612180004",
+          "https://voen-pravo.ru/voennoe_pravo/documents/ukazy/25553/",
+          "http://publication.pravo.gov.ru/document/0001202609280040",
+          "https://t.me/s/iditelesom_help",
+          "https://t.me/s/netprizyvu",
+          "http://publication.pravo.gov.ru/document/0001202612160013",
+          "https://tvoi-zakon.ru/doc/pravo-0001202612160013",
+          "https://www.interfax.ru/russia/1136310",
+          "https://legislation.su/bills/55231-9/",
+          "https://www.consultant.ru/document/cons_doc_LAW_523384/",
+          "https://istories.media/stories/2026/10/21/mi-ne-znaem-budet-li-mobilizatsiya-no-rossiiskie-vlasti-k-nei-podgotovilis/",
+          "http://publication.pravo.gov.ru/documents/block/president",
+          "http://publication.pravo.gov.ru/documents/block/president?index=2",
+          "http://publication.pravo.gov.ru/documents/block/president?index=3",
+          "http://publication.pravo.gov.ru/documents/block/president?index=5",
+          "http://publication.pravo.gov.ru/documents/block/president?index=6",
+          "http://publication.pravo.gov.ru/documents/block/president?index=7",
+          "http://publication.pravo.gov.ru/documents/block/president?index=8",
+          "http://publication.pravo.gov.ru/documents/block/president?index=9",
+          "http://publication.pravo.gov.ru/documents/block/president?index=10",
+          "https://t.me/iditelesom_help/8486",
+          "https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea",
+          "https://www.investing.com/news/world-news/three-black-sea-ships-struck-by-drones-romania-says-5095562",
+          "https://www.news.ro/social/update-ministrul-apararii-au-fost-patru-alerte-aeriene-ca-urmare-a-detectarii-a-sapte-tinte-aeriene-cel-mai-important-lucru-este-ca-misiunile-de-politie-aeriana-se-desfasoara-sub-comanda-nato-1922401618002026122123067646",
+          "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---autoritatea-navala-romana--1623868",
+          "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---ministerul-afacerilor-externe--1623993",
+          "https://www.ziuaconstanta.ro/stiri/actualitate/arsvom-clarifica-oficial-interventia-la-petrolierul-oris-sofi-comandantul-este-in-continuare-dat-disparut-iar-pacientul-predat-la-sulina-este-un-membru-al-964669.html",
+          "https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-1915",
+          "https://www.turkiyetoday.com/nation/drone-hit-cargo-ship-runs-aground-off-turkiyes-black-sea-coast-after-engine-failure-3234651",
+          "https://t.me/s/Ukrenergo",
+          "https://t.me/Ukrenergo/5709",
+          "https://t.me/s/Ukrenergo?q=%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D1%96%D0%B9%20%D1%82%D0%B0%20%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D1%96%D0%B9",
+          "https://t.me/s/Ukrenergo?q=%D0%B0%D0%B2%D0%B0%D1%80%D1%96%D0%B9%D0%BD%D1%96%20%D0%B2%D1%96%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8F",
+          "https://t.me/s/Ukrenergo?before=5762",
+          "https://t.me/s/Ukrenergo?after=5774",
+          "https://t.me/s/Ukrenergo?before=5778",
+          "https://t.me/Ukrenergo/5775?embed=1&mode=tme",
+          "https://t.me/Ukrenergo/5776",
+          "https://t.me/Ukrenergo/5777",
+          "https://t.me/dtek_ua/4989",
+          "https://t.me/s/dtek_ua",
+          "https://t.me/dtek_ua/4990",
+          "https://t.me/vitaliy_klitschko/8524",
+          "https://t.me/s/vitaliy_klitschko",
+          "https://t.me/s/Ukrenergo?after=5777",
+          "https://t.me/s/energyofukraine",
+          "https://t.me/s/kpszsu",
+          "https://t.me/s/dsns_telegram",
+          "https://t.me/s/KyivCityOfficial"
+        ]
       }
     ],
-    "assessment_time": "2026-12-23T08:05:58+01:00",
+    "assessment_time": "2026-12-24T08:07:17+01:00",
     "current_note": "Znovu prověřeno 23 průběžně neurčených výsledků a 15 běžících otázek. Nových ano 0. Zůstává 15 otevřených a 23 průběžně neurčených. Devět nevydaných odhadů z 12. prosince zůstává bez pravděpodobnosti.",
     "review_status": "partial",
     "next_issue_opens": "2026-12-25T08:00:00+01:00",
     "next_7d_start": "2026-12-26T08:00:00+01:00",
     "next_30d_issue_opens": "2026-12-29T08:00:00+01:00",
     "next_30d_start": "2026-12-30T08:00:00+01:00",
-    "next_attempt_by": "2026-12-24T08:00:00+01:00",
+    "next_attempt_by": "2026-12-25T08:00:00+01:00",
     "evidence_ids": [
       "obs-20261031-ukrenergo-system-damage",
       "announced-20261101-ukrenergo-hourly-schedules",
@@ -20925,7 +21792,29 @@
       "backfill-20261221-czech-kintr-interview",
       "backfill-20261218-eu-accession-clusters",
       "statement-20261222-kremlin-kerch-truce",
-      "statement-20261222-norway-energy-disbursement"
+      "statement-20261222-norway-energy-disbursement",
+      "statement-20261223-finland-interception",
+      "statement-20261223-finland-inquiry",
+      "statement-20261224-finland-impact-site",
+      "report-20261223-finland-possible-origin",
+      "report-20261223-romania-black-sea-warning",
+      "order-20261223-ukraine-holiday-truce",
+      "order-20261224-russia-holiday-truce",
+      "statement-20261223-ukraine-strike-mix",
+      "statement-20261223-kyiv-evening-toll",
+      "statement-20261224-ukraine-north",
+      "statement-20261223-belarus-demining-training",
+      "statement-20261223-ukrenergo-damage",
+      "statement-20261223-dtek-kyiv-emergency",
+      "plan-20261223-ukrenergo-dec24",
+      "report-20261223-russia-november-conscripts",
+      "report-20261223-brno-services",
+      "report-20261223-serbia-ap-attribution",
+      "backfill-20261222-baltic-cable-warning",
+      "backfill-20261222-eu-ukraine-payment",
+      "statement-20261223-iaea-update381",
+      "statement-20261224-ukraine-evening-before-truce",
+      "statement-20261224-dnipro-night"
     ],
     "next_issue_open": "2026-12-25T08:00:00+01:00",
     "next_weekly_window_start": "2026-12-26T08:00:00+01:00",
@@ -20943,7 +21832,7 @@
       "fixed-nuclear-use-v2-7d-20261219T070000Z",
       "fixed-ukraine-grid-emergency-v2-7d-20261219T070000Z"
     ],
-    "workflow_completed_at": "2026-12-23T08:05:58+01:00",
-    "next_action": "Do 24. prosince v 08:00 CET znovu ověřit 23 průběžně neurčených a prověřit možné splnění otevřených otázek. Vydávání týdenní řady od 25. prosince v 08:00 CET."
+    "workflow_completed_at": "2026-12-24T08:07:17+01:00",
+    "next_action": "Dne 25. prosince v 08:00 CET znovu ověřit 23 průběžně neurčených a prověřit možné splnění otevřených otázek. Vydávání týdenní řady od 25. prosince v 08:00 CET."
   }
 }
