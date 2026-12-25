@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-24T08:01:57+01:00",
+  "reviewed_at": "2026-12-25T08:07:07+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -6512,32 +6512,76 @@
       ],
       "title": "Dněpropetrovská oblast hlásí noc bez útoků",
       "note": "Jde pouze o jednu oblast Ukrajiny, nikoli o celozemský závěr."
+    },
+    "confirmation-20261224-ukrenergo-emergency-kyiv": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo potvrdilo nouzové vypínání po ruských úderech",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261224-ukraine-belarus-airspace": {
+      "areas": [
+        "BLR",
+        "UKR"
+      ],
+      "title": "Kyjev hlásí průlet ruských střel přes Bělorusko",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261225-ukraine-contact-and-north": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinský štáb hlásí 101 střetů a na severu bez nového uskupení",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261224-romania-two-contacts": {
+      "areas": [
+        "ROU",
+        "BLACK_SEA"
+      ],
+      "title": "Rumunsko varovalo před dvěma kontakty nad Černým mořem",
+      "note": "Výstraha v Rumunsku a kontakty nad Černým mořem. Mořská zóna ani narušení hranice nejsou doloženy."
+    },
+    "announcement-20261224-estonia-training": {
+      "areas": [
+        "EST"
+      ],
+      "title": "Estonsko oznámilo výcvik spojeneckých posádek",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261224-russia-truce-violations": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Moskva tvrdí, že Ukrajina porušila příměří ve 346 případech",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261224-belgium-ten-f16-agreement": {
+      "areas": [
+        "BEL",
+        "UKR"
+      ],
+      "title": "Belgický ministr oznámil podpis dohody o deseti F-16 pro Ukrajinu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "notice-20261224-ukrenergo-dec25": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo předem oznámilo rozpis omezení na 25. prosince",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
     }
   },
   "review_scope": [
-    "statement-20261223-finland-interception",
-    "statement-20261223-finland-inquiry",
-    "statement-20261224-finland-impact-site",
-    "report-20261223-finland-possible-origin",
-    "report-20261223-romania-black-sea-warning",
-    "order-20261223-ukraine-holiday-truce",
-    "order-20261224-russia-holiday-truce",
-    "statement-20261223-ukraine-strike-mix",
-    "statement-20261223-kyiv-evening-toll",
-    "statement-20261224-ukraine-north",
-    "statement-20261223-belarus-demining-training",
-    "statement-20261223-ukrenergo-damage",
-    "statement-20261223-dtek-kyiv-emergency",
-    "plan-20261223-ukrenergo-dec24",
-    "notice-20261223-tavria-dec24",
-    "report-20261223-russia-november-conscripts",
-    "report-20261223-brno-services",
-    "report-20261223-serbia-ap-attribution",
-    "backfill-20261222-baltic-cable-warning",
-    "backfill-20261222-eu-ukraine-payment",
-    "statement-20261223-iaea-update381",
-    "statement-20261224-ukraine-evening-before-truce",
-    "statement-20261224-dnipro-night"
+    "confirmation-20261224-ukrenergo-emergency-kyiv",
+    "statement-20261224-ukraine-belarus-airspace",
+    "statement-20261225-ukraine-contact-and-north",
+    "report-20261224-romania-two-contacts",
+    "announcement-20261224-estonia-training",
+    "claim-20261224-russia-truce-violations",
+    "report-20261224-belgium-ten-f16-agreement",
+    "notice-20261224-ukrenergo-dec25"
   ],
-  "review_note": "Kontrola všech 23 nových anotací. Finský incident zůstává u Finska bez přisouzení původu. Rumunská výstraha nezakládá přelet hranice. Baltské moře bez určení jurisdikce, Srbsko pouze v regionu Evropa. Původní metadata beze změny."
+  "review_note": "Revize nových položek podle geografického předmětu. Rozlišena výstraha v Rumunsku a kontakty nad Černým mořem, tvrzení o průletu a místo dopadu. Poloha neurčuje původce. Starší anotace zachovány."
 }
