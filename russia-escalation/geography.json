@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-25T08:07:07+01:00",
+  "reviewed_at": "2026-12-26T08:12:15+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -6571,17 +6571,115 @@
       ],
       "title": "Ukrenergo předem oznámilo rozpis omezení na 25. prosince",
       "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "assessment-20261225-finland-kh101": {
+      "areas": [
+        "FIN"
+      ],
+      "title": "Finsko považuje sestřelený objekt velmi pravděpodobně za ruskou Ch-101",
+      "note": "Vzdušný prostor Finska. Čas vstupu z dřívější zprávy obrany. Potvrzen je obsah posouzení, totožnost střely je dosud pravděpodobná."
+    },
+    "decree-20261225-russia-conscription-995": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Výnos č. 995 stanoví řádný odvod pro rok 2027",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261226-ukraine-truce-balance": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinský štáb bilancuje porušení za 48 hodin příměří",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261225-russia-truce-balance": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ruské ministerstvo uvádí vlastní denní bilanci příměří",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261225-ukrenergo-morning": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo ráno 25. prosince nehlásilo nouzové vypínání",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261225-dtek-city-outages": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "DTEK uvádí pokračování místního nouzového vypínání v Kyjevě",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "notice-20261225-ukrenergo-dec26": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo oznámilo rozpis na 26. prosince",
+      "note": "Ukrajina. Plán pro 26. prosinec, vydaný před otevřením nového týdne."
+    },
+    "report-20261226-ukraine-air-return": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské letectvo hlásí návrat balistických úderů a 73 dronů",
+      "note": "Ukrajina. Uveden začátek intervalu měření, nikoli odhad času prvního úderu."
+    },
+    "claim-20261226-russia-strike-resumption": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ruské ministerstvo oznámilo po příměří útok na Ukrajinu",
+      "note": "Ukrajina se vztahuje k hlášení o Kyjevě. Tvrzený zásah plavidla zůstává bez konkrétní polohy."
+    },
+    "report-20261226-kyiv-water": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Starosta Kyjeva hlásí přerušení dodávek vody po zásahu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261226-ukraine-northern-front": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinský štáb nehlásí vznik útočného uskupení na dvou severních směrech",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261226-belarus-training": {
+      "areas": [
+        "BLR"
+      ],
+      "title": "Běloruské ministerstvo zveřejnilo přehled výcviku bez data cvičení",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261225-nb8-ukraine-support": {
+      "areas": [
+        "FIN",
+        "BALTICS",
+        "UKR"
+      ],
+      "title": "Severští a pobaltští lídři po incidentu ve Finsku znovu podpořili Ukrajinu",
+      "note": "Finsko, regionální obrana a podpora Ukrajiny. Jde o ohlášený záměr, bez přiřazení jednotlivým pobaltským státům."
     }
   },
   "review_scope": [
-    "confirmation-20261224-ukrenergo-emergency-kyiv",
-    "statement-20261224-ukraine-belarus-airspace",
-    "statement-20261225-ukraine-contact-and-north",
-    "report-20261224-romania-two-contacts",
-    "announcement-20261224-estonia-training",
-    "claim-20261224-russia-truce-violations",
-    "report-20261224-belgium-ten-f16-agreement",
-    "notice-20261224-ukrenergo-dec25"
+    "assessment-20261225-finland-kh101",
+    "decree-20261225-russia-conscription-995",
+    "statement-20261226-ukraine-truce-balance",
+    "claim-20261225-russia-truce-balance",
+    "statement-20261225-ukrenergo-morning",
+    "statement-20261225-dtek-city-outages",
+    "notice-20261225-ukrenergo-dec26",
+    "report-20261226-ukraine-air-return",
+    "claim-20261226-russia-strike-resumption",
+    "report-20261226-kyiv-water",
+    "report-20261226-ukraine-northern-front",
+    "statement-20261226-belarus-training",
+    "statement-20261225-nb8-ukraine-support"
   ],
-  "review_note": "Revize nových položek podle geografického předmětu. Rozlišena výstraha v Rumunsku a kontakty nad Černým mořem, tvrzení o průletu a místo dopadu. Poloha neurčuje původce. Starší anotace zachovány."
+  "review_note": "Revize nových položek podle geografického předmětu. Rozlišeno finské vzdušné území, běloruský výcvik a situace na Ukrajině. U tvrzení o lodi neurčuji polohu. Poloha neurčuje původce. Starší anotace zachovány."
 }
