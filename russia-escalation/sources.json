@@ -17669,6 +17669,227 @@
       "priority": 2,
       "cadence_days": 30,
       "tier": 5
+    },
+    {
+      "id": "outlet-e6940ea15f67",
+      "name": "Veřejný kanál kyivcity_official",
+      "url": "https://t.me/s/kyivcity_official",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-ae119695d7b2",
+      "name": "government.bg",
+      "url": "https://government.bg/",
+      "areas": [
+        "BGR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-eee9c2eb14e0",
+      "name": "kremlin.ru",
+      "url": "http://kremlin.ru/",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-e77128cc1343",
+      "name": "rainews.it",
+      "url": "https://www.rainews.it/",
+      "areas": [
+        "ITA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-32e07b017d6d",
+      "name": "wiadomosci.wp.pl",
+      "url": "https://wiadomosci.wp.pl/",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-ddb94ce6f5cc",
+      "name": "Veřejný kanál vodokanal",
+      "url": "https://t.me/s/vodokanal",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-8ccb025ece77",
+      "name": "Veřejný kanál USPAofficial",
+      "url": "https://t.me/s/USPAofficial",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-e2d45c8b0be9",
+      "name": "wtaq.com",
+      "url": "https://wtaq.com/",
+      "areas": [
+        "USA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-1cc9703465bd",
+      "name": "wiadomosci.radiozet.pl",
+      "url": "https://wiadomosci.radiozet.pl/",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-7c0fcbc922ac",
+      "name": "mzv.gov.cz",
+      "url": "https://mzv.gov.cz/",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-9c210c459707",
+      "name": "kyivpost.com",
+      "url": "https://www.kyivpost.com/",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-8a3de9593db2",
+      "name": "police.gov.cy",
+      "url": "https://www.police.gov.cy/",
+      "areas": [
+        "CYP"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-e96199d02ad9",
+      "name": "defesa.gov.pt",
+      "url": "https://www.defesa.gov.pt/",
+      "areas": [
+        "PRT"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

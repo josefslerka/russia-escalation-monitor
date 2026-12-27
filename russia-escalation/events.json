@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-26T08:12:15+01:00",
+  "reviewed_at": "2026-12-27T07:19:03+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -11415,7 +11415,7 @@
       "areas": [
         "UKR"
       ],
-      "summary": "Ukrenergo 25. prosince oznámilo na 26. prosince rozpis hodinových odstávek a omezení příkonu pro průmysl ve většině oblastí.",
+      "summary": "Ukrenergo 25. prosince oznámilo na 26. prosince rozpis hodinových odstávek a omezení příkonu pro průmysl ve většině oblastí. DTEK ráno ohlásil nouzové vypínání v celém Kyjevě. Po nočním útoku obnovil napájení 265 tisíc domácností, část města zůstávala bez elektřiny. Ukrenergo večer potvrdilo po ostřelování rozsáhlý výpadek v Dnipru a okolí. Na 27. prosince oznámilo hodinové odstávky a omezení příkonu průmyslu ve většině oblastí.",
       "russian_involvement": "unknown",
       "attribution_basis": "Jde o předběžný plán. Skutečné použití nouzového režimu by vyžadovalo nové potvrzení.",
       "links": [
@@ -11425,9 +11425,23 @@
           "line_id": "case-ukraine-grid-20261226-plan",
           "claim": "Ukrenergo 25. prosince oznámilo na 26. prosince rozpis hodinových odstávek a omezení příkonu pro průmysl ve většině oblastí.",
           "independence_basis": "Vlastní plán provozovatele vydaný před nočním útokem, bez údaje o skutečné realizaci."
+        },
+        {
+          "evidence_id": "statement-20261226-dtek-kyiv-emergency",
+          "role": "followup",
+          "line_id": "case-ukraine-grid-20261226-dist",
+          "claim": "DTEK ráno ohlásil nouzové vypínání v celém Kyjevě. Po nočním útoku obnovil napájení 265 tisíc domácností, část města zůstávala bez elektřiny.",
+          "independence_basis": "Provozní zpráva distributora, odlišná od zprávy provozovatele přenosové soustavy."
+        },
+        {
+          "evidence_id": "statement-20261226-ukrenergo-dnipro",
+          "role": "followup",
+          "line_id": "case-ukraine-grid-20261226-power",
+          "claim": "Ukrenergo večer potvrdilo po ostřelování rozsáhlý výpadek v Dnipru a okolí. Na 27. prosince oznámilo hodinové odstávky a omezení příkonu průmyslu ve většině oblastí.",
+          "independence_basis": "Provozovatel sítě popsal výpadek, distributor též popisuje poruchu. Stejnou událost počítám jednou."
         }
       ],
-      "reviewed_at": "2026-12-26T08:10:30+01:00",
+      "reviewed_at": "2026-12-27T07:19:03+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-27T08:10:30+01:00",
       "next_action": "Ověřit první vlastní potvrzení provozovatele pro tento den, odděleně od rozvrhu a hlášení distributorů."
@@ -11439,7 +11453,7 @@
       "areas": [
         "UKR"
       ],
-      "summary": "V předběžném souhrnu od 25. prosince 23:00 do 26. prosince 08:30 kyjevského času ukrajinské letectvo uvádí balistické střely a 73 dronů včetně klamných. V době bilance útok pokračoval. Ruské ministerstvo oznámilo noční úder po skončení příměří. Tvrdí, že v Kyjevě zasáhlo energetický objekt a na moři nákladní loď mířící na Ukrajinu. Kyjevský starosta ohlásil po zásahu infrastruktury přerušení dodávek vody na levém a části pravého břehu. Obnova probíhala.",
+      "summary": "V předběžném souhrnu od 25. prosince 23:00 do 26. prosince 08:30 kyjevského času ukrajinské letectvo uvádí balistické střely a 73 dronů včetně klamných. V době bilance útok pokračoval. Ruské ministerstvo oznámilo noční úder po skončení příměří. Tvrdí, že v Kyjevě zasáhlo energetický objekt a na moři nákladní loď mířící na Ukrajinu. Kyjevský starosta ohlásil po zásahu infrastruktury přerušení dodávek vody na levém a části pravého břehu. Obnova probíhala. Starosta po ranním hlášení výpadků uvedl, že městské služby dále obnovují vodu i elektřinu. Volodymyr Zelenskyj uvedl, že po posledních dvou útocích zůstalo v Kyjevě bez vytápění nejméně 3 000 bytových domů.",
       "russian_involvement": "russian_caused",
       "attribution_basis": "Obnovení dřívějšího způsobu útoků po krátkém omezení nevypovídá samo o trvalé změně tempa.",
       "links": [
@@ -11463,9 +11477,23 @@
           "line_id": "case-ukraine-night-20261226-water",
           "claim": "Kyjevský starosta ohlásil po zásahu infrastruktury přerušení dodávek vody na levém a části pravého břehu. Obnova probíhala.",
           "independence_basis": "Samostatná obecní linie k dopadu na službu. Převzetí městským kanálem nepřidává nový důkaz."
+        },
+        {
+          "evidence_id": "report-20261226-kyiv-repairs",
+          "role": "followup",
+          "line_id": "case-ukraine-night-20261226-water",
+          "claim": "Starosta po ranním hlášení výpadků uvedl, že městské služby dále obnovují vodu i elektřinu.",
+          "independence_basis": "Následná zpráva radnice o trvání následků jednoho útoku. Bez další váhy pro atribuci."
+        },
+        {
+          "evidence_id": "report-20261226-kyiv-heating",
+          "role": "followup",
+          "line_id": "case-ukraine-night-20261226-heat",
+          "claim": "Volodymyr Zelenskyj uvedl, že po posledních dvou útocích zůstalo v Kyjevě bez vytápění nejméně 3 000 bytových domů.",
+          "independence_basis": "Souhrn z vládní porady se může opírat o městská data. Nový je údaj o vytápění, nikoli nezávislé ověření každého zásahu."
         }
       ],
-      "reviewed_at": "2026-12-26T08:10:30+01:00",
+      "reviewed_at": "2026-12-27T07:19:03+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-27T08:10:30+01:00",
       "next_action": "Prověřit obnovu služeb, aktualizaci bilance letectva a nezávislé potvrzení zprávy o nákladní lodi."
@@ -11543,7 +11571,182 @@
       "case_status": "open",
       "next_check_by": "2026-12-27T08:12:15+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-poland-drone-20261226",
+      "title": "Polské velení hlásí vlet dronu, příčina se prověřuje",
+      "kind": "incident",
+      "areas": [
+        "POL"
+      ],
+      "summary": "Polské velitelství ohlásilo vlet dronu z Ukrajiny a označilo jej za ruský. Podle předběžného závěru jej nejspíš vychýlilo ukrajinské elektronické rušení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Vychýlení při útoku na Ukrajinu vysvětluje přelet i bez záměru zasáhnout Polsko. Definitivní závěr o příčině chybí.",
+      "links": [
+        {
+          "evidence_id": "report-20261226-poland-drone-crossing",
+          "role": "first_report",
+          "line_id": "case-poland-drone-20261226-pl",
+          "claim": "Polské velitelství ohlásilo vlet dronu z Ukrajiny a označilo jej za ruský. Podle předběžného závěru jej nejspíš vychýlilo ukrajinské elektronické rušení.",
+          "independence_basis": "Přímá citace vojenského sdělení. Mluvčí pro Radio ZET a informace ministra o nálezu doplňují stejný případ. Nejde o další nezávislé určení původu."
+        }
+      ],
+      "reviewed_at": "2026-12-27T07:19:03+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-28T07:19:03+01:00",
+      "next_action": "Ověřit závěr vyšetřovatelů o trase a příčině, případné škody, zranění a cílení."
+    },
+    {
+      "id": "case-finland-aircraft-20261225",
+      "title": "Finsko vyšetřuje možný přelet ruského An-124",
+      "kind": "incident",
+      "areas": [
+        "FIN"
+      ],
+      "summary": "Finská pohraniční stráž podle Yle vyšetřuje podezření, že ruský vojenský dopravní letoun An-124 v pátek večer asi na dvě minuty vletěl do finského vzdušného prostoru nad Finským zálivem. Finská diplomacie potvrdila Yle, že si kvůli podezření na narušení vzdušného prostoru letounem znovu předvolala ruského velvyslance.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "V úvahu připadá navigační odchylka. Úmysl, použití zbraně ani spojení s raketou z 23. prosince nejsou doloženy.",
+      "links": [
+        {
+          "evidence_id": "report-20261225-finland-transport-airspace",
+          "role": "first_report",
+          "line_id": "case-finland-aircraft-20261225-fi",
+          "claim": "Finská pohraniční stráž podle Yle vyšetřuje podezření, že ruský vojenský dopravní letoun An-124 v pátek večer asi na dvě minuty vletěl do finského vzdušného prostoru nad Finským zálivem.",
+          "independence_basis": "Yle uvádí závěry pohraniční stráže, aktualizace téhož článku je jediná linie."
+        },
+        {
+          "evidence_id": "response-20261226-finland-ambassador-aircraft",
+          "role": "followup",
+          "line_id": "case-finland-aircraft-20261225-dipl",
+          "claim": "Finská diplomacie potvrdila Yle, že si kvůli podezření na narušení vzdušného prostoru letounem znovu předvolala ruského velvyslance.",
+          "independence_basis": "Vlastní vyjádření diplomacie dokládá reakci, nikoli výsledek leteckého vyšetřování."
+        }
+      ],
+      "reviewed_at": "2026-12-27T07:19:03+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-28T07:19:03+01:00",
+      "next_action": "Ověřit výsledek finského šetření letu nezávisle na incidentu s raketou."
+    },
+    {
+      "id": "case-ukraine-newyear-warning-20261226",
+      "title": "Zelenskyj varuje před možným útokem před Novým rokem",
+      "kind": "assessment",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Zelenskyj s odvoláním na vojenskou rozvědku varoval, že několik dní před Novým rokem může Rusko podniknout masivní útok. Zpravodajský podklad nezveřejnil.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Veřejné varování slouží i civilní ochraně a diplomatickému tlaku. Konkrétní datum, rozsah ani rozhodnutí neověřeny.",
+      "links": [
+        {
+          "evidence_id": "warning-20261226-ukraine-new-year",
+          "role": "first_report",
+          "line_id": "case-ukraine-newyear-warning-20261226-warn",
+          "claim": "Zelenskyj s odvoláním na vojenskou rozvědku varoval, že několik dní před Novým rokem může Rusko podniknout masivní útok. Zpravodajský podklad nezveřejnil.",
+          "independence_basis": "HUR prostřednictvím prezidenta. Přepis projevu a veřejný kanál jsou jedna linie."
+        }
+      ],
+      "reviewed_at": "2026-12-27T07:19:03+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-28T07:19:03+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-black-sea-russian-claim-20261226",
+      "title": "Moskva tvrdí, že ve dne zasáhla nákladní loď",
+      "kind": "incident",
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "summary": "Ruské ministerstvo tvrdí, že při denních úderech zasáhlo v Černém moři nákladní loď s vojenským nákladem pro Ukrajinu.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Bez identifikace plavidla, vlajky a nezávislé bilance nelze vyloučit opakování nočního tvrzení či odlišný účel přepravy.",
+      "links": [
+        {
+          "evidence_id": "claim-20261226-russia-black-sea-daytime",
+          "role": "first_report",
+          "line_id": "case-black-sea-russian-claim-20261226-ship",
+          "claim": "Ruské ministerstvo tvrdí, že při denních úderech zasáhlo v Černém moři nákladní loď s vojenským nákladem pro Ukrajinu.",
+          "independence_basis": "Jeden válčící stát. Nesčítám plavidla z nočního a denního sdělení."
+        }
+      ],
+      "reviewed_at": "2026-12-27T07:19:03+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-28T07:19:03+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-night-20261227",
+      "title": "Ukrajinské letectvo předběžně hlásí 229 dronů včetně klamných",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Od 18:00 kyjevského času 26. prosince hlásilo letectvo 229 dronů včetně klamných. K 08:00 evidovalo 192 sestřelených či potlačených, zásahy na 24 místech a trosky na devíti. Útok pokračoval.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Jiná délka sledování a klamné cíle omezují srovnání s minulou nocí. Počet zásahů nelze odvodit odečtením a další vlna sama neurčuje trend.",
+      "links": [
+        {
+          "evidence_id": "report-20261227-ukraine-air-attack",
+          "role": "first_report",
+          "line_id": "case-ukraine-night-20261227-air",
+          "claim": "Od 18:00 kyjevského času 26. prosince hlásilo letectvo 229 dronů včetně klamných. K 08:00 evidovalo 192 sestřelených či potlačených, zásahy na 24 místech a trosky na devíti. Útok pokračoval.",
+          "independence_basis": "Jedno hlášení letectva. Dřívější prezidentské varování neověřuje počty ani totožnost předvídané vlny."
+        }
+      ],
+      "reviewed_at": "2026-12-27T07:19:03+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-28T07:19:03+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-belarus-holiday-duty-20261226",
+      "title": "Minsk popisuje službu o svátcích jako plánovanou",
+      "kind": "assessment",
+      "areas": [
+        "BLR"
+      ],
+      "summary": "Běloruský ministr obrany podle svého úřadu informoval prezidenta o plánované sváteční službě protivzdušné obrany a ostraze jižní hranice.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Úřad může utajit další úkoly. Zpráva dokládá obsah sdělení a sama nevylučuje přípravy.",
+      "links": [
+        {
+          "evidence_id": "statement-20261226-belarus-holiday-duty",
+          "role": "first_report",
+          "line_id": "case-belarus-holiday-duty-20261226-training",
+          "claim": "Běloruský ministr obrany podle svého úřadu informoval prezidenta o plánované sváteční službě protivzdušné obrany a ostraze jižní hranice.",
+          "independence_basis": "Ministerský web a veřejný kanál jsou stejná instituce."
+        }
+      ],
+      "reviewed_at": "2026-12-27T07:19:03+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ukraine-north-20261227",
+      "title": "Ukrajinský štáb dál nevidí na severu útočné uskupení",
+      "kind": "assessment",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrajinský štáb ráno na volyňském a poleském směru opět nehlásí známky vzniku útočného uskupení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Místní pozorování má menší vypovídací hodnotu pro malé jednotky, letectvo a aktivitu v jiných směrech.",
+      "links": [
+        {
+          "evidence_id": "report-20261227-ukraine-northern-front",
+          "role": "first_report",
+          "line_id": "case-ukraine-north-20261227-north",
+          "claim": "Ukrajinský štáb ráno na volyňském a poleském směru opět nehlásí známky vzniku útočného uskupení.",
+          "independence_basis": "Nový časový řez stejné ukrajinské řady, oddělený od sdělení Minsku."
+        }
+      ],
+      "reviewed_at": "2026-12-27T07:19:03+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
     }
   ],
-  "review_note": "Nové primární výroky a jejich zdrojové vazby při kontrole 26. prosince 2026."
+  "review_note": "Nové primární výroky a jejich zdrojové vazby při kontrole 27. prosince 2026."
 }

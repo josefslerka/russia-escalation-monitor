@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-26T08:12:15+01:00",
+  "reviewed_at": "2026-12-27T07:19:03+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -6664,22 +6664,105 @@
       ],
       "title": "Severští a pobaltští lídři po incidentu ve Finsku znovu podpořili Ukrajinu",
       "note": "Finsko, regionální obrana a podpora Ukrajiny. Jde o ohlášený záměr, bez přiřazení jednotlivým pobaltským státům."
+    },
+    "report-20261226-poland-drone-crossing": {
+      "areas": [
+        "POL"
+      ],
+      "title": "Polské velení hlásí vlet dronu, příčina se prověřuje",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261225-finland-transport-airspace": {
+      "areas": [
+        "FIN"
+      ],
+      "title": "Finsko vyšetřuje možný přelet ruského An-124",
+      "note": "Předmětem je možný zásah do finského vzdušného prostoru. Datum události je místní, čas popsán jen jako večer."
+    },
+    "response-20261226-finland-ambassador-aircraft": {
+      "areas": [
+        "FIN"
+      ],
+      "title": "Finská diplomacie podle Yle znovu předvolala velvyslance",
+      "note": "Finská diplomatická reakce, den oznámení. Čas uskutečnění schůzky není znám."
+    },
+    "statement-20261226-dtek-kyiv-emergency": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "DTEK hlásí nouzové vypínání v Kyjevě a dílčí obnovu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261226-ukrenergo-dnipro": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo potvrzuje výpadek v Dnipru po ostřelování",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261226-kyiv-repairs": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Kyjev podle starosty dál obnovuje vodu a elektřinu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261226-kyiv-heating": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Prezident Ukrajiny hlásí po dvou útocích domy bez tepla",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "warning-20261226-ukraine-new-year": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Zelenskyj varuje před možným útokem před Novým rokem",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261226-russia-black-sea-daytime": {
+      "areas": [
+        "BLACK_SEA"
+      ],
+      "title": "Moskva tvrdí, že ve dne zasáhla nákladní loď",
+      "note": "Pouze Černé moře. Jurisdikce, konkrétní poloha a příslušnost lodi nejsou ověřeny."
+    },
+    "report-20261227-ukraine-air-attack": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské letectvo předběžně hlásí 229 dronů včetně klamných",
+      "note": "Čas začátku intervalu hlášení. Ranní součet z 27. prosince byl předběžný."
+    },
+    "statement-20261226-belarus-holiday-duty": {
+      "areas": [
+        "BLR"
+      ],
+      "title": "Minsk popisuje službu o svátcích jako plánovanou",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261227-ukraine-northern-front": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinský štáb dál nevidí na severu útočné uskupení",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
     }
   },
   "review_scope": [
-    "assessment-20261225-finland-kh101",
-    "decree-20261225-russia-conscription-995",
-    "statement-20261226-ukraine-truce-balance",
-    "claim-20261225-russia-truce-balance",
-    "statement-20261225-ukrenergo-morning",
-    "statement-20261225-dtek-city-outages",
-    "notice-20261225-ukrenergo-dec26",
-    "report-20261226-ukraine-air-return",
-    "claim-20261226-russia-strike-resumption",
-    "report-20261226-kyiv-water",
-    "report-20261226-ukraine-northern-front",
-    "statement-20261226-belarus-training",
-    "statement-20261225-nb8-ukraine-support"
+    "report-20261226-poland-drone-crossing",
+    "report-20261225-finland-transport-airspace",
+    "response-20261226-finland-ambassador-aircraft",
+    "statement-20261226-dtek-kyiv-emergency",
+    "statement-20261226-ukrenergo-dnipro",
+    "report-20261226-kyiv-repairs",
+    "report-20261226-kyiv-heating",
+    "warning-20261226-ukraine-new-year",
+    "claim-20261226-russia-black-sea-daytime",
+    "report-20261227-ukraine-air-attack",
+    "statement-20261226-belarus-holiday-duty",
+    "report-20261227-ukraine-northern-front"
   ],
-  "review_note": "Revize nových položek podle geografického předmětu. Rozlišeno finské vzdušné území, běloruský výcvik a situace na Ukrajině. U tvrzení o lodi neurčuji polohu. Poloha neurčuje původce. Starší anotace zachovány."
+  "review_note": "Revize nových položek podle geografického předmětu. Rozlišeno polský a finský vzdušný prostor, běloruská služba a situace na Ukrajině. U tvrzení o lodi pouze Černé moře. Poloha neurčuje původce. Starší anotace zachovány."
 }
