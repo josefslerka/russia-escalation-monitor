@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-27T07:19:03+01:00",
+  "reviewed_at": "2026-12-28T07:42:25+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -6748,21 +6748,97 @@
       ],
       "title": "Ukrajinský štáb dál nevidí na severu útočné uskupení",
       "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261227-poland-forensic-findings": {
+      "areas": [
+        "POL"
+      ],
+      "title": "Polská prokuratura uvádí části hlavice a škody ve třech hospodářstvích",
+      "note": "Polské území. Čas události označuje dříve hlášený vstup do vzdušného prostoru, nikoli přesný okamžik dopadu. Přítomnost hlavice neurčuje cíl."
+    },
+    "report-20261227-poland-local-damage": {
+      "areas": [
+        "POL"
+      ],
+      "title": "Vojvoda hlásí poškozená okna ve dvou budovách",
+      "note": "Stejný polský incident a čas vstupu. Dvě jednotky popisu škod netvoří dvě události."
+    },
+    "statement-20261227-finland-missile-examination": {
+      "areas": [
+        "FIN"
+      ],
+      "title": "Finská policie zkoumá, kam měla mířit střela z 23. prosince",
+      "note": "Čas původního incidentu. Díly policie odvezla 26. prosince, 27. prosince zrušila uzávěru."
+    },
+    "order-20261225-russia-conscription-959": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Ruský rozkaz č. 959 provádí řádný odvod pro rok 2027",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261227-dtek-kyiv-schedules": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "DTEK v Kyjevě hlásí návrat k rozpisu odstávek",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "schedule-20261227-ukrenergo-dec28": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo oznámilo plán odstávek na 28. prosince",
+      "note": "Ukrajina. Událostí je zveřejnění rozpisu dne 27. prosince. Provozní den 28. prosince je plánovaný."
+    },
+    "report-20261228-ukraine-air-attack": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské letectvo předběžně uvádí 197 dronů včetně klamných",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261228-russia-infrastructure-strikes": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ruské ministerstvo uvádí zásahy na Ukrajině, rozsah se ověřuje",
+      "note": "Ukrajina podle předmětu hlášení. Přesný interval zásahů nezjištěn, slučování s noční bilancí je pouze pracovní."
+    },
+    "report-20261227-kyiv-injuries": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Starosta Kyjeva večer hlásil šest zraněných",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261227-belarus-inspections": {
+      "areas": [
+        "BLR"
+      ],
+      "title": "Běloruský ministr mluví o potřebě dalších prověrek",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261228-ukraine-northern-front": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinský štáb na severu nehlásí formování útočného uskupení",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
     }
   },
   "review_scope": [
-    "report-20261226-poland-drone-crossing",
-    "report-20261225-finland-transport-airspace",
-    "response-20261226-finland-ambassador-aircraft",
-    "statement-20261226-dtek-kyiv-emergency",
-    "statement-20261226-ukrenergo-dnipro",
-    "report-20261226-kyiv-repairs",
-    "report-20261226-kyiv-heating",
-    "warning-20261226-ukraine-new-year",
-    "claim-20261226-russia-black-sea-daytime",
-    "report-20261227-ukraine-air-attack",
-    "statement-20261226-belarus-holiday-duty",
-    "report-20261227-ukraine-northern-front"
+    "report-20261227-poland-forensic-findings",
+    "report-20261227-poland-local-damage",
+    "statement-20261227-finland-missile-examination",
+    "order-20261225-russia-conscription-959",
+    "statement-20261227-dtek-kyiv-schedules",
+    "schedule-20261227-ukrenergo-dec28",
+    "report-20261228-ukraine-air-attack",
+    "claim-20261228-russia-infrastructure-strikes",
+    "report-20261227-kyiv-injuries",
+    "statement-20261227-belarus-inspections",
+    "report-20261228-ukraine-northern-front"
   ],
-  "review_note": "Revize nových položek podle geografického předmětu. Rozlišeno polský a finský vzdušný prostor, běloruská služba a situace na Ukrajině. U tvrzení o lodi pouze Černé moře. Poloha neurčuje původce. Starší anotace zachovány."
+  "review_note": "Revize nových položek podle geografického předmětu. Jedno polské vyšetřování s dílčími sděleními o místních škodách, oddělené finské vyšetřování, běloruské vyjádření, ruská branná povinnost a důsledky útoků na Ukrajině. Poloha neurčuje původce. Starší anotace zachovány."
 }

@@ -17890,6 +17890,125 @@
       "priority": 2,
       "cadence_days": 30,
       "tier": 1
+    },
+    {
+      "id": "outlet-9cb157677477",
+      "name": "lublin112.pl",
+      "url": "https://www.lublin112.pl/",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-f4f2acccc50c",
+      "name": "radio.rzeszow.pl",
+      "url": "https://radio.rzeszow.pl/",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-c59c4367e454",
+      "name": "web.rdc.pl",
+      "url": "https://web.rdc.pl/",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-af11591c37d2",
+      "name": "piipaa.fi",
+      "url": "https://piipaa.fi/",
+      "areas": [
+        "FIN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-be3cb9fbbdf3",
+      "name": "police.be",
+      "url": "https://www.police.be/",
+      "areas": [
+        "BEL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-35f9a883a07c",
+      "name": "politiaromana.ro",
+      "url": "https://politiaromana.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-28f665fbfcf4",
+      "name": "defense.gov",
+      "url": "https://www.defense.gov/",
+      "areas": [
+        "USA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

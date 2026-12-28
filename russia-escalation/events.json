@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-27T07:19:03+01:00",
+  "reviewed_at": "2026-12-28T07:42:25+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -11002,7 +11002,7 @@
       "areas": [
         "FIN"
       ],
-      "summary": "Podle armády překročil jediný objekt, bezpilotní stroj nebo střela, východní hranici Finska v 11:18 místního času. Obrana uvedla zásah v 11:53, letectvo v 11:55. Armáda nezjistila další objekty ani přímou vojenskou hrozbu. Pohraniční stráž zahájila vyšetřování podezření na narušení území. Uvedla, že je ve spojení s ruskými protějšky. Podle ranní aktualizace finská policie lokalizovala a zajistila místo dopadu. Čas nálezu a původ objektu nezveřejnila. Helsingin Sanomat uvádějí podle jediného nejmenovaného zdroje z úřadů možnost ukrajinského původu. Veřejná identifikace chybí. Finské vyšetřování označuje objekt sestřelený 23. prosince za velmi pravděpodobnou ruskou střelu Ch-101. Úřady zatím nevidí důvod předpokládat úmyslné zacílení na Finsko ani přímou vojenskou hrozbu.",
+      "summary": "Podle armády překročil jediný objekt, bezpilotní stroj nebo střela, východní hranici Finska v 11:18 místního času. Obrana uvedla zásah v 11:53, letectvo v 11:55. Armáda nezjistila další objekty ani přímou vojenskou hrozbu. Pohraniční stráž zahájila vyšetřování podezření na narušení území. Uvedla, že je ve spojení s ruskými protějšky. Podle ranní aktualizace finská policie lokalizovala a zajistila místo dopadu. Čas nálezu a původ objektu nezveřejnila. Helsingin Sanomat uvádějí podle jediného nejmenovaného zdroje z úřadů možnost ukrajinského původu. Veřejná identifikace chybí. Finské vyšetřování označuje objekt sestřelený 23. prosince za velmi pravděpodobnou ruskou střelu Ch-101. Úřady zatím nevidí důvod předpokládat úmyslné zacílení na Finsko ani přímou vojenskou hrozbu. Policie ukončila ohledání místa dopadu, převezla části střely a zkoumá elektroniku. Původní cíl patří mezi otázky vyšetřování.",
       "russian_involvement": "unknown",
       "attribution_basis": "Směr příletu, obranná reakce a nalezení místa dopadu potvrzují incident. Odesílatele ani cíl letu neurčují.",
       "links": [
@@ -11040,12 +11040,19 @@
           "line_id": "case-finland-interception-20261223-investigation",
           "claim": "Finské vyšetřování označuje objekt sestřelený 23. prosince za velmi pravděpodobnou ruskou střelu Ch-101. Úřady zatím nevidí důvod předpokládat úmyslné zacílení na Finsko ani přímou vojenskou hrozbu.",
           "independence_basis": "Jde o nové úřední vyhodnocení téhož průletu. Vystoupení prezidenta a jeho převzetí médii netvoří další atribuci."
+        },
+        {
+          "evidence_id": "statement-20261227-finland-missile-examination",
+          "role": "followup",
+          "line_id": "case-finland-interception-20261223-pol",
+          "claim": "Policie ukončila ohledání místa dopadu, převezla části střely a zkoumá elektroniku. Původní cíl patří mezi otázky vyšetřování.",
+          "independence_basis": "Přímá aktualizace KRP u původního zásahu, odlišná od podezření na přelet letadla 25. prosince."
         }
       ],
-      "reviewed_at": "2026-12-26T08:10:30+01:00",
+      "reviewed_at": "2026-12-28T07:42:25+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-25T08:01:57+01:00",
-      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+      "next_action": "Prověřit odborné posouzení elektroniky a původního cíle střely nezávisle na incidentu s letadlem."
     },
     {
       "id": "case-romania-black-sea-warning-20261223",
@@ -11391,7 +11398,7 @@
       "areas": [
         "RUS"
       ],
-      "summary": "Prezident nařídil od 1. ledna do 31. prosince 2027 řádný odvod 286 000 občanů ve věku 18 až 30 let, kteří nejsou v záloze a podléhají základní službě.",
+      "summary": "Prezident nařídil od 1. ledna do 31. prosince 2027 řádný odvod 286 000 občanů ve věku 18 až 30 let, kteří nejsou v záloze a podléhají základní službě. Ministerstvo zveřejnilo prováděcí rozkaz z 25. prosince k dekretu č. 995. Pro rok 2027 ukládá organizovat řádný odvod občanů ve věku 18 až 30 let mimo zálohu.",
       "russian_involvement": "russian_caused",
       "attribution_basis": "Rozsah odpovídá ročnímu plánu běžné služby. Výnos nevyhlašuje novou mimořádnou mobilizaci.",
       "links": [
@@ -11401,9 +11408,16 @@
           "line_id": "case-russia-conscription-2027-995-order",
           "claim": "Prezident nařídil od 1. ledna do 31. prosince 2027 řádný odvod 286 000 občanů ve věku 18 až 30 let, kteří nejsou v záloze a podléhají základní službě.",
           "independence_basis": "Obě strany podepsaného výnosu, položka registru a oznámení ministerstva představují jeden právní akt. Datum události je podpis."
+        },
+        {
+          "evidence_id": "order-20261225-russia-conscription-959",
+          "role": "followup",
+          "line_id": "case-russia-conscription-2027-995-order",
+          "claim": "Ministerstvo zveřejnilo prováděcí rozkaz z 25. prosince k dekretu č. 995. Pro rok 2027 ukládá organizovat řádný odvod občanů ve věku 18 až 30 let mimo zálohu.",
+          "independence_basis": "Prováděcí akt v téže správní linii jako dekret č. 995. Datum rozkazu odlišeno od zveřejnění na kanálu ministerstva."
         }
       ],
-      "reviewed_at": "2026-12-26T08:10:30+01:00",
+      "reviewed_at": "2026-12-28T07:42:25+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-27T08:10:30+01:00",
       "next_action": "Oddělit nástup v roce 2027 od mimořádného povolání záloh a praxi v regionech."
@@ -11579,7 +11593,7 @@
       "areas": [
         "POL"
       ],
-      "summary": "Polské velitelství ohlásilo vlet dronu z Ukrajiny a označilo jej za ruský. Podle předběžného závěru jej nejspíš vychýlilo ukrajinské elektronické rušení.",
+      "summary": "Polské velitelství ohlásilo vlet dronu z Ukrajiny a označilo jej za ruský. Podle předběžného závěru jej nejspíš vychýlilo ukrajinské elektronické rušení. Podle prokurátora ukazují motor a části bojové hlavice na typ Geran-5. Vyšetřovatelé vyloučili střelu Ch-101, našli stopy výbuchu a uvedli škody ve třech hospodářstvích, hlavně rozbité sklo. Přesné místo výroby zůstává neznámé. Vojvoda oznámil po pádu dronu poškozená okna ve dvou budovách. Jde o časnější a jinak vymezený údaj než pozdější bilance prokuratury.",
       "russian_involvement": "unknown",
       "attribution_basis": "Vychýlení při útoku na Ukrajinu vysvětluje přelet i bez záměru zasáhnout Polsko. Definitivní závěr o příčině chybí.",
       "links": [
@@ -11589,12 +11603,26 @@
           "line_id": "case-poland-drone-20261226-pl",
           "claim": "Polské velitelství ohlásilo vlet dronu z Ukrajiny a označilo jej za ruský. Podle předběžného závěru jej nejspíš vychýlilo ukrajinské elektronické rušení.",
           "independence_basis": "Přímá citace vojenského sdělení. Mluvčí pro Radio ZET a informace ministra o nálezu doplňují stejný případ. Nejde o další nezávislé určení původu."
+        },
+        {
+          "evidence_id": "report-20261227-poland-forensic-findings",
+          "role": "followup",
+          "line_id": "case-poland-drone-20261226-pl",
+          "claim": "Podle prokurátora ukazují motor a části bojové hlavice na typ Geran-5. Vyšetřovatelé vyloučili střelu Ch-101, našli stopy výbuchu a uvedli škody ve třech hospodářstvích, hlavně rozbité sklo. Přesné místo výroby zůstává neznámé.",
+          "independence_basis": "Aktualizace v 16:53 místního času v článku z 15:26. Zjištění vyšetřovatelů a vojenské policie pocházejí z téhož místa. Přetisky nepřidávají potvrzení původce."
+        },
+        {
+          "evidence_id": "report-20261227-poland-local-damage",
+          "role": "followup",
+          "line_id": "case-poland-drone-20261226-damage",
+          "claim": "Vojvoda oznámil po pádu dronu poškozená okna ve dvou budovách. Jde o časnější a jinak vymezený údaj než pozdější bilance prokuratury.",
+          "independence_basis": "Civilní hlášení ke stejnému dopadu. Podklady se mohou překrývat s ohledáním, počty budov a hospodářství nelze sečíst. Nedokládá původ dronu."
         }
       ],
-      "reviewed_at": "2026-12-27T07:19:03+01:00",
+      "reviewed_at": "2026-12-28T07:42:25+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-28T07:19:03+01:00",
-      "next_action": "Ověřit závěr vyšetřovatelů o trase a příčině, případné škody, zranění a cílení."
+      "next_action": "Ověřit laboratorní závěr o příčině, původním cíli a případné doložení úmyslu vůči Polsku."
     },
     {
       "id": "case-finland-aircraft-20261225",
@@ -11706,7 +11734,7 @@
       "areas": [
         "BLR"
       ],
-      "summary": "Běloruský ministr obrany podle svého úřadu informoval prezidenta o plánované sváteční službě protivzdušné obrany a ostraze jižní hranice.",
+      "summary": "Běloruský ministr obrany podle svého úřadu informoval prezidenta o plánované sváteční službě protivzdušné obrany a ostraze jižní hranice. Ministr obrany v rozhovoru hodnotil letošní prověrky a mluvil o potřebě dalších neohlášených kontrol.",
       "russian_involvement": "unknown",
       "attribution_basis": "Úřad může utajit další úkoly. Zpráva dokládá obsah sdělení a sama nevylučuje přípravy.",
       "links": [
@@ -11716,9 +11744,16 @@
           "line_id": "case-belarus-holiday-duty-20261226-training",
           "claim": "Běloruský ministr obrany podle svého úřadu informoval prezidenta o plánované sváteční službě protivzdušné obrany a ostraze jižní hranice.",
           "independence_basis": "Ministerský web a veřejný kanál jsou stejná instituce."
+        },
+        {
+          "evidence_id": "statement-20261227-belarus-inspections",
+          "role": "followup",
+          "line_id": "case-belarus-holiday-duty-20261226-training",
+          "claim": "Ministr obrany v rozhovoru hodnotil letošní prověrky a mluvil o potřebě dalších neohlášených kontrol.",
+          "independence_basis": "Rozhovor téhož ministra, který podával zprávu prezidentovi. ONT, web a přepis resortu jsou jedna linie."
         }
       ],
-      "reviewed_at": "2026-12-27T07:19:03+01:00",
+      "reviewed_at": "2026-12-28T07:42:25+01:00",
       "case_status": "closed",
       "next_check_by": null,
       "next_action": null
@@ -11746,7 +11781,134 @@
       "case_status": "closed",
       "next_check_by": null,
       "next_action": null
+    },
+    {
+      "id": "case-ukraine-grid-20261227",
+      "title": "DTEK v Kyjevě hlásí návrat k rozpisu odstávek",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Distributor hlásil stabilizaci v Kyjevě a návrat k rozpisu odstávek.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Opravy mohou obnovit předvídatelný režim i při pokračujícím nedostatku elektřiny.",
+      "links": [
+        {
+          "evidence_id": "statement-20261227-dtek-kyiv-schedules",
+          "role": "first_report",
+          "line_id": "case-ukraine-grid-20261227-dist",
+          "claim": "Distributor hlásil stabilizaci v Kyjevě a návrat k rozpisu odstávek.",
+          "independence_basis": "Místní provozní informace distributora o změně režimu. Nedokládá celostátní nouzové opatření Ukrenerga."
+        }
+      ],
+      "reviewed_at": "2026-12-28T07:42:25+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-29T07:42:25+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-grid-20261228",
+      "title": "Ukrenergo oznámilo plán odstávek na 28. prosince",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Provozovatel na 28. prosince ohlásil hodinové odstávky ve většině oblastí a omezení příkonu průmyslu.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Plánované řízení spotřeby nelze započítat jako už zavedená nouzová omezení.",
+      "links": [
+        {
+          "evidence_id": "schedule-20261227-ukrenergo-dec28",
+          "role": "first_report",
+          "line_id": "case-ukraine-grid-20261228-power",
+          "claim": "Provozovatel na 28. prosince ohlásil hodinové odstávky ve většině oblastí a omezení příkonu průmyslu.",
+          "independence_basis": "Primární oznámení provozovatele den před plánovanou účinností. Místní rozpisy nepředstavují další potvrzení."
+        }
+      ],
+      "reviewed_at": "2026-12-28T07:42:25+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-29T07:42:25+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-night-20261228",
+      "title": "Ukrajinské letectvo předběžně uvádí 197 dronů včetně klamných",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Letectvo předběžně uvádí 197 dronů včetně klamných od večera 27. prosince, 165 sestřelených či potlačených a zásahy na 15 místech. Útok při hlášení ještě pokračoval. Ruské ministerstvo tvrdí, že při útocích drony zasáhlo dopravní, energetickou a přístavní infrastrukturu na Ukrajině.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Další vlna odpovídá pokračující kampani. Počty zahrnují klamné cíle a nelze z nich dopočítat počet zásahů.",
+      "links": [
+        {
+          "evidence_id": "report-20261228-ukraine-air-attack",
+          "role": "first_report",
+          "line_id": "case-ukraine-night-20261228-air",
+          "claim": "Letectvo předběžně uvádí 197 dronů včetně klamných od večera 27. prosince, 165 sestřelených či potlačených a zásahy na 15 místech. Útok při hlášení ještě pokračoval.",
+          "independence_basis": "Jedno situační hlášení letectva. Dílčí poplachy a souhrny převzaté médii nesčítány."
+        },
+        {
+          "evidence_id": "claim-20261228-russia-infrastructure-strikes",
+          "role": "followup",
+          "line_id": "case-ukraine-night-20261228-rus",
+          "claim": "Ruské ministerstvo tvrdí, že při útocích drony zasáhlo dopravní, energetickou a přístavní infrastrukturu na Ukrajině.",
+          "independence_basis": "Vlastní vyjádření druhé strany o útočném úsilí, nikoli nezávislé ověření výsledků nebo ukrajinských počtů."
+        }
+      ],
+      "reviewed_at": "2026-12-28T07:42:25+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-29T07:42:25+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-kyiv-casualties-20261227",
+      "title": "Starosta Kyjeva večer hlásil šest zraněných",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Starosta uvedl šest zraněných v Kyjevě, z toho tři v nemocnicích.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Místní bilance se může měnit a sama neukazuje, že došlo ke změně celé ruské kampaně.",
+      "links": [
+        {
+          "evidence_id": "report-20261227-kyiv-injuries",
+          "role": "first_report",
+          "line_id": "case-kyiv-casualties-20261227-city",
+          "claim": "Starosta uvedl šest zraněných v Kyjevě, z toho tři v nemocnicích.",
+          "independence_basis": "Jedna průběžná městská bilance. Starší počty a přetisky města se nepřičítají. Bez přiřazení ke konkrétní vlně."
+        }
+      ],
+      "reviewed_at": "2026-12-28T07:42:25+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-29T07:42:25+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-north-20261228",
+      "title": "Ukrajinský štáb na severu nehlásí formování útočného uskupení",
+      "kind": "series",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrajinský štáb na volyňském a poleském směru dál nehlásí známky vzniku útočného uskupení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Veřejná zpráva se týká vybraných směrů. Menší nasazení jinde může zachytit se zpožděním.",
+      "links": [
+        {
+          "evidence_id": "report-20261228-ukraine-northern-front",
+          "role": "first_report",
+          "line_id": "case-ukraine-north-20261228-north",
+          "claim": "Ukrajinský štáb na volyňském a poleském směru dál nehlásí známky vzniku útočného uskupení.",
+          "independence_basis": "Nový denní řez stejného štábu, nezávislý na běloruském ministrovi. Stejná denní řada není dalším svědkem."
+        }
+      ],
+      "reviewed_at": "2026-12-28T07:42:25+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
     }
   ],
-  "review_note": "Nové primární výroky a jejich zdrojové vazby při kontrole 27. prosince 2026."
+  "review_note": "Nové primární výroky a jejich zdrojové vazby při kontrole 28. prosince 2026."
 }
