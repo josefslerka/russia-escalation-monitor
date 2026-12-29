@@ -18009,6 +18009,40 @@
       "priority": 2,
       "cadence_days": 30,
       "tier": 1
+    },
+    {
+      "id": "outlet-228f5944e904",
+      "name": "Polská vláda, komunikaty",
+      "url": "https://www.gov.pl/web/po-zamosc/komunikaty",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-362e45e677e3",
+      "name": "TVP Info",
+      "url": "https://www.tvp.info/",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

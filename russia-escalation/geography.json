@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-28T07:42:25+01:00",
+  "reviewed_at": "2026-12-29T08:04:36+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -6825,20 +6825,90 @@
       ],
       "title": "Ukrajinský štáb na severu nehlásí formování útočného uskupení",
       "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "statement-20261228-stubb-russian-missile-call": {
+      "areas": [
+        "FIN"
+      ],
+      "title": "Finsko požaduje objasnění ruské střely z 23. prosince",
+      "note": "Hovor z 28. prosince objasňuje dřívější finský případ. Nezakládá druhý přelet."
+    },
+    "admission-20261228-putin-finland-kh101": {
+      "areas": [
+        "FIN"
+      ],
+      "title": "Putin potvrdil ruskou střelu ve Finsku, závadu zatím nedoložil",
+      "note": "Událost ve Finsku 23. prosince, nové přiznání 28. prosince. Jen původ střely, nikoli cíl."
+    },
+    "denial-20261228-putin-poland-drone": {
+      "areas": [
+        "POL"
+      ],
+      "title": "Putin popřel ruský průnik do Polska, polské šetření pokračuje",
+      "note": "Starší hlášený čas vstupu do polského prostoru. Potvrzen je obsah popření. O původu rozhodnou vyšetřovací podklady."
+    },
+    "confirmation-20261228-ukrenergo-kyiv-emergency": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo potvrdilo nouzové vypínání v Kyjevě a okolí",
+      "note": "Skutečně používaný režim 28. prosince, přesný začátek neznámý."
+    },
+    "explanation-20261228-ukrenergo-kyiv-attack-damage": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo spojilo trvající vypínání s poškozením po ruských útocích",
+      "note": "Stejný případ jako ranní potvrzení režimu. Čas posledního útoku z vyjádření nelze vyčíst."
+    },
+    "delivery-20261228-kyiv-generators": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Kyjev hlásí předání pěti generátorů zdravotníkům",
+      "note": "Místo předání je na Ukrajině. Sídlo dárce není místem výpadku."
+    },
+    "warning-20261228-ukraine-before-second-pause": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Zelenskyj varuje před možným úderem před druhou přestávkou",
+      "note": "Datum varování. Přesný čas ani uskutečnění předpovídaného útoku nejsou doloženy."
+    },
+    "report-20261229-ukraine-air-attack": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské letectvo předběžně hlásí 169 dronů včetně návnad",
+      "note": "Noc z 28. na 29. prosince. Den ranní bilance, přesný konec nebyl hlášen."
+    },
+    "claim-20261229-russia-port-vessel": {
+      "areas": [
+        "UKR",
+        "BLACK_SEA"
+      ],
+      "title": "Ruská obrana tvrdí, že zasáhla přístav a remorkér",
+      "note": "Přístavní část na Ukrajině a širší mořská oblast. Zpráva neurčuje námořní právní režim. 29. prosince je den publikace."
+    },
+    "report-20261229-ukraine-northern-front": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinský štáb ve dvou severních směrech nehlásí útočnou sestavu",
+      "note": "Hodnocené směry na ukrajinské straně. Bez informace o stavu celého Běloruska."
     }
   },
   "review_scope": [
-    "report-20261227-poland-forensic-findings",
-    "report-20261227-poland-local-damage",
-    "statement-20261227-finland-missile-examination",
-    "order-20261225-russia-conscription-959",
-    "statement-20261227-dtek-kyiv-schedules",
-    "schedule-20261227-ukrenergo-dec28",
-    "report-20261228-ukraine-air-attack",
-    "claim-20261228-russia-infrastructure-strikes",
-    "report-20261227-kyiv-injuries",
-    "statement-20261227-belarus-inspections",
-    "report-20261228-ukraine-northern-front"
+    "statement-20261228-stubb-russian-missile-call",
+    "admission-20261228-putin-finland-kh101",
+    "denial-20261228-putin-poland-drone",
+    "confirmation-20261228-ukrenergo-kyiv-emergency",
+    "explanation-20261228-ukrenergo-kyiv-attack-damage",
+    "delivery-20261228-kyiv-generators",
+    "warning-20261228-ukraine-before-second-pause",
+    "report-20261229-ukraine-air-attack",
+    "claim-20261229-russia-port-vessel",
+    "report-20261229-ukraine-northern-front"
   ],
-  "review_note": "Revize nových položek podle geografického předmětu. Jedno polské vyšetřování s dílčími sděleními o místních škodách, oddělené finské vyšetřování, běloruské vyjádření, ruská branná povinnost a důsledky útoků na Ukrajině. Poloha neurčuje původce. Starší anotace zachovány."
+  "review_note": "Revize nových položek podle geografického předmětu. Odděleně Finsko a Polsko, provozní následky na Ukrajině, ruská branná správa a další skutečně doložené geografické předměty. Poloha neurčuje původce. Starší anotace zachovány."
 }
