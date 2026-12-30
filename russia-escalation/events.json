@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-29T08:04:36+01:00",
+  "reviewed_at": "2026-12-30T08:21:17+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -5990,7 +5990,7 @@
       "areas": [
         "RUS"
       ],
-      "summary": "Idite lesom hlásí více oznámení o omezeních rezervistům kvůli elektronickým předvoláním. Zároveň uvádí případy chybějících rozhodnutí v rejstříku a nepotvrzené faktické vynucení. Národní rozsah, regionální synchronizace ani počet skutečně nuceně povolaných nebyly ověřeny. NGO popisuje 33letého rezervistu z Tulské oblasti, který po notifikaci omezení z 30. listopadu získal a splatil krátký bankovní úvěr. V této klientské výpovědi se zákaz úvěru neprojevil. Nejde o nezávislé bankovní ověření ani důkaz funkčnosti všech omezení. Poradna uvádí různé zkušenosti s omezeními rezervistů. V jednom popsaném případě následoval zápis do majetkového registru 3. prosince po rozhodnutí z 29. června. Jinde lidé úkon provedli i po upozornění. Iniciativa popisuje záložníky, kterým v registru zůstává omezení, přestože podle zaslaných odpovědí úřady tvrdí, že je neuložily. Jde o vývoj podání z konce listopadu a prosince.",
+      "summary": "Idite lesom hlásí více oznámení o omezeních rezervistům kvůli elektronickým předvoláním. Zároveň uvádí případy chybějících rozhodnutí v rejstříku a nepotvrzené faktické vynucení. Národní rozsah, regionální synchronizace ani počet skutečně nuceně povolaných nebyly ověřeny. NGO popisuje 33letého rezervistu z Tulské oblasti, který po notifikaci omezení z 30. listopadu získal a splatil krátký bankovní úvěr. V této klientské výpovědi se zákaz úvěru neprojevil. Nejde o nezávislé bankovní ověření ani důkaz funkčnosti všech omezení. Poradna uvádí různé zkušenosti s omezeními rezervistů. V jednom popsaném případě následoval zápis do majetkového registru 3. prosince po rozhodnutí z 29. června. Jinde lidé úkon provedli i po upozornění. Iniciativa popisuje záložníky, kterým v registru zůstává omezení, přestože podle zaslaných odpovědí úřady tvrdí, že je neuložily. Jde o vývoj podání z konce listopadu a prosince. Poradna zveřejnila prosincová svědectví žen o vojenské evidenci, předvolání a předání mobilizačního předpisu při aktualizaci údajů.",
       "russian_involvement": "unknown",
       "attribution_basis": "Jedna poradna přebírá zkušenosti klientů z různých měsíců. Plošné provádění není doloženo.",
       "links": [
@@ -6021,9 +6021,16 @@
           "line_id": "case-reservist-notifications-20261130-reserve",
           "claim": "Iniciativa popisuje záložníky, kterým v registru zůstává omezení, přestože podle zaslaných odpovědí úřady tvrdí, že je neuložily. Jde o vývoj podání z konce listopadu a prosince.",
           "independence_basis": "Jedna poradenská organizace, několik vlastních klientů. Doba a věcný obsah se u jednotlivých podání liší."
+        },
+        {
+          "evidence_id": "claim-20261229-women-registration-orders",
+          "role": "followup",
+          "line_id": "case-reservist-notifications-20261130-orders",
+          "claim": "Poradna zveřejnila prosincová svědectví žen o vojenské evidenci, předvolání a předání mobilizačního předpisu při aktualizaci údajů.",
+          "independence_basis": "Jeden samovýběrový soubor podání, bez ověření jednotlivých dokumentů nebo počtu nezávislých případů. Listopadové počty nepřičteny."
         }
       ],
-      "reviewed_at": "2026-12-19T07:27:29+01:00",
+      "reviewed_at": "2026-12-30T08:21:17+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-02T07:13:57+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -9416,13 +9423,13 @@
     },
     {
       "id": "case-italy-ukraine-aid-20261216",
-      "title": "ANSA popisuje spor o pokračování italské vojenské pomoci",
+      "title": "Italská vláda schválila pokračování rámce pomoci, rozsah dodávek není jasný",
       "kind": "policy",
       "areas": [
         "ITA",
         "UKR"
       ],
-      "summary": "Salvini oznámil, že Liga požádá o zastavení dodávek zbraní Ukrajině. Meloniová podpořila předložení návrhu na prodloužení pomoci do roku 2027.",
+      "summary": "Salvini oznámil, že Liga požádá o zastavení dodávek zbraní Ukrajině. Meloniová podpořila předložení návrhu na prodloužení pomoci do roku 2027. Italská vláda schválila dekret prodlužující možnost poskytovat vojenské vybavení a prostředky civilní ochrany Ukrajině do 31. prosince 2027. Počítá s předchozím stanoviskem parlamentu. Salvini po jednání vlády řekl, že získal příslib neposílat nové zbraně do konce volebního období. Humanitární pomoc podporuje.",
       "russian_involvement": "unknown",
       "attribution_basis": "Spor uvnitř koalice nemusí změnit rozhodnutí vlády. Vliv ruských hrozeb na rozhodování není doložen.",
       "links": [
@@ -9432,12 +9439,26 @@
           "line_id": "case-italy-ukraine-aid-20261216-sal",
           "claim": "Salvini oznámil, že Liga požádá o zastavení dodávek zbraní Ukrajině. Meloniová podpořila předložení návrhu na prodloužení pomoci do roku 2027.",
           "independence_basis": "Jedna agenturní zpráva o dvou odlišných pozicích. Chybí konečný akt a prováděcí výsledek."
+        },
+        {
+          "evidence_id": "decision-20261229-italy-ukraine-extension",
+          "role": "followup",
+          "line_id": "case-italy-ukraine-aid-20261216-ita",
+          "claim": "Italská vláda schválila dekret prodlužující možnost poskytovat vojenské vybavení a prostředky civilní ochrany Ukrajině do 31. prosince 2027. Počítá s předchozím stanoviskem parlamentu.",
+          "independence_basis": "Originál vládního komuniké, část Decreto Ucraina. Mediální přetisky téhož rozhodnutí nepřidávají potvrzení."
+        },
+        {
+          "evidence_id": "report-20261229-salvini-weapons-pledge",
+          "role": "followup",
+          "line_id": "case-italy-ukraine-aid-20261216-sal",
+          "claim": "Salvini po jednání vlády řekl, že získal příslib neposílat nové zbraně do konce volebního období. Humanitární pomoc podporuje.",
+          "independence_basis": "Jeden veřejný výrok citovaný ANSA. Opakování v dalších médiích nepředstavuje samostatné potvrzení dohody ani její realizace."
         }
       ],
-      "reviewed_at": "2026-12-17T08:12:11+01:00",
+      "reviewed_at": "2026-12-30T08:21:17+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-18T08:12:11+01:00",
-      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+      "next_action": "Ověřit rozhodnutí parlamentu a skutečné dodávky, změnu závazků i její příčinu."
     },
     {
       "id": "case-paris-support-20261216",
@@ -11609,14 +11630,14 @@
     },
     {
       "id": "case-poland-drone-20261226",
-      "title": "Polské velení hlásí vlet dronu, příčina se prověřuje",
+      "title": "Polsko přisoudilo dron z 26. prosince Rusku, cíl zůstává nejasný",
       "kind": "incident",
       "areas": [
         "POL"
       ],
-      "summary": "Polské velitelství ohlásilo vlet dronu z Ukrajiny a označilo jej za ruský. Podle předběžného závěru jej nejspíš vychýlilo ukrajinské elektronické rušení. Podle prokurátora ukazují motor a části bojové hlavice na typ Geran-5. Vyšetřovatelé vyloučili střelu Ch-101, našli stopy výbuchu a uvedli škody ve třech hospodářstvích, hlavně rozbité sklo. Přesné místo výroby zůstává neznámé. Vojvoda oznámil po pádu dronu poškozená okna ve dvou budovách. Jde o časnější a jinak vymezený údaj než pozdější bilance prokuratury. Putin odmítl ruský původ narušení polského vzdušného prostoru. Argumentoval zásahem určeného cíle na Ukrajině. Jeho popření je v rozporu s předběžnými polskými zjištěními o stroji Geraň-5.",
+      "summary": "Polské velitelství ohlásilo vlet dronu z Ukrajiny a označilo jej za ruský. Podle předběžného závěru jej nejspíš vychýlilo ukrajinské elektronické rušení. Podle prokurátora ukazují motor a části bojové hlavice na typ Geran-5. Vyšetřovatelé vyloučili střelu Ch-101, našli stopy výbuchu a uvedli škody ve třech hospodářstvích, hlavně rozbité sklo. Přesné místo výroby zůstává neznámé. Vojvoda oznámil po pádu dronu poškozená okna ve dvou budovách. Jde o časnější a jinak vymezený údaj než pozdější bilance prokuratury. Putin odmítl ruský původ narušení polského vzdušného prostoru. Argumentoval zásahem určeného cíle na Ukrajině. Jeho popření je v rozporu s předběžnými polskými zjištěními o stroji Geraň-5. Polská vláda po prohlídce trosek označila bezpilotní letoun z 26. prosince za ozbrojený ruský Geran-5K. Podle značení vznikl po 23. listopadu. Moskva původ popřela. Prokurátor Kozak uvedl, že elektroniku z trosek převzala k rozboru polská vojenská kontrarozvědka. Výpočet trasy teprve očekává.",
       "russian_involvement": "unknown",
-      "attribution_basis": "Polské předběžné nálezy a ruské popření si odporují. Identifikace typu neprokazuje původní cíl.",
+      "attribution_basis": "Polské služby uvádějí ruský původ na základě trosek. Ruské popření trvá. Úmyslné zaměření na Polsko neplyne z identifikace typu.",
       "links": [
         {
           "evidence_id": "report-20261226-poland-drone-crossing",
@@ -11645,12 +11666,26 @@
           "line_id": "kremlin-20261228-press-81690",
           "claim": "Putin odmítl ruský původ narušení polského vzdušného prostoru. Argumentoval zásahem určeného cíle na Ukrajině. Jeho popření je v rozporu s předběžnými polskými zjištěními o stroji Geraň-5.",
           "independence_basis": "Druhé téma téže tiskové odpovědi jako u Finska. Žádné nové nezávislé pozorování dráhy. Čas publikace přísluší souhrnu Kremlu."
+        },
+        {
+          "evidence_id": "attribution-20261229-poland-drone-fragments",
+          "role": "attribution",
+          "line_id": "case-poland-drone-20261226-pl",
+          "claim": "Polská vláda po prohlídce trosek označila bezpilotní letoun z 26. prosince za ozbrojený ruský Geran-5K. Podle značení vznikl po 23. listopadu. Moskva původ popřela.",
+          "independence_basis": "Úřední posun v identifikaci týchž trosek. Tusk, zpráva kanceláře a mediální přetisky nejsou další nezávislá ohledání."
+        },
+        {
+          "evidence_id": "report-20261229-poland-electronics-examination",
+          "role": "followup",
+          "line_id": "case-poland-drone-20261226-pl",
+          "claim": "Prokurátor Kozak uvedl, že elektroniku z trosek převzala k rozboru polská vojenská kontrarozvědka. Výpočet trasy teprve očekává.",
+          "independence_basis": "Přímé vyjádření k fázi vyšetřování, stejný soubor trosek jako u vlády. Nesčítat pro určení původu."
         }
       ],
-      "reviewed_at": "2026-12-29T08:04:36+01:00",
+      "reviewed_at": "2026-12-30T08:21:17+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-28T07:19:03+01:00",
-      "next_action": "Prověřit laboratorní závěr, původní cíl a případný úmysl vůči Polsku."
+      "next_action": "Ověřit výsledky rozboru trasy, původní cíl a případný záměr zasáhnout Polsko."
     },
     {
       "id": "case-finland-aircraft-20261225",
@@ -12047,7 +12082,213 @@
       "case_status": "closed",
       "next_check_by": null,
       "next_action": null
+    },
+    {
+      "id": "case-ukraine-grid-20261229",
+      "title": "Ukrenergo doložilo další nouzové vypínání 29. prosince",
+      "kind": "series",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo oznámilo zavedení nouzového vypínání ve třech oblastech po poklesu napětí v důsledku ruských útoků. V aktualizaci k 11. hodině místního času uvádí i čtvrtou oblast.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Jde o provozní následek poškození soustavy. Nemusí jít o samostatný nový úder ani o další zahájení výpadků v Kyjevě.",
+      "links": [
+        {
+          "evidence_id": "report-20261229-ukrenergo-regional-emergency",
+          "role": "first_report",
+          "line_id": "case-ukraine-grid-20261229-grid",
+          "claim": "Ukrenergo oznámilo zavedení nouzového vypínání ve třech oblastech po poklesu napětí v důsledku ruských útoků. V aktualizaci k 11. hodině místního času uvádí i čtvrtou oblast.",
+          "independence_basis": "Jeden provozovatel a jeden den. Čas aktualizace a čas původního zveřejnění rozlišeny."
+        }
+      ],
+      "reviewed_at": "2026-12-30T08:21:17+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-31T08:21:17+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-night-20261230",
+      "title": "Ruské ministerstvo hlásí kombinovaný úder a údajný zásah lodi",
+      "kind": "incident",
+      "areas": [
+        "UKR",
+        "BLACK_SEA"
+      ],
+      "summary": "Ruské ministerstvo obrany se přihlásilo k nočnímu kombinovanému útoku na Ukrajinu. Tvrdí, že zasáhlo průmysl, energetiku i nákladní loď mířící do ukrajinského přístavu. Kyjevská správa k 08:00 místního času hlásila po nočním útoku raket a dronů škody ve dvou částech města a čtyři zraněné.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Přihlášení k úderu neověřuje cíle, rozsah zásahů ani původ a škody na lodi. Může jít o pokračování stávající kampaně.",
+      "links": [
+        {
+          "evidence_id": "claim-20261230-russia-combined-attack",
+          "role": "first_report",
+          "line_id": "case-ukraine-night-20261230-ru",
+          "claim": "Ruské ministerstvo obrany se přihlásilo k nočnímu kombinovanému útoku na Ukrajinu. Tvrdí, že zasáhlo průmysl, energetiku i nákladní loď mířící do ukrajinského přístavu.",
+          "independence_basis": "Jedna zpráva válčící strany, tvrzení o lodi bez nezávislého ověření. Není ztotožněno se včerejším hlášením o jiné době."
+        },
+        {
+          "evidence_id": "report-20261230-kyiv-civilian-impacts",
+          "role": "independent_corroboration",
+          "line_id": "case-ukraine-night-20261230-kyiv",
+          "claim": "Kyjevská správa k 08:00 místního času hlásila po nočním útoku raket a dronů škody ve dvou částech města a čtyři zraněné.",
+          "independence_basis": "Samostatná místní linie k následkům útoku. Údaje záchranářů a města se mohou překrývat."
+        }
+      ],
+      "reviewed_at": "2026-12-30T08:21:17+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-31T08:21:17+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-ukraine-north-20261230",
+      "title": "Ukrajinský štáb na dvou severních směrech nehlásí útočná uskupení",
+      "kind": "assessment",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrajinský štáb na volyňském a poleském směru nehlásí zásadní změnu ani známky formování útočných uskupení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Jde o omezené veřejné pozorování dvou směrů. Nezachycuje celou běloruskou připravenost ani skrytá rozhodnutí.",
+      "links": [
+        {
+          "evidence_id": "report-20261230-ukraine-northern-front",
+          "role": "first_report",
+          "line_id": "case-ukraine-north-20261230-north",
+          "claim": "Ukrajinský štáb na volyňském a poleském směru nehlásí zásadní změnu ani známky formování útočných uskupení.",
+          "independence_basis": "Čerstvé ranní pozorování v jedné průběžné řadě štábu, bez opory pro zobecnění na další země."
+        }
+      ],
+      "reviewed_at": "2026-12-30T08:21:17+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ukraine-russia-exchange-20261229",
+      "title": "Jednající strany ohlásily plán výměny zajatců na 30. a 31. prosince",
+      "kind": "policy",
+      "areas": [
+        "RUS",
+        "UKR"
+      ],
+      "summary": "Ruský vyjednavač oznámil plán výměny 700 zajatců za 700 během 30. a 31. prosince. Ukrajinský koordinační štáb popsal stejný plán deníku Ukrajinska pravda.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Praktické jednání o zajatcích může pokračovat souběžně s údery. Z oznámení neplyne provedení ani příměří.",
+      "links": [
+        {
+          "evidence_id": "plan-20261229-russia-ukraine-exchange",
+          "role": "first_report",
+          "line_id": "case-ukraine-russia-exchange-20261229-exchange",
+          "claim": "Ruský vyjednavač oznámil plán výměny 700 zajatců za 700 během 30. a 31. prosince. Ukrajinský koordinační štáb popsal stejný plán deníku Ukrajinska pravda.",
+          "independence_basis": "Jedno ujednání. Rozhovor s ukrajinským štábem a oznámení Medinského dokládají plán, nikoli výsledek."
+        }
+      ],
+      "reviewed_at": "2026-12-30T08:21:17+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-31T08:21:17+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-romania-purl-20261228",
+      "title": "Rumunsko schválilo 300 milionů lei na nákupy pro Ukrajinu",
+      "kind": "policy",
+      "areas": [
+        "ROU",
+        "UKR"
+      ],
+      "summary": "Vláda Rumunska schválila 28. prosince příspěvek 300 milionů lei na nákupy vybavení pro Ukrajinu prostřednictvím PURL.",
+      "russian_involvement": "independent",
+      "attribution_basis": "Rozhodnutí o financování ještě nedokládá uzavřený kontrakt, datum dodávky ani uvolnění tlaku na zásoby.",
+      "links": [
+        {
+          "evidence_id": "decision-20261228-romania-purl",
+          "role": "first_report",
+          "line_id": "case-romania-purl-20261228-purl",
+          "claim": "Vláda Rumunska schválila 28. prosince příspěvek 300 milionů lei na nákupy vybavení pro Ukrajinu prostřednictvím PURL.",
+          "independence_basis": "Položka 15 vládní zprávy. Ukrajinské poděkování z 29. prosince uvádí ekvivalent v eurech a není druhým příspěvkem."
+        }
+      ],
+      "reviewed_at": "2026-12-30T08:21:17+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-31T08:21:17+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-latvia-sab-outlook-20261216",
+      "title": "Lotyšská SAB rozlišuje hrozbu sabotáží a nízké riziko konvenčního útoku",
+      "kind": "assessment",
+      "areas": [
+        "EUROPE",
+        "BALTICS",
+        "LVA",
+        "NATO"
+      ],
+      "summary": "Prosincové hodnocení SAB varuje před závažnějšími sabotážemi v Evropě. Pravděpodobnost konvenčního útoku na Pobaltí a NATO nadále hodnotí jako nízkou. Pro rok 2027 nečeká zásadní změnu vojenské hrozby pro Lotyšsko.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Strategické varování před nekonvenčními operacemi nepopisuje konkrétní útok ani změnu aktuální vojenské pohotovosti.",
+      "links": [
+        {
+          "evidence_id": "assessment-20261216-latvia-sab-december",
+          "role": "first_report",
+          "line_id": "case-latvia-sab-outlook-20261216-sab",
+          "claim": "Prosincové hodnocení SAB varuje před závažnějšími sabotážemi v Evropě. Pravděpodobnost konvenčního útoku na Pobaltí a NATO nadále hodnotí jako nízkou. Pro rok 2027 nečeká zásadní změnu vojenské hrozby pro Lotyšsko.",
+          "independence_basis": "Jedno hodnocení, datum podle datePublished v originálu. Datum úpravy ani nalezení není dnem vzniku hrozby."
+        }
+      ],
+      "reviewed_at": "2026-12-30T08:21:17+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ryabkov-nuclear-signalling-20261229",
+      "title": "Rjabkov podle Interfaxu podmíněně varoval před jaderným rizikem",
+      "kind": "assessment",
+      "areas": [
+        "RUS",
+        "EUROPE"
+      ],
+      "summary": "Náměstek ruského ministra zahraničí Rjabkov varoval, že ohrožení zásadních ruských zájmů by mohlo vést k úvahám o použití jaderných zbraní. Zároveň odmítl agresivní použití systému Sarmat a odkázal na doktrínu.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Podmíněné varování může sloužit k odstrašení a nátlaku. Neobsahuje rozhodnutí o použití ani změnu pohotovosti.",
+      "links": [
+        {
+          "evidence_id": "report-20261229-ryabkov-nuclear-warning",
+          "role": "first_report",
+          "line_id": "case-ryabkov-nuclear-signalling-20261229-rhetoric",
+          "claim": "Náměstek ruského ministra zahraničí Rjabkov varoval, že ohrožení zásadních ruských zájmů by mohlo vést k úvahám o použití jaderných zbraní. Zároveň odmítl agresivní použití systému Sarmat a odkázal na doktrínu.",
+          "independence_basis": "Čas publikace citace v Interfaxu. Čas pořízení rozhovoru není znám. Stránka pořadu a citace představují jednu linii."
+        }
+      ],
+      "reviewed_at": "2026-12-30T08:21:17+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-ukraine-grid-20261230",
+      "title": "Ukrenergo hlásí nouzové vypínání v Kyjevě a devíti oblastech",
+      "kind": "series",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ukrenergo v 07:52:50 SEČ potvrdilo po nočním ruském útoku rozsáhlé výpadky a platné nouzové vypínání v Kyjevě a devíti oblastech. Oznámilo obnovu dodávek.",
+      "russian_involvement": "russian_caused",
+      "attribution_basis": "Omezení v části země trvala už před nočním útokem. Nelze přičíst všechna jedinému úderu. Čas zprávy předchází novému měsíčnímu oknu.",
+      "links": [
+        {
+          "evidence_id": "confirmation-20261230-ukrenergo-emergency",
+          "role": "first_report",
+          "line_id": "case-ukraine-grid-20261230-power",
+          "claim": "Ukrenergo v 07:52:50 SEČ potvrdilo po nočním ruském útoku rozsáhlé výpadky a platné nouzové vypínání v Kyjevě a devíti oblastech. Oznámilo obnovu dodávek.",
+          "independence_basis": "Samostatné hlášení provozovatele pro další provozní den. DTEK potvrzuje provedení pokynu, neposkytuje další nezávislou atribuci."
+        }
+      ],
+      "reviewed_at": "2026-12-30T08:21:17+01:00",
+      "case_status": "open",
+      "next_check_by": "2026-12-31T08:21:17+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Nové primární výroky a jejich zdrojové vazby při kontrole 29. prosince 2026."
+  "review_note": "Nové primární výroky a jejich zdrojové vazby při kontrole 30. prosince 2026."
 }

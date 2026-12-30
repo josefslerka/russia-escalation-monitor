@@ -18043,6 +18043,550 @@
       "priority": 2,
       "cadence_days": 30,
       "tier": 2
+    },
+    {
+      "id": "outlet-f993fb10b1ca",
+      "name": "Guvernul României",
+      "url": "https://gov.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-8cc091e5b73c",
+      "name": "portal.gov.cz",
+      "url": "https://portal.gov.cz/",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-fe06bbe18570",
+      "name": "Telegram – meduzalive",
+      "url": "https://t.me/s/meduzalive",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-03d02c122185",
+      "name": "Telegram – astrapress",
+      "url": "https://t.me/s/astrapress",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-9bdc3a43befc",
+      "name": "mvs.gov.ua",
+      "url": "https://www.mvs.gov.ua/",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-19824ddf2e65",
+      "name": "Kancelaria Prezesa Rady Ministrów",
+      "url": "https://www.gov.pl/web/premier",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-7db66ec47952",
+      "name": "Telegram – kozytskyy_maksym_official",
+      "url": "https://t.me/s/kozytskyy_maksym_official",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-2627e2a4125a",
+      "name": "Telegram – vr_medinskiy",
+      "url": "https://t.me/s/vr_medinskiy",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-6f6114e5e958",
+      "name": "malopolska.policja.gov.pl",
+      "url": "https://malopolska.policja.gov.pl/",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-7aecb718d228",
+      "name": "nashaniva.com",
+      "url": "https://nashaniva.com/",
+      "areas": [
+        "BLR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-ab784f345429",
+      "name": "Telegram – pul_1",
+      "url": "https://t.me/s/pul_1",
+      "areas": [
+        "BLR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-b4a2ca55b094",
+      "name": "polskieradio24.pl",
+      "url": "https://polskieradio24.pl/",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-c87d854d3840",
+      "name": "pl.euronews.com",
+      "url": "https://pl.euronews.com/",
+      "areas": [
+        "EUROPE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-8b31713850c4",
+      "name": "skw.gov.pl",
+      "url": "https://www.skw.gov.pl/",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-3e5d1d7b96d8",
+      "name": "Sky TG24",
+      "url": "https://tg24.sky.it/",
+      "areas": [
+        "ITA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-ca61420153a9",
+      "name": "AlaNews",
+      "url": "https://www.alanews.it/",
+      "areas": [
+        "ITA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 2
+    },
+    {
+      "id": "outlet-d7eed3abe3ae",
+      "name": "Gazzetta Ufficiale",
+      "url": "https://www.gazzettaufficiale.it/",
+      "areas": [
+        "ITA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-d6398b8e8f89",
+      "name": "Prokuratura Okręgowa w Zamościu",
+      "url": "https://www.gov.pl/web/po-zamosc",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-0d04eb3f4170",
+      "name": "bundeswehr.de",
+      "url": "https://www.bundeswehr.de/",
+      "areas": [
+        "DEU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-9a4a1b2111f4",
+      "name": "presidency.ro",
+      "url": "https://www.presidency.ro/",
+      "areas": [
+        "ROU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-4d30f9fcc77b",
+      "name": "Telegram – ombudsmanrf",
+      "url": "https://t.me/s/ombudsmanrf",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-2b96f37d84af",
+      "name": "Telegram – UA_National_Police",
+      "url": "https://t.me/s/UA_National_Police",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-dd992bbe33c1",
+      "name": "portalobcana.gov.cz",
+      "url": "https://portalobcana.gov.cz/",
+      "areas": [
+        "CZE"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-19c47ca11c0b",
+      "name": "intermin.fi",
+      "url": "https://intermin.fi/",
+      "areas": [
+        "FIN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-e242c6a73592",
+      "name": "interaffairs.ru",
+      "url": "https://interaffairs.ru/",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 4
+    },
+    {
+      "id": "outlet-7222a8c60837",
+      "name": "Telegram – interaffairs",
+      "url": "https://t.me/s/interaffairs",
+      "areas": [
+        "RUS"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 5
+    },
+    {
+      "id": "outlet-6aecd0ea6467",
+      "name": "gouvernement.fr",
+      "url": "https://www.gouvernement.fr/",
+      "areas": [
+        "FRA"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-b825f3e4a7bb",
+      "name": "overseas.mofa.go.kr",
+      "url": "https://overseas.mofa.go.kr/",
+      "areas": [
+        "KOR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-ec73d691c02b",
+      "name": "abouthungary.hu",
+      "url": "https://abouthungary.hu/",
+      "areas": [
+        "HUN"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-3bac8eb22580",
+      "name": "kyivcity.gov.ua",
+      "url": "https://kyivcity.gov.ua/",
+      "areas": [
+        "UKR"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-8eb4c028ce44",
+      "name": "policija.lrv.lt",
+      "url": "https://policija.lrv.lt/",
+      "areas": [
+        "LTU"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
+    },
+    {
+      "id": "outlet-a9495b90dbed",
+      "name": "Minister Koordynator Służb Specjalnych",
+      "url": "https://www.gov.pl/web/sluzby-specjalne",
+      "areas": [
+        "POL"
+      ],
+      "domains": [
+        "official_assessment",
+        "incidents",
+        "readiness",
+        "policy_effect"
+      ],
+      "priority": 2,
+      "cadence_days": 30,
+      "tier": 1
     }
   ],
   "scope_note": "Registr uvádí plánované zdroje. Uvedení URL neznamená ověřenou dostupnost ani provedenou rešerši; skutečné kontroly jsou v coverage.jsonl.",

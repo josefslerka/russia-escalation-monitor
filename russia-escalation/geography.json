@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-29T08:04:36+01:00",
+  "reviewed_at": "2026-12-30T08:21:17+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -6896,19 +6896,130 @@
       ],
       "title": "Ukrajinský štáb ve dvou severních směrech nehlásí útočnou sestavu",
       "note": "Hodnocené směry na ukrajinské straně. Bez informace o stavu celého Běloruska."
+    },
+    "attribution-20261229-poland-drone-fragments": {
+      "areas": [
+        "POL"
+      ],
+      "title": "Polská vláda přisoudila ozbrojený dron z 26. prosince Rusku",
+      "note": "Polské území, místo dopadu. Bez závěru o plánovaném cíli."
+    },
+    "report-20261229-poland-electronics-examination": {
+      "areas": [
+        "POL"
+      ],
+      "title": "Podle polského prokurátora rozbor elektroniky pokračuje",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261229-ukrenergo-regional-emergency": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo doložilo další nouzové vypínání 29. prosince",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "claim-20261230-russia-combined-attack": {
+      "areas": [
+        "UKR",
+        "BLACK_SEA"
+      ],
+      "title": "Ruské ministerstvo hlásí kombinovaný úder a údajný zásah lodi",
+      "note": "Ukrajina a širší Černé moře podle směru plavby. Bez ověření polohy, jurisdikce či vlajky."
+    },
+    "report-20261230-kyiv-civilian-impacts": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Kyjev ráno hlásil čtyři zraněné po útoku",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261230-ukraine-northern-front": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinský štáb na dvou severních směrech nehlásí útočná uskupení",
+      "note": "Předmětem jsou dva směry na ukrajinské straně."
+    },
+    "claim-20261229-women-registration-orders": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Poradna uvádí prosincová svědectví žen o vojenské evidenci",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "plan-20261229-russia-ukraine-exchange": {
+      "areas": [
+        "RUS",
+        "UKR"
+      ],
+      "title": "Jednající strany ohlásily plán výměny zajatců na 30. a 31. prosince",
+      "note": "Země účastníků výměny. Místo předání ani uskutečnění nedoloženo."
+    },
+    "decision-20261228-romania-purl": {
+      "areas": [
+        "ROU",
+        "UKR"
+      ],
+      "title": "Rumunsko schválilo 300 milionů lei na nákupy pro Ukrajinu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "assessment-20261216-latvia-sab-december": {
+      "areas": [
+        "EUROPE",
+        "BALTICS",
+        "LVA",
+        "NATO"
+      ],
+      "title": "Lotyšská SAB rozlišuje hrozbu sabotáží a nízké riziko konvenčního útoku",
+      "note": "Evropský kontext sabotáží, Pobaltí a NATO pro konvenční útok a výslovný výhled pro Lotyšsko."
+    },
+    "decision-20261229-italy-ukraine-extension": {
+      "areas": [
+        "ITA",
+        "UKR"
+      ],
+      "title": "Italská vláda schválila prodloužení rámce pomoci Ukrajině",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261229-salvini-weapons-pledge": {
+      "areas": [
+        "ITA",
+        "UKR"
+      ],
+      "title": "Salvini tvrdí, že získal příslib neposílat nové zbraně",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "report-20261229-ryabkov-nuclear-warning": {
+      "areas": [
+        "RUS",
+        "EUROPE"
+      ],
+      "title": "Rjabkov podle Interfaxu podmíněně varoval před jaderným rizikem",
+      "note": "Ruské jaderné signalizování ve vztahu k evropským státům. Výrok neoznačuje místo vojenské události."
+    },
+    "confirmation-20261230-ukrenergo-emergency": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo hlásí nouzové vypínání v Kyjevě a devíti oblastech",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
     }
   },
   "review_scope": [
-    "statement-20261228-stubb-russian-missile-call",
-    "admission-20261228-putin-finland-kh101",
-    "denial-20261228-putin-poland-drone",
-    "confirmation-20261228-ukrenergo-kyiv-emergency",
-    "explanation-20261228-ukrenergo-kyiv-attack-damage",
-    "delivery-20261228-kyiv-generators",
-    "warning-20261228-ukraine-before-second-pause",
-    "report-20261229-ukraine-air-attack",
-    "claim-20261229-russia-port-vessel",
-    "report-20261229-ukraine-northern-front"
+    "attribution-20261229-poland-drone-fragments",
+    "report-20261229-poland-electronics-examination",
+    "report-20261229-ukrenergo-regional-emergency",
+    "claim-20261230-russia-combined-attack",
+    "report-20261230-kyiv-civilian-impacts",
+    "report-20261230-ukraine-northern-front",
+    "claim-20261229-women-registration-orders",
+    "plan-20261229-russia-ukraine-exchange",
+    "decision-20261228-romania-purl",
+    "assessment-20261216-latvia-sab-december",
+    "decision-20261229-italy-ukraine-extension",
+    "report-20261229-salvini-weapons-pledge",
+    "report-20261229-ryabkov-nuclear-warning",
+    "confirmation-20261230-ukrenergo-emergency"
   ],
-  "review_note": "Revize nových položek podle geografického předmětu. Odděleně Finsko a Polsko, provozní následky na Ukrajině, ruská branná správa a další skutečně doložené geografické předměty. Poloha neurčuje původce. Starší anotace zachovány."
+  "review_note": "Revize nových položek podle geografického předmětu. Polsko pro vyšetřování trosek, Ukrajina a širší oblast Černého moře pro hlášené údery, další země podle jednotlivých podkladů. Poloha neurčuje původce. Starší anotace zachovány."
 }
