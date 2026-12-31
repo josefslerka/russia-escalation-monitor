@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-30T08:21:17+01:00",
+  "reviewed_at": "2026-12-31T08:23:59+01:00",
   "scope": "Ruční revize uvedených případů. Zbylá evidence zatím nemá kanonické přiřazení; shoda URL vytváří jen kandidáta.",
   "events": [
     {
@@ -1599,7 +1599,7 @@
       "areas": [
         "RUS"
       ],
-      "summary": "Idite lesom uvádí tři nové podněty za dva dny z Penzy, včetně otce a syna údajně donucených podepsat kontrakt. Veřejně nepublikuje úplné ověřitelné spisy ani reprezentativní počty; tři podněty neznamenají tři nezávislé regionální linie.",
+      "summary": "Idite lesom uvádí tři nové podněty za dva dny z Penzy, včetně otce a syna údajně donucených podepsat kontrakt. Veřejně nepublikuje úplné ověřitelné spisy ani reprezentativní počty; tři podněty neznamenají tři nezávislé regionální linie. Poradna uvádí 118 podnětů od srpna do 24. prosince ohledně únosů a nátlaku na podpis vojenské smlouvy. Z toho 17 pochází z Penzenské oblasti.",
       "russian_involvement": "unknown",
       "attribution_basis": "Lokální nátlak při smluvním náboru není důkaz koordinované významné nucené vlny ani veřejného závazného příkazu pro 100 000 lidí.",
       "links": [
@@ -1609,9 +1609,16 @@
           "line_id": "line-iditelesom-penza-complaints-20261102",
           "claim": "Idite lesom uvádí tři nové podněty za dva dny z Penzy, včetně otce a syna údajně donucených podepsat kontrakt. Veřejně nepublikuje úplné ověřitelné spisy ani reprezentativní počty; tři podněty neznamenají tři nezávislé regionální linie.",
           "independence_basis": "Vlastní publikace daného původce. U NCSC nezávislé potvrzení reakce na incidenty, nikoli atribuce. Přetisky a pokračování se nepřičítají jako další nezávislý důkaz téhož tvrzení."
+        },
+        {
+          "evidence_id": "claim-20261230-penza-coercion-series",
+          "role": "followup",
+          "line_id": "line-iditelesom-penza-complaints-20261102",
+          "claim": "Poradna uvádí 118 podnětů od srpna do 24. prosince ohledně únosů a nátlaku na podpis vojenské smlouvy. Z toho 17 pochází z Penzenské oblasti.",
+          "independence_basis": "Jediná poradenská organizace. Nejde o počet doložených případů ani o nezávislé krajské příkazy. Nepřičítat k podnětům z 2. listopadu."
         }
       ],
-      "reviewed_at": "2026-11-03T08:45:22+01:00",
+      "reviewed_at": "2026-12-31T08:23:59+01:00",
       "case_status": "open",
       "next_check_by": "2026-11-04T08:45:22+01:00",
       "next_action": "Ověřit nový stav, rozsah, atribuci a chybějící kritéria; nejistotu neuzavírat jako ne."
@@ -7831,7 +7838,7 @@
     },
     {
       "id": "case-holiday-truce-proposal-20261211",
-      "title": "Sváteční přestávky v bojích, politická shoda a neověřené plnění",
+      "title": "Obě velení ohlásila novoroční přerušení palby na 48 hodin",
       "kind": "policy",
       "areas": [
         "UKR",
@@ -7840,7 +7847,7 @@
         "FIN",
         "NOR"
       ],
-      "summary": "Oficiální ruský přepis potvrzuje návrh příměří na 31. prosince až 2. ledna a 6. až 8. ledna, vždy od 00:01 do 00:01, a výměny zajatců přibližně 15.–16. prosince. Zároveň připisuje Putinovi hrozbu nejtvrdších opatření při skutečném ohrožení Kaliningradu ukrajinskými drony. Trump veřejně uvádí Putinův souhlas se svátečním příměřím 31. prosince až 2. ledna a 6. až 8. ledna; termín 24.–26. prosince podle něj obě strany zvažují. Oznamuje dohodu o výměně 3 404 zajatců, po 1 702 z každé strany. Výměna zatím není uskutečněná. Zelenskyj po hovoru s Trumpem výslovně podpořil vánoční a novoroční příměří. Uvedl diskutované termíny 24.–26. prosince, 31. prosince až 2. ledna a 6.–8. ledna; detaily mají dopracovat týmy. Výměnu zajatců očekává v nejbližší době. Zelenskyj uvedl, že s předsedou Evropské rady Antóniem Costou hovořil o americkém návrhu svátečního příměří. Přivítal rovněž postup u 22. balíku sankcí EU. Kyjev uvádí, že s představiteli Finska a Norska projednal americký návrh příměří na svátky a koordinoval postoje před G20. Ministerstvo oznámilo pokyn ke třem přestávkám v bojích po 48 hodinách od 00:01 moskevského času 24. a 31. prosince a 6. ledna. Vyhradilo si reakci na porušení. Zelenskyj potvrdil dohodu o politických parametrech tří přestávek s americkými zástupci. Dohodu o vojenských podmínkách teprve očekává. Zelenskyj uvedl, že vojáci probírali příměří také v Černém moři. V písemné verzi jsou termíny od 24. prosince, 31. ledna a 6. ledna. Ruské vyjádření uvádí u druhé přestávky 31. prosince. Po hovoru s Donaldem Trumpem Zelenskyj uvedl, že očekává další protiletadlové střely, připravuje se sváteční příměří a doufá v návrat dalších 700 Ukrajinců. Peskov po útoku na Kerčský most potvrdil, že stanovisko Kremlu ke třem svátečním přestávkám v bojích se nemění. První podle oznámení ministerstva začíná 24. prosince v 00:01 moskevského času. Štáb nařídil od 23:01 kyjevského času přerušit palbu na území Ukrajiny a v Černém moři. První ze tří oddělených přestávek má trvat 48 hodin. Moskva vydala pokyn přerušit od 00:01 moskevského času palbu podél fronty a údery dlouhého dosahu na Ukrajinu. Vyhradila si právo reagovat. Oblastní správa ráno výslovně uvedla, že noc proběhla bez nepřátelských útoků. Odděleně hlásí útok kolem 19. hodiny večer. Ruské ministerstvo obrany připsalo Ukrajině 346 porušení příměří v hlášení z 24. prosince v 09:25 UTC. Tvrdí, že ruské síly příměří dodržovaly. Ukrajinský štáb za 48 hodin do 25. prosince 23:01 kyjevského času uvádí 7 383 porušení příměří ruskou stranou. Zahrnuje do nich útoky drony, ostřelování a útoky pozemních sil. Ruské ministerstvo tvrdí, že příměří dodržovalo, a připisuje Ukrajině 3 210 porušení za jeden den. Zelenskyj s odkazem na rozvědku upřesnil dřívější varování před druhou přestávkou. Uvedl přípravu zhruba sedmdesáti střel. Podklady nezveřejnil.",
+      "summary": "Oficiální ruský přepis potvrzuje návrh příměří na 31. prosince až 2. ledna a 6. až 8. ledna, vždy od 00:01 do 00:01, a výměny zajatců přibližně 15.–16. prosince. Zároveň připisuje Putinovi hrozbu nejtvrdších opatření při skutečném ohrožení Kaliningradu ukrajinskými drony. Trump veřejně uvádí Putinův souhlas se svátečním příměřím 31. prosince až 2. ledna a 6. až 8. ledna; termín 24.–26. prosince podle něj obě strany zvažují. Oznamuje dohodu o výměně 3 404 zajatců, po 1 702 z každé strany. Výměna zatím není uskutečněná. Zelenskyj po hovoru s Trumpem výslovně podpořil vánoční a novoroční příměří. Uvedl diskutované termíny 24.–26. prosince, 31. prosince až 2. ledna a 6.–8. ledna; detaily mají dopracovat týmy. Výměnu zajatců očekává v nejbližší době. Zelenskyj uvedl, že s předsedou Evropské rady Antóniem Costou hovořil o americkém návrhu svátečního příměří. Přivítal rovněž postup u 22. balíku sankcí EU. Kyjev uvádí, že s představiteli Finska a Norska projednal americký návrh příměří na svátky a koordinoval postoje před G20. Ministerstvo oznámilo pokyn ke třem přestávkám v bojích po 48 hodinách od 00:01 moskevského času 24. a 31. prosince a 6. ledna. Vyhradilo si reakci na porušení. Zelenskyj potvrdil dohodu o politických parametrech tří přestávek s americkými zástupci. Dohodu o vojenských podmínkách teprve očekává. Zelenskyj uvedl, že vojáci probírali příměří také v Černém moři. V písemné verzi jsou termíny od 24. prosince, 31. ledna a 6. ledna. Ruské vyjádření uvádí u druhé přestávky 31. prosince. Po hovoru s Donaldem Trumpem Zelenskyj uvedl, že očekává další protiletadlové střely, připravuje se sváteční příměří a doufá v návrat dalších 700 Ukrajinců. Peskov po útoku na Kerčský most potvrdil, že stanovisko Kremlu ke třem svátečním přestávkám v bojích se nemění. První podle oznámení ministerstva začíná 24. prosince v 00:01 moskevského času. Štáb nařídil od 23:01 kyjevského času přerušit palbu na území Ukrajiny a v Černém moři. První ze tří oddělených přestávek má trvat 48 hodin. Moskva vydala pokyn přerušit od 00:01 moskevského času palbu podél fronty a údery dlouhého dosahu na Ukrajinu. Vyhradila si právo reagovat. Oblastní správa ráno výslovně uvedla, že noc proběhla bez nepřátelských útoků. Odděleně hlásí útok kolem 19. hodiny večer. Ruské ministerstvo obrany připsalo Ukrajině 346 porušení příměří v hlášení z 24. prosince v 09:25 UTC. Tvrdí, že ruské síly příměří dodržovaly. Ukrajinský štáb za 48 hodin do 25. prosince 23:01 kyjevského času uvádí 7 383 porušení příměří ruskou stranou. Zahrnuje do nich útoky drony, ostřelování a útoky pozemních sil. Ruské ministerstvo tvrdí, že příměří dodržovalo, a připisuje Ukrajině 3 210 porušení za jeden den. Zelenskyj s odkazem na rozvědku upřesnil dřívější varování před druhou přestávkou. Uvedl přípravu zhruba sedmdesáti střel. Podklady nezveřejnil. Ukrajinský štáb stanovil druhé přerušení palby od 23:01 dne 30. prosince do 23:01 dne 1. ledna v kyjevském čase. Zahrnuje všechny druhy zbraní, území Ukrajiny a Černé moře. Ruské ministerstvo oznámilo rozkazy zastavit palbu na frontě i údery do hloubky Ukrajiny na 48 hodin od 00:01 moskevského času 31. prosince.",
       "russian_involvement": "unknown",
       "attribution_basis": "Instrukce zveřejnily obě strany. Na dodržování po celém území z toho usuzovat nelze.",
       "links": [
@@ -7962,12 +7969,26 @@
           "line_id": "ukraine-presidency-december-truce-warning",
           "claim": "Zelenskyj s odkazem na rozvědku upřesnil dřívější varování před druhou přestávkou. Uvedl přípravu zhruba sedmdesáti střel. Podklady nezveřejnil.",
           "independence_basis": "Stejná prezidentská linie jako 26. prosince. Nový je uváděný rozsah, bez druhého nezávislého zdroje."
+        },
+        {
+          "evidence_id": "order-20261230-ukraine-new-year-truce",
+          "role": "followup",
+          "line_id": "case-holiday-truce-proposal-20261211-ua-generalstaff",
+          "claim": "Ukrajinský štáb stanovil druhé přerušení palby od 23:01 dne 30. prosince do 23:01 dne 1. ledna v kyjevském čase. Zahrnuje všechny druhy zbraní, území Ukrajiny a Černé moře.",
+          "independence_basis": "Prováděcí sdělení ukrajinského velení k dříve oznámené dohodě. Ruské vyjádření dokládá jiný rozkaz ke stejnému období."
+        },
+        {
+          "evidence_id": "order-20261231-russia-new-year-truce",
+          "role": "followup",
+          "line_id": "case-holiday-truce-proposal-20261211-russian-mod",
+          "claim": "Ruské ministerstvo oznámilo rozkazy zastavit palbu na frontě i údery do hloubky Ukrajiny na 48 hodin od 00:01 moskevského času 31. prosince.",
+          "independence_basis": "Ruské velení potvrzuje vlastní pokyn. Čas se po přepočtu shoduje s ukrajinským. Jde o jeden interval."
         }
       ],
-      "reviewed_at": "2026-12-29T08:04:36+01:00",
+      "reviewed_at": "2026-12-31T08:23:59+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-13T09:04:36+01:00",
-      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+      "next_action": "Ověřit konkrétní události po společném začátku v 21:01 UTC, jejich čas a nezávislé potvrzení."
     },
     {
       "id": "case-norway-counter-sabotage-unit-20261211",
@@ -12115,7 +12136,7 @@
         "UKR",
         "BLACK_SEA"
       ],
-      "summary": "Ruské ministerstvo obrany se přihlásilo k nočnímu kombinovanému útoku na Ukrajinu. Tvrdí, že zasáhlo průmysl, energetiku i nákladní loď mířící do ukrajinského přístavu. Kyjevská správa k 08:00 místního času hlásila po nočním útoku raket a dronů škody ve dvou částech města a čtyři zraněné.",
+      "summary": "Ruské ministerstvo obrany se přihlásilo k nočnímu kombinovanému útoku na Ukrajinu. Tvrdí, že zasáhlo průmysl, energetiku i nákladní loď mířící do ukrajinského přístavu. Kyjevská správa k 08:00 místního času hlásila po nočním útoku raket a dronů škody ve dvou částech města a čtyři zraněné. Předběžná bilance ukrajinského letectva od večera 29. prosince do 11:30 dne 30. prosince uvádí 55 raket a 350 dronů včetně klamných cílů. Zasažení nebo potlačení uvádí u 350 cílů celkem. Ministr vnitra uvedl v Kyjevě sedm zraněných při nočním útoku. Je to pozdější bilance než čtyři zranění hlášení ráno městem. Provozovatel přepravy plynu podle agentury oznámil po ruském útoku dočasné pozastavení přepravy na jedné trase. Dodávky ukrajinským spotřebitelům podle něj přerušené nebyly. Záchranáři oznámili po nočním útoku jednoho mrtvého a dva zraněné v Boryspilu v Kyjevské oblasti.",
       "russian_involvement": "russian_caused",
       "attribution_basis": "Přihlášení k úderu neověřuje cíle, rozsah zásahů ani původ a škody na lodi. Může jít o pokračování stávající kampaně.",
       "links": [
@@ -12132,9 +12153,37 @@
           "line_id": "case-ukraine-night-20261230-kyiv",
           "claim": "Kyjevská správa k 08:00 místního času hlásila po nočním útoku raket a dronů škody ve dvou částech města a čtyři zraněné.",
           "independence_basis": "Samostatná místní linie k následkům útoku. Údaje záchranářů a města se mohou překrývat."
+        },
+        {
+          "evidence_id": "estimate-20261230-ukraine-overnight-attack",
+          "role": "followup",
+          "line_id": "case-ukraine-night-20261230-air",
+          "claim": "Předběžná bilance ukrajinského letectva od večera 29. prosince do 11:30 dne 30. prosince uvádí 55 raket a 350 dronů včetně klamných cílů. Zasažení nebo potlačení uvádí u 350 cílů celkem.",
+          "independence_basis": "Nový rozsah z ukrajinského vojenského pozorování. Souhrny stejného hlášení a upozornění k jednotlivým prostředkům se nesčítají."
+        },
+        {
+          "evidence_id": "update-20261230-kyiv-seven-injured",
+          "role": "followup",
+          "line_id": "case-ukraine-night-20261230-kyiv",
+          "claim": "Ministr vnitra uvedl v Kyjevě sedm zraněných při nočním útoku. Je to pozdější bilance než čtyři zranění hlášení ráno městem.",
+          "independence_basis": "Resortní souhrn pravděpodobně zahrnuje část městských hlášení. Ukrinform a Ukrajinska pravda citují stejného ministra."
+        },
+        {
+          "evidence_id": "report-20261230-ukraine-gas-transport",
+          "role": "followup",
+          "line_id": "case-ukraine-night-20261230-gas",
+          "claim": "Provozovatel přepravy plynu podle agentury oznámil po ruském útoku dočasné pozastavení přepravy na jedné trase. Dodávky ukrajinským spotřebitelům podle něj přerušené nebyly.",
+          "independence_basis": "Odlišný provozovatel a jiná služba než elektroenergetika. Jediná dostupná zdrojová linie přes agenturu, časová shoda nemusí znamenat tentýž jednotlivý úder."
+        },
+        {
+          "evidence_id": "report-20261230-kyiv-region-casualties",
+          "role": "followup",
+          "line_id": "case-ukraine-night-20261230-region",
+          "claim": "Záchranáři oznámili po nočním útoku jednoho mrtvého a dva zraněné v Boryspilu v Kyjevské oblasti.",
+          "independence_basis": "Regionální bilance záchranářů. Ministerstvo vnitra a podřízené složky se mohou opírat o stejné podklady. Agenturní údaje nepřičítám."
         }
       ],
-      "reviewed_at": "2026-12-30T08:21:17+01:00",
+      "reviewed_at": "2026-12-31T08:23:59+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-31T08:21:17+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
@@ -12165,13 +12214,13 @@
     },
     {
       "id": "case-ukraine-russia-exchange-20261229",
-      "title": "Jednající strany ohlásily plán výměny zajatců na 30. a 31. prosince",
+      "title": "Obě strany oznámily výměnu 350 zajatců za 350, pokračování má následovat",
       "kind": "policy",
       "areas": [
         "RUS",
         "UKR"
       ],
-      "summary": "Ruský vyjednavač oznámil plán výměny 700 zajatců za 700 během 30. a 31. prosince. Ukrajinský koordinační štáb popsal stejný plán deníku Ukrajinska pravda.",
+      "summary": "Ruský vyjednavač oznámil plán výměny 700 zajatců za 700 během 30. a 31. prosince. Ukrajinský koordinační štáb popsal stejný plán deníku Ukrajinska pravda. Ministerstvo uvedlo, že se vrátilo 350 ruských vojáků a Rusko předalo 350 ukrajinských zajatců. Po návratu se podle něj ruští vojáci nacházeli v Bělorusku. Ukrajinský štáb potvrdil návrat 350 vojáků při další části 78. kombinované výměny.",
       "russian_involvement": "unknown",
       "attribution_basis": "Praktické jednání o zajatcích může pokračovat souběžně s údery. Z oznámení neplyne provedení ani příměří.",
       "links": [
@@ -12181,12 +12230,26 @@
           "line_id": "case-ukraine-russia-exchange-20261229-exchange",
           "claim": "Ruský vyjednavač oznámil plán výměny 700 zajatců za 700 během 30. a 31. prosince. Ukrajinský koordinační štáb popsal stejný plán deníku Ukrajinska pravda.",
           "independence_basis": "Jedno ujednání. Rozhovor s ukrajinským štábem a oznámení Medinského dokládají plán, nikoli výsledek."
+        },
+        {
+          "evidence_id": "confirmation-20261230-russia-exchange",
+          "role": "followup",
+          "line_id": "case-ukraine-russia-exchange-20261229-rupr",
+          "claim": "Ministerstvo uvedlo, že se vrátilo 350 ruských vojáků a Rusko předalo 350 ukrajinských zajatců. Po návratu se podle něj ruští vojáci nacházeli v Bělorusku.",
+          "independence_basis": "Primární ruské sdělení k této části výměny. Další články přebírající jeho počty nejsou další výměnou."
+        },
+        {
+          "evidence_id": "confirmation-20261230-ukraine-exchange",
+          "role": "independent_corroboration",
+          "line_id": "case-ukraine-russia-exchange-20261229-uapr",
+          "claim": "Ukrajinský štáb potvrdil návrat 350 vojáků při další části 78. kombinované výměny.",
+          "independence_basis": "Druhá strana téže výměny samostatně potvrzuje návrat Ukrajinců. Ombudsman, prezidentská kancelář a přetisky nevytvářejí další počty."
         }
       ],
-      "reviewed_at": "2026-12-30T08:21:17+01:00",
+      "reviewed_at": "2026-12-31T08:23:59+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-31T08:21:17+01:00",
-      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+      "next_action": "Hledat oboustranné doložení další části a vyloučit přepočítání včerejších navrátilců."
     },
     {
       "id": "case-romania-purl-20261228",
@@ -12272,7 +12335,7 @@
       "areas": [
         "UKR"
       ],
-      "summary": "Ukrenergo v 07:52:50 SEČ potvrdilo po nočním ruském útoku rozsáhlé výpadky a platné nouzové vypínání v Kyjevě a devíti oblastech. Oznámilo obnovu dodávek.",
+      "summary": "Ukrenergo v 07:52:50 SEČ potvrdilo po nočním ruském útoku rozsáhlé výpadky a platné nouzové vypínání v Kyjevě a devíti oblastech. Oznámilo obnovu dodávek. Odpolední zpráva Ukrenerga rozlišila výpadky po ruských útocích v osmi oblastech a nouzové vypínání v Kyjevě a třech oblastech. Distributor večer oznámil návrat města Kyjeva k plánovaným rozpisům odpojení. Opravy pokračovaly. DTEK oznámil v Dněpropetrovské oblasti návrat k rozpisům odpojování. Stav po předchozích útocích hodnotí jako obtížný.",
       "russian_involvement": "russian_caused",
       "attribution_basis": "Omezení v části země trvala už před nočním útokem. Nelze přičíst všechna jedinému úderu. Čas zprávy předchází novému měsíčnímu oknu.",
       "links": [
@@ -12282,13 +12345,176 @@
           "line_id": "case-ukraine-grid-20261230-power",
           "claim": "Ukrenergo v 07:52:50 SEČ potvrdilo po nočním ruském útoku rozsáhlé výpadky a platné nouzové vypínání v Kyjevě a devíti oblastech. Oznámilo obnovu dodávek.",
           "independence_basis": "Samostatné hlášení provozovatele pro další provozní den. DTEK potvrzuje provedení pokynu, neposkytuje další nezávislou atribuci."
+        },
+        {
+          "evidence_id": "update-20261230-ukrenergo-regional-extent",
+          "role": "followup",
+          "line_id": "case-ukraine-grid-20261230-power",
+          "claim": "Odpolední zpráva Ukrenerga rozlišila výpadky po ruských útocích v osmi oblastech a nouzové vypínání v Kyjevě a třech oblastech.",
+          "independence_basis": "Nový územní rozsah v jedné provozní řadě. První vyhovující potvrzení pro 30. prosinec vyšlo v 06:52:50 UTC, před začátkem nového měsíčního okna."
+        },
+        {
+          "evidence_id": "update-20261230-kyiv-schedules",
+          "role": "followup",
+          "line_id": "case-ukraine-grid-20261230-dtek",
+          "claim": "Distributor večer oznámil návrat města Kyjeva k plánovaným rozpisům odpojení. Opravy pokračovaly.",
+          "independence_basis": "Místní provozní změna, odlišná od nové celostátní nouzové instrukce. Další sdělení o Kyjevské oblasti patří stejnému distributorovi."
+        },
+        {
+          "evidence_id": "update-20261231-dnipro-schedules",
+          "role": "followup",
+          "line_id": "case-ukraine-grid-20261230-dtek",
+          "claim": "DTEK oznámil v Dněpropetrovské oblasti návrat k rozpisům odpojování. Stav po předchozích útocích hodnotí jako obtížný.",
+          "independence_basis": "Nová regionální provozní informace stejného distributora. Není nezávislým potvrzením příčiny výpadku ani hlášením Ukrenerga pro další den."
         }
       ],
-      "reviewed_at": "2026-12-30T08:21:17+01:00",
+      "reviewed_at": "2026-12-31T08:23:59+01:00",
       "case_status": "open",
       "next_check_by": "2026-12-31T08:21:17+01:00",
       "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-znpp-power-20261230",
+      "title": "Napájení Záporožské jaderné elektrárny se podle Enerhoatomu přerušilo dvakrát",
+      "kind": "incident",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Enerhoatom uvádí úplnou ztrátu vnějšího napájení Záporožské jaderné elektrárny od 02:47 do 05:20 místního času. Fungovaly záložní generátory. Správa stanice oznámila noční chod na záložních zdrojích po necelé tři hodiny, obnovení napájení a normální radiační pozadí. Čas, ke kterému provozní stav zjistila, neuvedla. Podle Enerhoatomu se vnější napájení přerušilo podruhé v 16:29 a vrátilo v 18:34 místního času. Během tohoto intervalu vyšlo odlišné ruské sdělení o obnovení po noční poruše.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Provozní událost zvyšuje nároky na bezpečnost elektrárny. Sama neurčuje příčinu výpadku ani záměr útočit na jaderné zařízení.",
+      "links": [
+        {
+          "evidence_id": "report-20261230-znpp-first-disconnection",
+          "role": "first_report",
+          "line_id": "case-znpp-power-20261230-energoatom",
+          "claim": "Enerhoatom uvádí úplnou ztrátu vnějšího napájení Záporožské jaderné elektrárny od 02:47 do 05:20 místního času. Fungovaly záložní generátory.",
+          "independence_basis": "Primární časová osa ukrajinského provozovatele. Ruská správa stanice rovněž popisuje přechod na záložní zdroje, bez shodně podrobných časů."
+        },
+        {
+          "evidence_id": "statement-20261230-znpp-russian-operator",
+          "role": "followup",
+          "line_id": "case-znpp-power-20261230-plant",
+          "claim": "Správa stanice oznámila noční chod na záložních zdrojích po necelé tři hodiny, obnovení napájení a normální radiační pozadí. Čas, ke kterému provozní stav zjistila, neuvedla.",
+          "independence_basis": "Ruská zpráva o téže události vyšla v 15:27 UTC. Sdílená technická měření nelze vyloučit, nejde o další nezávislé měření radiace."
+        },
+        {
+          "evidence_id": "report-20261230-znpp-second-reconnection",
+          "role": "followup",
+          "line_id": "case-znpp-power-20261230-energoatom",
+          "claim": "Podle Enerhoatomu se vnější napájení přerušilo podruhé v 16:29 a vrátilo v 18:34 místního času. Během tohoto intervalu vyšlo odlišné ruské sdělení o obnovení po noční poruše.",
+          "independence_basis": "Zprávy 29374 a 29375 jsou dvě fáze jedné aktualizace téhož provozovatele. Začátek přebíráme z první, nikoli z času zveřejnění druhé."
+        }
+      ],
+      "reviewed_at": "2026-12-31T08:23:59+01:00",
+      "case_status": "open",
+      "next_check_by": "2027-01-01T08:23:59+01:00",
+      "next_action": "Ověřit měření a čas druhé události u MAAE a oddělit čas publikace od pozorování."
+    },
+    {
+      "id": "case-ukraine-north-20261231",
+      "title": "Ukrajinský štáb na dvou severních směrech nehlásí útočná uskupení",
+      "kind": "assessment",
+      "areas": [
+        "UKR"
+      ],
+      "summary": "Ranní svodka uvádí zahájení příměří ve 23:01 kyjevského času a předchozí boje. Na dvou severních směrech štáb nepozoroval vznik útočných uskupení.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Místní pozorování nevylučuje přípravu jinde. Údaje z uplynulého dne nedokládají porušení příměří po jeho začátku.",
+      "links": [
+        {
+          "evidence_id": "report-20261231-ukraine-north-and-truce",
+          "role": "first_report",
+          "line_id": "ua-general-staff-northern-directions",
+          "claim": "Ranní svodka uvádí zahájení příměří ve 23:01 kyjevského času a předchozí boje. Na dvou severních směrech štáb nepozoroval vznik útočných uskupení.",
+          "independence_basis": "Ranní operační svodka stejného štábu, který vydal oznámení o příměří. Pozorování se týká dvou směrů, nikoli pokrytí celého Běloruska."
+        }
+      ],
+      "reviewed_at": "2026-12-31T08:23:59+01:00",
+      "case_status": "closed",
+      "next_check_by": null,
+      "next_action": null
+    },
+    {
+      "id": "case-poland-border-protection-20261223",
+      "title": "Polsko oznámilo smlouvu na protidronovou ochranu před pádem dronu",
+      "kind": "policy",
+      "areas": [
+        "POL"
+      ],
+      "summary": "Ministerstvo 23. prosince oznámilo podepsanou smlouvu na rozšíření protidronového systému pohraniční stráže. Uvedlo 200 milionů zlotých z programu civilní ochrany a plán zavedení v roce 2027.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Smlouva může reagovat na dlouhodobé hrozby. Oznámení předchází incidentu z 26. prosince a nemůže být jeho následkem.",
+      "links": [
+        {
+          "evidence_id": "backfill-20261223-polish-drone-defence-contract",
+          "role": "first_report",
+          "line_id": "case-poland-border-protection-20261223-plfund",
+          "claim": "Ministerstvo 23. prosince oznámilo podepsanou smlouvu na rozšíření protidronového systému pohraniční stráže. Uvedlo 200 milionů zlotých z programu civilní ochrany a plán zavedení v roce 2027.",
+          "independence_basis": "Zpráva polského ministerstva vnitra, na niž odkazuje i obrana. Zdroj nedokládá datum faktické úhrady ani uvedení do provozu."
+        }
+      ],
+      "reviewed_at": "2026-12-31T08:23:59+01:00",
+      "case_status": "open",
+      "next_check_by": "2027-01-01T08:23:59+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
+    },
+    {
+      "id": "case-france-interception-discussion-20261229",
+      "title": "Le Figaro připisuje francouzskému generálovi návrh posoudit možnosti zásahu",
+      "kind": "policy",
+      "areas": [
+        "FRA",
+        "UKR"
+      ],
+      "summary": "Le Figaro uvedlo, že velitel francouzských vzdušných sil Jérôme Bellanger považuje za potřebné prostudovat možnosti zachytit ruské střely nad Ukrajinou. Podle Ukrajinské pravdy podpořil francouzský prezidentský kandidát Raphaël Glucksmann myšlenku zachycování střel ohrožujících spojence ještě nad Ukrajinou.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Odborné zvažování a veřejná diskuse mohou sloužit odstrašení bez nové pravomoci nebo nasazení.",
+      "links": [
+        {
+          "evidence_id": "backfill-20261229-france-interception-discussion",
+          "role": "first_report",
+          "line_id": "case-france-interception-discussion-20261229-france",
+          "claim": "Le Figaro uvedlo, že velitel francouzských vzdušných sil Jérôme Bellanger považuje za potřebné prostudovat možnosti zachytit ruské střely nad Ukrajinou.",
+          "independence_basis": "Dostupná část původního článku z 29. prosince, aktualizovaná v 16:36. Zahraniční přetisky téhož rozhovoru nejsou novým rozkazem."
+        },
+        {
+          "evidence_id": "report-20261230-france-candidate-interceptions",
+          "role": "followup",
+          "line_id": "case-france-interception-discussion-20261229-discussion",
+          "claim": "Podle Ukrajinské pravdy podpořil francouzský prezidentský kandidát Raphaël Glucksmann myšlenku zachycování střel ohrožujících spojence ještě nad Ukrajinou.",
+          "independence_basis": "Reakce na dřívější rozhovor, nikoli druhý zdroj o rozhodnutí francouzské vlády. Originál příspěvku na X nebyl čitelný."
+        }
+      ],
+      "reviewed_at": "2026-12-31T08:23:59+01:00",
+      "case_status": "open",
+      "next_check_by": "2027-01-01T08:23:59+01:00",
+      "next_action": "Ověřit původní vyjádření politika a případné rozhodnutí vlády."
+    },
+    {
+      "id": "case-lgov-december-20261230",
+      "title": "Gubernátor Kurské oblasti podle ANSA hlásí 18 mrtvých ve Lgově",
+      "kind": "incident",
+      "areas": [
+        "RUS"
+      ],
+      "summary": "Gubernátor Kurské oblasti podle ANSA uvedl 18 mrtvých a 40 zraněných při útoku dronů ve Lgově, který připsal Ukrajině.",
+      "russian_involvement": "unknown",
+      "attribution_basis": "Počty a připsání útoku se nepodařilo nezávisle ověřit. Čas zprávy předchází začátku příměří.",
+      "links": [
+        {
+          "evidence_id": "report-20261230-kursk-regional-casualties",
+          "role": "first_report",
+          "line_id": "case-lgov-december-20261230-kursk",
+          "claim": "Gubernátor Kurské oblasti podle ANSA uvedl 18 mrtvých a 40 zraněných při útoku dronů ve Lgově, který připsal Ukrajině.",
+          "independence_basis": "ANSA i Reuters citují stejného gubernátora. Starší dílčí bilance a údaje o hospitalizaci nelze přičíst k pozdějšímu celku."
+        }
+      ],
+      "reviewed_at": "2026-12-31T08:23:59+01:00",
+      "case_status": "open",
+      "next_check_by": "2027-01-01T08:23:59+01:00",
+      "next_action": "Ověřit nové rozhodnutí, realizaci nebo atribuci a čas ve vztahu k původní otázce."
     }
   ],
-  "review_note": "Nové primární výroky a jejich zdrojové vazby při kontrole 30. prosince 2026."
+  "review_note": "Nové primární výroky a jejich zdrojové vazby při kontrole 31. prosince 2026."
 }

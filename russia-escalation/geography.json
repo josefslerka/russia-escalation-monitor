@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-30T08:21:17+01:00",
+  "reviewed_at": "2026-12-31T08:23:59+01:00",
   "method": "editorial_review_of_saved_evidence",
   "basis": [
     "summary",
@@ -7003,23 +7003,175 @@
       ],
       "title": "Ukrenergo hlásí nouzové vypínání v Kyjevě a devíti oblastech",
       "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "order-20261230-ukraine-new-year-truce": {
+      "areas": [
+        "UKR",
+        "BLACK_SEA"
+      ],
+      "title": "Ukrajinský štáb vymezil novoroční příměří i pro Černé moře",
+      "note": "Štáb výslovně jmenuje Černé moře. Bez rozdělování na jednotlivé jurisdikce."
+    },
+    "order-20261231-russia-new-year-truce": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ruské ministerstvo obrany oznámilo rozkaz k přerušení palby",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "confirmation-20261230-russia-exchange": {
+      "areas": [
+        "UKR",
+        "RUS",
+        "BLR"
+      ],
+      "title": "Ruské ministerstvo oznámilo výměnu 350 za 350",
+      "note": "Předmětem je rusko-ukrajinská výměna. Bělorusko je podle ruského ministerstva místem pobytu vrácených vojáků."
+    },
+    "confirmation-20261230-ukraine-exchange": {
+      "areas": [
+        "UKR",
+        "RUS"
+      ],
+      "title": "Ukrajinský štáb potvrdil návrat 350 vojáků",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "estimate-20261230-ukraine-overnight-attack": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské letectvo předběžně uvádí 55 raket a 350 dronů",
+      "note": "Čas označuje začátek intervalu v hlášení ukrajinského letectva. Dílčí součet končí 30. prosince v 11:30 místního času."
+    },
+    "update-20261230-kyiv-seven-injured": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinské vnitro zvýšilo bilanci zraněných v Kyjevě na sedm",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "update-20261230-ukrenergo-regional-extent": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrenergo odlišilo rozsáhlé výpadky od nouzového režimu",
+      "note": "Rozsah sdělení bez určení konkrétních míst."
+    },
+    "update-20261230-kyiv-schedules": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "DTEK v Kyjevě oznámil návrat k rozpisům",
+      "note": "Záznam se týká města Kyjeva. Zpráva o Kyjevské oblasti se posuzuje odděleně."
+    },
+    "report-20261230-znpp-first-disconnection": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Enerhoatom hlásí noční výpadek a obnovení vnějšího napájení",
+      "note": "Ukrajina. Začátek a konec podle ukrajinského provozovatele v místním čase, s přesností na minutu."
+    },
+    "statement-20261230-znpp-russian-operator": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ruská správa elektrárny hlásí noční přechod na zálohu",
+      "note": "Předmětem je elektrárna na území Ukrajiny. Čas zveřejnění zprávy není časem měření."
+    },
+    "report-20261230-znpp-second-reconnection": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Enerhoatom hlásí obnovení po druhém přerušení, časy zůstávají sporné",
+      "note": "Časy jsou tvrzením Enerhoatomu s přesností na minutu v ukrajinském čase. Ruská zpráva nemá přesný čas pozorování."
+    },
+    "report-20261231-ukraine-north-and-truce": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinský štáb na dvou severních směrech nehlásí útočná uskupení",
+      "note": "Hodnocení ukrajinské strany hranice. Čas udává nominální stav svodky, zveřejněné několik minut před uvedenou hodinou."
+    },
+    "claim-20261230-penza-coercion-series": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Poradna uvádí 118 podnětů k nátlaku při náboru, z toho 17 z Penzy",
+      "note": "Příjem podnětů od srpna do 24. prosince 2026. Data jednotlivých skutků nejsou známa."
+    },
+    "backfill-20261223-polish-drone-defence-contract": {
+      "areas": [
+        "POL"
+      ],
+      "title": "Polsko oznámilo smlouvu na protidronovou ochranu před pádem dronu",
+      "note": "Polské opatření. Datum publikace je známo, přesný den podpisu neodvozuji z oznámení."
+    },
+    "backfill-20261229-france-interception-discussion": {
+      "areas": [
+        "FRA",
+        "UKR"
+      ],
+      "title": "Le Figaro připisuje francouzskému generálovi návrh posoudit možnosti zásahu",
+      "note": "Francouzská úvaha o možnosti zachycení ve vzdušném prostoru Ukrajiny. Chybí datum rozhovoru i rozhodnutí o provedení."
+    },
+    "report-20261230-france-candidate-interceptions": {
+      "areas": [
+        "FRA",
+        "UKR"
+      ],
+      "title": "Podle ukrajinského média podpořil Glucksmann návrh zachycovat střely",
+      "note": "Návrh pro vzdušný prostor Ukrajiny. Datum původního výroku není ověřeno."
+    },
+    "report-20261230-kursk-regional-casualties": {
+      "areas": [
+        "RUS"
+      ],
+      "title": "Gubernátor Kurské oblasti podle ANSA hlásí 18 mrtvých ve Lgově",
+      "note": "Hlášená událost v Rusku. Místo nedokládá původce."
+    },
+    "report-20261230-ukraine-gas-transport": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Podle GTSOU se dočasně zastavila část přepravy plynu, dodávky pokračovaly",
+      "note": "Předmětem je ukrajinská přeprava. Dopad na jiný stát se z propojení neodvozuje."
+    },
+    "report-20261230-kyiv-region-casualties": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "Ukrajinští záchranáři hlásí úmrtí v Kyjevské oblasti",
+      "note": "Kyjevská oblast mimo hlavní město. Nezjištěný překryv s agenturní bilancí."
+    },
+    "update-20261231-dnipro-schedules": {
+      "areas": [
+        "UKR"
+      ],
+      "title": "DTEK oznámil návrat k rozpisům v Dněpropetrovské oblasti",
+      "note": "Zpráva pro Dněpropetrovskou oblast. Den hlášení není přesným časem přechodu na rozpisy."
     }
   },
   "review_scope": [
-    "attribution-20261229-poland-drone-fragments",
-    "report-20261229-poland-electronics-examination",
-    "report-20261229-ukrenergo-regional-emergency",
-    "claim-20261230-russia-combined-attack",
-    "report-20261230-kyiv-civilian-impacts",
-    "report-20261230-ukraine-northern-front",
-    "claim-20261229-women-registration-orders",
-    "plan-20261229-russia-ukraine-exchange",
-    "decision-20261228-romania-purl",
-    "assessment-20261216-latvia-sab-december",
-    "decision-20261229-italy-ukraine-extension",
-    "report-20261229-salvini-weapons-pledge",
-    "report-20261229-ryabkov-nuclear-warning",
-    "confirmation-20261230-ukrenergo-emergency"
+    "order-20261230-ukraine-new-year-truce",
+    "order-20261231-russia-new-year-truce",
+    "confirmation-20261230-russia-exchange",
+    "confirmation-20261230-ukraine-exchange",
+    "estimate-20261230-ukraine-overnight-attack",
+    "update-20261230-kyiv-seven-injured",
+    "update-20261230-ukrenergo-regional-extent",
+    "update-20261230-kyiv-schedules",
+    "report-20261230-znpp-first-disconnection",
+    "statement-20261230-znpp-russian-operator",
+    "report-20261230-znpp-second-reconnection",
+    "report-20261231-ukraine-north-and-truce",
+    "claim-20261230-penza-coercion-series",
+    "backfill-20261223-polish-drone-defence-contract",
+    "backfill-20261229-france-interception-discussion",
+    "report-20261230-france-candidate-interceptions",
+    "report-20261230-kursk-regional-casualties",
+    "report-20261230-ukraine-gas-transport",
+    "report-20261230-kyiv-region-casualties",
+    "update-20261231-dnipro-schedules"
   ],
-  "review_note": "Revize nových položek podle geografického předmětu. Polsko pro vyšetřování trosek, Ukrajina a širší oblast Černého moře pro hlášené údery, další země podle jednotlivých podkladů. Poloha neurčuje původce. Starší anotace zachovány."
+  "review_note": "Zkontrolovány nové podklady k Ukrajině, Rusku a souvisejícím evropským rozhodnutím. Černé moře ponecháno regionální, bez přiřazení konkrétních vod. Poloha neprokazuje původce. Starší anotace zachovány."
 }
